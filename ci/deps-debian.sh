@@ -3,13 +3,13 @@
 # Everything the suites need on a Debian or Ubuntu host (CI: ubuntu-24.04; rehearsed on Debian 13 too), as root:
 #   sudo sh ci/deps-debian.sh
 # The goldens were recorded with these tools and locales present; a host without one sees differences that are
-# not dialectsh's (a missing locale, hexdump, GNU time, ninja, GNU parallel, BusyBox or the legacy zone names).
+# not dialectsh's (a missing locale, hexdump, xxd, GNU time, ninja, GNU parallel, BusyBox or the legacy zone names).
 set -eu
 export DEBIAN_FRONTEND=noninteractive
 apt-get update
 apt-get install -y --no-install-recommends \
   bash binutils bison bsdextrautils bubblewrap busybox bzip2 ca-certificates cmake coreutils file findutils g++ gcc \
-  git grep locales make ninja-build parallel patch perl procps psmisc python3 sed time tzdata tzdata-legacy xz-utils
+  git grep locales make ninja-build parallel patch perl procps psmisc python3 sed time tzdata tzdata-legacy xxd xz-utils
 # the locales the cases name (glibc's normalized names, such as ja_JP.eucjp, come with them)
 while read -r name input charset; do
   # localedef exits nonzero on warnings (SHIFT_JIS is not ASCII-compatible); check the result instead
