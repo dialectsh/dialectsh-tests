@@ -12,7 +12,7 @@ cgvar_one=1 cgvar_two=2; export cgvar_ex=3; declare -A cgvar_arr; declare -a cgv
 compgen -v cgvar_; compgen -e cgvar_; compgen -A arrayvar cgvar_
 cg_f() { :; }; cg_g() { :; }; compgen -A function cg_
 alias cgal1=x cgal0=y; compgen -a cgal
-PATH=$d/bin compgen -c tool; PATH=$d/bin compgen -c ech; compgen -c ./bin/t | sort
+PATH=$d/bin compgen -c tool | sort; PATH=$d/bin compgen -c ech; compgen -c ./bin/t | sort
 compgen -k | head -4; compgen -b | head -4; compgen -A setopt | head -3; compgen -A shopt | head -3
 compgen -A signal | head -3; compgen -A signal | tail -4; compgen -A helptopic | head -4
 compgen -A builtin ec; compgen -A enabled ec; compgen -A disabled; echo "st=$?"

@@ -114,9 +114,9 @@ for t in 'shopt -s extdebug; echo $-; shopt -u extdebug; echo $-' 'shopt -s extd
 `echo \"q\"` ${u:-`echo \"r\"`}
 E'; do
   echo "-- $t"; "$BASH" -c "$t" 2>&1 | sed 's/^[^:]*: line [0-9]*: //'; echo "[$?]"; done
-# compgen: -o bashdefault gives nothing; -F sees an empty line and its 124 gives nothing; disabled builtins; -X '!(..)' under extglob
+# compgen (file names in directory order, sorted here): -o bashdefault gives nothing; -F sees an empty line and its 124 gives nothing; disabled builtins; -X '!(..)' under extglob
 d=$(mktemp -d); cd "$d"; touch subfile README; mkdir subdir
-for t in 'compgen -o default s' 'compgen -o bashdefault s' 'compgen -W x -o dirnames s' \
+for t in 'compgen -o default s | sort' 'compgen -o bashdefault s' 'compgen -W x -o dirnames s' \
   '_c(){ echo "$COMP_POINT|$COMP_CWORD|$COMP_KEY|$COMP_TYPE|${#COMP_WORDS[@]}|$COMP_LINE"; }; compgen -F _c xy 2>/dev/null' \
   '_c(){ COMPREPLY=(a); return 124; }; compgen -F _c m 2>/dev/null; echo $?' 'enable -n caller; compgen -A command caller; echo $?; compgen -b caller' \
   'shopt -s extglob; compgen -f -X "!(README)" READ; compgen -f -X "!(READ)" READ; compgen -f -X "!!(README)" READ; compgen -f -X "!README" READ'; do
