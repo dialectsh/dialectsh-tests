@@ -3,9 +3,9 @@
 
 [references."bash-cases"]
 tool = "bash"
-version = "GNU bash, version 5.3.20(1)-release (x86_64-suse-linux)"
-binary_sha256 = "98a98ad49c361db5910919d6ff7507669645d18cf9357a662163c88ef85f6486"
-recorded = "2026-12-12"
+version = "GNU bash, version 5.3.20(1)-release (x86_64-pc-linux-gnu)"
+binary_sha256 = "6dc423bdf701660addf257454e03e3185793b2c020f2714054119e57af81dbda"
+recorded = "2026-12-15"
 
 [references."bash-upstream"]
 tool = "bash"
@@ -63,14 +63,14 @@ recorded = "2026-12-11"
 [references."just-features"]
 tool = "just"
 version = "just 1.59.0"
-binary_sha256 = "ca928e3823769e89daff08b174fa3dc9fc869866337a1b4f3fc8e2c3102b1a81"
-recorded = "2026-12-11"
+binary_sha256 = "50cd9b4a47c26a2570a0cca1bf86a106290b1cd35b131630696f63b9fbd1400d"
+recorded = "2026-12-15"
 
 [references."make-cases"]
 tool = "make"
 version = "GNU Make 4.4.1"
-binary_sha256 = "733a564c768cb4190b91f9b88825861e814d5d12cea3c7003f32c98bc76d90b3"
-recorded = "2026-12-12"
+binary_sha256 = "33dbae6b4d52ccb9a338e77a3aca68652e435bbb8dfb388b5c11d241de2b4079"
+recorded = "2026-12-15"
 
 [references."make-real"]
 tool = "make"
@@ -87,8 +87,8 @@ recorded = "2026-12-11"
 [references."ninja-cases"]
 tool = "ninja"
 version = "1.13.2"
-binary_sha256 = "c4a9b5703b47d20500a2e6c92a89c7141a0cfef23d69e184bd4c374ae89ea0d7"
-recorded = "2026-12-11"
+binary_sha256 = "607e668f90dd6cd82e1a42ae572647ad1b1fd43063964295b9547836d8c15d99"
+recorded = "2026-12-15"
 
 [references."ninja-real"]
 tool = "ninja"
@@ -159,13 +159,13 @@ recorded = "2026-12-11"
 tool = "task"
 version = "3.55.0"
 binary_sha256 = "bc5b1cace9ba23da6ace6c9213524387129dc77c3e8885863d7d39688464d2a2"
-recorded = "2026-12-11"
+recorded = "2026-12-15"
 
 [references."toybox"]
 tool = "bash"
-version = "GNU bash, version 5.3.20(1)-release (x86_64-suse-linux)"
-binary_sha256 = "98a98ad49c361db5910919d6ff7507669645d18cf9357a662163c88ef85f6486"
-recorded = "2026-12-12"
+version = "GNU bash, version 5.3.20(1)-release (x86_64-pc-linux-gnu)"
+binary_sha256 = "6dc423bdf701660addf257454e03e3185793b2c020f2714054119e57af81dbda"
+recorded = "2026-12-15"
 
 [references."toybox-0.8.15"]
 tool = "bash"

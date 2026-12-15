@@ -3,10 +3,10 @@ kind = "generated-reference-observations"
 name = "just-features"
 generator = "python3 -I harness/run.py --record --suite just-features"
 reference_versions = "golden/REFERENCE-VERSIONS.toml"
-imported = "2026-12-12"
+imported = "2026-12-15"
 observations = "observations.jsonl"
-observations_sha256 = "fb8cda4e8f4ed4c6dfecb78f31e6f315badf8e3435b40ebd16abeb843e6fef0e"
-cases_sha256 = "e3e2a441df389635b5cc1bafcf9d33b19d00193c6b2d55163c4f5c651866c0b2"
+observations_sha256 = "69816a2d79e2acafd9e964c7c4dc2605a0aa09a083f3f1f3a38207d3e43721d3"
+cases_sha256 = "260b895ea2f9869b43cbb9c782eed6e57b3bbb418906bd833a872f3f6dbc37b1"
 input_projects = []
 notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
 
@@ -16,4 +16,4 @@ covered_files = ["observations.jsonl", "ORIGIN.toml"]
 files = ["observations.jsonl", "ORIGIN.toml"]
 
 [coverage.sha256]
-"observations.jsonl" = "fb8cda4e8f4ed4c6dfecb78f31e6f315badf8e3435b40ebd16abeb843e6fef0e"
+"observations.jsonl" = "69816a2d79e2acafd9e964c7c4dc2605a0aa09a083f3f1f3a38207d3e43721d3"

@@ -3,10 +3,10 @@ kind = "generated-reference-observations"
 name = "ninja-cases"
 generator = "python3 -I harness/run.py --record --suite ninja-cases"
 reference_versions = "golden/REFERENCE-VERSIONS.toml"
-imported = "2026-12-12"
+imported = "2026-12-15"
 observations = "observations.jsonl"
-observations_sha256 = "22405d8e0436e2a14188beda4bd6f5a167825e1266fa99e171c84075a81ba311"
-cases_sha256 = "d022dd50a84e7b145b503b112baed2e0eeb0ac2cc55929ff237ec9274c29b22c"
+observations_sha256 = "9e0ff84e9fe92879bcc31c9023c88e90d7f6cf1a7d3079e75a2d3e4f35c77882"
+cases_sha256 = "bc4188c162e1de58a36cbc5e1e0295445940b2b98580a2ee9802bc5269da253a"
 input_projects = []
 notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
 
@@ -16,4 +16,4 @@ covered_files = ["observations.jsonl", "ORIGIN.toml"]
 files = ["observations.jsonl", "ORIGIN.toml"]
 
 [coverage.sha256]
-"observations.jsonl" = "22405d8e0436e2a14188beda4bd6f5a167825e1266fa99e171c84075a81ba311"
+"observations.jsonl" = "9e0ff84e9fe92879bcc31c9023c88e90d7f6cf1a7d3079e75a2d3e4f35c77882"

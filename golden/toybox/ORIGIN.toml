@@ -3,9 +3,9 @@ kind = "generated-reference-observations"
 name = "toybox"
 generator = "python3 -I harness/run.py --record --suite toybox"
 reference_versions = "golden/REFERENCE-VERSIONS.toml"
-imported = "2026-12-12"
+imported = "2026-12-15"
 observations = "observations.jsonl"
-observations_sha256 = "b7f8016a61e4789ddc4c0d27882547e9cbb94382f2d5e875d521d6f22a71f5d9"
+observations_sha256 = "1cfc9ebf881f2d0295464b116472b8c8e1c7bdfa2ff0151a65efb0f22eb22e12"
 cases_sha256 = "1d8f997e400a75b1c0c513a654364c22484b5874887cda1812a89c9358e80abe"
 input_projects = ["toybox"]
 notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
@@ -20,4 +20,4 @@ manifest_sha256 = "869d890a9f79bf42024ca2d1d55d4697c60f8ada7b9b35b8f2ffce52f0389
 files = ["observations.jsonl", "ORIGIN.toml"]
 
 [coverage.sha256]
-"observations.jsonl" = "b7f8016a61e4789ddc4c0d27882547e9cbb94382f2d5e875d521d6f22a71f5d9"
+"observations.jsonl" = "1cfc9ebf881f2d0295464b116472b8c8e1c7bdfa2ff0151a65efb0f22eb22e12"
