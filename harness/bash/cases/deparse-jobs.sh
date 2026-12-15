@@ -5,7 +5,7 @@ f() { if true;then echo "a b" 'c'|cat>/dev/null 2>&1;elif false;then :;else x=1 
 echo a>f 2>>f <f 3<>f &>f >&2 2>&1 <&0 3<&- >|f <<<"w" {fd}>f; sleep 1 & echo end
 }
 declare -f f; type f | head -2
-h() ( a; b ); export -f h; env | sed -n '/^BASH_FUNC_h%%/,/^}/p'
+h() ( a; b ); export -f h; QUOTING_STYLE=literal env | sed -n '/^BASH_FUNC_h%%/,/^}/p'
 if true;then sleep 0.5;fi & { sleep 0.5;echo x>/dev/null; } & (sleep 0.5;true) & sleep 0.5|cat & echo "$(echo  a)" >/dev/null & x=1 sleep 0.5 & (( 1+1 )) & sleep 0.1; jobs; wait
 trap 'echo "[$BASH_COMMAND]"' DEBUG; for i in 1 2;do :;done; case a in a) :;; esac; for (( k = 0 ; k < 1 ; k++ )); do :; done; (:;:); [[ -n x ]]; ((1+1)); trap - DEBUG
 true & false & sleep 0.2; wait; jobs; jobs

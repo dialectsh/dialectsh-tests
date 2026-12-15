@@ -6,6 +6,8 @@
 # unknown -o and -O names refuse to start the shell; a syntax error quotes the line as it was read
 d=${TMPDIR:-/tmp}/dsh-case-pl.$$; mkdir -p $d; cd $d
 unset BASH_FUNC_mc%% 2>/dev/null
+# (GNU env 9.12 quotes what it prints in shell-escape style; the literal style is what every other env prints)
+export QUOTING_STYLE=literal
 for m in "" --posix; do
   for t in 'f(){ echo hi; }; set | grep -v ^_= | tail -4' 'f(){ echo hi; }; declare | grep -v ^_= | tail -4' 'f(){ echo hi; }; typeset | grep -v ^_= | tail -3' \
     'x=1; export x; export -p | grep " x="' 'readonly y=2; readonly -p | grep " y="' 'readonly y=2; readonly | grep " y="' \
