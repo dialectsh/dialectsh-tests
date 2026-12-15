@@ -9,16 +9,17 @@ errs. This file explains the parts of that list that are not plain dialectsh gap
 dialectsh's source tree runs the same own fixtures with its own drivers (`proto/t/bash/run.sh`,
 `proto/t/zsh/diff.sh`, `proto/t/make/diff.sh`, ...) against live reference programs on the developer's machine.
 Here they run in golden mode inside the sandbox described in README.md. For the 0.1 release binary the two agree
-except for the cases below.
+except for the cases below. The rows marked * were last compared with the dialectsh harness before the fixtures
+were synced from the 0.1.0 source tree; their counts here are for the release binary on the GitHub runner.
 
 | Suite | dialectsh harness | here | Difference |
 |---|---:|---:|---|
-| bash-cases | 255/255 | 248/255 | the 7 cases below |
+| bash-cases* | 255/255 | 261/269 | the 8 cases below |
 | zsh-cases | 87/93 | 87/93 | none (same six cases fail in both) |
-| make-cases | 94/94 | 94/94 | none |
-| ninja-cases | 70/70 | 70/70 | none |
-| task-cases | 129/129 | 129/129 | none |
-| just-features | 876/880 | 876/880 | none (`features/exportvar/1,2,3,5`) |
+| make-cases* | 94/94 | 106/106 | none |
+| ninja-cases* | 70/70 | 76/77 | `cross_tool_log` (see below) |
+| task-cases* | 129/129 | 193/193 | none |
+| just-features* | 876/880 | 883/883 | none |
 | nu-cases | 1061/1061 | 1046/1046 | the dialectsh harness also runs 15 dialectsh-only expectations, which have no reference |
 | nu-diff | 1885/1898 | 1885/1898 | none |
 | nu-conformance | 1441/1441 | 1441/1441 | none |
@@ -36,6 +37,9 @@ bash-cases, seen only in the sandbox:
 - `exec-limit-trap-wait`: the case raises `ulimit -u 9000` before `exec timeout ...`. The sandbox caps processes at
   2000 (`ulimit -u 2000`, a hard limit), so the raise fails in both shells; bash still replaces itself with
   `timeout`, while dialectsh, with no limit set, runs its `timeout` applet in its own process (`ps` shows `bash`).
+- `utils-locale-1211`: sort -f/-d/-i and key positions, uniq -w/-s and cut -c count characters in a UTF-8 locale
+  in dialectsh, as with the multibyte patch Fedora and openSUSE carry. The reference is the pinned upstream
+  coreutils 9.12, which has no such patch and counts bytes, so those lines differ. Not a dialectsh gap.
 
 ## Other notes
 
@@ -53,13 +57,30 @@ bash-cases, seen only in the sandbox:
   The upstream case is already marked flaky for dash.
 - `make-cases/depfiles` (passes, not in the baseline): one step runs `make -j4`, and under heavy load the order of
   the two compile lines can differ from the recording. A failure there on a loaded runner is noise.
-- The goldens were recorded on one Linux host (`golden/REFERENCE-VERSIONS.toml`, `golden/DEPENDENCIES.toml`) with
-  the tools and locales `ci/deps-debian.sh` installs; run that script on a Debian or Ubuntu host first, or a
-  missing locale, `hexdump`, `ninja`, GNU parallel, BusyBox or the legacy zone names (`tzdata-legacy`: with
-  `TZ=` glibc and dialectsh read the zone file `Universal`) show up as differences.
-- The toybox suite was recorded with Debian's and Ubuntu's `egrep` (`exec grep -E "$@"`, no warning). Upstream
-  GNU grep 3.8 and later warn that egrep is obsolescent, so on a host with an unpatched grep `toybox/ls.test`
-  differs (the warning is in the output of both sides there, not in the recording).
+- The goldens were recorded with the tools and locales `ci/deps-debian.sh` installs; run that script on a Debian
+  or Ubuntu host first, or a missing locale, `hexdump`, `xxd`, `ninja`, GNU parallel, BusyBox or the legacy zone
+  names (`tzdata-legacy`: with `TZ=` glibc and dialectsh read the zone file `Universal`) show up as differences.
+- bash-cases, toybox, make-cases, ninja-cases, task-cases and just-features (`recorded = "2026-12-15"` in
+  `golden/REFERENCE-VERSIONS.toml`) were recorded on a host like the GitHub runner: Ubuntu 24.04, ext4, no
+  SELinux, 4 CPUs, a user in a second group. The pinned reference builds of coreutils, findutils, sed, tar, gzip,
+  gawk and bash were bound over their `/usr/bin` names (`bwrap --dev-bind / / --ro-bind REF /usr/bin/NAME ...`,
+  references from `tools/install-references.py`), the reference make, just, ninja, task and bash were first on PATH,
+  and `COMPAT_REFERENCE_PATH` was left at its default `/usr/bin:/bin`: a reference directory there shows up in
+  the recorded output (`hash -t`, `type`, `_=`). grep stayed Ubuntu's (the pinned build has no PCRE, which
+  `grep -P` needs), as did xxd and `uuencode`/`uudecode` (sharutils, which the toybox recording needs). The other
+  suites keep their 2026-12-11/12 recording on the openSUSE development host that `golden/DEPENDENCIES.toml`
+  describes; they replay the same on the runner. The reference bash rarely prints `wait_for: No record of
+  process` in `bash-cases/chld-locale-jobs` (a race in bash); check a new recording for it.
+- `toybox/ls.test` (listed): the pinned coreutils 9.12 `ls` no longer counts the newline in `-w`, so the
+  reference fails toybox's `ls -w test 2` and the test stops there; dialectsh passes it and the rest of the file.
+- `toybox-0.8.15/mv.test` and `split.test` (listed): `mv -i` answered no exits 1, as GNU mv 9.2 and later do, and
+  `split -n` sizes its chunks as GNU split does; both differ from what toybox 0.8.15 expects.
+- `posix/freebsd/execution/bg11.0` and `bg13.0` (listed, pass most runs): the case signals a background job right
+  after starting it and expects the job's TERM trap to run. dialectsh starts each `&` job as a new process of
+  its own binary, so on a loaded machine the signal can arrive before the job has set its trap.
+- bats-core runs on its own after the other golden suites, one driver file at a time (`ci/compat.sh`):
+  `bats_pipe.bats` and `parallel.bats` start many processes and time out at 60 s on a 4-CPU runner busy with
+  other suites.
 - `toybox-0.8.15/tar.test` (`tar -P`, `tar without -P`) archives `/` and checks a checksum that includes its
   mode: 755 on a GitHub runner and on most hosts, 555 in a podman container started from the `ubuntu` image,
   where dialectsh fails those two upstream assertions.
