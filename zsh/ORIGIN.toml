@@ -1,0 +1,307 @@
+# SPDX-License-Identifier: MIT
+name = "zsh"
+upstream_git = "https://github.com/zsh-users/zsh"
+url = "https://codeload.github.com/zsh-users/zsh/tar.gz/73d317384c9225e46d66444f93b46f0fbe7084ef"
+sha256 = "4b68cbbc5cb21ff1a42f91ed4d0891c45caa0345283f883a967a4ceda218b25e"
+ref = "zsh-5.9"
+commit = "73d317384c9225e46d66444f93b46f0fbe7084ef"
+commit_date = "2022-05-14T18:59:21Z"
+license = "Zsh"
+imported = "2026-12-11"
+license_files = ["LICENCE"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = []
+harnesses = ["harness/zsh/ztst.py", "harness/adapters.py"]
+notes = "Imported for formerly untracked suite or real-build dependency."
+
+[[imports]]
+upstream = "LICENCE"
+local = "LICENCE"
+
+[[imports]]
+upstream = "Test/.cvsignore"
+local = "Test/.cvsignore"
+
+[[imports]]
+upstream = "Test/.distfiles"
+local = "Test/.distfiles"
+
+[[imports]]
+upstream = "Test/A01grammar.ztst"
+local = "Test/A01grammar.ztst"
+
+[[imports]]
+upstream = "Test/A02alias.ztst"
+local = "Test/A02alias.ztst"
+
+[[imports]]
+upstream = "Test/A03quoting.ztst"
+local = "Test/A03quoting.ztst"
+
+[[imports]]
+upstream = "Test/A04redirect.ztst"
+local = "Test/A04redirect.ztst"
+
+[[imports]]
+upstream = "Test/A05execution.ztst"
+local = "Test/A05execution.ztst"
+
+[[imports]]
+upstream = "Test/A06assign.ztst"
+local = "Test/A06assign.ztst"
+
+[[imports]]
+upstream = "Test/A07control.ztst"
+local = "Test/A07control.ztst"
+
+[[imports]]
+upstream = "Test/B01cd.ztst"
+local = "Test/B01cd.ztst"
+
+[[imports]]
+upstream = "Test/B02typeset.ztst"
+local = "Test/B02typeset.ztst"
+
+[[imports]]
+upstream = "Test/B03print.ztst"
+local = "Test/B03print.ztst"
+
+[[imports]]
+upstream = "Test/B04read.ztst"
+local = "Test/B04read.ztst"
+
+[[imports]]
+upstream = "Test/B05eval.ztst"
+local = "Test/B05eval.ztst"
+
+[[imports]]
+upstream = "Test/B06fc.ztst"
+local = "Test/B06fc.ztst"
+
+[[imports]]
+upstream = "Test/B07emulate.ztst"
+local = "Test/B07emulate.ztst"
+
+[[imports]]
+upstream = "Test/B08shift.ztst"
+local = "Test/B08shift.ztst"
+
+[[imports]]
+upstream = "Test/B09hash.ztst"
+local = "Test/B09hash.ztst"
+
+[[imports]]
+upstream = "Test/B10getopts.ztst"
+local = "Test/B10getopts.ztst"
+
+[[imports]]
+upstream = "Test/B11kill.ztst"
+local = "Test/B11kill.ztst"
+
+[[imports]]
+upstream = "Test/B12limit.ztst"
+local = "Test/B12limit.ztst"
+
+[[imports]]
+upstream = "Test/B13whence.ztst"
+local = "Test/B13whence.ztst"
+
+[[imports]]
+upstream = "Test/C01arith.ztst"
+local = "Test/C01arith.ztst"
+
+[[imports]]
+upstream = "Test/C02cond.ztst"
+local = "Test/C02cond.ztst"
+
+[[imports]]
+upstream = "Test/C03traps.ztst"
+local = "Test/C03traps.ztst"
+
+[[imports]]
+upstream = "Test/C04funcdef.ztst"
+local = "Test/C04funcdef.ztst"
+
+[[imports]]
+upstream = "Test/C05debug.ztst"
+local = "Test/C05debug.ztst"
+
+[[imports]]
+upstream = "Test/D01prompt.ztst"
+local = "Test/D01prompt.ztst"
+
+[[imports]]
+upstream = "Test/D02glob.ztst"
+local = "Test/D02glob.ztst"
+
+[[imports]]
+upstream = "Test/D03procsubst.ztst"
+local = "Test/D03procsubst.ztst"
+
+[[imports]]
+upstream = "Test/D04parameter.ztst"
+local = "Test/D04parameter.ztst"
+
+[[imports]]
+upstream = "Test/D05array.ztst"
+local = "Test/D05array.ztst"
+
+[[imports]]
+upstream = "Test/D06subscript.ztst"
+local = "Test/D06subscript.ztst"
+
+[[imports]]
+upstream = "Test/D07multibyte.ztst"
+local = "Test/D07multibyte.ztst"
+
+[[imports]]
+upstream = "Test/D08cmdsubst.ztst"
+local = "Test/D08cmdsubst.ztst"
+
+[[imports]]
+upstream = "Test/D09brace.ztst"
+local = "Test/D09brace.ztst"
+
+[[imports]]
+upstream = "Test/E01options.ztst"
+local = "Test/E01options.ztst"
+
+[[imports]]
+upstream = "Test/E02xtrace.ztst"
+local = "Test/E02xtrace.ztst"
+
+[[imports]]
+upstream = "Test/E03posix.ztst"
+local = "Test/E03posix.ztst"
+
+[[imports]]
+upstream = "Test/Makefile.in"
+local = "Test/Makefile.in"
+
+[[imports]]
+upstream = "Test/P01privileged.ztst"
+local = "Test/P01privileged.ztst"
+
+[[imports]]
+upstream = "Test/README"
+local = "Test/README"
+
+[[imports]]
+upstream = "Test/V01zmodload.ztst"
+local = "Test/V01zmodload.ztst"
+
+[[imports]]
+upstream = "Test/V02zregexparse.ztst"
+local = "Test/V02zregexparse.ztst"
+
+[[imports]]
+upstream = "Test/V03mathfunc.ztst"
+local = "Test/V03mathfunc.ztst"
+
+[[imports]]
+upstream = "Test/V04features.ztst"
+local = "Test/V04features.ztst"
+
+[[imports]]
+upstream = "Test/V05styles.ztst"
+local = "Test/V05styles.ztst"
+
+[[imports]]
+upstream = "Test/V06parameter.ztst"
+local = "Test/V06parameter.ztst"
+
+[[imports]]
+upstream = "Test/V07pcre.ztst"
+local = "Test/V07pcre.ztst"
+
+[[imports]]
+upstream = "Test/V08zpty.ztst"
+local = "Test/V08zpty.ztst"
+
+[[imports]]
+upstream = "Test/V09datetime.ztst"
+local = "Test/V09datetime.ztst"
+
+[[imports]]
+upstream = "Test/V10private.ztst"
+local = "Test/V10private.ztst"
+
+[[imports]]
+upstream = "Test/V11db_gdbm.ztst"
+local = "Test/V11db_gdbm.ztst"
+
+[[imports]]
+upstream = "Test/V12zparseopts.ztst"
+local = "Test/V12zparseopts.ztst"
+
+[[imports]]
+upstream = "Test/V13zformat.ztst"
+local = "Test/V13zformat.ztst"
+
+[[imports]]
+upstream = "Test/V14system.ztst"
+local = "Test/V14system.ztst"
+
+[[imports]]
+upstream = "Test/W01history.ztst"
+local = "Test/W01history.ztst"
+
+[[imports]]
+upstream = "Test/W02jobs.ztst"
+local = "Test/W02jobs.ztst"
+
+[[imports]]
+upstream = "Test/W03jobparameters.ztst"
+local = "Test/W03jobparameters.ztst"
+
+[[imports]]
+upstream = "Test/X02zlevi.ztst"
+local = "Test/X02zlevi.ztst"
+
+[[imports]]
+upstream = "Test/X03zlebindkey.ztst"
+local = "Test/X03zlebindkey.ztst"
+
+[[imports]]
+upstream = "Test/X04zlehighlight.ztst"
+local = "Test/X04zlehighlight.ztst"
+
+[[imports]]
+upstream = "Test/Y01completion.ztst"
+local = "Test/Y01completion.ztst"
+
+[[imports]]
+upstream = "Test/Y02compmatch.ztst"
+local = "Test/Y02compmatch.ztst"
+
+[[imports]]
+upstream = "Test/Y03arguments.ztst"
+local = "Test/Y03arguments.ztst"
+
+[[imports]]
+upstream = "Test/Z01is-at-least.ztst"
+local = "Test/Z01is-at-least.ztst"
+
+[[imports]]
+upstream = "Test/Z02zmathfunc.ztst"
+local = "Test/Z02zmathfunc.ztst"
+
+[[imports]]
+upstream = "Test/Z03run-help.ztst"
+local = "Test/Z03run-help.ztst"
+
+[[imports]]
+upstream = "Test/comptest"
+local = "Test/comptest"
+
+[[imports]]
+upstream = "Test/list-XFails"
+local = "Test/list-XFails"
+
+[[imports]]
+upstream = "Test/runtests.zsh"
+local = "Test/runtests.zsh"
+
+[[imports]]
+upstream = "Test/ztst.zsh"
+local = "Test/ztst.zsh"

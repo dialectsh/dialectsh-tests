@@ -1,0 +1,355 @@
+{
+  "adaptations": [
+    "Replace environment setup with harness/more-gaps-helper.bash in disposable copies.",
+    "Link explicit applets by argv[0]; host Bash runs Bats.",
+    "Only cases naming resolved upstream commits are included. Local-only follow-ups are omitted."
+  ],
+  "cases": {
+    "busybox-ported.bats:awk 15666f3e9: unterminated string at the end of the program is an error, not a heap over-read": [
+      {
+        "commit": "15666f3e9a0b54305cec1b01f34bc5b2a1794e74",
+        "commit_patch_sha256": "42aaa89fd425ac306bc53f0b0a6a77dc600ae8185802551e968d1c2a946c95e8",
+        "date": "2026-08-24T10:56:25+02:00",
+        "derivation": "Owner-written regression probe for this upstream code change; no upstream test hunk exists",
+        "paths": [
+          "editors/awk.c"
+        ],
+        "subject": "awk: fix 1-byte heap-buffer-overflow in next_token() string parse"
+      }
+    ],
+    "busybox-ported.bats:awk 2d6925708: mktime() beyond 2038": [
+      {
+        "commit": "2d6925708e3da420b8cce394bc27b997754ba98e",
+        "commit_patch_sha256": "98c3a9c9a5f154fc4c2b3eeb52bd5529d848af92fade338783a03f0e92c77b4f",
+        "date": "2026-11-06T15:33:22+01:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "editors/awk.c",
+          "testsuite/awk.tests"
+        ],
+        "subject": "awk: fix mktime() for dates beyond 2038"
+      }
+    ],
+    "busybox-ported.bats:awk 8ff10f871 / a0667b2de / 5de0780ea / 6ba81ddb0: -0, large %d, %o of negatives, * width": [
+      {
+        "commit": "8ff10f871498b8a65761eca25a12bf0b935cabe6",
+        "commit_patch_sha256": "5b5491e57bfd2d53cd7834349000b0b960dbb99451b393a79347405e5eab8e27",
+        "date": "2026-11-18T08:48:46+01:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "editors/awk.c",
+          "testsuite/awk.tests"
+        ],
+        "subject": "awk: print negative zero as '0'"
+      },
+      {
+        "commit": "a0667b2def4c05aeb333448195127392a22c21a8",
+        "commit_patch_sha256": "0ab427c33966b8ce46db5c073f565c1e542bedcdc3bfbd4cb2954feae0989560",
+        "date": "2026-07-02T04:58:08+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "editors/awk.c",
+          "testsuite/awk.tests"
+        ],
+        "subject": "awk: fix printing of very large numbers with printf(\"%d\")"
+      },
+      {
+        "commit": "5de0780eaf4ec779fbcc459f461d961144623082",
+        "commit_patch_sha256": "c521a17856dca8e5f5d5db5a67c1e7bfb8a6e742ca86359b8a0fa128eedd3905",
+        "date": "2026-07-06T04:37:44+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "editors/awk.c",
+          "testsuite/awk.tests"
+        ],
+        "subject": "awk: fix printf \"%o\\n\", -1"
+      },
+      {
+        "commit": "6ba81ddb0d47d8c5298999c83f439817b7ec9c7a",
+        "commit_patch_sha256": "bd44f41d99ade8f07243f20e6b939a23ec4f71338dc6d835097a450609a81dae",
+        "date": "2026-07-01T23:38:27+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "editors/awk.c",
+          "testsuite/awk.tests"
+        ],
+        "subject": "awk: add '*' as a valid specifier for width and precision in printf"
+      }
+    ],
+    "busybox-ported.bats:awk f0e5be9fb: literal backslashes in sub/gsub replacements (as gawk)": [
+      {
+        "commit": "f0e5be9fbcc8db82c62a436ddb25ed11f341d8ed",
+        "commit_patch_sha256": "4864591d4881d4b94a4997ed5692add7c70073d47e33000c6724cb472830ef7c",
+        "date": "2026-10-11T23:15:35+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "editors/awk.c",
+          "testsuite/awk.tests"
+        ],
+        "subject": "awk: fix handling of literal backslashes in replacement"
+      }
+    ],
+    "upstream-fixes.bats:awk 15666f3e9: unterminated string at the end of the program is an error, not a heap over-read": [
+      {
+        "commit": "15666f3e9a0b54305cec1b01f34bc5b2a1794e74",
+        "commit_patch_sha256": "42aaa89fd425ac306bc53f0b0a6a77dc600ae8185802551e968d1c2a946c95e8",
+        "date": "2026-08-24T10:56:25+02:00",
+        "derivation": "Owner-written regression probe for this upstream code change; no upstream test hunk exists",
+        "paths": [
+          "editors/awk.c"
+        ],
+        "subject": "awk: fix 1-byte heap-buffer-overflow in next_token() string parse"
+      }
+    ],
+    "upstream-fixes.bats:awk 2d6925708: mktime() beyond 2038": [
+      {
+        "commit": "2d6925708e3da420b8cce394bc27b997754ba98e",
+        "commit_patch_sha256": "98c3a9c9a5f154fc4c2b3eeb52bd5529d848af92fade338783a03f0e92c77b4f",
+        "date": "2026-11-06T15:33:22+01:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "editors/awk.c",
+          "testsuite/awk.tests"
+        ],
+        "subject": "awk: fix mktime() for dates beyond 2038"
+      }
+    ],
+    "upstream-fixes.bats:awk 8ff10f871 / a0667b2de / 5de0780ea / 6ba81ddb0: -0, large %d, %o of negatives, * width": [
+      {
+        "commit": "8ff10f871498b8a65761eca25a12bf0b935cabe6",
+        "commit_patch_sha256": "5b5491e57bfd2d53cd7834349000b0b960dbb99451b393a79347405e5eab8e27",
+        "date": "2026-11-18T08:48:46+01:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "editors/awk.c",
+          "testsuite/awk.tests"
+        ],
+        "subject": "awk: print negative zero as '0'"
+      },
+      {
+        "commit": "a0667b2def4c05aeb333448195127392a22c21a8",
+        "commit_patch_sha256": "0ab427c33966b8ce46db5c073f565c1e542bedcdc3bfbd4cb2954feae0989560",
+        "date": "2026-07-02T04:58:08+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "editors/awk.c",
+          "testsuite/awk.tests"
+        ],
+        "subject": "awk: fix printing of very large numbers with printf(\"%d\")"
+      },
+      {
+        "commit": "5de0780eaf4ec779fbcc459f461d961144623082",
+        "commit_patch_sha256": "c521a17856dca8e5f5d5db5a67c1e7bfb8a6e742ca86359b8a0fa128eedd3905",
+        "date": "2026-07-06T04:37:44+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "editors/awk.c",
+          "testsuite/awk.tests"
+        ],
+        "subject": "awk: fix printf \"%o\\n\", -1"
+      },
+      {
+        "commit": "6ba81ddb0d47d8c5298999c83f439817b7ec9c7a",
+        "commit_patch_sha256": "bd44f41d99ade8f07243f20e6b939a23ec4f71338dc6d835097a450609a81dae",
+        "date": "2026-07-01T23:38:27+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "editors/awk.c",
+          "testsuite/awk.tests"
+        ],
+        "subject": "awk: add '*' as a valid specifier for width and precision in printf"
+      }
+    ],
+    "upstream-fixes.bats:awk f0e5be9fb: literal backslashes in sub/gsub replacements (as gawk)": [
+      {
+        "commit": "f0e5be9fbcc8db82c62a436ddb25ed11f341d8ed",
+        "commit_patch_sha256": "4864591d4881d4b94a4997ed5692add7c70073d47e33000c6724cb472830ef7c",
+        "date": "2026-10-11T23:15:35+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "editors/awk.c",
+          "testsuite/awk.tests"
+        ],
+        "subject": "awk: fix handling of literal backslashes in replacement"
+      }
+    ],
+    "upstream-fixes.bats:bunzip2 14f6b6b58: crafted run-length overflow is rejected (was an out-of-bounds heap write)": [
+      {
+        "commit": "14f6b6b580a4c5a64029ea77ef4dbeca7ebdfd8f",
+        "commit_patch_sha256": "0050ec0b27c4af27bc8ee8839d40ba89392471ebcd4ec3edea7530a444956847",
+        "date": "2026-10-02T20:35:04+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "archival/libarchive/decompress_bunzip2.c",
+          "testsuite/bunzip2.tests",
+          "testsuite/bz2_runcnt_overflow.bz2"
+        ],
+        "subject": "bunzip2: reject blocks whose run-length count overflows"
+      }
+    ],
+    "upstream-fixes.bats:cp ec0c5cc14: --remove-destination works (bit position fix), --sparse needs an argument": [
+      {
+        "commit": "ec0c5cc142f1f9ea57235df5d093fbe180ad9c7d",
+        "commit_patch_sha256": "e85cdd45fa435d71737d37cd438d55748f5083858819fa88c4160cfc84d3f71f",
+        "date": "2026-07-14T23:14:24+02:00",
+        "derivation": "Owner-written regression probe for this upstream code change; no upstream test hunk exists",
+        "paths": [
+          "coreutils/cp.c",
+          "include/libbb.h"
+        ],
+        "subject": "cp: fix --sparse to have mandatory argument, fix --remove-destination bit position"
+      }
+    ],
+    "upstream-fixes.bats:hexdump 7476cd280: -n4 -e '\\\"%u\\\"' (1.38 regression)": [
+      {
+        "commit": "7476cd280db821fcab14d7b5bcdc49fb4a71b708",
+        "commit_patch_sha256": "b45d4129d7555beaaf2aaa29bfb692a92e48209e8a3b3a245810ebd00c2fbcca",
+        "date": "2026-10-11T23:36:27+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "testsuite/hexdump.tests"
+        ],
+        "subject": "hexdump: fix regression with -n4 -e '\"%u\"'"
+      }
+    ],
+    "upstream-fixes.bats:printf f96d33d28: missing arguments are empty or 0 (as GNU)": [
+      {
+        "commit": "f96d33d28a1f70fda5f27d221d5012b1ac0b7dad",
+        "commit_patch_sha256": "fa5e724bcd61d1447bbc75e3653d1b38c77b66e62b7e3ef43e2ed7a581f582a3",
+        "date": "2026-10-04T17:48:06+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "coreutils/printf.c",
+          "testsuite/printf.tests"
+        ],
+        "subject": "printf: fix handling of omitted arguments"
+      }
+    ],
+    "upstream-fixes.bats:sort 74ac096e8: -k2.1,2.1 compares the end char of field 2, not of the line": [
+      {
+        "commit": "74ac096e895acd6b02976bb010e9b3511234e899",
+        "commit_patch_sha256": "7c0d14befab9b8215c397ca08b42dbf5661bcb15da80c90eb750941ef020636a",
+        "date": "2026-08-31T22:54:31+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "coreutils/sort.c",
+          "testsuite/sort.tests"
+        ],
+        "subject": "sort: compute -k END.ENDCHAR from the end field, not the line start"
+      }
+    ],
+    "upstream-fixes.bats:tar 382008b3f: Symlink+Hardlink attack does not write outside the extraction dir": [
+      {
+        "commit": "382008b3f07d78e3abbc50d00bb857622dbbfac6",
+        "commit_patch_sha256": "afc08e7a094560c914b3c209d69dc8ab10a03e6d1ca05c9b20d24c0907e2bd85",
+        "date": "2026-10-09T16:45:23+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "archival/libarchive/unsafe_symlink_target.c",
+          "testsuite/tar.tests"
+        ],
+        "subject": "tar: protect against Symlink+Hardlink attack"
+      }
+    ],
+    "upstream-fixes.bats:tar 436223e2b: control characters in names are made printable in -v output": [
+      {
+        "commit": "436223e2b77dd60aca7dfec91bf9af0b1787e5fe",
+        "commit_patch_sha256": "5d5a57e8a72d04af3c21d5987044eb6b41f64ff131a2fde03eca8f6bca1136bc",
+        "date": "2026-08-30T13:27:23+02:00",
+        "derivation": "Owner-written regression probe for this upstream code change; no upstream test hunk exists",
+        "paths": [
+          "archival/tar.c"
+        ],
+        "subject": "tar: Sanitize verbose file names"
+      }
+    ],
+    "upstream-fixes.bats:tar 5da20102b: a member named '..' is stripped like other unsafe names": [
+      {
+        "commit": "5da20102b5db249c76edddd2cf608394a1ad34dc",
+        "commit_patch_sha256": "82853489d5a291a85412d254fc2d801fa906aba440640e178d33d18c24479a8d",
+        "date": "2026-10-09T15:09:26+02:00",
+        "derivation": "Owner-written regression probe for this upstream code change; no upstream test hunk exists",
+        "paths": [
+          "archival/libarchive/unsafe_prefix.c"
+        ],
+        "subject": "tar: \"..\" is also an unsafe filename, treat as such"
+      }
+    ],
+    "upstream-fixes.bats:test 5e57539ac: -nt / -ot when the other file is missing (POSIX)": [
+      {
+        "commit": "5e57539acb16c6018a9c4d69f6890fb3de635a79",
+        "commit_patch_sha256": "f73d43b4d91830722c701915ff6ece2f8d2dd73700b94eef4d5b408097abfb56",
+        "date": "2026-10-10T18:29:56+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "coreutils/test.c",
+          "testsuite/test.tests"
+        ],
+        "subject": "test: fix POSIX -nt and -ot when \"older\" is missing"
+      }
+    ],
+    "upstream-fixes.bats:tr 0e09d2f85 / d3c8cfa67: an escaped dash is a dash, not a range": [
+      {
+        "commit": "0e09d2f8577e35c5888f16b467fc3935afb85a63",
+        "commit_patch_sha256": "b3ab6822fb07c5e53814cb9e270046765d4306305aaae8d779390ee325b2b734",
+        "date": "2026-09-23T06:41:53+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "coreutils/tr.c",
+          "testsuite/tr.tests"
+        ],
+        "subject": "tr: an escaped dash doesn't indicate a range"
+      },
+      {
+        "commit": "d3c8cfa6745f6eba3fc4c5ece36da1d3762fd321",
+        "commit_patch_sha256": "0b20d4ce911a80d6aeb8d5bb2da316d99b0d2169840f1995174fe618311d48f8",
+        "date": "2026-09-23T06:41:53+02:00",
+        "derivation": "Owner-written regression probe for this upstream code change; no upstream test hunk exists",
+        "paths": [
+          "coreutils/tr.c",
+          "libbb/process_escape_sequence.c"
+        ],
+        "subject": "tr: special-case \"\\-\" before trying to parse it as escape"
+      }
+    ],
+    "upstream-fixes.bats:xxd f15a204bb: -p -c 0 prints one line": [
+      {
+        "commit": "f15a204bb28f930e211e49821d191f55c7c41123",
+        "commit_patch_sha256": "1d1f33f1e19d5b139c876a3a498e05daccd2b169cdf249419b47fd5293568bf2",
+        "date": "2026-10-05T21:18:44+02:00",
+        "derivation": "Translation of upstream test expectations",
+        "paths": [
+          "testsuite/xxd.tests",
+          "util-linux/hexdump_xxd.c"
+        ],
+        "subject": "xxd: '-p -c 0' outputs a single line"
+      }
+    ]
+  },
+  "notes": [
+    "Owner description calls hexdump 7476cd280 a 1.38 regression; verified upstream commit is from 2024-10-23 and its message identifies 1.37.0. The case itself matches the upstream hexdump regression.",
+    "No blanket claim that all owner cases are literal translations: code-only fixes are explicitly identified per commit."
+  ],
+  "omitted": {
+    "FEATURE_PATH_TRAVERSAL_PROTECTION: cpio -i strips PREFIX/../ (1.38 option, on in our config)": "No exact upstream-derived case established: local follow-up or no upstream commit in its name.",
+    "awk-printf-fmt (follow-up to a0667b2de): a trailing %% is NUL-terminated (BBR-01)": "No exact upstream-derived case established: local follow-up or no upstream commit in its name.",
+    "awk-printf-fmt: an empty first piece (%.0d of 0) is not leaked per record (valgrind)": "No exact upstream-derived case established: local follow-up or no upstream commit in its name.",
+    "awk-printf-fmt: integer precision and precision-only * as gawk (BBR-06)": "No exact upstream-derived case established: local follow-up or no upstream commit in its name.",
+    "awk-printf-fmt: integer precision and precision-only * as gawk (BBR-06); out of range (0006)": "No exact upstream-derived case established: local follow-up or no upstream commit in its name.",
+    "awk-printf-negative (follow-up to 5de0780ea): %o %x %X %u of negatives as gawk, on arm64 too": "No exact upstream-derived case established: local follow-up or no upstream commit in its name.",
+    "awk-printf-negative (follow-up to 5de0780ea): %o %x %X %u of negatives as gawk, on arm64 too (patch 0006)": "No exact upstream-derived case established: local follow-up or no upstream commit in its name.",
+    "busybox.bats regex: dynamic ERE with a class (sed, awk, expr test; the awk part)": "No exact upstream-derived case established: local follow-up or no upstream commit in its name.",
+    "nc 69dd61ccb + nc-themdotted: connect errors are shown without -v, and do not crash (was exit 139 on Bionic)": "No exact upstream-derived case established: local follow-up or no upstream commit in its name."
+  },
+  "owner_commit": "23bce0809f58e7ebb1d6dd7f886b75fff63c8df4",
+  "owner_files": {
+    "busybox-ported.bats": {
+      "path": "Appubox: onetrue-awk/tests/busybox-ported.bats",
+      "sha256": "5ecc2bb30573e8a2ce3948b6483f654fa427e8eac022b276e23e85e0278623a5"
+    },
+    "upstream-fixes.bats": {
+      "path": "Appubox: busybox-138/tests/upstream-fixes.bats",
+      "sha256": "4bd7f12aa62c59d5940b267647f091d76e155cda05a1ad7c95da48b537e02853"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "LICENSE": {
+    "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+    "target": "",
+    "type": "file"
+  },
+  "test/CMakeLists.txt": {
+    "sha256": "3b13e313615b0daf14d92fe8e1a465675a8c3430eb21a4a8e0e2dafe40328e86",
+    "target": "",
+    "type": "file"
+  },
+  "test/add_subdirectory_exclude_test.cmake.in": {
+    "sha256": "7b5f55c7f04b984e56f1294fe4a15a2f37e664532af03398a2feafb1ec892d3e",
+    "target": "",
+    "type": "file"
+  },
+  "test/add_subdirectory_test.cmake.in": {
+    "sha256": "28c44a80fbfcb9e7aea87108dc1df9bbb69824989bd33c0075d21afddb03b146",
+    "target": "",
+    "type": "file"
+  },
+  "test/example.c": {
+    "sha256": "be1b050aad808cdb016c01f42568d3a62ee37dd7b2b56bef0ade21be8d9fee0d",
+    "target": "",
+    "type": "file"
+  },
+  "test/find_package_no_components_test.cmake.in": {
+    "sha256": "0c80a9a86458cab5efb742caa6faf55ed2dd2b4a3d02d5ca7ce3da1f82c253dc",
+    "target": "",
+    "type": "file"
+  },
+  "test/find_package_test.cmake.in": {
+    "sha256": "20b0c9d4453ba15f5efe7c5f29b3ce84f823f19123e380077be53a7de8056e4b",
+    "target": "",
+    "type": "file"
+  },
+  "test/find_package_wrong_components_test.cmake.in": {
+    "sha256": "7dfeac66768e6ea8e4f1777d6c2153e3fa8c611c14c35e16fb5b98b487ad56d0",
+    "target": "",
+    "type": "file"
+  },
+  "test/infcover.c": {
+    "sha256": "08fdd2325c71d8c201f7f3e76f9425073fa16b0eaea7c722e8f16e307b2d3fa0",
+    "target": "",
+    "type": "file"
+  },
+  "test/minigzip.c": {
+    "sha256": "6238f1e74494a862f8c1af903b1bcefa0f421e8a30343dc1e48bb5d9082eda4b",
+    "target": "",
+    "type": "file"
+  }
+}

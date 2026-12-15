@@ -1,0 +1,1327 @@
+# SPDX-License-Identifier: MIT
+name = "oils-spec"
+upstream_git = "https://github.com/oils-for-unix/oils"
+url = "https://codeload.github.com/oils-for-unix/oils/tar.gz/d114978ca467143f171a835cbcbe8ab6ccc009a7"
+sha256 = "08ee1e0f8160288f9e9e8ee7816128ab6b3498276775baa9d3ba9cca2f002022"
+ref = "d114978ca467143f171a835cbcbe8ab6ccc009a7"
+commit = "d114978ca467143f171a835cbcbe8ab6ccc009a7"
+commit_date = "2026-11-02T17:28:02Z"
+license = "Apache-2.0"
+imported = "2026-12-11"
+license_files = ["LICENSE.txt"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = []
+harnesses = ["harness/posix/convert.py", "harness/posix/run.py", "harness/adapters.py"]
+notes = "Selected using snapshot filenames; fetched independently from upstream."
+
+[[imports]]
+upstream = "LICENSE.txt"
+local = "LICENSE.txt"
+
+[[imports]]
+upstream = "oils-version.txt"
+local = "oils-version.txt"
+
+[[imports]]
+upstream = "spec/README.md"
+local = "spec/README.md"
+
+[[imports]]
+upstream = "spec/alias.test.sh"
+local = "spec/alias.test.sh"
+
+[[imports]]
+upstream = "spec/append.test.sh"
+local = "spec/append.test.sh"
+
+[[imports]]
+upstream = "spec/arg-parse.test.sh"
+local = "spec/arg-parse.test.sh"
+
+[[imports]]
+upstream = "spec/arith-context.test.sh"
+local = "spec/arith-context.test.sh"
+
+[[imports]]
+upstream = "spec/arith-dynamic.test.sh"
+local = "spec/arith-dynamic.test.sh"
+
+[[imports]]
+upstream = "spec/arith.test.sh"
+local = "spec/arith.test.sh"
+
+[[imports]]
+upstream = "spec/array-assign.test.sh"
+local = "spec/array-assign.test.sh"
+
+[[imports]]
+upstream = "spec/array-assoc.test.sh"
+local = "spec/array-assoc.test.sh"
+
+[[imports]]
+upstream = "spec/array-basic.test.sh"
+local = "spec/array-basic.test.sh"
+
+[[imports]]
+upstream = "spec/array-compat.test.sh"
+local = "spec/array-compat.test.sh"
+
+[[imports]]
+upstream = "spec/array-literal.test.sh"
+local = "spec/array-literal.test.sh"
+
+[[imports]]
+upstream = "spec/array-sparse.test.sh"
+local = "spec/array-sparse.test.sh"
+
+[[imports]]
+upstream = "spec/array.test.sh"
+local = "spec/array.test.sh"
+
+[[imports]]
+upstream = "spec/assign-deferred.test.sh"
+local = "spec/assign-deferred.test.sh"
+
+[[imports]]
+upstream = "spec/assign-dialects.test.sh"
+local = "spec/assign-dialects.test.sh"
+
+[[imports]]
+upstream = "spec/assign-extended.test.sh"
+local = "spec/assign-extended.test.sh"
+
+[[imports]]
+upstream = "spec/assign.test.sh"
+local = "spec/assign.test.sh"
+
+[[imports]]
+upstream = "spec/background.test.sh"
+local = "spec/background.test.sh"
+
+[[imports]]
+upstream = "spec/bin/argv.py"
+local = "spec/bin/argv.py"
+
+[[imports]]
+upstream = "spec/bin/builtins-exec-here-doc-helper.sh"
+local = "spec/bin/builtins-exec-here-doc-helper.sh"
+
+[[imports]]
+upstream = "spec/bin/foo=bar"
+local = "spec/bin/foo=bar"
+
+[[imports]]
+upstream = "spec/bin/printenv.py"
+local = "spec/bin/printenv.py"
+
+[[imports]]
+upstream = "spec/bin/read_from_fd.py"
+local = "spec/bin/read_from_fd.py"
+
+[[imports]]
+upstream = "spec/bin/show_fd_table.py"
+local = "spec/bin/show_fd_table.py"
+
+[[imports]]
+upstream = "spec/bin/stdout_stderr.py"
+local = "spec/bin/stdout_stderr.py"
+
+[[imports]]
+upstream = "spec/ble-features.test.sh"
+local = "spec/ble-features.test.sh"
+
+[[imports]]
+upstream = "spec/ble-idioms.test.sh"
+local = "spec/ble-idioms.test.sh"
+
+[[imports]]
+upstream = "spec/ble-unset.test.sh"
+local = "spec/ble-unset.test.sh"
+
+[[imports]]
+upstream = "spec/blog-other1.test.sh"
+local = "spec/blog-other1.test.sh"
+
+[[imports]]
+upstream = "spec/blog1.test.sh"
+local = "spec/blog1.test.sh"
+
+[[imports]]
+upstream = "spec/blog2.test.sh"
+local = "spec/blog2.test.sh"
+
+[[imports]]
+upstream = "spec/bool-parse.test.sh"
+local = "spec/bool-parse.test.sh"
+
+[[imports]]
+upstream = "spec/brace-expansion.test.sh"
+local = "spec/brace-expansion.test.sh"
+
+[[imports]]
+upstream = "spec/bugs.test.sh"
+local = "spec/bugs.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-bash.test.sh"
+local = "spec/builtin-bash.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-bind.test.sh"
+local = "spec/builtin-bind.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-bracket.test.sh"
+local = "spec/builtin-bracket.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-cd.test.sh"
+local = "spec/builtin-cd.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-completion.test.sh"
+local = "spec/builtin-completion.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-dirs.test.sh"
+local = "spec/builtin-dirs.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-echo.test.sh"
+local = "spec/builtin-echo.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-eval-source.test.sh"
+local = "spec/builtin-eval-source.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-fc.test.sh"
+local = "spec/builtin-fc.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-getopts.test.sh"
+local = "spec/builtin-getopts.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-history.test.sh"
+local = "spec/builtin-history.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-kill.test.sh"
+local = "spec/builtin-kill.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-meta-assign.test.sh"
+local = "spec/builtin-meta-assign.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-meta.test.sh"
+local = "spec/builtin-meta.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-misc.test.sh"
+local = "spec/builtin-misc.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-printf.test.sh"
+local = "spec/builtin-printf.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-process.test.sh"
+local = "spec/builtin-process.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-read.test.sh"
+local = "spec/builtin-read.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-set.test.sh"
+local = "spec/builtin-set.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-special.test.sh"
+local = "spec/builtin-special.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-times.test.sh"
+local = "spec/builtin-times.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-trap-bash.test.sh"
+local = "spec/builtin-trap-bash.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-trap-err.test.sh"
+local = "spec/builtin-trap-err.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-trap.test.sh"
+local = "spec/builtin-trap.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-type-bash.test.sh"
+local = "spec/builtin-type-bash.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-type.test.sh"
+local = "spec/builtin-type.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-umask.test.sh"
+local = "spec/builtin-umask.test.sh"
+
+[[imports]]
+upstream = "spec/builtin-vars.test.sh"
+local = "spec/builtin-vars.test.sh"
+
+[[imports]]
+upstream = "spec/case_.test.sh"
+local = "spec/case_.test.sh"
+
+[[imports]]
+upstream = "spec/command-parsing.test.sh"
+local = "spec/command-parsing.test.sh"
+
+[[imports]]
+upstream = "spec/command-sub-ksh.test.sh"
+local = "spec/command-sub-ksh.test.sh"
+
+[[imports]]
+upstream = "spec/command-sub.test.sh"
+local = "spec/command-sub.test.sh"
+
+[[imports]]
+upstream = "spec/command_.test.sh"
+local = "spec/command_.test.sh"
+
+[[imports]]
+upstream = "spec/comments.test.sh"
+local = "spec/comments.test.sh"
+
+[[imports]]
+upstream = "spec/dbracket.test.sh"
+local = "spec/dbracket.test.sh"
+
+[[imports]]
+upstream = "spec/divergence.test.sh"
+local = "spec/divergence.test.sh"
+
+[[imports]]
+upstream = "spec/dparen.test.sh"
+local = "spec/dparen.test.sh"
+
+[[imports]]
+upstream = "spec/empty-bodies.test.sh"
+local = "spec/empty-bodies.test.sh"
+
+[[imports]]
+upstream = "spec/errexit-osh.test.sh"
+local = "spec/errexit-osh.test.sh"
+
+[[imports]]
+upstream = "spec/errexit.test.sh"
+local = "spec/errexit.test.sh"
+
+[[imports]]
+upstream = "spec/exit-status.test.sh"
+local = "spec/exit-status.test.sh"
+
+[[imports]]
+upstream = "spec/explore-parsing.test.sh"
+local = "spec/explore-parsing.test.sh"
+
+[[imports]]
+upstream = "spec/extglob-files.test.sh"
+local = "spec/extglob-files.test.sh"
+
+[[imports]]
+upstream = "spec/extglob-match.test.sh"
+local = "spec/extglob-match.test.sh"
+
+[[imports]]
+upstream = "spec/fatal-errors.test.sh"
+local = "spec/fatal-errors.test.sh"
+
+[[imports]]
+upstream = "spec/for-expr.test.sh"
+local = "spec/for-expr.test.sh"
+
+[[imports]]
+upstream = "spec/func-parsing.test.sh"
+local = "spec/func-parsing.test.sh"
+
+[[imports]]
+upstream = "spec/glob-bash.test.sh"
+local = "spec/glob-bash.test.sh"
+
+[[imports]]
+upstream = "spec/glob.test.sh"
+local = "spec/glob.test.sh"
+
+[[imports]]
+upstream = "spec/globignore.test.sh"
+local = "spec/globignore.test.sh"
+
+[[imports]]
+upstream = "spec/globstar.test.sh"
+local = "spec/globstar.test.sh"
+
+[[imports]]
+upstream = "spec/hay-isolation.test.sh"
+local = "spec/hay-isolation.test.sh"
+
+[[imports]]
+upstream = "spec/hay-meta.test.sh"
+local = "spec/hay-meta.test.sh"
+
+[[imports]]
+upstream = "spec/hay.test.sh"
+local = "spec/hay.test.sh"
+
+[[imports]]
+upstream = "spec/here-doc.test.sh"
+local = "spec/here-doc.test.sh"
+
+[[imports]]
+upstream = "spec/history-expand.test.sh"
+local = "spec/history-expand.test.sh"
+
+[[imports]]
+upstream = "spec/if_.test.sh"
+local = "spec/if_.test.sh"
+
+[[imports]]
+upstream = "spec/interactive-parse.test.sh"
+local = "spec/interactive-parse.test.sh"
+
+[[imports]]
+upstream = "spec/interactive.test.sh"
+local = "spec/interactive.test.sh"
+
+[[imports]]
+upstream = "spec/introspect.test.sh"
+local = "spec/introspect.test.sh"
+
+[[imports]]
+upstream = "spec/known-differences.test.sh"
+local = "spec/known-differences.test.sh"
+
+[[imports]]
+upstream = "spec/let.test.sh"
+local = "spec/let.test.sh"
+
+[[imports]]
+upstream = "spec/loop.test.sh"
+local = "spec/loop.test.sh"
+
+[[imports]]
+upstream = "spec/nameref.test.sh"
+local = "spec/nameref.test.sh"
+
+[[imports]]
+upstream = "spec/nix-idioms.test.sh"
+local = "spec/nix-idioms.test.sh"
+
+[[imports]]
+upstream = "spec/nocasematch-match.test.sh"
+local = "spec/nocasematch-match.test.sh"
+
+[[imports]]
+upstream = "spec/nul-bytes.test.sh"
+local = "spec/nul-bytes.test.sh"
+
+[[imports]]
+upstream = "spec/osh-bugs.test.sh"
+local = "spec/osh-bugs.test.sh"
+
+[[imports]]
+upstream = "spec/paren-ambiguity.test.sh"
+local = "spec/paren-ambiguity.test.sh"
+
+[[imports]]
+upstream = "spec/parse-errors.test.sh"
+local = "spec/parse-errors.test.sh"
+
+[[imports]]
+upstream = "spec/pipeline.test.sh"
+local = "spec/pipeline.test.sh"
+
+[[imports]]
+upstream = "spec/posix.test.sh"
+local = "spec/posix.test.sh"
+
+[[imports]]
+upstream = "spec/print-source-code.test.sh"
+local = "spec/print-source-code.test.sh"
+
+[[imports]]
+upstream = "spec/process-sub.test.sh"
+local = "spec/process-sub.test.sh"
+
+[[imports]]
+upstream = "spec/prompt.test.sh"
+local = "spec/prompt.test.sh"
+
+[[imports]]
+upstream = "spec/quote.test.sh"
+local = "spec/quote.test.sh"
+
+[[imports]]
+upstream = "spec/redir-order.test.sh"
+local = "spec/redir-order.test.sh"
+
+[[imports]]
+upstream = "spec/redirect-command.test.sh"
+local = "spec/redirect-command.test.sh"
+
+[[imports]]
+upstream = "spec/redirect-multi.test.sh"
+local = "spec/redirect-multi.test.sh"
+
+[[imports]]
+upstream = "spec/redirect.test.sh"
+local = "spec/redirect.test.sh"
+
+[[imports]]
+upstream = "spec/regex.test.sh"
+local = "spec/regex.test.sh"
+
+[[imports]]
+upstream = "spec/serialize.test.sh"
+local = "spec/serialize.test.sh"
+
+[[imports]]
+upstream = "spec/sh-func.test.sh"
+local = "spec/sh-func.test.sh"
+
+[[imports]]
+upstream = "spec/sh-options-bash.test.sh"
+local = "spec/sh-options-bash.test.sh"
+
+[[imports]]
+upstream = "spec/sh-options.test.sh"
+local = "spec/sh-options.test.sh"
+
+[[imports]]
+upstream = "spec/sh-usage.test.sh"
+local = "spec/sh-usage.test.sh"
+
+[[imports]]
+upstream = "spec/shell-bugs.test.sh"
+local = "spec/shell-bugs.test.sh"
+
+[[imports]]
+upstream = "spec/shell-grammar.test.sh"
+local = "spec/shell-grammar.test.sh"
+
+[[imports]]
+upstream = "spec/show-fd-table.sh"
+local = "spec/show-fd-table.sh"
+
+[[imports]]
+upstream = "spec/smoke.test.sh"
+local = "spec/smoke.test.sh"
+
+[[imports]]
+upstream = "spec/spec-harness-bug.test.sh"
+local = "spec/spec-harness-bug.test.sh"
+
+[[imports]]
+upstream = "spec/stateful/bind.py"
+local = "spec/stateful/bind.py"
+
+[[imports]]
+upstream = "spec/stateful/bug-1002-lastpipe.sh"
+local = "spec/stateful/bug-1002-lastpipe.sh"
+
+[[imports]]
+upstream = "spec/stateful/bug-858-wait-trap.sh"
+local = "spec/stateful/bug-858-wait-trap.sh"
+
+[[imports]]
+upstream = "spec/stateful/bug-986-read-trap.sh"
+local = "spec/stateful/bug-986-read-trap.sh"
+
+[[imports]]
+upstream = "spec/stateful/ctrl-c.sh"
+local = "spec/stateful/ctrl-c.sh"
+
+[[imports]]
+upstream = "spec/stateful/harness.py"
+local = "spec/stateful/harness.py"
+
+[[imports]]
+upstream = "spec/stateful/harness_test.py"
+local = "spec/stateful/harness_test.py"
+
+[[imports]]
+upstream = "spec/stateful/history_expand.py"
+local = "spec/stateful/history_expand.py"
+
+[[imports]]
+upstream = "spec/stateful/interactive.py"
+local = "spec/stateful/interactive.py"
+
+[[imports]]
+upstream = "spec/stateful/job_control.py"
+local = "spec/stateful/job_control.py"
+
+[[imports]]
+upstream = "spec/stateful/read-n-demo.sh"
+local = "spec/stateful/read-n-demo.sh"
+
+[[imports]]
+upstream = "spec/stateful/signals.py"
+local = "spec/stateful/signals.py"
+
+[[imports]]
+upstream = "spec/stateful/sigwinch-bug.sh"
+local = "spec/stateful/sigwinch-bug.sh"
+
+[[imports]]
+upstream = "spec/stateful/trap.sh"
+local = "spec/stateful/trap.sh"
+
+[[imports]]
+upstream = "spec/strict-options.test.sh"
+local = "spec/strict-options.test.sh"
+
+[[imports]]
+upstream = "spec/subshell.test.sh"
+local = "spec/subshell.test.sh"
+
+[[imports]]
+upstream = "spec/temp-binding.test.sh"
+local = "spec/temp-binding.test.sh"
+
+[[imports]]
+upstream = "spec/testdata/bash-source-2.sh"
+local = "spec/testdata/bash-source-2.sh"
+
+[[imports]]
+upstream = "spec/testdata/bash-source-pushtemp.sh"
+local = "spec/testdata/bash-source-pushtemp.sh"
+
+[[imports]]
+upstream = "spec/testdata/bash-source-simple.sh"
+local = "spec/testdata/bash-source-simple.sh"
+
+[[imports]]
+upstream = "spec/testdata/bash-source-source.sh"
+local = "spec/testdata/bash-source-source.sh"
+
+[[imports]]
+upstream = "spec/testdata/bash-source-string.sh"
+local = "spec/testdata/bash-source-string.sh"
+
+[[imports]]
+upstream = "spec/testdata/bash-source-string2.sh"
+local = "spec/testdata/bash-source-string2.sh"
+
+[[imports]]
+upstream = "spec/testdata/bash-source.sh"
+local = "spec/testdata/bash-source.sh"
+
+[[imports]]
+upstream = "spec/testdata/bind/bind_f.inputrc"
+local = "spec/testdata/bind/bind_f.inputrc"
+
+[[imports]]
+upstream = "spec/testdata/break.sh"
+local = "spec/testdata/break.sh"
+
+[[imports]]
+upstream = "spec/testdata/bug-shellopts/common.sh"
+local = "spec/testdata/bug-shellopts/common.sh"
+
+[[imports]]
+upstream = "spec/testdata/bug-shellopts/module.ysh"
+local = "spec/testdata/bug-shellopts/module.ysh"
+
+[[imports]]
+upstream = "spec/testdata/bug-shellopts/top-level.ysh"
+local = "spec/testdata/bug-shellopts/top-level.ysh"
+
+[[imports]]
+upstream = "spec/testdata/bug.json"
+local = "spec/testdata/bug.json"
+
+[[imports]]
+upstream = "spec/testdata/builtin-trap-exit.sh"
+local = "spec/testdata/builtin-trap-exit.sh"
+
+[[imports]]
+upstream = "spec/testdata/builtin-trap-int.sh"
+local = "spec/testdata/builtin-trap-int.sh"
+
+[[imports]]
+upstream = "spec/testdata/builtin-trap-usr1.sh"
+local = "spec/testdata/builtin-trap-usr1.sh"
+
+[[imports]]
+upstream = "spec/testdata/config/annotate-commands.oil"
+local = "spec/testdata/config/annotate-commands.oil"
+
+[[imports]]
+upstream = "spec/testdata/config/ci.oil"
+local = "spec/testdata/config/ci.oil"
+
+[[imports]]
+upstream = "spec/testdata/config/define-hay.ysh"
+local = "spec/testdata/config/define-hay.ysh"
+
+[[imports]]
+upstream = "spec/testdata/config/osh-hay.osh"
+local = "spec/testdata/config/osh-hay.osh"
+
+[[imports]]
+upstream = "spec/testdata/config/package-manager.oil"
+local = "spec/testdata/config/package-manager.oil"
+
+[[imports]]
+upstream = "spec/testdata/config/use-hay.ysh"
+local = "spec/testdata/config/use-hay.ysh"
+
+[[imports]]
+upstream = "spec/testdata/continue.sh"
+local = "spec/testdata/continue.sh"
+
+[[imports]]
+upstream = "spec/testdata/crash.sh"
+local = "spec/testdata/crash.sh"
+
+[[imports]]
+upstream = "spec/testdata/debug-frame-eval.ysh"
+local = "spec/testdata/debug-frame-eval.ysh"
+
+[[imports]]
+upstream = "spec/testdata/debug-frame-lib.ysh"
+local = "spec/testdata/debug-frame-lib.ysh"
+
+[[imports]]
+upstream = "spec/testdata/debug-frame-main.ysh"
+local = "spec/testdata/debug-frame-main.ysh"
+
+[[imports]]
+upstream = "spec/testdata/debug-frame-use.ysh"
+local = "spec/testdata/debug-frame-use.ysh"
+
+[[imports]]
+upstream = "spec/testdata/define-local-var-z.sh"
+local = "spec/testdata/define-local-var-z.sh"
+
+[[imports]]
+upstream = "spec/testdata/doc-comments.sh"
+local = "spec/testdata/doc-comments.sh"
+
+[[imports]]
+upstream = "spec/testdata/echo-funcname.sh"
+local = "spec/testdata/echo-funcname.sh"
+
+[[imports]]
+upstream = "spec/testdata/echo.sh"
+local = "spec/testdata/echo.sh"
+
+[[imports]]
+upstream = "spec/testdata/echo.si"
+local = "spec/testdata/echo.si"
+
+[[imports]]
+upstream = "spec/testdata/echo.sz"
+local = "spec/testdata/echo.sz"
+
+[[imports]]
+upstream = "spec/testdata/extdebug.sh"
+local = "spec/testdata/extdebug.sh"
+
+[[imports]]
+upstream = "spec/testdata/getopts-1523.sh"
+local = "spec/testdata/getopts-1523.sh"
+
+[[imports]]
+upstream = "spec/testdata/global-lib.sh"
+local = "spec/testdata/global-lib.sh"
+
+[[imports]]
+upstream = "spec/testdata/hello.txt"
+local = "spec/testdata/hello.txt"
+
+[[imports]]
+upstream = "spec/testdata/module/common.ysh"
+local = "spec/testdata/module/common.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module/empty.ysh"
+local = "spec/testdata/module/empty.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module/lib.ysh"
+local = "spec/testdata/module/lib.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module/main.ysh"
+local = "spec/testdata/module/main.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module/module1.ysh"
+local = "spec/testdata/module/module1.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module/redefinition.ysh"
+local = "spec/testdata/module/redefinition.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module/this_dir.ysh"
+local = "spec/testdata/module/this_dir.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/bad-provide-type.ysh"
+local = "spec/testdata/module2/bad-provide-type.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/bad-provide.ysh"
+local = "spec/testdata/module2/bad-provide.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/builtins.ysh"
+local = "spec/testdata/module2/builtins.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/closure.ysh"
+local = "spec/testdata/module2/closure.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/cycle1.ysh"
+local = "spec/testdata/module2/cycle1.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/cycle2.ysh"
+local = "spec/testdata/module2/cycle2.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/env.ysh"
+local = "spec/testdata/module2/env.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/for-xtrace.ysh"
+local = "spec/testdata/module2/for-xtrace.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/globals.ysh"
+local = "spec/testdata/module2/globals.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/main.ysh"
+local = "spec/testdata/module2/main.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/no-provide.ysh"
+local = "spec/testdata/module2/no-provide.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/parse-error.ysh"
+local = "spec/testdata/module2/parse-error.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/runtime-error.ysh"
+local = "spec/testdata/module2/runtime-error.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/util.ysh"
+local = "spec/testdata/module2/util.ysh"
+
+[[imports]]
+upstream = "spec/testdata/module2/util2.ysh"
+local = "spec/testdata/module2/util2.ysh"
+
+[[imports]]
+upstream = "spec/testdata/parse_opts.sh"
+local = "spec/testdata/parse_opts.sh"
+
+[[imports]]
+upstream = "spec/testdata/return-helper.sh"
+local = "spec/testdata/return-helper.sh"
+
+[[imports]]
+upstream = "spec/testdata/return.sh"
+local = "spec/testdata/return.sh"
+
+[[imports]]
+upstream = "spec/testdata/show-argv.sh"
+local = "spec/testdata/show-argv.sh"
+
+[[imports]]
+upstream = "spec/testdata/source-argv.sh"
+local = "spec/testdata/source-argv.sh"
+
+[[imports]]
+upstream = "spec/testdata/top-level-control-flow.sh"
+local = "spec/testdata/top-level-control-flow.sh"
+
+[[imports]]
+upstream = "spec/testdata/unicode.sh"
+local = "spec/testdata/unicode.sh"
+
+[[imports]]
+upstream = "spec/testdata/utf8-chars.txt"
+local = "spec/testdata/utf8-chars.txt"
+
+[[imports]]
+upstream = "spec/testdata/ysh-for-stdin.ysh"
+local = "spec/testdata/ysh-for-stdin.ysh"
+
+[[imports]]
+upstream = "spec/testdata/ysh-read-0.sh"
+local = "spec/testdata/ysh-read-0.sh"
+
+[[imports]]
+upstream = "spec/testdata/ysh-read-1.sh"
+local = "spec/testdata/ysh-read-1.sh"
+
+[[imports]]
+upstream = "spec/testdata/ysh-read-2.sh"
+local = "spec/testdata/ysh-read-2.sh"
+
+[[imports]]
+upstream = "spec/testdata/ysh-read-3.sh"
+local = "spec/testdata/ysh-read-3.sh"
+
+[[imports]]
+upstream = "spec/testdata/ysh-user-feedback.sh"
+local = "spec/testdata/ysh-user-feedback.sh"
+
+[[imports]]
+upstream = "spec/tilde.test.sh"
+local = "spec/tilde.test.sh"
+
+[[imports]]
+upstream = "spec/toysh-posix.test.sh"
+local = "spec/toysh-posix.test.sh"
+
+[[imports]]
+upstream = "spec/toysh.test.sh"
+local = "spec/toysh.test.sh"
+
+[[imports]]
+upstream = "spec/type-compat.test.sh"
+local = "spec/type-compat.test.sh"
+
+[[imports]]
+upstream = "spec/unicode.test.sh"
+local = "spec/unicode.test.sh"
+
+[[imports]]
+upstream = "spec/var-num.test.sh"
+local = "spec/var-num.test.sh"
+
+[[imports]]
+upstream = "spec/var-op-bash.test.sh"
+local = "spec/var-op-bash.test.sh"
+
+[[imports]]
+upstream = "spec/var-op-len.test.sh"
+local = "spec/var-op-len.test.sh"
+
+[[imports]]
+upstream = "spec/var-op-patsub.test.sh"
+local = "spec/var-op-patsub.test.sh"
+
+[[imports]]
+upstream = "spec/var-op-slice.test.sh"
+local = "spec/var-op-slice.test.sh"
+
+[[imports]]
+upstream = "spec/var-op-strip.test.sh"
+local = "spec/var-op-strip.test.sh"
+
+[[imports]]
+upstream = "spec/var-op-test.test.sh"
+local = "spec/var-op-test.test.sh"
+
+[[imports]]
+upstream = "spec/var-ref.test.sh"
+local = "spec/var-ref.test.sh"
+
+[[imports]]
+upstream = "spec/var-sub-quote.test.sh"
+local = "spec/var-sub-quote.test.sh"
+
+[[imports]]
+upstream = "spec/var-sub.test.sh"
+local = "spec/var-sub.test.sh"
+
+[[imports]]
+upstream = "spec/vars-bash.test.sh"
+local = "spec/vars-bash.test.sh"
+
+[[imports]]
+upstream = "spec/vars-special.test.sh"
+local = "spec/vars-special.test.sh"
+
+[[imports]]
+upstream = "spec/whitespace.test.sh"
+local = "spec/whitespace.test.sh"
+
+[[imports]]
+upstream = "spec/word-eval.test.sh"
+local = "spec/word-eval.test.sh"
+
+[[imports]]
+upstream = "spec/word-split.test.sh"
+local = "spec/word-split.test.sh"
+
+[[imports]]
+upstream = "spec/xtrace.test.sh"
+local = "spec/xtrace.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-TODO-deprecate.test.sh"
+local = "spec/ysh-TODO-deprecate.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-assign.test.sh"
+local = "spec/ysh-assign.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-augmented.test.sh"
+local = "spec/ysh-augmented.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-bin.test.sh"
+local = "spec/ysh-bin.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-blocks.test.sh"
+local = "spec/ysh-blocks.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-bugs.test.sh"
+local = "spec/ysh-bugs.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-builtin-ctx.test.sh"
+local = "spec/ysh-builtin-ctx.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-builtin-error.test.sh"
+local = "spec/ysh-builtin-error.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-builtin-eval.test.sh"
+local = "spec/ysh-builtin-eval.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-builtin-help.test.sh"
+local = "spec/ysh-builtin-help.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-builtin-meta.test.sh"
+local = "spec/ysh-builtin-meta.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-builtin-module.test.sh"
+local = "spec/ysh-builtin-module.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-builtin-private.test.sh"
+local = "spec/ysh-builtin-private.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-builtin-process.test.sh"
+local = "spec/ysh-builtin-process.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-builtin-shopt.test.sh"
+local = "spec/ysh-builtin-shopt.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-builtin-trap.test.sh"
+local = "spec/ysh-builtin-trap.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-builtins.test.sh"
+local = "spec/ysh-builtins.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-bytecode.test.sh"
+local = "spec/ysh-bytecode.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-case.test.sh"
+local = "spec/ysh-case.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-closures.test.sh"
+local = "spec/ysh-closures.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-cmd-lang.test.sh"
+local = "spec/ysh-cmd-lang.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-command-sub.test.sh"
+local = "spec/ysh-command-sub.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-completion.test.sh"
+local = "spec/ysh-completion.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-control-flow.test.sh"
+local = "spec/ysh-control-flow.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-convert.test.sh"
+local = "spec/ysh-convert.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-demo.test.sh"
+local = "spec/ysh-demo.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-dev.test.sh"
+local = "spec/ysh-dev.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-dict.test.sh"
+local = "spec/ysh-dict.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-env.test.sh"
+local = "spec/ysh-env.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-expr-arith.test.sh"
+local = "spec/ysh-expr-arith.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-expr-bool.test.sh"
+local = "spec/ysh-expr-bool.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-expr-compare.test.sh"
+local = "spec/ysh-expr-compare.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-expr-sub.test.sh"
+local = "spec/ysh-expr-sub.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-expr.test.sh"
+local = "spec/ysh-expr.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-for.test.sh"
+local = "spec/ysh-for.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-func-builtin.test.sh"
+local = "spec/ysh-func-builtin.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-func.test.sh"
+local = "spec/ysh-func.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-funcs-external.test.sh"
+local = "spec/ysh-funcs-external.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-glob.test.sh"
+local = "spec/ysh-glob.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-int-float.test.sh"
+local = "spec/ysh-int-float.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-interactive.test.sh"
+local = "spec/ysh-interactive.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-introspect.test.sh"
+local = "spec/ysh-introspect.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-json.test.sh"
+local = "spec/ysh-json.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-keywords.test.sh"
+local = "spec/ysh-keywords.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-list.test.sh"
+local = "spec/ysh-list.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-method-io.test.sh"
+local = "spec/ysh-method-io.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-method-other.test.sh"
+local = "spec/ysh-method-other.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-methods.test.sh"
+local = "spec/ysh-methods.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-multiline.test.sh"
+local = "spec/ysh-multiline.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-namespaces.test.sh"
+local = "spec/ysh-namespaces.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-nul-bytes.test.sh"
+local = "spec/ysh-nul-bytes.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-object.test.sh"
+local = "spec/ysh-object.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-old.test.sh"
+local = "spec/ysh-old.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-options-assign.test.sh"
+local = "spec/ysh-options-assign.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-options.test.sh"
+local = "spec/ysh-options.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-place.test.sh"
+local = "spec/ysh-place.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-printing.test.sh"
+local = "spec/ysh-printing.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-proc-meta.test.sh"
+local = "spec/ysh-proc-meta.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-proc.test.sh"
+local = "spec/ysh-proc.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-prompt.test.sh"
+local = "spec/ysh-prompt.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-purity.test.sh"
+local = "spec/ysh-purity.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-regex-api.test.sh"
+local = "spec/ysh-regex-api.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-regex-bytes-chars.test.sh"
+local = "spec/ysh-regex-bytes-chars.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-regex.test.sh"
+local = "spec/ysh-regex.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-reserved.test.sh"
+local = "spec/ysh-reserved.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-scope.test.sh"
+local = "spec/ysh-scope.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-slice-range.test.sh"
+local = "spec/ysh-slice-range.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-source.test.sh"
+local = "spec/ysh-source.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-special-vars.test.sh"
+local = "spec/ysh-special-vars.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-stdlib-args.test.sh"
+local = "spec/ysh-stdlib-args.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-stdlib-sync.test.sh.DISABLED"
+local = "spec/ysh-stdlib-sync.test.sh.DISABLED"
+
+[[imports]]
+upstream = "spec/ysh-stdlib.test.sh"
+local = "spec/ysh-stdlib.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-string.test.sh"
+local = "spec/ysh-string.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-tuple.test.sh"
+local = "spec/ysh-tuple.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-unicode.test.sh"
+local = "spec/ysh-unicode.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-usage.test.sh"
+local = "spec/ysh-usage.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-user-feedback.test.sh"
+local = "spec/ysh-user-feedback.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-var-sub.test.sh"
+local = "spec/ysh-var-sub.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-with-sh.test.sh"
+local = "spec/ysh-with-sh.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-word-eval.test.sh"
+local = "spec/ysh-word-eval.test.sh"
+
+[[imports]]
+upstream = "spec/ysh-xtrace.test.sh"
+local = "spec/ysh-xtrace.test.sh"
+
+[[imports]]
+upstream = "spec/zsh-assoc.test.sh"
+local = "spec/zsh-assoc.test.sh"
+
+[[imports]]
+upstream = "spec/zsh-idioms.test.sh"
+local = "spec/zsh-idioms.test.sh"
+
+[[imports]]
+upstream = "test/sh_spec.py"
+local = "test/sh_spec.py"
+
+[[imports]]
+upstream = "test/spec-common.sh"
+local = "test/spec-common.sh"
+
+[[imports]]
+upstream = "test/spec-runner.sh"
+local = "test/spec-runner.sh"
+
+[[imports]]
+upstream = "test/spec.sh"
+local = "test/spec.sh"
+
+[[imports]]
+upstream = "test/spec_lib.py"
+local = "test/spec_lib.py"

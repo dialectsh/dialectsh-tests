@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "hush-ported"
+generator = "python3 -I harness/run.py --record --suite hush-ported"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "549372c2b64ba9721d8d30beab6c2c4eff3d0216fc1874f95bfe91805e7a4d8f"
+cases_sha256 = "0d020d0f3a967ffa7e441be68292a9745b5c73676e0dac09f77a25fcefdb05ab"
+input_projects = ["hush"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "hush"
+origin = "hush/ORIGIN.toml"
+license = "MIT"
+manifest_sha256 = "8e5d11e0c4cac2cdcdcae02de091ad496efb37a2252f21c16405c13b26206574"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "549372c2b64ba9721d8d30beab6c2c4eff3d0216fc1874f95bfe91805e7a4d8f"

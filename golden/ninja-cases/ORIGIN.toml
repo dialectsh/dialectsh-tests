@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "ninja-cases"
+generator = "python3 -I harness/run.py --record --suite ninja-cases"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "22405d8e0436e2a14188beda4bd6f5a167825e1266fa99e171c84075a81ba311"
+cases_sha256 = "d022dd50a84e7b145b503b112baed2e0eeb0ac2cc55929ff237ec9274c29b22c"
+input_projects = []
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+covered_files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "22405d8e0436e2a14188beda4bd6f5a167825e1266fa99e171c84075a81ba311"

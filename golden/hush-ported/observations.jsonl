@@ -1,0 +1,5 @@
+{"cases_sha256": "0d020d0f3a967ffa7e441be68292a9745b5c73676e0dac09f77a25fcefdb05ab", "format": 1, "reference": {"recorded": "2026-12-11", "tool": "upstream fixture expectations", "version": "Hush 560c33a2dc8bf967b4fb0c80e3f18ca8934615ff + owner translation patch"}, "suite": "hush-ported"}
+{"id": "hush-pipeline", "result": {"oracle_pass": true, "output": "YELLOW WHITE", "rc": 0, "timeout": false}}
+{"id": "hush-redir", "result": {"oracle_pass": true, "output": "out err err out", "rc": 0, "timeout": false}}
+{"id": "hush-bail", "result": {"oracle_pass": true, "output": "false 3", "rc": 0, "timeout": false}}
+{"id": "hush-large", "result": {"oracle_pass": true, "output": "1000000", "rc": 0, "timeout": false}}

@@ -1,0 +1,5 @@
+version: '3'
+vars:
+  Y: fromadv
+tasks:
+  showx: echo {{.Y}} {{.R}}

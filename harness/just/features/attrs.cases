@@ -1,0 +1,21 @@
+--list
+--list -u
+--summary
+--show b
+b
+t
+--show test
+--groups
+--groups -u
+danger
+--yes danger
+danger2
+quietfail
+-n danger
+--show danger2
+@cwd=sub where
+@cwd=sub hidden
+--show docd
+--list --unsorted
+bb
+--show tt

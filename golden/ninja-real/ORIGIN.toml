@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "ninja-real"
+generator = "python3 -I harness/run.py --record --suite ninja-real"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "2f8c2187bc780fb012a369dbe3ee5b6f027e0c8abc1cc587edda57b3dae4c487"
+cases_sha256 = "16bb30ce7ebfe64935155a86ca212cd1d5f0928d0a489db6e4a0a0524e66e15d"
+input_projects = ["zlib-build", "zstd-build", "pcre2-build"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "zlib-build"
+origin = "zlib-build/ORIGIN.toml"
+license = "Zlib"
+manifest_sha256 = "ebf737e4d01d6531a5bc2c75f15c9aa966548770ed65e9eb175d71557e8ac7ca"
+
+[[inputs]]
+project = "zstd-build"
+origin = "zstd-build/ORIGIN.toml"
+license = "BSD-3-Clause AND BSD-2-Clause"
+manifest_sha256 = "df06169ab67356482a03df33909e0d6b8e138dc5b2d7790091e5c76305b24c05"
+
+[[inputs]]
+project = "pcre2-build"
+origin = "pcre2-build/ORIGIN.toml"
+license = "BSD-3-Clause"
+manifest_sha256 = "8d04f351d2c46bbce75ac67c0990eeb6a7c422c7fd3c7013078b5ccff47819cf"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "2f8c2187bc780fb012a369dbe3ee5b6f027e0c8abc1cc587edda57b3dae4c487"

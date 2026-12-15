@@ -1,0 +1,2 @@
+$T merged merged2 merged3
+$T --list

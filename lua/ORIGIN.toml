@@ -1,0 +1,315 @@
+# SPDX-License-Identifier: MIT
+name = "lua"
+upstream_git = ""
+url = "https://www.lua.org/ftp/lua-5.4.9.tar.gz"
+sha256 = "2335b6c582a52654f94612bf10d2f4672805d05329aa6568b1d8cd9e5c6fb8e6"
+ref = "5.4.9"
+commit = ""
+commit_date = ""
+license = "MIT"
+imported = "2026-12-11"
+license_files = ["doc/readme.html"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = []
+harnesses = ["harness/make/real.sh", "harness/adapters.py"]
+notes = "Imported for formerly untracked suite or real-build dependency."
+
+[[imports]]
+upstream = "Makefile"
+local = "Makefile"
+
+[[imports]]
+upstream = "README"
+local = "README"
+
+[[imports]]
+upstream = "doc/OSIApproved.png"
+local = "doc/OSIApproved.png"
+
+[[imports]]
+upstream = "doc/contents.html"
+local = "doc/contents.html"
+
+[[imports]]
+upstream = "doc/index.css"
+local = "doc/index.css"
+
+[[imports]]
+upstream = "doc/logo.png"
+local = "doc/logo.png"
+
+[[imports]]
+upstream = "doc/lua.1"
+local = "doc/lua.1"
+
+[[imports]]
+upstream = "doc/lua.css"
+local = "doc/lua.css"
+
+[[imports]]
+upstream = "doc/luac.1"
+local = "doc/luac.1"
+
+[[imports]]
+upstream = "doc/manual.css"
+local = "doc/manual.css"
+
+[[imports]]
+upstream = "doc/manual.html"
+local = "doc/manual.html"
+
+[[imports]]
+upstream = "doc/readme.html"
+local = "doc/readme.html"
+
+[[imports]]
+upstream = "src/Makefile"
+local = "src/Makefile"
+
+[[imports]]
+upstream = "src/lapi.c"
+local = "src/lapi.c"
+
+[[imports]]
+upstream = "src/lapi.h"
+local = "src/lapi.h"
+
+[[imports]]
+upstream = "src/lauxlib.c"
+local = "src/lauxlib.c"
+
+[[imports]]
+upstream = "src/lauxlib.h"
+local = "src/lauxlib.h"
+
+[[imports]]
+upstream = "src/lbaselib.c"
+local = "src/lbaselib.c"
+
+[[imports]]
+upstream = "src/lcode.c"
+local = "src/lcode.c"
+
+[[imports]]
+upstream = "src/lcode.h"
+local = "src/lcode.h"
+
+[[imports]]
+upstream = "src/lcorolib.c"
+local = "src/lcorolib.c"
+
+[[imports]]
+upstream = "src/lctype.c"
+local = "src/lctype.c"
+
+[[imports]]
+upstream = "src/lctype.h"
+local = "src/lctype.h"
+
+[[imports]]
+upstream = "src/ldblib.c"
+local = "src/ldblib.c"
+
+[[imports]]
+upstream = "src/ldebug.c"
+local = "src/ldebug.c"
+
+[[imports]]
+upstream = "src/ldebug.h"
+local = "src/ldebug.h"
+
+[[imports]]
+upstream = "src/ldo.c"
+local = "src/ldo.c"
+
+[[imports]]
+upstream = "src/ldo.h"
+local = "src/ldo.h"
+
+[[imports]]
+upstream = "src/ldump.c"
+local = "src/ldump.c"
+
+[[imports]]
+upstream = "src/lfunc.c"
+local = "src/lfunc.c"
+
+[[imports]]
+upstream = "src/lfunc.h"
+local = "src/lfunc.h"
+
+[[imports]]
+upstream = "src/lgc.c"
+local = "src/lgc.c"
+
+[[imports]]
+upstream = "src/lgc.h"
+local = "src/lgc.h"
+
+[[imports]]
+upstream = "src/linit.c"
+local = "src/linit.c"
+
+[[imports]]
+upstream = "src/liolib.c"
+local = "src/liolib.c"
+
+[[imports]]
+upstream = "src/ljumptab.h"
+local = "src/ljumptab.h"
+
+[[imports]]
+upstream = "src/llex.c"
+local = "src/llex.c"
+
+[[imports]]
+upstream = "src/llex.h"
+local = "src/llex.h"
+
+[[imports]]
+upstream = "src/llimits.h"
+local = "src/llimits.h"
+
+[[imports]]
+upstream = "src/lmathlib.c"
+local = "src/lmathlib.c"
+
+[[imports]]
+upstream = "src/lmem.c"
+local = "src/lmem.c"
+
+[[imports]]
+upstream = "src/lmem.h"
+local = "src/lmem.h"
+
+[[imports]]
+upstream = "src/loadlib.c"
+local = "src/loadlib.c"
+
+[[imports]]
+upstream = "src/lobject.c"
+local = "src/lobject.c"
+
+[[imports]]
+upstream = "src/lobject.h"
+local = "src/lobject.h"
+
+[[imports]]
+upstream = "src/lopcodes.c"
+local = "src/lopcodes.c"
+
+[[imports]]
+upstream = "src/lopcodes.h"
+local = "src/lopcodes.h"
+
+[[imports]]
+upstream = "src/lopnames.h"
+local = "src/lopnames.h"
+
+[[imports]]
+upstream = "src/loslib.c"
+local = "src/loslib.c"
+
+[[imports]]
+upstream = "src/lparser.c"
+local = "src/lparser.c"
+
+[[imports]]
+upstream = "src/lparser.h"
+local = "src/lparser.h"
+
+[[imports]]
+upstream = "src/lprefix.h"
+local = "src/lprefix.h"
+
+[[imports]]
+upstream = "src/lstate.c"
+local = "src/lstate.c"
+
+[[imports]]
+upstream = "src/lstate.h"
+local = "src/lstate.h"
+
+[[imports]]
+upstream = "src/lstring.c"
+local = "src/lstring.c"
+
+[[imports]]
+upstream = "src/lstring.h"
+local = "src/lstring.h"
+
+[[imports]]
+upstream = "src/lstrlib.c"
+local = "src/lstrlib.c"
+
+[[imports]]
+upstream = "src/ltable.c"
+local = "src/ltable.c"
+
+[[imports]]
+upstream = "src/ltable.h"
+local = "src/ltable.h"
+
+[[imports]]
+upstream = "src/ltablib.c"
+local = "src/ltablib.c"
+
+[[imports]]
+upstream = "src/ltm.c"
+local = "src/ltm.c"
+
+[[imports]]
+upstream = "src/ltm.h"
+local = "src/ltm.h"
+
+[[imports]]
+upstream = "src/lua.c"
+local = "src/lua.c"
+
+[[imports]]
+upstream = "src/lua.h"
+local = "src/lua.h"
+
+[[imports]]
+upstream = "src/lua.hpp"
+local = "src/lua.hpp"
+
+[[imports]]
+upstream = "src/luac.c"
+local = "src/luac.c"
+
+[[imports]]
+upstream = "src/luaconf.h"
+local = "src/luaconf.h"
+
+[[imports]]
+upstream = "src/lualib.h"
+local = "src/lualib.h"
+
+[[imports]]
+upstream = "src/lundump.c"
+local = "src/lundump.c"
+
+[[imports]]
+upstream = "src/lundump.h"
+local = "src/lundump.h"
+
+[[imports]]
+upstream = "src/lutf8lib.c"
+local = "src/lutf8lib.c"
+
+[[imports]]
+upstream = "src/lvm.c"
+local = "src/lvm.c"
+
+[[imports]]
+upstream = "src/lvm.h"
+local = "src/lvm.h"
+
+[[imports]]
+upstream = "src/lzio.c"
+local = "src/lzio.c"
+
+[[imports]]
+upstream = "src/lzio.h"
+local = "src/lzio.h"

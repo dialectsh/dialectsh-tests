@@ -1,0 +1,103 @@
+# SPDX-License-Identifier: MIT
+name = "awk-build"
+upstream_git = "https://github.com/onetrueawk/awk"
+url = "https://codeload.github.com/onetrueawk/awk/tar.gz/72e9b56caddb4a6f8d1405315a5183c26b8650a4"
+sha256 = "b59f2ec3f40e7446d2ca3793c829800834faf95d929eafb623c5331238eb8c9e"
+ref = "72e9b56c"
+commit = "72e9b56caddb4a6f8d1405315a5183c26b8650a4"
+commit_date = "2026-11-06T18:14:09Z"
+license = "HPND"
+imported = "2026-12-11"
+license_files = ["LICENSE"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = []
+harnesses = ["harness/make/real.sh", "harness/ninja/real.sh", "harness/adapters.py"]
+notes = "Imported for formerly untracked suite or real-build dependency."
+
+[[imports]]
+upstream = ".gitignore"
+local = ".gitignore"
+
+[[imports]]
+upstream = "ChangeLog"
+local = "ChangeLog"
+
+[[imports]]
+upstream = "FIXES"
+local = "FIXES"
+
+[[imports]]
+upstream = "FIXES.1e"
+local = "FIXES.1e"
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "README.md"
+local = "README.md"
+
+[[imports]]
+upstream = "REGRESS"
+local = "REGRESS"
+
+[[imports]]
+upstream = "TODO"
+local = "TODO"
+
+[[imports]]
+upstream = "awk.1"
+local = "awk.1"
+
+[[imports]]
+upstream = "awk.h"
+local = "awk.h"
+
+[[imports]]
+upstream = "awkgram.y"
+local = "awkgram.y"
+
+[[imports]]
+upstream = "b.c"
+local = "b.c"
+
+[[imports]]
+upstream = "lex.c"
+local = "lex.c"
+
+[[imports]]
+upstream = "lib.c"
+local = "lib.c"
+
+[[imports]]
+upstream = "main.c"
+local = "main.c"
+
+[[imports]]
+upstream = "makefile"
+local = "makefile"
+
+[[imports]]
+upstream = "maketab.c"
+local = "maketab.c"
+
+[[imports]]
+upstream = "math.c"
+local = "math.c"
+
+[[imports]]
+upstream = "parse.c"
+local = "parse.c"
+
+[[imports]]
+upstream = "proto.h"
+local = "proto.h"
+
+[[imports]]
+upstream = "run.c"
+local = "run.c"
+
+[[imports]]
+upstream = "tran.c"
+local = "tran.c"

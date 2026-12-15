@@ -1,0 +1,6147 @@
+# SPDX-License-Identifier: MIT
+name = "gawk"
+upstream_git = "https://git.savannah.gnu.org/git/gawk.git"
+url = "https://mirrors.kernel.org/gnu/gawk/gawk-5.3.2.tar.xz"
+sha256 = "f8c3486509de705192138b00ef2c00bbbdd0e84c30d5c07d23fc73a9dc4cc9cc"
+ref = "gawk-5.3.2"
+commit = "027ebff56b83600d88fd303b98c36201116a7560"
+commit_date = "2025-04-02T11:15:21+03:00"
+license = "GPL-3.0-or-later"
+imported = "2026-12-11"
+license_files = ["COPYING"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = []
+harnesses = ["harness/adapters.py"]
+notes = "Imported for formerly untracked suite or real-build dependency. Associated release Git commit resolved from upstream tag; the SHA256-pinned release archive remains authoritative for generated release files."
+
+[[imports]]
+upstream = "COPYING"
+local = "COPYING"
+
+[[imports]]
+upstream = "test/ChangeLog"
+local = "test/ChangeLog"
+
+[[imports]]
+upstream = "test/ChangeLog.0"
+local = "test/ChangeLog.0"
+
+[[imports]]
+upstream = "test/ChangeLog.1"
+local = "test/ChangeLog.1"
+
+[[imports]]
+upstream = "test/Gentests"
+local = "test/Gentests"
+
+[[imports]]
+upstream = "test/Makefile.am"
+local = "test/Makefile.am"
+
+[[imports]]
+upstream = "test/Makefile.in"
+local = "test/Makefile.in"
+
+[[imports]]
+upstream = "test/Maketests"
+local = "test/Maketests"
+
+[[imports]]
+upstream = "test/README"
+local = "test/README"
+
+[[imports]]
+upstream = "test/aadelete1.awk"
+local = "test/aadelete1.awk"
+
+[[imports]]
+upstream = "test/aadelete1.ok"
+local = "test/aadelete1.ok"
+
+[[imports]]
+upstream = "test/aadelete2.awk"
+local = "test/aadelete2.awk"
+
+[[imports]]
+upstream = "test/aadelete2.ok"
+local = "test/aadelete2.ok"
+
+[[imports]]
+upstream = "test/aarray1.awk"
+local = "test/aarray1.awk"
+
+[[imports]]
+upstream = "test/aarray1.ok"
+local = "test/aarray1.ok"
+
+[[imports]]
+upstream = "test/aasort.awk"
+local = "test/aasort.awk"
+
+[[imports]]
+upstream = "test/aasort.ok"
+local = "test/aasort.ok"
+
+[[imports]]
+upstream = "test/aasorti.awk"
+local = "test/aasorti.awk"
+
+[[imports]]
+upstream = "test/aasorti.ok"
+local = "test/aasorti.ok"
+
+[[imports]]
+upstream = "test/addcomma.awk"
+local = "test/addcomma.awk"
+
+[[imports]]
+upstream = "test/addcomma.in"
+local = "test/addcomma.in"
+
+[[imports]]
+upstream = "test/addcomma.ok"
+local = "test/addcomma.ok"
+
+[[imports]]
+upstream = "test/anchgsub.awk"
+local = "test/anchgsub.awk"
+
+[[imports]]
+upstream = "test/anchgsub.in"
+local = "test/anchgsub.in"
+
+[[imports]]
+upstream = "test/anchgsub.ok"
+local = "test/anchgsub.ok"
+
+[[imports]]
+upstream = "test/anchor.awk"
+local = "test/anchor.awk"
+
+[[imports]]
+upstream = "test/anchor.in"
+local = "test/anchor.in"
+
+[[imports]]
+upstream = "test/anchor.ok"
+local = "test/anchor.ok"
+
+[[imports]]
+upstream = "test/apiterm.awk"
+local = "test/apiterm.awk"
+
+[[imports]]
+upstream = "test/apiterm.in"
+local = "test/apiterm.in"
+
+[[imports]]
+upstream = "test/apiterm.ok"
+local = "test/apiterm.ok"
+
+[[imports]]
+upstream = "test/ar2fn_elnew_sc.awk"
+local = "test/ar2fn_elnew_sc.awk"
+
+[[imports]]
+upstream = "test/ar2fn_elnew_sc.ok"
+local = "test/ar2fn_elnew_sc.ok"
+
+[[imports]]
+upstream = "test/ar2fn_elnew_sc2.awk"
+local = "test/ar2fn_elnew_sc2.awk"
+
+[[imports]]
+upstream = "test/ar2fn_elnew_sc2.ok"
+local = "test/ar2fn_elnew_sc2.ok"
+
+[[imports]]
+upstream = "test/ar2fn_fmod.awk"
+local = "test/ar2fn_fmod.awk"
+
+[[imports]]
+upstream = "test/ar2fn_fmod.ok"
+local = "test/ar2fn_fmod.ok"
+
+[[imports]]
+upstream = "test/ar2fn_unxptyp_aref.awk"
+local = "test/ar2fn_unxptyp_aref.awk"
+
+[[imports]]
+upstream = "test/ar2fn_unxptyp_aref.ok"
+local = "test/ar2fn_unxptyp_aref.ok"
+
+[[imports]]
+upstream = "test/ar2fn_unxptyp_val.awk"
+local = "test/ar2fn_unxptyp_val.awk"
+
+[[imports]]
+upstream = "test/ar2fn_unxptyp_val.ok"
+local = "test/ar2fn_unxptyp_val.ok"
+
+[[imports]]
+upstream = "test/argarray.awk"
+local = "test/argarray.awk"
+
+[[imports]]
+upstream = "test/argarray.in"
+local = "test/argarray.in"
+
+[[imports]]
+upstream = "test/argarray.ok"
+local = "test/argarray.ok"
+
+[[imports]]
+upstream = "test/argcasfile.awk"
+local = "test/argcasfile.awk"
+
+[[imports]]
+upstream = "test/argcasfile.in"
+local = "test/argcasfile.in"
+
+[[imports]]
+upstream = "test/argcasfile.ok"
+local = "test/argcasfile.ok"
+
+[[imports]]
+upstream = "test/argtest.awk"
+local = "test/argtest.awk"
+
+[[imports]]
+upstream = "test/argtest.ok"
+local = "test/argtest.ok"
+
+[[imports]]
+upstream = "test/arrayind1.awk"
+local = "test/arrayind1.awk"
+
+[[imports]]
+upstream = "test/arrayind1.in"
+local = "test/arrayind1.in"
+
+[[imports]]
+upstream = "test/arrayind1.ok"
+local = "test/arrayind1.ok"
+
+[[imports]]
+upstream = "test/arrayind2.awk"
+local = "test/arrayind2.awk"
+
+[[imports]]
+upstream = "test/arrayind2.ok"
+local = "test/arrayind2.ok"
+
+[[imports]]
+upstream = "test/arrayind3.awk"
+local = "test/arrayind3.awk"
+
+[[imports]]
+upstream = "test/arrayind3.ok"
+local = "test/arrayind3.ok"
+
+[[imports]]
+upstream = "test/arrayparm.awk"
+local = "test/arrayparm.awk"
+
+[[imports]]
+upstream = "test/arrayparm.ok"
+local = "test/arrayparm.ok"
+
+[[imports]]
+upstream = "test/arrayprm2.awk"
+local = "test/arrayprm2.awk"
+
+[[imports]]
+upstream = "test/arrayprm2.ok"
+local = "test/arrayprm2.ok"
+
+[[imports]]
+upstream = "test/arrayprm3.awk"
+local = "test/arrayprm3.awk"
+
+[[imports]]
+upstream = "test/arrayprm3.ok"
+local = "test/arrayprm3.ok"
+
+[[imports]]
+upstream = "test/arrayref.awk"
+local = "test/arrayref.awk"
+
+[[imports]]
+upstream = "test/arrayref.ok"
+local = "test/arrayref.ok"
+
+[[imports]]
+upstream = "test/arraysort.awk"
+local = "test/arraysort.awk"
+
+[[imports]]
+upstream = "test/arraysort.ok"
+local = "test/arraysort.ok"
+
+[[imports]]
+upstream = "test/arraysort2.awk"
+local = "test/arraysort2.awk"
+
+[[imports]]
+upstream = "test/arraysort2.ok"
+local = "test/arraysort2.ok"
+
+[[imports]]
+upstream = "test/arraytype-mpfr.ok"
+local = "test/arraytype-mpfr.ok"
+
+[[imports]]
+upstream = "test/arraytype.awk"
+local = "test/arraytype.awk"
+
+[[imports]]
+upstream = "test/arraytype.ok"
+local = "test/arraytype.ok"
+
+[[imports]]
+upstream = "test/arrdbg.awk"
+local = "test/arrdbg.awk"
+
+[[imports]]
+upstream = "test/arrymem1.awk"
+local = "test/arrymem1.awk"
+
+[[imports]]
+upstream = "test/arrymem1.ok"
+local = "test/arrymem1.ok"
+
+[[imports]]
+upstream = "test/arryref2.awk"
+local = "test/arryref2.awk"
+
+[[imports]]
+upstream = "test/arryref2.ok"
+local = "test/arryref2.ok"
+
+[[imports]]
+upstream = "test/arryref3.awk"
+local = "test/arryref3.awk"
+
+[[imports]]
+upstream = "test/arryref3.ok"
+local = "test/arryref3.ok"
+
+[[imports]]
+upstream = "test/arryref4.awk"
+local = "test/arryref4.awk"
+
+[[imports]]
+upstream = "test/arryref4.ok"
+local = "test/arryref4.ok"
+
+[[imports]]
+upstream = "test/arryref5.awk"
+local = "test/arryref5.awk"
+
+[[imports]]
+upstream = "test/arryref5.ok"
+local = "test/arryref5.ok"
+
+[[imports]]
+upstream = "test/arynasty.awk"
+local = "test/arynasty.awk"
+
+[[imports]]
+upstream = "test/arynasty.ok"
+local = "test/arynasty.ok"
+
+[[imports]]
+upstream = "test/arynocls.awk"
+local = "test/arynocls.awk"
+
+[[imports]]
+upstream = "test/arynocls.in"
+local = "test/arynocls.in"
+
+[[imports]]
+upstream = "test/arynocls.ok"
+local = "test/arynocls.ok"
+
+[[imports]]
+upstream = "test/aryprm1.awk"
+local = "test/aryprm1.awk"
+
+[[imports]]
+upstream = "test/aryprm1.ok"
+local = "test/aryprm1.ok"
+
+[[imports]]
+upstream = "test/aryprm2.awk"
+local = "test/aryprm2.awk"
+
+[[imports]]
+upstream = "test/aryprm2.ok"
+local = "test/aryprm2.ok"
+
+[[imports]]
+upstream = "test/aryprm3.awk"
+local = "test/aryprm3.awk"
+
+[[imports]]
+upstream = "test/aryprm3.ok"
+local = "test/aryprm3.ok"
+
+[[imports]]
+upstream = "test/aryprm4.awk"
+local = "test/aryprm4.awk"
+
+[[imports]]
+upstream = "test/aryprm4.ok"
+local = "test/aryprm4.ok"
+
+[[imports]]
+upstream = "test/aryprm5.awk"
+local = "test/aryprm5.awk"
+
+[[imports]]
+upstream = "test/aryprm5.ok"
+local = "test/aryprm5.ok"
+
+[[imports]]
+upstream = "test/aryprm6.awk"
+local = "test/aryprm6.awk"
+
+[[imports]]
+upstream = "test/aryprm6.ok"
+local = "test/aryprm6.ok"
+
+[[imports]]
+upstream = "test/aryprm7.awk"
+local = "test/aryprm7.awk"
+
+[[imports]]
+upstream = "test/aryprm7.ok"
+local = "test/aryprm7.ok"
+
+[[imports]]
+upstream = "test/aryprm8.awk"
+local = "test/aryprm8.awk"
+
+[[imports]]
+upstream = "test/aryprm8.ok"
+local = "test/aryprm8.ok"
+
+[[imports]]
+upstream = "test/aryprm9.awk"
+local = "test/aryprm9.awk"
+
+[[imports]]
+upstream = "test/aryprm9.ok"
+local = "test/aryprm9.ok"
+
+[[imports]]
+upstream = "test/arysubnm.awk"
+local = "test/arysubnm.awk"
+
+[[imports]]
+upstream = "test/arysubnm.ok"
+local = "test/arysubnm.ok"
+
+[[imports]]
+upstream = "test/aryunasgn.awk"
+local = "test/aryunasgn.awk"
+
+[[imports]]
+upstream = "test/aryunasgn.ok"
+local = "test/aryunasgn.ok"
+
+[[imports]]
+upstream = "test/asgext.awk"
+local = "test/asgext.awk"
+
+[[imports]]
+upstream = "test/asgext.in"
+local = "test/asgext.in"
+
+[[imports]]
+upstream = "test/asgext.ok"
+local = "test/asgext.ok"
+
+[[imports]]
+upstream = "test/asort.awk"
+local = "test/asort.awk"
+
+[[imports]]
+upstream = "test/asort.ok"
+local = "test/asort.ok"
+
+[[imports]]
+upstream = "test/asortbool.awk"
+local = "test/asortbool.awk"
+
+[[imports]]
+upstream = "test/asortbool.ok"
+local = "test/asortbool.ok"
+
+[[imports]]
+upstream = "test/asorti.awk"
+local = "test/asorti.awk"
+
+[[imports]]
+upstream = "test/asorti.ok"
+local = "test/asorti.ok"
+
+[[imports]]
+upstream = "test/asortsymtab-mpfr.ok"
+local = "test/asortsymtab-mpfr.ok"
+
+[[imports]]
+upstream = "test/asortsymtab.awk"
+local = "test/asortsymtab.awk"
+
+[[imports]]
+upstream = "test/asortsymtab.ok"
+local = "test/asortsymtab.ok"
+
+[[imports]]
+upstream = "test/assignnumfield.awk"
+local = "test/assignnumfield.awk"
+
+[[imports]]
+upstream = "test/assignnumfield.in"
+local = "test/assignnumfield.in"
+
+[[imports]]
+upstream = "test/assignnumfield.ok"
+local = "test/assignnumfield.ok"
+
+[[imports]]
+upstream = "test/assignnumfield2.awk"
+local = "test/assignnumfield2.awk"
+
+[[imports]]
+upstream = "test/assignnumfield2.ok"
+local = "test/assignnumfield2.ok"
+
+[[imports]]
+upstream = "test/awkpath.ok"
+local = "test/awkpath.ok"
+
+[[imports]]
+upstream = "test/back89.awk"
+local = "test/back89.awk"
+
+[[imports]]
+upstream = "test/back89.in"
+local = "test/back89.in"
+
+[[imports]]
+upstream = "test/back89.ok"
+local = "test/back89.ok"
+
+[[imports]]
+upstream = "test/backbigs1.awk"
+local = "test/backbigs1.awk"
+
+[[imports]]
+upstream = "test/backbigs1.in"
+local = "test/backbigs1.in"
+
+[[imports]]
+upstream = "test/backbigs1.ok"
+local = "test/backbigs1.ok"
+
+[[imports]]
+upstream = "test/backgsub.awk"
+local = "test/backgsub.awk"
+
+[[imports]]
+upstream = "test/backgsub.in"
+local = "test/backgsub.in"
+
+[[imports]]
+upstream = "test/backgsub.ok"
+local = "test/backgsub.ok"
+
+[[imports]]
+upstream = "test/backsmalls1.awk"
+local = "test/backsmalls1.awk"
+
+[[imports]]
+upstream = "test/backsmalls1.in"
+local = "test/backsmalls1.in"
+
+[[imports]]
+upstream = "test/backsmalls1.ok"
+local = "test/backsmalls1.ok"
+
+[[imports]]
+upstream = "test/backsmalls2.awk"
+local = "test/backsmalls2.awk"
+
+[[imports]]
+upstream = "test/backsmalls2.ok"
+local = "test/backsmalls2.ok"
+
+[[imports]]
+upstream = "test/backw.awk"
+local = "test/backw.awk"
+
+[[imports]]
+upstream = "test/backw.in"
+local = "test/backw.in"
+
+[[imports]]
+upstream = "test/backw.ok"
+local = "test/backw.ok"
+
+[[imports]]
+upstream = "test/badargs.ok"
+local = "test/badargs.ok"
+
+[[imports]]
+upstream = "test/badassign1.awk"
+local = "test/badassign1.awk"
+
+[[imports]]
+upstream = "test/badassign1.ok"
+local = "test/badassign1.ok"
+
+[[imports]]
+upstream = "test/badbuild.awk"
+local = "test/badbuild.awk"
+
+[[imports]]
+upstream = "test/badbuild.in"
+local = "test/badbuild.in"
+
+[[imports]]
+upstream = "test/badbuild.ok"
+local = "test/badbuild.ok"
+
+[[imports]]
+upstream = "test/beginfile1.awk"
+local = "test/beginfile1.awk"
+
+[[imports]]
+upstream = "test/beginfile1.ok"
+local = "test/beginfile1.ok"
+
+[[imports]]
+upstream = "test/beginfile2.in"
+local = "test/beginfile2.in"
+
+[[imports]]
+upstream = "test/beginfile2.ok"
+local = "test/beginfile2.ok"
+
+[[imports]]
+upstream = "test/beginfile2.sh"
+local = "test/beginfile2.sh"
+
+[[imports]]
+upstream = "test/binmode1.ok"
+local = "test/binmode1.ok"
+
+[[imports]]
+upstream = "test/callparam.awk"
+local = "test/callparam.awk"
+
+[[imports]]
+upstream = "test/callparam.ok"
+local = "test/callparam.ok"
+
+[[imports]]
+upstream = "test/charasbytes.awk"
+local = "test/charasbytes.awk"
+
+[[imports]]
+upstream = "test/charasbytes.in"
+local = "test/charasbytes.in"
+
+[[imports]]
+upstream = "test/charasbytes.ok"
+local = "test/charasbytes.ok"
+
+[[imports]]
+upstream = "test/check_retest.awk"
+local = "test/check_retest.awk"
+
+[[imports]]
+upstream = "test/checknegtime.awk"
+local = "test/checknegtime.awk"
+
+[[imports]]
+upstream = "test/childin.awk"
+local = "test/childin.awk"
+
+[[imports]]
+upstream = "test/childin.in"
+local = "test/childin.in"
+
+[[imports]]
+upstream = "test/childin.ok"
+local = "test/childin.ok"
+
+[[imports]]
+upstream = "test/clobber.awk"
+local = "test/clobber.awk"
+
+[[imports]]
+upstream = "test/clobber.ok"
+local = "test/clobber.ok"
+
+[[imports]]
+upstream = "test/clos1way.awk"
+local = "test/clos1way.awk"
+
+[[imports]]
+upstream = "test/clos1way.ok"
+local = "test/clos1way.ok"
+
+[[imports]]
+upstream = "test/clos1way2.awk"
+local = "test/clos1way2.awk"
+
+[[imports]]
+upstream = "test/clos1way2.in"
+local = "test/clos1way2.in"
+
+[[imports]]
+upstream = "test/clos1way2.ok"
+local = "test/clos1way2.ok"
+
+[[imports]]
+upstream = "test/clos1way3.awk"
+local = "test/clos1way3.awk"
+
+[[imports]]
+upstream = "test/clos1way3.ok"
+local = "test/clos1way3.ok"
+
+[[imports]]
+upstream = "test/clos1way4.awk"
+local = "test/clos1way4.awk"
+
+[[imports]]
+upstream = "test/clos1way4.ok"
+local = "test/clos1way4.ok"
+
+[[imports]]
+upstream = "test/clos1way5.awk"
+local = "test/clos1way5.awk"
+
+[[imports]]
+upstream = "test/clos1way5.ok"
+local = "test/clos1way5.ok"
+
+[[imports]]
+upstream = "test/clos1way6.awk"
+local = "test/clos1way6.awk"
+
+[[imports]]
+upstream = "test/clos1way6.ok"
+local = "test/clos1way6.ok"
+
+[[imports]]
+upstream = "test/close_status.awk"
+local = "test/close_status.awk"
+
+[[imports]]
+upstream = "test/close_status.ok"
+local = "test/close_status.ok"
+
+[[imports]]
+upstream = "test/closebad.awk"
+local = "test/closebad.awk"
+
+[[imports]]
+upstream = "test/closebad.ok"
+local = "test/closebad.ok"
+
+[[imports]]
+upstream = "test/clsflnam.awk"
+local = "test/clsflnam.awk"
+
+[[imports]]
+upstream = "test/clsflnam.in"
+local = "test/clsflnam.in"
+
+[[imports]]
+upstream = "test/clsflnam.ok"
+local = "test/clsflnam.ok"
+
+[[imports]]
+upstream = "test/cmdlinefsbacknl.ok"
+local = "test/cmdlinefsbacknl.ok"
+
+[[imports]]
+upstream = "test/cmdlinefsbacknl.sh"
+local = "test/cmdlinefsbacknl.sh"
+
+[[imports]]
+upstream = "test/cmdlinefsbacknl2.ok"
+local = "test/cmdlinefsbacknl2.ok"
+
+[[imports]]
+upstream = "test/cmdlinefsbacknl2.sh"
+local = "test/cmdlinefsbacknl2.sh"
+
+[[imports]]
+upstream = "test/colonwarn.awk"
+local = "test/colonwarn.awk"
+
+[[imports]]
+upstream = "test/colonwarn.in"
+local = "test/colonwarn.in"
+
+[[imports]]
+upstream = "test/colonwarn.ok"
+local = "test/colonwarn.ok"
+
+[[imports]]
+upstream = "test/commas.awk"
+local = "test/commas.awk"
+
+[[imports]]
+upstream = "test/commas.ok"
+local = "test/commas.ok"
+
+[[imports]]
+upstream = "test/compare.awk"
+local = "test/compare.awk"
+
+[[imports]]
+upstream = "test/compare.in"
+local = "test/compare.in"
+
+[[imports]]
+upstream = "test/compare.ok"
+local = "test/compare.ok"
+
+[[imports]]
+upstream = "test/compare2.awk"
+local = "test/compare2.awk"
+
+[[imports]]
+upstream = "test/compare2.ok"
+local = "test/compare2.ok"
+
+[[imports]]
+upstream = "test/concat1.awk"
+local = "test/concat1.awk"
+
+[[imports]]
+upstream = "test/concat1.in"
+local = "test/concat1.in"
+
+[[imports]]
+upstream = "test/concat1.ok"
+local = "test/concat1.ok"
+
+[[imports]]
+upstream = "test/concat2.awk"
+local = "test/concat2.awk"
+
+[[imports]]
+upstream = "test/concat2.ok"
+local = "test/concat2.ok"
+
+[[imports]]
+upstream = "test/concat3.awk"
+local = "test/concat3.awk"
+
+[[imports]]
+upstream = "test/concat3.ok"
+local = "test/concat3.ok"
+
+[[imports]]
+upstream = "test/concat4.awk"
+local = "test/concat4.awk"
+
+[[imports]]
+upstream = "test/concat4.in"
+local = "test/concat4.in"
+
+[[imports]]
+upstream = "test/concat4.ok"
+local = "test/concat4.ok"
+
+[[imports]]
+upstream = "test/concat5.awk"
+local = "test/concat5.awk"
+
+[[imports]]
+upstream = "test/concat5.ok"
+local = "test/concat5.ok"
+
+[[imports]]
+upstream = "test/convfmt.awk"
+local = "test/convfmt.awk"
+
+[[imports]]
+upstream = "test/convfmt.ok"
+local = "test/convfmt.ok"
+
+[[imports]]
+upstream = "test/crlf.awk"
+local = "test/crlf.awk"
+
+[[imports]]
+upstream = "test/crlf.ok"
+local = "test/crlf.ok"
+
+[[imports]]
+upstream = "test/csv1.awk"
+local = "test/csv1.awk"
+
+[[imports]]
+upstream = "test/csv1.in"
+local = "test/csv1.in"
+
+[[imports]]
+upstream = "test/csv1.ok"
+local = "test/csv1.ok"
+
+[[imports]]
+upstream = "test/csv2.awk"
+local = "test/csv2.awk"
+
+[[imports]]
+upstream = "test/csv2.ok"
+local = "test/csv2.ok"
+
+[[imports]]
+upstream = "test/csv3.awk"
+local = "test/csv3.awk"
+
+[[imports]]
+upstream = "test/csv3.in"
+local = "test/csv3.in"
+
+[[imports]]
+upstream = "test/csv3.ok"
+local = "test/csv3.ok"
+
+[[imports]]
+upstream = "test/csvodd.awk"
+local = "test/csvodd.awk"
+
+[[imports]]
+upstream = "test/csvodd.in"
+local = "test/csvodd.in"
+
+[[imports]]
+upstream = "test/csvodd.ok"
+local = "test/csvodd.ok"
+
+[[imports]]
+upstream = "test/datanonl.awk"
+local = "test/datanonl.awk"
+
+[[imports]]
+upstream = "test/datanonl.in"
+local = "test/datanonl.in"
+
+[[imports]]
+upstream = "test/datanonl.ok"
+local = "test/datanonl.ok"
+
+[[imports]]
+upstream = "test/dbugarray1.awk"
+local = "test/dbugarray1.awk"
+
+[[imports]]
+upstream = "test/dbugarray1.in"
+local = "test/dbugarray1.in"
+
+[[imports]]
+upstream = "test/dbugarray1.ok"
+local = "test/dbugarray1.ok"
+
+[[imports]]
+upstream = "test/dbugarray2.awk"
+local = "test/dbugarray2.awk"
+
+[[imports]]
+upstream = "test/dbugarray2.in"
+local = "test/dbugarray2.in"
+
+[[imports]]
+upstream = "test/dbugarray2.ok"
+local = "test/dbugarray2.ok"
+
+[[imports]]
+upstream = "test/dbugarray3.awk"
+local = "test/dbugarray3.awk"
+
+[[imports]]
+upstream = "test/dbugarray3.in"
+local = "test/dbugarray3.in"
+
+[[imports]]
+upstream = "test/dbugarray3.ok"
+local = "test/dbugarray3.ok"
+
+[[imports]]
+upstream = "test/dbugarray4.awk"
+local = "test/dbugarray4.awk"
+
+[[imports]]
+upstream = "test/dbugarray4.in"
+local = "test/dbugarray4.in"
+
+[[imports]]
+upstream = "test/dbugarray4.ok"
+local = "test/dbugarray4.ok"
+
+[[imports]]
+upstream = "test/dbugeval.in"
+local = "test/dbugeval.in"
+
+[[imports]]
+upstream = "test/dbugeval.ok"
+local = "test/dbugeval.ok"
+
+[[imports]]
+upstream = "test/dbugeval2.awk"
+local = "test/dbugeval2.awk"
+
+[[imports]]
+upstream = "test/dbugeval2.in"
+local = "test/dbugeval2.in"
+
+[[imports]]
+upstream = "test/dbugeval2.ok"
+local = "test/dbugeval2.ok"
+
+[[imports]]
+upstream = "test/dbugeval3.awk"
+local = "test/dbugeval3.awk"
+
+[[imports]]
+upstream = "test/dbugeval3.in"
+local = "test/dbugeval3.in"
+
+[[imports]]
+upstream = "test/dbugeval3.ok"
+local = "test/dbugeval3.ok"
+
+[[imports]]
+upstream = "test/dbugeval4.awk"
+local = "test/dbugeval4.awk"
+
+[[imports]]
+upstream = "test/dbugeval4.in"
+local = "test/dbugeval4.in"
+
+[[imports]]
+upstream = "test/dbugeval4.ok"
+local = "test/dbugeval4.ok"
+
+[[imports]]
+upstream = "test/dbugtypedre1.awk"
+local = "test/dbugtypedre1.awk"
+
+[[imports]]
+upstream = "test/dbugtypedre1.in"
+local = "test/dbugtypedre1.in"
+
+[[imports]]
+upstream = "test/dbugtypedre1.ok"
+local = "test/dbugtypedre1.ok"
+
+[[imports]]
+upstream = "test/dbugtypedre2.awk"
+local = "test/dbugtypedre2.awk"
+
+[[imports]]
+upstream = "test/dbugtypedre2.in"
+local = "test/dbugtypedre2.in"
+
+[[imports]]
+upstream = "test/dbugtypedre2.ok"
+local = "test/dbugtypedre2.ok"
+
+[[imports]]
+upstream = "test/defref.awk"
+local = "test/defref.awk"
+
+[[imports]]
+upstream = "test/defref.ok"
+local = "test/defref.ok"
+
+[[imports]]
+upstream = "test/delargv.awk"
+local = "test/delargv.awk"
+
+[[imports]]
+upstream = "test/delargv.ok"
+local = "test/delargv.ok"
+
+[[imports]]
+upstream = "test/delarpm2.awk"
+local = "test/delarpm2.awk"
+
+[[imports]]
+upstream = "test/delarpm2.ok"
+local = "test/delarpm2.ok"
+
+[[imports]]
+upstream = "test/delarprm.awk"
+local = "test/delarprm.awk"
+
+[[imports]]
+upstream = "test/delarprm.ok"
+local = "test/delarprm.ok"
+
+[[imports]]
+upstream = "test/delfunc.awk"
+local = "test/delfunc.awk"
+
+[[imports]]
+upstream = "test/delfunc.ok"
+local = "test/delfunc.ok"
+
+[[imports]]
+upstream = "test/delmessy.awk"
+local = "test/delmessy.awk"
+
+[[imports]]
+upstream = "test/delmessy.ok"
+local = "test/delmessy.ok"
+
+[[imports]]
+upstream = "test/delsub.awk"
+local = "test/delsub.awk"
+
+[[imports]]
+upstream = "test/delsub.ok"
+local = "test/delsub.ok"
+
+[[imports]]
+upstream = "test/devfd.in1"
+local = "test/devfd.in1"
+
+[[imports]]
+upstream = "test/devfd.in2"
+local = "test/devfd.in2"
+
+[[imports]]
+upstream = "test/devfd.in4"
+local = "test/devfd.in4"
+
+[[imports]]
+upstream = "test/devfd.in5"
+local = "test/devfd.in5"
+
+[[imports]]
+upstream = "test/devfd.ok"
+local = "test/devfd.ok"
+
+[[imports]]
+upstream = "test/devfd1.awk"
+local = "test/devfd1.awk"
+
+[[imports]]
+upstream = "test/devfd1.ok"
+local = "test/devfd1.ok"
+
+[[imports]]
+upstream = "test/devfd2.ok"
+local = "test/devfd2.ok"
+
+[[imports]]
+upstream = "test/dfacheck1.awk"
+local = "test/dfacheck1.awk"
+
+[[imports]]
+upstream = "test/dfacheck1.in"
+local = "test/dfacheck1.in"
+
+[[imports]]
+upstream = "test/dfacheck1.ok"
+local = "test/dfacheck1.ok"
+
+[[imports]]
+upstream = "test/dfacheck2.awk"
+local = "test/dfacheck2.awk"
+
+[[imports]]
+upstream = "test/dfacheck2.in"
+local = "test/dfacheck2.in"
+
+[[imports]]
+upstream = "test/dfacheck2.ok"
+local = "test/dfacheck2.ok"
+
+[[imports]]
+upstream = "test/dfamb1.awk"
+local = "test/dfamb1.awk"
+
+[[imports]]
+upstream = "test/dfamb1.in"
+local = "test/dfamb1.in"
+
+[[imports]]
+upstream = "test/dfamb1.ok"
+local = "test/dfamb1.ok"
+
+[[imports]]
+upstream = "test/dfastress.awk"
+local = "test/dfastress.awk"
+
+[[imports]]
+upstream = "test/dfastress.ok"
+local = "test/dfastress.ok"
+
+[[imports]]
+upstream = "test/divzero.awk"
+local = "test/divzero.awk"
+
+[[imports]]
+upstream = "test/divzero.ok"
+local = "test/divzero.ok"
+
+[[imports]]
+upstream = "test/divzero2.awk"
+local = "test/divzero2.awk"
+
+[[imports]]
+upstream = "test/divzero2.ok"
+local = "test/divzero2.ok"
+
+[[imports]]
+upstream = "test/double1.awk"
+local = "test/double1.awk"
+
+[[imports]]
+upstream = "test/double1.ok"
+local = "test/double1.ok"
+
+[[imports]]
+upstream = "test/double2.awk"
+local = "test/double2.awk"
+
+[[imports]]
+upstream = "test/double2.ok"
+local = "test/double2.ok"
+
+[[imports]]
+upstream = "test/dtdgport.awk"
+local = "test/dtdgport.awk"
+
+[[imports]]
+upstream = "test/dumpvars.in"
+local = "test/dumpvars.in"
+
+[[imports]]
+upstream = "test/dumpvars.ok"
+local = "test/dumpvars.ok"
+
+[[imports]]
+upstream = "test/dynlj.awk"
+local = "test/dynlj.awk"
+
+[[imports]]
+upstream = "test/dynlj.ok"
+local = "test/dynlj.ok"
+
+[[imports]]
+upstream = "test/elemnew1.awk"
+local = "test/elemnew1.awk"
+
+[[imports]]
+upstream = "test/elemnew1.ok"
+local = "test/elemnew1.ok"
+
+[[imports]]
+upstream = "test/elemnew2.awk"
+local = "test/elemnew2.awk"
+
+[[imports]]
+upstream = "test/elemnew2.ok"
+local = "test/elemnew2.ok"
+
+[[imports]]
+upstream = "test/elemnew3.awk"
+local = "test/elemnew3.awk"
+
+[[imports]]
+upstream = "test/elemnew3.ok"
+local = "test/elemnew3.ok"
+
+[[imports]]
+upstream = "test/eofsplit.awk"
+local = "test/eofsplit.awk"
+
+[[imports]]
+upstream = "test/eofsplit.ok"
+local = "test/eofsplit.ok"
+
+[[imports]]
+upstream = "test/eofsrc1.ok"
+local = "test/eofsrc1.ok"
+
+[[imports]]
+upstream = "test/eofsrc1a.awk"
+local = "test/eofsrc1a.awk"
+
+[[imports]]
+upstream = "test/eofsrc1b.awk"
+local = "test/eofsrc1b.awk"
+
+[[imports]]
+upstream = "test/errno.awk"
+local = "test/errno.awk"
+
+[[imports]]
+upstream = "test/errno.in"
+local = "test/errno.in"
+
+[[imports]]
+upstream = "test/errno.ok"
+local = "test/errno.ok"
+
+[[imports]]
+upstream = "test/escapebrace.awk"
+local = "test/escapebrace.awk"
+
+[[imports]]
+upstream = "test/escapebrace.in"
+local = "test/escapebrace.in"
+
+[[imports]]
+upstream = "test/escapebrace.ok"
+local = "test/escapebrace.ok"
+
+[[imports]]
+upstream = "test/exit.ok"
+local = "test/exit.ok"
+
+[[imports]]
+upstream = "test/exit.sh"
+local = "test/exit.sh"
+
+[[imports]]
+upstream = "test/exit2.awk"
+local = "test/exit2.awk"
+
+[[imports]]
+upstream = "test/exit2.ok"
+local = "test/exit2.ok"
+
+[[imports]]
+upstream = "test/exitval1.awk"
+local = "test/exitval1.awk"
+
+[[imports]]
+upstream = "test/exitval1.ok"
+local = "test/exitval1.ok"
+
+[[imports]]
+upstream = "test/exitval2.awk"
+local = "test/exitval2.awk"
+
+[[imports]]
+upstream = "test/exitval2.ok"
+local = "test/exitval2.ok"
+
+[[imports]]
+upstream = "test/exitval2.w32"
+local = "test/exitval2.w32"
+
+[[imports]]
+upstream = "test/exitval3.awk"
+local = "test/exitval3.awk"
+
+[[imports]]
+upstream = "test/exitval3.ok"
+local = "test/exitval3.ok"
+
+[[imports]]
+upstream = "test/fcall_exit.awk"
+local = "test/fcall_exit.awk"
+
+[[imports]]
+upstream = "test/fcall_exit.ok"
+local = "test/fcall_exit.ok"
+
+[[imports]]
+upstream = "test/fcall_exit2.awk"
+local = "test/fcall_exit2.awk"
+
+[[imports]]
+upstream = "test/fcall_exit2.in"
+local = "test/fcall_exit2.in"
+
+[[imports]]
+upstream = "test/fcall_exit2.ok"
+local = "test/fcall_exit2.ok"
+
+[[imports]]
+upstream = "test/fflush.ok"
+local = "test/fflush.ok"
+
+[[imports]]
+upstream = "test/fflush.sh"
+local = "test/fflush.sh"
+
+[[imports]]
+upstream = "test/fieldassign.awk"
+local = "test/fieldassign.awk"
+
+[[imports]]
+upstream = "test/fieldassign.in"
+local = "test/fieldassign.in"
+
+[[imports]]
+upstream = "test/fieldassign.ok"
+local = "test/fieldassign.ok"
+
+[[imports]]
+upstream = "test/fieldwdth.awk"
+local = "test/fieldwdth.awk"
+
+[[imports]]
+upstream = "test/fieldwdth.in"
+local = "test/fieldwdth.in"
+
+[[imports]]
+upstream = "test/fieldwdth.ok"
+local = "test/fieldwdth.ok"
+
+[[imports]]
+upstream = "test/filefuncs.awk"
+local = "test/filefuncs.awk"
+
+[[imports]]
+upstream = "test/filefuncs.ok"
+local = "test/filefuncs.ok"
+
+[[imports]]
+upstream = "test/fix-fmtspcl.awk"
+local = "test/fix-fmtspcl.awk"
+
+[[imports]]
+upstream = "test/fldchg.awk"
+local = "test/fldchg.awk"
+
+[[imports]]
+upstream = "test/fldchg.in"
+local = "test/fldchg.in"
+
+[[imports]]
+upstream = "test/fldchg.ok"
+local = "test/fldchg.ok"
+
+[[imports]]
+upstream = "test/fldchgnf.awk"
+local = "test/fldchgnf.awk"
+
+[[imports]]
+upstream = "test/fldchgnf.in"
+local = "test/fldchgnf.in"
+
+[[imports]]
+upstream = "test/fldchgnf.ok"
+local = "test/fldchgnf.ok"
+
+[[imports]]
+upstream = "test/fldterm.awk"
+local = "test/fldterm.awk"
+
+[[imports]]
+upstream = "test/fldterm.in"
+local = "test/fldterm.in"
+
+[[imports]]
+upstream = "test/fldterm.ok"
+local = "test/fldterm.ok"
+
+[[imports]]
+upstream = "test/fmtspcl-mpfr.ok"
+local = "test/fmtspcl-mpfr.ok"
+
+[[imports]]
+upstream = "test/fmtspcl.awk"
+local = "test/fmtspcl.awk"
+
+[[imports]]
+upstream = "test/fmtspcl.tok"
+local = "test/fmtspcl.tok"
+
+[[imports]]
+upstream = "test/fmttest.awk"
+local = "test/fmttest.awk"
+
+[[imports]]
+upstream = "test/fmttest.ok"
+local = "test/fmttest.ok"
+
+[[imports]]
+upstream = "test/fnamedat.awk"
+local = "test/fnamedat.awk"
+
+[[imports]]
+upstream = "test/fnamedat.in"
+local = "test/fnamedat.in"
+
+[[imports]]
+upstream = "test/fnamedat.ok"
+local = "test/fnamedat.ok"
+
+[[imports]]
+upstream = "test/fnarray.awk"
+local = "test/fnarray.awk"
+
+[[imports]]
+upstream = "test/fnarray.ok"
+local = "test/fnarray.ok"
+
+[[imports]]
+upstream = "test/fnarray2.awk"
+local = "test/fnarray2.awk"
+
+[[imports]]
+upstream = "test/fnarray2.in"
+local = "test/fnarray2.in"
+
+[[imports]]
+upstream = "test/fnarray2.ok"
+local = "test/fnarray2.ok"
+
+[[imports]]
+upstream = "test/fnarydel-mpfr.ok"
+local = "test/fnarydel-mpfr.ok"
+
+[[imports]]
+upstream = "test/fnarydel.awk"
+local = "test/fnarydel.awk"
+
+[[imports]]
+upstream = "test/fnarydel.ok"
+local = "test/fnarydel.ok"
+
+[[imports]]
+upstream = "test/fnaryscl.awk"
+local = "test/fnaryscl.awk"
+
+[[imports]]
+upstream = "test/fnaryscl.ok"
+local = "test/fnaryscl.ok"
+
+[[imports]]
+upstream = "test/fnasgnm.awk"
+local = "test/fnasgnm.awk"
+
+[[imports]]
+upstream = "test/fnasgnm.in"
+local = "test/fnasgnm.in"
+
+[[imports]]
+upstream = "test/fnasgnm.ok"
+local = "test/fnasgnm.ok"
+
+[[imports]]
+upstream = "test/fnmatch.awk"
+local = "test/fnmatch.awk"
+
+[[imports]]
+upstream = "test/fnmatch.ok"
+local = "test/fnmatch.ok"
+
+[[imports]]
+upstream = "test/fnmisc.awk"
+local = "test/fnmisc.awk"
+
+[[imports]]
+upstream = "test/fnmisc.ok"
+local = "test/fnmisc.ok"
+
+[[imports]]
+upstream = "test/fnparydl-mpfr.ok"
+local = "test/fnparydl-mpfr.ok"
+
+[[imports]]
+upstream = "test/fnparydl.awk"
+local = "test/fnparydl.awk"
+
+[[imports]]
+upstream = "test/fnparydl.ok"
+local = "test/fnparydl.ok"
+
+[[imports]]
+upstream = "test/forcenum.awk"
+local = "test/forcenum.awk"
+
+[[imports]]
+upstream = "test/forcenum.ok"
+local = "test/forcenum.ok"
+
+[[imports]]
+upstream = "test/fordel.awk"
+local = "test/fordel.awk"
+
+[[imports]]
+upstream = "test/fordel.ok"
+local = "test/fordel.ok"
+
+[[imports]]
+upstream = "test/fork.awk"
+local = "test/fork.awk"
+
+[[imports]]
+upstream = "test/fork.ok"
+local = "test/fork.ok"
+
+[[imports]]
+upstream = "test/fork2.awk"
+local = "test/fork2.awk"
+
+[[imports]]
+upstream = "test/fork2.ok"
+local = "test/fork2.ok"
+
+[[imports]]
+upstream = "test/forref.awk"
+local = "test/forref.awk"
+
+[[imports]]
+upstream = "test/forref.ok"
+local = "test/forref.ok"
+
+[[imports]]
+upstream = "test/forsimp.awk"
+local = "test/forsimp.awk"
+
+[[imports]]
+upstream = "test/forsimp.ok"
+local = "test/forsimp.ok"
+
+[[imports]]
+upstream = "test/fpat1.awk"
+local = "test/fpat1.awk"
+
+[[imports]]
+upstream = "test/fpat1.in"
+local = "test/fpat1.in"
+
+[[imports]]
+upstream = "test/fpat1.ok"
+local = "test/fpat1.ok"
+
+[[imports]]
+upstream = "test/fpat2.awk"
+local = "test/fpat2.awk"
+
+[[imports]]
+upstream = "test/fpat2.ok"
+local = "test/fpat2.ok"
+
+[[imports]]
+upstream = "test/fpat3.awk"
+local = "test/fpat3.awk"
+
+[[imports]]
+upstream = "test/fpat3.in"
+local = "test/fpat3.in"
+
+[[imports]]
+upstream = "test/fpat3.ok"
+local = "test/fpat3.ok"
+
+[[imports]]
+upstream = "test/fpat4.awk"
+local = "test/fpat4.awk"
+
+[[imports]]
+upstream = "test/fpat4.ok"
+local = "test/fpat4.ok"
+
+[[imports]]
+upstream = "test/fpat5.awk"
+local = "test/fpat5.awk"
+
+[[imports]]
+upstream = "test/fpat5.in"
+local = "test/fpat5.in"
+
+[[imports]]
+upstream = "test/fpat5.ok"
+local = "test/fpat5.ok"
+
+[[imports]]
+upstream = "test/fpat6.awk"
+local = "test/fpat6.awk"
+
+[[imports]]
+upstream = "test/fpat6.in"
+local = "test/fpat6.in"
+
+[[imports]]
+upstream = "test/fpat6.ok"
+local = "test/fpat6.ok"
+
+[[imports]]
+upstream = "test/fpat7.awk"
+local = "test/fpat7.awk"
+
+[[imports]]
+upstream = "test/fpat7.in"
+local = "test/fpat7.in"
+
+[[imports]]
+upstream = "test/fpat7.ok"
+local = "test/fpat7.ok"
+
+[[imports]]
+upstream = "test/fpat8.awk"
+local = "test/fpat8.awk"
+
+[[imports]]
+upstream = "test/fpat8.in"
+local = "test/fpat8.in"
+
+[[imports]]
+upstream = "test/fpat8.ok"
+local = "test/fpat8.ok"
+
+[[imports]]
+upstream = "test/fpat9.awk"
+local = "test/fpat9.awk"
+
+[[imports]]
+upstream = "test/fpat9.in"
+local = "test/fpat9.in"
+
+[[imports]]
+upstream = "test/fpat9.ok"
+local = "test/fpat9.ok"
+
+[[imports]]
+upstream = "test/fpatnull.awk"
+local = "test/fpatnull.awk"
+
+[[imports]]
+upstream = "test/fpatnull.in"
+local = "test/fpatnull.in"
+
+[[imports]]
+upstream = "test/fpatnull.ok"
+local = "test/fpatnull.ok"
+
+[[imports]]
+upstream = "test/fr/LC_MESSAGES/nlstringtest.mo"
+local = "test/fr/LC_MESSAGES/nlstringtest.mo"
+
+[[imports]]
+upstream = "test/fsbs.awk"
+local = "test/fsbs.awk"
+
+[[imports]]
+upstream = "test/fsbs.in"
+local = "test/fsbs.in"
+
+[[imports]]
+upstream = "test/fsbs.ok"
+local = "test/fsbs.ok"
+
+[[imports]]
+upstream = "test/fscaret.awk"
+local = "test/fscaret.awk"
+
+[[imports]]
+upstream = "test/fscaret.in"
+local = "test/fscaret.in"
+
+[[imports]]
+upstream = "test/fscaret.ok"
+local = "test/fscaret.ok"
+
+[[imports]]
+upstream = "test/fsfwfs.awk"
+local = "test/fsfwfs.awk"
+
+[[imports]]
+upstream = "test/fsfwfs.in"
+local = "test/fsfwfs.in"
+
+[[imports]]
+upstream = "test/fsfwfs.ok"
+local = "test/fsfwfs.ok"
+
+[[imports]]
+upstream = "test/fsnul1.awk"
+local = "test/fsnul1.awk"
+
+[[imports]]
+upstream = "test/fsnul1.in"
+local = "test/fsnul1.in"
+
+[[imports]]
+upstream = "test/fsnul1.ok"
+local = "test/fsnul1.ok"
+
+[[imports]]
+upstream = "test/fsrs.awk"
+local = "test/fsrs.awk"
+
+[[imports]]
+upstream = "test/fsrs.in"
+local = "test/fsrs.in"
+
+[[imports]]
+upstream = "test/fsrs.ok"
+local = "test/fsrs.ok"
+
+[[imports]]
+upstream = "test/fsspcoln.awk"
+local = "test/fsspcoln.awk"
+
+[[imports]]
+upstream = "test/fsspcoln.in"
+local = "test/fsspcoln.in"
+
+[[imports]]
+upstream = "test/fsspcoln.ok"
+local = "test/fsspcoln.ok"
+
+[[imports]]
+upstream = "test/fstabplus.awk"
+local = "test/fstabplus.awk"
+
+[[imports]]
+upstream = "test/fstabplus.in"
+local = "test/fstabplus.in"
+
+[[imports]]
+upstream = "test/fstabplus.ok"
+local = "test/fstabplus.ok"
+
+[[imports]]
+upstream = "test/fts.awk"
+local = "test/fts.awk"
+
+[[imports]]
+upstream = "test/functab1.awk"
+local = "test/functab1.awk"
+
+[[imports]]
+upstream = "test/functab1.ok"
+local = "test/functab1.ok"
+
+[[imports]]
+upstream = "test/functab2.awk"
+local = "test/functab2.awk"
+
+[[imports]]
+upstream = "test/functab2.ok"
+local = "test/functab2.ok"
+
+[[imports]]
+upstream = "test/functab3.awk"
+local = "test/functab3.awk"
+
+[[imports]]
+upstream = "test/functab3.ok"
+local = "test/functab3.ok"
+
+[[imports]]
+upstream = "test/functab4.awk"
+local = "test/functab4.awk"
+
+[[imports]]
+upstream = "test/functab4.ok"
+local = "test/functab4.ok"
+
+[[imports]]
+upstream = "test/functab5.awk"
+local = "test/functab5.awk"
+
+[[imports]]
+upstream = "test/functab5.ok"
+local = "test/functab5.ok"
+
+[[imports]]
+upstream = "test/functab6.awk"
+local = "test/functab6.awk"
+
+[[imports]]
+upstream = "test/functab6.ok"
+local = "test/functab6.ok"
+
+[[imports]]
+upstream = "test/funlen.awk"
+local = "test/funlen.awk"
+
+[[imports]]
+upstream = "test/funlen.in"
+local = "test/funlen.in"
+
+[[imports]]
+upstream = "test/funlen.ok"
+local = "test/funlen.ok"
+
+[[imports]]
+upstream = "test/funsemnl.awk"
+local = "test/funsemnl.awk"
+
+[[imports]]
+upstream = "test/funsemnl.ok"
+local = "test/funsemnl.ok"
+
+[[imports]]
+upstream = "test/funsmnam.awk"
+local = "test/funsmnam.awk"
+
+[[imports]]
+upstream = "test/funsmnam.ok"
+local = "test/funsmnam.ok"
+
+[[imports]]
+upstream = "test/funstack.awk"
+local = "test/funstack.awk"
+
+[[imports]]
+upstream = "test/funstack.in"
+local = "test/funstack.in"
+
+[[imports]]
+upstream = "test/funstack.ok"
+local = "test/funstack.ok"
+
+[[imports]]
+upstream = "test/fwtest.awk"
+local = "test/fwtest.awk"
+
+[[imports]]
+upstream = "test/fwtest.in"
+local = "test/fwtest.in"
+
+[[imports]]
+upstream = "test/fwtest.ok"
+local = "test/fwtest.ok"
+
+[[imports]]
+upstream = "test/fwtest2.awk"
+local = "test/fwtest2.awk"
+
+[[imports]]
+upstream = "test/fwtest2.in"
+local = "test/fwtest2.in"
+
+[[imports]]
+upstream = "test/fwtest2.ok"
+local = "test/fwtest2.ok"
+
+[[imports]]
+upstream = "test/fwtest3.awk"
+local = "test/fwtest3.awk"
+
+[[imports]]
+upstream = "test/fwtest3.in"
+local = "test/fwtest3.in"
+
+[[imports]]
+upstream = "test/fwtest3.ok"
+local = "test/fwtest3.ok"
+
+[[imports]]
+upstream = "test/fwtest4.awk"
+local = "test/fwtest4.awk"
+
+[[imports]]
+upstream = "test/fwtest4.in"
+local = "test/fwtest4.in"
+
+[[imports]]
+upstream = "test/fwtest4.ok"
+local = "test/fwtest4.ok"
+
+[[imports]]
+upstream = "test/fwtest5.awk"
+local = "test/fwtest5.awk"
+
+[[imports]]
+upstream = "test/fwtest5.in"
+local = "test/fwtest5.in"
+
+[[imports]]
+upstream = "test/fwtest5.ok"
+local = "test/fwtest5.ok"
+
+[[imports]]
+upstream = "test/fwtest6.awk"
+local = "test/fwtest6.awk"
+
+[[imports]]
+upstream = "test/fwtest6.in"
+local = "test/fwtest6.in"
+
+[[imports]]
+upstream = "test/fwtest6.ok"
+local = "test/fwtest6.ok"
+
+[[imports]]
+upstream = "test/fwtest7.awk"
+local = "test/fwtest7.awk"
+
+[[imports]]
+upstream = "test/fwtest7.in"
+local = "test/fwtest7.in"
+
+[[imports]]
+upstream = "test/fwtest7.ok"
+local = "test/fwtest7.ok"
+
+[[imports]]
+upstream = "test/fwtest8.awk"
+local = "test/fwtest8.awk"
+
+[[imports]]
+upstream = "test/fwtest8.in"
+local = "test/fwtest8.in"
+
+[[imports]]
+upstream = "test/fwtest8.ok"
+local = "test/fwtest8.ok"
+
+[[imports]]
+upstream = "test/genpot.awk"
+local = "test/genpot.awk"
+
+[[imports]]
+upstream = "test/genpot.ok"
+local = "test/genpot.ok"
+
+[[imports]]
+upstream = "test/gensub.awk"
+local = "test/gensub.awk"
+
+[[imports]]
+upstream = "test/gensub.in"
+local = "test/gensub.in"
+
+[[imports]]
+upstream = "test/gensub.ok"
+local = "test/gensub.ok"
+
+[[imports]]
+upstream = "test/gensub2.awk"
+local = "test/gensub2.awk"
+
+[[imports]]
+upstream = "test/gensub2.ok"
+local = "test/gensub2.ok"
+
+[[imports]]
+upstream = "test/gensub3.awk"
+local = "test/gensub3.awk"
+
+[[imports]]
+upstream = "test/gensub3.in"
+local = "test/gensub3.in"
+
+[[imports]]
+upstream = "test/gensub3.ok"
+local = "test/gensub3.ok"
+
+[[imports]]
+upstream = "test/gensub4.awk"
+local = "test/gensub4.awk"
+
+[[imports]]
+upstream = "test/gensub4.ok"
+local = "test/gensub4.ok"
+
+[[imports]]
+upstream = "test/getfile.awk"
+local = "test/getfile.awk"
+
+[[imports]]
+upstream = "test/getfile.ok"
+local = "test/getfile.ok"
+
+[[imports]]
+upstream = "test/getline.awk"
+local = "test/getline.awk"
+
+[[imports]]
+upstream = "test/getline.in"
+local = "test/getline.in"
+
+[[imports]]
+upstream = "test/getline.ok"
+local = "test/getline.ok"
+
+[[imports]]
+upstream = "test/getline2.awk"
+local = "test/getline2.awk"
+
+[[imports]]
+upstream = "test/getline2.ok"
+local = "test/getline2.ok"
+
+[[imports]]
+upstream = "test/getline3.awk"
+local = "test/getline3.awk"
+
+[[imports]]
+upstream = "test/getline3.ok"
+local = "test/getline3.ok"
+
+[[imports]]
+upstream = "test/getline4.awk"
+local = "test/getline4.awk"
+
+[[imports]]
+upstream = "test/getline4.in"
+local = "test/getline4.in"
+
+[[imports]]
+upstream = "test/getline4.ok"
+local = "test/getline4.ok"
+
+[[imports]]
+upstream = "test/getline5.awk"
+local = "test/getline5.awk"
+
+[[imports]]
+upstream = "test/getline5.ok"
+local = "test/getline5.ok"
+
+[[imports]]
+upstream = "test/getlnbuf.awk"
+local = "test/getlnbuf.awk"
+
+[[imports]]
+upstream = "test/getlnbuf.in"
+local = "test/getlnbuf.in"
+
+[[imports]]
+upstream = "test/getlnbuf.ok"
+local = "test/getlnbuf.ok"
+
+[[imports]]
+upstream = "test/getlndir.awk"
+local = "test/getlndir.awk"
+
+[[imports]]
+upstream = "test/getlndir.ok"
+local = "test/getlndir.ok"
+
+[[imports]]
+upstream = "test/getlnfa.awk"
+local = "test/getlnfa.awk"
+
+[[imports]]
+upstream = "test/getlnfa.ok"
+local = "test/getlnfa.ok"
+
+[[imports]]
+upstream = "test/getlnhd.awk"
+local = "test/getlnhd.awk"
+
+[[imports]]
+upstream = "test/getlnhd.ok"
+local = "test/getlnhd.ok"
+
+[[imports]]
+upstream = "test/getnr2tb.awk"
+local = "test/getnr2tb.awk"
+
+[[imports]]
+upstream = "test/getnr2tb.in"
+local = "test/getnr2tb.in"
+
+[[imports]]
+upstream = "test/getnr2tb.ok"
+local = "test/getnr2tb.ok"
+
+[[imports]]
+upstream = "test/getnr2tm.awk"
+local = "test/getnr2tm.awk"
+
+[[imports]]
+upstream = "test/getnr2tm.in"
+local = "test/getnr2tm.in"
+
+[[imports]]
+upstream = "test/getnr2tm.ok"
+local = "test/getnr2tm.ok"
+
+[[imports]]
+upstream = "test/gnuops2.awk"
+local = "test/gnuops2.awk"
+
+[[imports]]
+upstream = "test/gnuops2.ok"
+local = "test/gnuops2.ok"
+
+[[imports]]
+upstream = "test/gnuops3.awk"
+local = "test/gnuops3.awk"
+
+[[imports]]
+upstream = "test/gnuops3.ok"
+local = "test/gnuops3.ok"
+
+[[imports]]
+upstream = "test/gnureops.awk"
+local = "test/gnureops.awk"
+
+[[imports]]
+upstream = "test/gnureops.ok"
+local = "test/gnureops.ok"
+
+[[imports]]
+upstream = "test/gsubasgn.awk"
+local = "test/gsubasgn.awk"
+
+[[imports]]
+upstream = "test/gsubasgn.ok"
+local = "test/gsubasgn.ok"
+
+[[imports]]
+upstream = "test/gsubind.awk"
+local = "test/gsubind.awk"
+
+[[imports]]
+upstream = "test/gsubind.ok"
+local = "test/gsubind.ok"
+
+[[imports]]
+upstream = "test/gsubnulli18n.awk"
+local = "test/gsubnulli18n.awk"
+
+[[imports]]
+upstream = "test/gsubnulli18n.ok"
+local = "test/gsubnulli18n.ok"
+
+[[imports]]
+upstream = "test/gsubtest.awk"
+local = "test/gsubtest.awk"
+
+[[imports]]
+upstream = "test/gsubtest.ok"
+local = "test/gsubtest.ok"
+
+[[imports]]
+upstream = "test/gsubtst2.awk"
+local = "test/gsubtst2.awk"
+
+[[imports]]
+upstream = "test/gsubtst2.ok"
+local = "test/gsubtst2.ok"
+
+[[imports]]
+upstream = "test/gsubtst3.awk"
+local = "test/gsubtst3.awk"
+
+[[imports]]
+upstream = "test/gsubtst3.in"
+local = "test/gsubtst3.in"
+
+[[imports]]
+upstream = "test/gsubtst3.ok"
+local = "test/gsubtst3.ok"
+
+[[imports]]
+upstream = "test/gsubtst4.awk"
+local = "test/gsubtst4.awk"
+
+[[imports]]
+upstream = "test/gsubtst4.ok"
+local = "test/gsubtst4.ok"
+
+[[imports]]
+upstream = "test/gsubtst5.awk"
+local = "test/gsubtst5.awk"
+
+[[imports]]
+upstream = "test/gsubtst5.in"
+local = "test/gsubtst5.in"
+
+[[imports]]
+upstream = "test/gsubtst5.ok"
+local = "test/gsubtst5.ok"
+
+[[imports]]
+upstream = "test/gsubtst6.awk"
+local = "test/gsubtst6.awk"
+
+[[imports]]
+upstream = "test/gsubtst6.ok"
+local = "test/gsubtst6.ok"
+
+[[imports]]
+upstream = "test/gsubtst7.awk"
+local = "test/gsubtst7.awk"
+
+[[imports]]
+upstream = "test/gsubtst7.in"
+local = "test/gsubtst7.in"
+
+[[imports]]
+upstream = "test/gsubtst7.ok"
+local = "test/gsubtst7.ok"
+
+[[imports]]
+upstream = "test/gsubtst8.awk"
+local = "test/gsubtst8.awk"
+
+[[imports]]
+upstream = "test/gsubtst8.in"
+local = "test/gsubtst8.in"
+
+[[imports]]
+upstream = "test/gsubtst8.ok"
+local = "test/gsubtst8.ok"
+
+[[imports]]
+upstream = "test/gtlnbufv.awk"
+local = "test/gtlnbufv.awk"
+
+[[imports]]
+upstream = "test/hello.awk"
+local = "test/hello.awk"
+
+[[imports]]
+upstream = "test/hex.awk"
+local = "test/hex.awk"
+
+[[imports]]
+upstream = "test/hex.ok"
+local = "test/hex.ok"
+
+[[imports]]
+upstream = "test/hex2.awk"
+local = "test/hex2.awk"
+
+[[imports]]
+upstream = "test/hex2.in"
+local = "test/hex2.in"
+
+[[imports]]
+upstream = "test/hex2.ok"
+local = "test/hex2.ok"
+
+[[imports]]
+upstream = "test/hsprint.awk"
+local = "test/hsprint.awk"
+
+[[imports]]
+upstream = "test/hsprint.ok"
+local = "test/hsprint.ok"
+
+[[imports]]
+upstream = "test/icasefs.awk"
+local = "test/icasefs.awk"
+
+[[imports]]
+upstream = "test/icasefs.ok"
+local = "test/icasefs.ok"
+
+[[imports]]
+upstream = "test/icasers.awk"
+local = "test/icasers.awk"
+
+[[imports]]
+upstream = "test/icasers.in"
+local = "test/icasers.in"
+
+[[imports]]
+upstream = "test/icasers.ok"
+local = "test/icasers.ok"
+
+[[imports]]
+upstream = "test/id.awk"
+local = "test/id.awk"
+
+[[imports]]
+upstream = "test/id.ok"
+local = "test/id.ok"
+
+[[imports]]
+upstream = "test/igncdym.awk"
+local = "test/igncdym.awk"
+
+[[imports]]
+upstream = "test/igncdym.in"
+local = "test/igncdym.in"
+
+[[imports]]
+upstream = "test/igncdym.ok"
+local = "test/igncdym.ok"
+
+[[imports]]
+upstream = "test/igncfs.awk"
+local = "test/igncfs.awk"
+
+[[imports]]
+upstream = "test/igncfs.in"
+local = "test/igncfs.in"
+
+[[imports]]
+upstream = "test/igncfs.ok"
+local = "test/igncfs.ok"
+
+[[imports]]
+upstream = "test/ignrcas2.awk"
+local = "test/ignrcas2.awk"
+
+[[imports]]
+upstream = "test/ignrcas2.ok"
+local = "test/ignrcas2.ok"
+
+[[imports]]
+upstream = "test/ignrcas3.awk"
+local = "test/ignrcas3.awk"
+
+[[imports]]
+upstream = "test/ignrcas3.ok"
+local = "test/ignrcas3.ok"
+
+[[imports]]
+upstream = "test/ignrcas4.awk"
+local = "test/ignrcas4.awk"
+
+[[imports]]
+upstream = "test/ignrcas4.ok"
+local = "test/ignrcas4.ok"
+
+[[imports]]
+upstream = "test/ignrcase.awk"
+local = "test/ignrcase.awk"
+
+[[imports]]
+upstream = "test/ignrcase.in"
+local = "test/ignrcase.in"
+
+[[imports]]
+upstream = "test/ignrcase.ok"
+local = "test/ignrcase.ok"
+
+[[imports]]
+upstream = "test/incdupe.ok"
+local = "test/incdupe.ok"
+
+[[imports]]
+upstream = "test/incdupe2.ok"
+local = "test/incdupe2.ok"
+
+[[imports]]
+upstream = "test/incdupe3.ok"
+local = "test/incdupe3.ok"
+
+[[imports]]
+upstream = "test/incdupe4.ok"
+local = "test/incdupe4.ok"
+
+[[imports]]
+upstream = "test/incdupe5.ok"
+local = "test/incdupe5.ok"
+
+[[imports]]
+upstream = "test/incdupe6.ok"
+local = "test/incdupe6.ok"
+
+[[imports]]
+upstream = "test/incdupe7.ok"
+local = "test/incdupe7.ok"
+
+[[imports]]
+upstream = "test/inchello.awk"
+local = "test/inchello.awk"
+
+[[imports]]
+upstream = "test/inclib.awk"
+local = "test/inclib.awk"
+
+[[imports]]
+upstream = "test/include.awk"
+local = "test/include.awk"
+
+[[imports]]
+upstream = "test/include.ok"
+local = "test/include.ok"
+
+[[imports]]
+upstream = "test/include2.ok"
+local = "test/include2.ok"
+
+[[imports]]
+upstream = "test/indirectbuiltin.awk"
+local = "test/indirectbuiltin.awk"
+
+[[imports]]
+upstream = "test/indirectbuiltin.ok"
+local = "test/indirectbuiltin.ok"
+
+[[imports]]
+upstream = "test/indirectbuiltin2.awk"
+local = "test/indirectbuiltin2.awk"
+
+[[imports]]
+upstream = "test/indirectbuiltin2.ok"
+local = "test/indirectbuiltin2.ok"
+
+[[imports]]
+upstream = "test/indirectbuiltin3.awk"
+local = "test/indirectbuiltin3.awk"
+
+[[imports]]
+upstream = "test/indirectbuiltin3.ok"
+local = "test/indirectbuiltin3.ok"
+
+[[imports]]
+upstream = "test/indirectbuiltin4.awk"
+local = "test/indirectbuiltin4.awk"
+
+[[imports]]
+upstream = "test/indirectbuiltin4.ok"
+local = "test/indirectbuiltin4.ok"
+
+[[imports]]
+upstream = "test/indirectbuiltin5.awk"
+local = "test/indirectbuiltin5.awk"
+
+[[imports]]
+upstream = "test/indirectbuiltin5.ok"
+local = "test/indirectbuiltin5.ok"
+
+[[imports]]
+upstream = "test/indirectbuiltin6.awk"
+local = "test/indirectbuiltin6.awk"
+
+[[imports]]
+upstream = "test/indirectbuiltin6.ok"
+local = "test/indirectbuiltin6.ok"
+
+[[imports]]
+upstream = "test/indirectcall.awk"
+local = "test/indirectcall.awk"
+
+[[imports]]
+upstream = "test/indirectcall.in"
+local = "test/indirectcall.in"
+
+[[imports]]
+upstream = "test/indirectcall.ok"
+local = "test/indirectcall.ok"
+
+[[imports]]
+upstream = "test/indirectcall2.awk"
+local = "test/indirectcall2.awk"
+
+[[imports]]
+upstream = "test/indirectcall2.ok"
+local = "test/indirectcall2.ok"
+
+[[imports]]
+upstream = "test/indirectcall3.awk"
+local = "test/indirectcall3.awk"
+
+[[imports]]
+upstream = "test/indirectcall3.ok"
+local = "test/indirectcall3.ok"
+
+[[imports]]
+upstream = "test/inf-nan-torture.awk"
+local = "test/inf-nan-torture.awk"
+
+[[imports]]
+upstream = "test/inf-nan-torture.in"
+local = "test/inf-nan-torture.in"
+
+[[imports]]
+upstream = "test/inf-nan-torture.ok"
+local = "test/inf-nan-torture.ok"
+
+[[imports]]
+upstream = "test/inftest.awk"
+local = "test/inftest.awk"
+
+[[imports]]
+upstream = "test/inftest.ok"
+local = "test/inftest.ok"
+
+[[imports]]
+upstream = "test/inplace.1.in"
+local = "test/inplace.1.in"
+
+[[imports]]
+upstream = "test/inplace.2.in"
+local = "test/inplace.2.in"
+
+[[imports]]
+upstream = "test/inplace.in"
+local = "test/inplace.in"
+
+[[imports]]
+upstream = "test/inplace1.1.ok"
+local = "test/inplace1.1.ok"
+
+[[imports]]
+upstream = "test/inplace1.2.ok"
+local = "test/inplace1.2.ok"
+
+[[imports]]
+upstream = "test/inplace1.ok"
+local = "test/inplace1.ok"
+
+[[imports]]
+upstream = "test/inplace2.1.bak.ok"
+local = "test/inplace2.1.bak.ok"
+
+[[imports]]
+upstream = "test/inplace2.1.ok"
+local = "test/inplace2.1.ok"
+
+[[imports]]
+upstream = "test/inplace2.2.bak.ok"
+local = "test/inplace2.2.bak.ok"
+
+[[imports]]
+upstream = "test/inplace2.2.ok"
+local = "test/inplace2.2.ok"
+
+[[imports]]
+upstream = "test/inplace2.ok"
+local = "test/inplace2.ok"
+
+[[imports]]
+upstream = "test/inplace2bcomp.1.ok"
+local = "test/inplace2bcomp.1.ok"
+
+[[imports]]
+upstream = "test/inplace2bcomp.1.orig.ok"
+local = "test/inplace2bcomp.1.orig.ok"
+
+[[imports]]
+upstream = "test/inplace2bcomp.2.ok"
+local = "test/inplace2bcomp.2.ok"
+
+[[imports]]
+upstream = "test/inplace2bcomp.2.orig.ok"
+local = "test/inplace2bcomp.2.orig.ok"
+
+[[imports]]
+upstream = "test/inplace2bcomp.ok"
+local = "test/inplace2bcomp.ok"
+
+[[imports]]
+upstream = "test/inplace3.1.bak.ok"
+local = "test/inplace3.1.bak.ok"
+
+[[imports]]
+upstream = "test/inplace3.1.ok"
+local = "test/inplace3.1.ok"
+
+[[imports]]
+upstream = "test/inplace3.2.bak.ok"
+local = "test/inplace3.2.bak.ok"
+
+[[imports]]
+upstream = "test/inplace3.2.ok"
+local = "test/inplace3.2.ok"
+
+[[imports]]
+upstream = "test/inplace3.ok"
+local = "test/inplace3.ok"
+
+[[imports]]
+upstream = "test/inplace3bcomp.1.ok"
+local = "test/inplace3bcomp.1.ok"
+
+[[imports]]
+upstream = "test/inplace3bcomp.1.orig.ok"
+local = "test/inplace3bcomp.1.orig.ok"
+
+[[imports]]
+upstream = "test/inplace3bcomp.2.ok"
+local = "test/inplace3bcomp.2.ok"
+
+[[imports]]
+upstream = "test/inplace3bcomp.2.orig.ok"
+local = "test/inplace3bcomp.2.orig.ok"
+
+[[imports]]
+upstream = "test/inplace3bcomp.ok"
+local = "test/inplace3bcomp.ok"
+
+[[imports]]
+upstream = "test/inpref.awk"
+local = "test/inpref.awk"
+
+[[imports]]
+upstream = "test/inpref.in"
+local = "test/inpref.in"
+
+[[imports]]
+upstream = "test/inpref.ok"
+local = "test/inpref.ok"
+
+[[imports]]
+upstream = "test/inputred.awk"
+local = "test/inputred.awk"
+
+[[imports]]
+upstream = "test/inputred.ok"
+local = "test/inputred.ok"
+
+[[imports]]
+upstream = "test/intarray.awk"
+local = "test/intarray.awk"
+
+[[imports]]
+upstream = "test/intarray.ok"
+local = "test/intarray.ok"
+
+[[imports]]
+upstream = "test/intest.awk"
+local = "test/intest.awk"
+
+[[imports]]
+upstream = "test/intest.ok"
+local = "test/intest.ok"
+
+[[imports]]
+upstream = "test/intformat.awk"
+local = "test/intformat.awk"
+
+[[imports]]
+upstream = "test/intformat.ok"
+local = "test/intformat.ok"
+
+[[imports]]
+upstream = "test/intprec.awk"
+local = "test/intprec.awk"
+
+[[imports]]
+upstream = "test/intprec.ok"
+local = "test/intprec.ok"
+
+[[imports]]
+upstream = "test/iobug1.awk"
+local = "test/iobug1.awk"
+
+[[imports]]
+upstream = "test/iobug1.ok"
+local = "test/iobug1.ok"
+
+[[imports]]
+upstream = "test/iolint.awk"
+local = "test/iolint.awk"
+
+[[imports]]
+upstream = "test/iolint.ok"
+local = "test/iolint.ok"
+
+[[imports]]
+upstream = "test/isarrayunset.awk"
+local = "test/isarrayunset.awk"
+
+[[imports]]
+upstream = "test/isarrayunset.ok"
+local = "test/isarrayunset.ok"
+
+[[imports]]
+upstream = "test/jarebug.awk"
+local = "test/jarebug.awk"
+
+[[imports]]
+upstream = "test/jarebug.in"
+local = "test/jarebug.in"
+
+[[imports]]
+upstream = "test/jarebug.ok"
+local = "test/jarebug.ok"
+
+[[imports]]
+upstream = "test/jarebug.sh"
+local = "test/jarebug.sh"
+
+[[imports]]
+upstream = "test/lc_num1.awk"
+local = "test/lc_num1.awk"
+
+[[imports]]
+upstream = "test/lc_num1.ok"
+local = "test/lc_num1.ok"
+
+[[imports]]
+upstream = "test/leaddig.awk"
+local = "test/leaddig.awk"
+
+[[imports]]
+upstream = "test/leaddig.ok"
+local = "test/leaddig.ok"
+
+[[imports]]
+upstream = "test/leadnl.awk"
+local = "test/leadnl.awk"
+
+[[imports]]
+upstream = "test/leadnl.in"
+local = "test/leadnl.in"
+
+[[imports]]
+upstream = "test/leadnl.ok"
+local = "test/leadnl.ok"
+
+[[imports]]
+upstream = "test/lib/awkpath.awk"
+local = "test/lib/awkpath.awk"
+
+[[imports]]
+upstream = "test/lint.awk"
+local = "test/lint.awk"
+
+[[imports]]
+upstream = "test/lint.ok"
+local = "test/lint.ok"
+
+[[imports]]
+upstream = "test/lintexp.awk"
+local = "test/lintexp.awk"
+
+[[imports]]
+upstream = "test/lintexp.ok"
+local = "test/lintexp.ok"
+
+[[imports]]
+upstream = "test/lintindex.awk"
+local = "test/lintindex.awk"
+
+[[imports]]
+upstream = "test/lintindex.ok"
+local = "test/lintindex.ok"
+
+[[imports]]
+upstream = "test/lintint.awk"
+local = "test/lintint.awk"
+
+[[imports]]
+upstream = "test/lintint.ok"
+local = "test/lintint.ok"
+
+[[imports]]
+upstream = "test/lintlength.awk"
+local = "test/lintlength.awk"
+
+[[imports]]
+upstream = "test/lintlength.ok"
+local = "test/lintlength.ok"
+
+[[imports]]
+upstream = "test/lintold.awk"
+local = "test/lintold.awk"
+
+[[imports]]
+upstream = "test/lintold.in"
+local = "test/lintold.in"
+
+[[imports]]
+upstream = "test/lintold.ok"
+local = "test/lintold.ok"
+
+[[imports]]
+upstream = "test/lintplus.awk"
+local = "test/lintplus.awk"
+
+[[imports]]
+upstream = "test/lintplus.ok"
+local = "test/lintplus.ok"
+
+[[imports]]
+upstream = "test/lintplus2.awk"
+local = "test/lintplus2.awk"
+
+[[imports]]
+upstream = "test/lintplus2.ok"
+local = "test/lintplus2.ok"
+
+[[imports]]
+upstream = "test/lintplus3.awk"
+local = "test/lintplus3.awk"
+
+[[imports]]
+upstream = "test/lintplus3.in"
+local = "test/lintplus3.in"
+
+[[imports]]
+upstream = "test/lintplus3.ok"
+local = "test/lintplus3.ok"
+
+[[imports]]
+upstream = "test/lintset.awk"
+local = "test/lintset.awk"
+
+[[imports]]
+upstream = "test/lintset.ok"
+local = "test/lintset.ok"
+
+[[imports]]
+upstream = "test/lintwarn.awk"
+local = "test/lintwarn.awk"
+
+[[imports]]
+upstream = "test/lintwarn.ok"
+local = "test/lintwarn.ok"
+
+[[imports]]
+upstream = "test/litoct.awk"
+local = "test/litoct.awk"
+
+[[imports]]
+upstream = "test/litoct.in"
+local = "test/litoct.in"
+
+[[imports]]
+upstream = "test/litoct.ok"
+local = "test/litoct.ok"
+
+[[imports]]
+upstream = "test/localenl.ok"
+local = "test/localenl.ok"
+
+[[imports]]
+upstream = "test/localenl.sh"
+local = "test/localenl.sh"
+
+[[imports]]
+upstream = "test/longsub.awk"
+local = "test/longsub.awk"
+
+[[imports]]
+upstream = "test/longsub.in"
+local = "test/longsub.in"
+
+[[imports]]
+upstream = "test/longsub.ok"
+local = "test/longsub.ok"
+
+[[imports]]
+upstream = "test/longwrds.awk"
+local = "test/longwrds.awk"
+
+[[imports]]
+upstream = "test/longwrds.in"
+local = "test/longwrds.in"
+
+[[imports]]
+upstream = "test/longwrds.ok"
+local = "test/longwrds.ok"
+
+[[imports]]
+upstream = "test/makepmafile.c"
+local = "test/makepmafile.c"
+
+[[imports]]
+upstream = "test/manglprm.awk"
+local = "test/manglprm.awk"
+
+[[imports]]
+upstream = "test/manglprm.in"
+local = "test/manglprm.in"
+
+[[imports]]
+upstream = "test/manglprm.ok"
+local = "test/manglprm.ok"
+
+[[imports]]
+upstream = "test/manyfiles.awk"
+local = "test/manyfiles.awk"
+
+[[imports]]
+upstream = "test/manyfiles.ok"
+local = "test/manyfiles.ok"
+
+[[imports]]
+upstream = "test/match1.awk"
+local = "test/match1.awk"
+
+[[imports]]
+upstream = "test/match1.ok"
+local = "test/match1.ok"
+
+[[imports]]
+upstream = "test/match2.awk"
+local = "test/match2.awk"
+
+[[imports]]
+upstream = "test/match2.ok"
+local = "test/match2.ok"
+
+[[imports]]
+upstream = "test/match3.awk"
+local = "test/match3.awk"
+
+[[imports]]
+upstream = "test/match3.in"
+local = "test/match3.in"
+
+[[imports]]
+upstream = "test/match3.ok"
+local = "test/match3.ok"
+
+[[imports]]
+upstream = "test/match4.awk"
+local = "test/match4.awk"
+
+[[imports]]
+upstream = "test/match4.ok"
+local = "test/match4.ok"
+
+[[imports]]
+upstream = "test/matchuninitialized.awk"
+local = "test/matchuninitialized.awk"
+
+[[imports]]
+upstream = "test/matchuninitialized.ok"
+local = "test/matchuninitialized.ok"
+
+[[imports]]
+upstream = "test/math.awk"
+local = "test/math.awk"
+
+[[imports]]
+upstream = "test/math.ok"
+local = "test/math.ok"
+
+[[imports]]
+upstream = "test/mbfw1.awk"
+local = "test/mbfw1.awk"
+
+[[imports]]
+upstream = "test/mbfw1.in"
+local = "test/mbfw1.in"
+
+[[imports]]
+upstream = "test/mbfw1.ok"
+local = "test/mbfw1.ok"
+
+[[imports]]
+upstream = "test/mbprintf1.awk"
+local = "test/mbprintf1.awk"
+
+[[imports]]
+upstream = "test/mbprintf1.in"
+local = "test/mbprintf1.in"
+
+[[imports]]
+upstream = "test/mbprintf1.ok"
+local = "test/mbprintf1.ok"
+
+[[imports]]
+upstream = "test/mbprintf2.awk"
+local = "test/mbprintf2.awk"
+
+[[imports]]
+upstream = "test/mbprintf2.ok"
+local = "test/mbprintf2.ok"
+
+[[imports]]
+upstream = "test/mbprintf3.awk"
+local = "test/mbprintf3.awk"
+
+[[imports]]
+upstream = "test/mbprintf3.in"
+local = "test/mbprintf3.in"
+
+[[imports]]
+upstream = "test/mbprintf3.ok"
+local = "test/mbprintf3.ok"
+
+[[imports]]
+upstream = "test/mbprintf4.awk"
+local = "test/mbprintf4.awk"
+
+[[imports]]
+upstream = "test/mbprintf4.in"
+local = "test/mbprintf4.in"
+
+[[imports]]
+upstream = "test/mbprintf4.ok"
+local = "test/mbprintf4.ok"
+
+[[imports]]
+upstream = "test/mbprintf5.awk"
+local = "test/mbprintf5.awk"
+
+[[imports]]
+upstream = "test/mbprintf5.in"
+local = "test/mbprintf5.in"
+
+[[imports]]
+upstream = "test/mbprintf5.ok"
+local = "test/mbprintf5.ok"
+
+[[imports]]
+upstream = "test/mbstr1.awk"
+local = "test/mbstr1.awk"
+
+[[imports]]
+upstream = "test/mbstr1.ok"
+local = "test/mbstr1.ok"
+
+[[imports]]
+upstream = "test/mbstr2.awk"
+local = "test/mbstr2.awk"
+
+[[imports]]
+upstream = "test/mbstr2.in"
+local = "test/mbstr2.in"
+
+[[imports]]
+upstream = "test/mbstr2.ok"
+local = "test/mbstr2.ok"
+
+[[imports]]
+upstream = "test/mdim1.awk"
+local = "test/mdim1.awk"
+
+[[imports]]
+upstream = "test/mdim1.ok"
+local = "test/mdim1.ok"
+
+[[imports]]
+upstream = "test/mdim2.awk"
+local = "test/mdim2.awk"
+
+[[imports]]
+upstream = "test/mdim2.ok"
+local = "test/mdim2.ok"
+
+[[imports]]
+upstream = "test/mdim3.awk"
+local = "test/mdim3.awk"
+
+[[imports]]
+upstream = "test/mdim3.ok"
+local = "test/mdim3.ok"
+
+[[imports]]
+upstream = "test/mdim4.awk"
+local = "test/mdim4.awk"
+
+[[imports]]
+upstream = "test/mdim4.in"
+local = "test/mdim4.in"
+
+[[imports]]
+upstream = "test/mdim4.ok"
+local = "test/mdim4.ok"
+
+[[imports]]
+upstream = "test/mdim5.awk"
+local = "test/mdim5.awk"
+
+[[imports]]
+upstream = "test/mdim5.ok"
+local = "test/mdim5.ok"
+
+[[imports]]
+upstream = "test/mdim6.awk"
+local = "test/mdim6.awk"
+
+[[imports]]
+upstream = "test/mdim6.ok"
+local = "test/mdim6.ok"
+
+[[imports]]
+upstream = "test/mdim7.awk"
+local = "test/mdim7.awk"
+
+[[imports]]
+upstream = "test/mdim7.ok"
+local = "test/mdim7.ok"
+
+[[imports]]
+upstream = "test/mdim8.awk"
+local = "test/mdim8.awk"
+
+[[imports]]
+upstream = "test/mdim8.in"
+local = "test/mdim8.in"
+
+[[imports]]
+upstream = "test/mdim8.ok"
+local = "test/mdim8.ok"
+
+[[imports]]
+upstream = "test/membug1.awk"
+local = "test/membug1.awk"
+
+[[imports]]
+upstream = "test/membug1.in"
+local = "test/membug1.in"
+
+[[imports]]
+upstream = "test/membug1.ok"
+local = "test/membug1.ok"
+
+[[imports]]
+upstream = "test/memleak.awk"
+local = "test/memleak.awk"
+
+[[imports]]
+upstream = "test/memleak.ok"
+local = "test/memleak.ok"
+
+[[imports]]
+upstream = "test/memleak2.awk"
+local = "test/memleak2.awk"
+
+[[imports]]
+upstream = "test/memleak2.ok"
+local = "test/memleak2.ok"
+
+[[imports]]
+upstream = "test/memleak3.awk"
+local = "test/memleak3.awk"
+
+[[imports]]
+upstream = "test/memleak3.ok"
+local = "test/memleak3.ok"
+
+[[imports]]
+upstream = "test/messages.awk"
+local = "test/messages.awk"
+
+[[imports]]
+upstream = "test/minusstr.awk"
+local = "test/minusstr.awk"
+
+[[imports]]
+upstream = "test/minusstr.ok"
+local = "test/minusstr.ok"
+
+[[imports]]
+upstream = "test/mixed1.ok"
+local = "test/mixed1.ok"
+
+[[imports]]
+upstream = "test/mktime.awk"
+local = "test/mktime.awk"
+
+[[imports]]
+upstream = "test/mktime.in"
+local = "test/mktime.in"
+
+[[imports]]
+upstream = "test/mktime.ok"
+local = "test/mktime.ok"
+
+[[imports]]
+upstream = "test/mmap8k.awk"
+local = "test/mmap8k.awk"
+
+[[imports]]
+upstream = "test/mmap8k.in"
+local = "test/mmap8k.in"
+
+[[imports]]
+upstream = "test/mmap8k.ok"
+local = "test/mmap8k.ok"
+
+[[imports]]
+upstream = "test/modifiers.ok"
+local = "test/modifiers.ok"
+
+[[imports]]
+upstream = "test/modifiers.sh"
+local = "test/modifiers.sh"
+
+[[imports]]
+upstream = "test/mpfranswer42.awk"
+local = "test/mpfranswer42.awk"
+
+[[imports]]
+upstream = "test/mpfranswer42.ok"
+local = "test/mpfranswer42.ok"
+
+[[imports]]
+upstream = "test/mpfrbigint.awk"
+local = "test/mpfrbigint.awk"
+
+[[imports]]
+upstream = "test/mpfrbigint.ok"
+local = "test/mpfrbigint.ok"
+
+[[imports]]
+upstream = "test/mpfrbigint2.awk"
+local = "test/mpfrbigint2.awk"
+
+[[imports]]
+upstream = "test/mpfrbigint2.in"
+local = "test/mpfrbigint2.in"
+
+[[imports]]
+upstream = "test/mpfrbigint2.ok"
+local = "test/mpfrbigint2.ok"
+
+[[imports]]
+upstream = "test/mpfrcase.awk"
+local = "test/mpfrcase.awk"
+
+[[imports]]
+upstream = "test/mpfrcase.in"
+local = "test/mpfrcase.in"
+
+[[imports]]
+upstream = "test/mpfrcase.ok"
+local = "test/mpfrcase.ok"
+
+[[imports]]
+upstream = "test/mpfrcase2.awk"
+local = "test/mpfrcase2.awk"
+
+[[imports]]
+upstream = "test/mpfrcase2.in"
+local = "test/mpfrcase2.in"
+
+[[imports]]
+upstream = "test/mpfrcase2.ok"
+local = "test/mpfrcase2.ok"
+
+[[imports]]
+upstream = "test/mpfrexprange.awk"
+local = "test/mpfrexprange.awk"
+
+[[imports]]
+upstream = "test/mpfrexprange.ok"
+local = "test/mpfrexprange.ok"
+
+[[imports]]
+upstream = "test/mpfrfield.awk"
+local = "test/mpfrfield.awk"
+
+[[imports]]
+upstream = "test/mpfrfield.in"
+local = "test/mpfrfield.in"
+
+[[imports]]
+upstream = "test/mpfrfield.ok"
+local = "test/mpfrfield.ok"
+
+[[imports]]
+upstream = "test/mpfrieee.awk"
+local = "test/mpfrieee.awk"
+
+[[imports]]
+upstream = "test/mpfrieee.ok"
+local = "test/mpfrieee.ok"
+
+[[imports]]
+upstream = "test/mpfrmemok1.awk"
+local = "test/mpfrmemok1.awk"
+
+[[imports]]
+upstream = "test/mpfrmemok1.ok"
+local = "test/mpfrmemok1.ok"
+
+[[imports]]
+upstream = "test/mpfrnegzero.awk"
+local = "test/mpfrnegzero.awk"
+
+[[imports]]
+upstream = "test/mpfrnegzero.ok"
+local = "test/mpfrnegzero.ok"
+
+[[imports]]
+upstream = "test/mpfrnegzero2.awk"
+local = "test/mpfrnegzero2.awk"
+
+[[imports]]
+upstream = "test/mpfrnegzero2.ok"
+local = "test/mpfrnegzero2.ok"
+
+[[imports]]
+upstream = "test/mpfrnonum.awk"
+local = "test/mpfrnonum.awk"
+
+[[imports]]
+upstream = "test/mpfrnonum.in"
+local = "test/mpfrnonum.in"
+
+[[imports]]
+upstream = "test/mpfrnonum.ok"
+local = "test/mpfrnonum.ok"
+
+[[imports]]
+upstream = "test/mpfrnr.awk"
+local = "test/mpfrnr.awk"
+
+[[imports]]
+upstream = "test/mpfrnr.in"
+local = "test/mpfrnr.in"
+
+[[imports]]
+upstream = "test/mpfrnr.ok"
+local = "test/mpfrnr.ok"
+
+[[imports]]
+upstream = "test/mpfrrem.awk"
+local = "test/mpfrrem.awk"
+
+[[imports]]
+upstream = "test/mpfrrem.ok"
+local = "test/mpfrrem.ok"
+
+[[imports]]
+upstream = "test/mpfrrnd.awk"
+local = "test/mpfrrnd.awk"
+
+[[imports]]
+upstream = "test/mpfrrnd.ok"
+local = "test/mpfrrnd.ok"
+
+[[imports]]
+upstream = "test/mpfrrndeval.awk"
+local = "test/mpfrrndeval.awk"
+
+[[imports]]
+upstream = "test/mpfrrndeval.ok"
+local = "test/mpfrrndeval.ok"
+
+[[imports]]
+upstream = "test/mpfrsort.awk"
+local = "test/mpfrsort.awk"
+
+[[imports]]
+upstream = "test/mpfrsort.ok"
+local = "test/mpfrsort.ok"
+
+[[imports]]
+upstream = "test/mpfrsqrt.awk"
+local = "test/mpfrsqrt.awk"
+
+[[imports]]
+upstream = "test/mpfrsqrt.ok"
+local = "test/mpfrsqrt.ok"
+
+[[imports]]
+upstream = "test/mpfrstrtonum.awk"
+local = "test/mpfrstrtonum.awk"
+
+[[imports]]
+upstream = "test/mpfrstrtonum.ok"
+local = "test/mpfrstrtonum.ok"
+
+[[imports]]
+upstream = "test/mpfruplus.ok"
+local = "test/mpfruplus.ok"
+
+[[imports]]
+upstream = "test/mpgforcenum.awk"
+local = "test/mpgforcenum.awk"
+
+[[imports]]
+upstream = "test/mpgforcenum.ok"
+local = "test/mpgforcenum.ok"
+
+[[imports]]
+upstream = "test/mtchi18n.awk"
+local = "test/mtchi18n.awk"
+
+[[imports]]
+upstream = "test/mtchi18n.in"
+local = "test/mtchi18n.in"
+
+[[imports]]
+upstream = "test/mtchi18n.ok"
+local = "test/mtchi18n.ok"
+
+[[imports]]
+upstream = "test/mtchi18n2.awk"
+local = "test/mtchi18n2.awk"
+
+[[imports]]
+upstream = "test/mtchi18n2.ok"
+local = "test/mtchi18n2.ok"
+
+[[imports]]
+upstream = "test/muldimposix.awk"
+local = "test/muldimposix.awk"
+
+[[imports]]
+upstream = "test/muldimposix.ok"
+local = "test/muldimposix.ok"
+
+[[imports]]
+upstream = "test/nasty.awk"
+local = "test/nasty.awk"
+
+[[imports]]
+upstream = "test/nasty.ok"
+local = "test/nasty.ok"
+
+[[imports]]
+upstream = "test/nasty2.awk"
+local = "test/nasty2.awk"
+
+[[imports]]
+upstream = "test/nasty2.ok"
+local = "test/nasty2.ok"
+
+[[imports]]
+upstream = "test/nastyparm.awk"
+local = "test/nastyparm.awk"
+
+[[imports]]
+upstream = "test/nastyparm.ok"
+local = "test/nastyparm.ok"
+
+[[imports]]
+upstream = "test/negexp.awk"
+local = "test/negexp.awk"
+
+[[imports]]
+upstream = "test/negexp.ok"
+local = "test/negexp.ok"
+
+[[imports]]
+upstream = "test/negrange.awk"
+local = "test/negrange.awk"
+
+[[imports]]
+upstream = "test/negrange.ok"
+local = "test/negrange.ok"
+
+[[imports]]
+upstream = "test/negtime.awk"
+local = "test/negtime.awk"
+
+[[imports]]
+upstream = "test/negtime.ok"
+local = "test/negtime.ok"
+
+[[imports]]
+upstream = "test/nested.awk"
+local = "test/nested.awk"
+
+[[imports]]
+upstream = "test/nested.in"
+local = "test/nested.in"
+
+[[imports]]
+upstream = "test/nested.ok"
+local = "test/nested.ok"
+
+[[imports]]
+upstream = "test/next.ok"
+local = "test/next.ok"
+
+[[imports]]
+upstream = "test/next.sh"
+local = "test/next.sh"
+
+[[imports]]
+upstream = "test/nfldstr.awk"
+local = "test/nfldstr.awk"
+
+[[imports]]
+upstream = "test/nfldstr.in"
+local = "test/nfldstr.in"
+
+[[imports]]
+upstream = "test/nfldstr.ok"
+local = "test/nfldstr.ok"
+
+[[imports]]
+upstream = "test/nfloop.awk"
+local = "test/nfloop.awk"
+
+[[imports]]
+upstream = "test/nfloop.ok"
+local = "test/nfloop.ok"
+
+[[imports]]
+upstream = "test/nfneg.awk"
+local = "test/nfneg.awk"
+
+[[imports]]
+upstream = "test/nfneg.ok"
+local = "test/nfneg.ok"
+
+[[imports]]
+upstream = "test/nfset.awk"
+local = "test/nfset.awk"
+
+[[imports]]
+upstream = "test/nfset.in"
+local = "test/nfset.in"
+
+[[imports]]
+upstream = "test/nfset.ok"
+local = "test/nfset.ok"
+
+[[imports]]
+upstream = "test/nlfldsep.awk"
+local = "test/nlfldsep.awk"
+
+[[imports]]
+upstream = "test/nlfldsep.in"
+local = "test/nlfldsep.in"
+
+[[imports]]
+upstream = "test/nlfldsep.ok"
+local = "test/nlfldsep.ok"
+
+[[imports]]
+upstream = "test/nlinstr.awk"
+local = "test/nlinstr.awk"
+
+[[imports]]
+upstream = "test/nlinstr.in"
+local = "test/nlinstr.in"
+
+[[imports]]
+upstream = "test/nlinstr.ok"
+local = "test/nlinstr.ok"
+
+[[imports]]
+upstream = "test/nlstrina.awk"
+local = "test/nlstrina.awk"
+
+[[imports]]
+upstream = "test/nlstrina.ok"
+local = "test/nlstrina.ok"
+
+[[imports]]
+upstream = "test/nlstringtest-nogettext.ok"
+local = "test/nlstringtest-nogettext.ok"
+
+[[imports]]
+upstream = "test/nlstringtest.awk"
+local = "test/nlstringtest.awk"
+
+[[imports]]
+upstream = "test/nlstringtest.ok"
+local = "test/nlstringtest.ok"
+
+[[imports]]
+upstream = "test/nlstringtest.po"
+local = "test/nlstringtest.po"
+
+[[imports]]
+upstream = "test/noeffect.awk"
+local = "test/noeffect.awk"
+
+[[imports]]
+upstream = "test/noeffect.ok"
+local = "test/noeffect.ok"
+
+[[imports]]
+upstream = "test/nofile.ok"
+local = "test/nofile.ok"
+
+[[imports]]
+upstream = "test/nofmtch.awk"
+local = "test/nofmtch.awk"
+
+[[imports]]
+upstream = "test/nofmtch.ok"
+local = "test/nofmtch.ok"
+
+[[imports]]
+upstream = "test/noloop1.awk"
+local = "test/noloop1.awk"
+
+[[imports]]
+upstream = "test/noloop1.in"
+local = "test/noloop1.in"
+
+[[imports]]
+upstream = "test/noloop1.ok"
+local = "test/noloop1.ok"
+
+[[imports]]
+upstream = "test/noloop2.awk"
+local = "test/noloop2.awk"
+
+[[imports]]
+upstream = "test/noloop2.in"
+local = "test/noloop2.in"
+
+[[imports]]
+upstream = "test/noloop2.ok"
+local = "test/noloop2.ok"
+
+[[imports]]
+upstream = "test/nondec.awk"
+local = "test/nondec.awk"
+
+[[imports]]
+upstream = "test/nondec.ok"
+local = "test/nondec.ok"
+
+[[imports]]
+upstream = "test/nondec2.awk"
+local = "test/nondec2.awk"
+
+[[imports]]
+upstream = "test/nondec2.ok"
+local = "test/nondec2.ok"
+
+[[imports]]
+upstream = "test/nonfatal1.awk"
+local = "test/nonfatal1.awk"
+
+[[imports]]
+upstream = "test/nonfatal1.ok"
+local = "test/nonfatal1.ok"
+
+[[imports]]
+upstream = "test/nonfatal2.awk"
+local = "test/nonfatal2.awk"
+
+[[imports]]
+upstream = "test/nonfatal2.ok"
+local = "test/nonfatal2.ok"
+
+[[imports]]
+upstream = "test/nonfatal3.awk"
+local = "test/nonfatal3.awk"
+
+[[imports]]
+upstream = "test/nonfatal3.ok"
+local = "test/nonfatal3.ok"
+
+[[imports]]
+upstream = "test/nonl.awk"
+local = "test/nonl.awk"
+
+[[imports]]
+upstream = "test/nonl.in"
+local = "test/nonl.in"
+
+[[imports]]
+upstream = "test/nonl.ok"
+local = "test/nonl.ok"
+
+[[imports]]
+upstream = "test/noparms.awk"
+local = "test/noparms.awk"
+
+[[imports]]
+upstream = "test/noparms.ok"
+local = "test/noparms.ok"
+
+[[imports]]
+upstream = "test/nors.in"
+local = "test/nors.in"
+
+[[imports]]
+upstream = "test/nors.ok"
+local = "test/nors.ok"
+
+[[imports]]
+upstream = "test/nsawk1.awk"
+local = "test/nsawk1.awk"
+
+[[imports]]
+upstream = "test/nsawk1a.ok"
+local = "test/nsawk1a.ok"
+
+[[imports]]
+upstream = "test/nsawk1b.ok"
+local = "test/nsawk1b.ok"
+
+[[imports]]
+upstream = "test/nsawk1c.ok"
+local = "test/nsawk1c.ok"
+
+[[imports]]
+upstream = "test/nsawk2.awk"
+local = "test/nsawk2.awk"
+
+[[imports]]
+upstream = "test/nsawk2a.ok"
+local = "test/nsawk2a.ok"
+
+[[imports]]
+upstream = "test/nsawk2b.ok"
+local = "test/nsawk2b.ok"
+
+[[imports]]
+upstream = "test/nsbad.awk"
+local = "test/nsbad.awk"
+
+[[imports]]
+upstream = "test/nsbad.ok"
+local = "test/nsbad.ok"
+
+[[imports]]
+upstream = "test/nsbad2.awk"
+local = "test/nsbad2.awk"
+
+[[imports]]
+upstream = "test/nsbad2.ok"
+local = "test/nsbad2.ok"
+
+[[imports]]
+upstream = "test/nsbad3.awk"
+local = "test/nsbad3.awk"
+
+[[imports]]
+upstream = "test/nsbad3.ok"
+local = "test/nsbad3.ok"
+
+[[imports]]
+upstream = "test/nsbad_cmd.ok"
+local = "test/nsbad_cmd.ok"
+
+[[imports]]
+upstream = "test/nsforloop.awk"
+local = "test/nsforloop.awk"
+
+[[imports]]
+upstream = "test/nsforloop.ok"
+local = "test/nsforloop.ok"
+
+[[imports]]
+upstream = "test/nsfuncrecurse.awk"
+local = "test/nsfuncrecurse.awk"
+
+[[imports]]
+upstream = "test/nsfuncrecurse.ok"
+local = "test/nsfuncrecurse.ok"
+
+[[imports]]
+upstream = "test/nsidentifier.awk"
+local = "test/nsidentifier.awk"
+
+[[imports]]
+upstream = "test/nsidentifier.ok"
+local = "test/nsidentifier.ok"
+
+[[imports]]
+upstream = "test/nsindirect1.awk"
+local = "test/nsindirect1.awk"
+
+[[imports]]
+upstream = "test/nsindirect1.ok"
+local = "test/nsindirect1.ok"
+
+[[imports]]
+upstream = "test/nsindirect2.awk"
+local = "test/nsindirect2.awk"
+
+[[imports]]
+upstream = "test/nsindirect2.ok"
+local = "test/nsindirect2.ok"
+
+[[imports]]
+upstream = "test/nsprof1.awk"
+local = "test/nsprof1.awk"
+
+[[imports]]
+upstream = "test/nsprof1.ok"
+local = "test/nsprof1.ok"
+
+[[imports]]
+upstream = "test/nsprof2.awk"
+local = "test/nsprof2.awk"
+
+[[imports]]
+upstream = "test/nsprof2.ok"
+local = "test/nsprof2.ok"
+
+[[imports]]
+upstream = "test/nsprof3.awk"
+local = "test/nsprof3.awk"
+
+[[imports]]
+upstream = "test/nsprof3.ok"
+local = "test/nsprof3.ok"
+
+[[imports]]
+upstream = "test/nulinsrc.awk"
+local = "test/nulinsrc.awk"
+
+[[imports]]
+upstream = "test/nulinsrc.ok"
+local = "test/nulinsrc.ok"
+
+[[imports]]
+upstream = "test/nulrsend.awk"
+local = "test/nulrsend.awk"
+
+[[imports]]
+upstream = "test/nulrsend.in"
+local = "test/nulrsend.in"
+
+[[imports]]
+upstream = "test/nulrsend.ok"
+local = "test/nulrsend.ok"
+
+[[imports]]
+upstream = "test/numindex.awk"
+local = "test/numindex.awk"
+
+[[imports]]
+upstream = "test/numindex.in"
+local = "test/numindex.in"
+
+[[imports]]
+upstream = "test/numindex.ok"
+local = "test/numindex.ok"
+
+[[imports]]
+upstream = "test/numrange-mpfr.ok"
+local = "test/numrange-mpfr.ok"
+
+[[imports]]
+upstream = "test/numrange.awk"
+local = "test/numrange.awk"
+
+[[imports]]
+upstream = "test/numrange.ok"
+local = "test/numrange.ok"
+
+[[imports]]
+upstream = "test/numstr1.awk"
+local = "test/numstr1.awk"
+
+[[imports]]
+upstream = "test/numstr1.ok"
+local = "test/numstr1.ok"
+
+[[imports]]
+upstream = "test/numsubstr.awk"
+local = "test/numsubstr.awk"
+
+[[imports]]
+upstream = "test/numsubstr.in"
+local = "test/numsubstr.in"
+
+[[imports]]
+upstream = "test/numsubstr.ok"
+local = "test/numsubstr.ok"
+
+[[imports]]
+upstream = "test/octdec.awk"
+local = "test/octdec.awk"
+
+[[imports]]
+upstream = "test/octdec.ok"
+local = "test/octdec.ok"
+
+[[imports]]
+upstream = "test/octsub.awk"
+local = "test/octsub.awk"
+
+[[imports]]
+upstream = "test/octsub.ok"
+local = "test/octsub.ok"
+
+[[imports]]
+upstream = "test/ofmt.awk"
+local = "test/ofmt.awk"
+
+[[imports]]
+upstream = "test/ofmt.in"
+local = "test/ofmt.in"
+
+[[imports]]
+upstream = "test/ofmt.ok"
+local = "test/ofmt.ok"
+
+[[imports]]
+upstream = "test/ofmta.awk"
+local = "test/ofmta.awk"
+
+[[imports]]
+upstream = "test/ofmta.ok"
+local = "test/ofmta.ok"
+
+[[imports]]
+upstream = "test/ofmtbig.awk"
+local = "test/ofmtbig.awk"
+
+[[imports]]
+upstream = "test/ofmtbig.in"
+local = "test/ofmtbig.in"
+
+[[imports]]
+upstream = "test/ofmtbig.ok"
+local = "test/ofmtbig.ok"
+
+[[imports]]
+upstream = "test/ofmtfidl.awk"
+local = "test/ofmtfidl.awk"
+
+[[imports]]
+upstream = "test/ofmtfidl.in"
+local = "test/ofmtfidl.in"
+
+[[imports]]
+upstream = "test/ofmtfidl.ok"
+local = "test/ofmtfidl.ok"
+
+[[imports]]
+upstream = "test/ofmts.awk"
+local = "test/ofmts.awk"
+
+[[imports]]
+upstream = "test/ofmts.in"
+local = "test/ofmts.in"
+
+[[imports]]
+upstream = "test/ofmts.ok"
+local = "test/ofmts.ok"
+
+[[imports]]
+upstream = "test/ofmtstrnum.awk"
+local = "test/ofmtstrnum.awk"
+
+[[imports]]
+upstream = "test/ofmtstrnum.ok"
+local = "test/ofmtstrnum.ok"
+
+[[imports]]
+upstream = "test/ofs1.awk"
+local = "test/ofs1.awk"
+
+[[imports]]
+upstream = "test/ofs1.in"
+local = "test/ofs1.in"
+
+[[imports]]
+upstream = "test/ofs1.ok"
+local = "test/ofs1.ok"
+
+[[imports]]
+upstream = "test/onlynl.awk"
+local = "test/onlynl.awk"
+
+[[imports]]
+upstream = "test/onlynl.in"
+local = "test/onlynl.in"
+
+[[imports]]
+upstream = "test/onlynl.ok"
+local = "test/onlynl.ok"
+
+[[imports]]
+upstream = "test/opasnidx.awk"
+local = "test/opasnidx.awk"
+
+[[imports]]
+upstream = "test/opasnidx.ok"
+local = "test/opasnidx.ok"
+
+[[imports]]
+upstream = "test/opasnslf.awk"
+local = "test/opasnslf.awk"
+
+[[imports]]
+upstream = "test/opasnslf.ok"
+local = "test/opasnslf.ok"
+
+[[imports]]
+upstream = "test/ordchr.awk"
+local = "test/ordchr.awk"
+
+[[imports]]
+upstream = "test/ordchr.ok"
+local = "test/ordchr.ok"
+
+[[imports]]
+upstream = "test/ordchr2.ok"
+local = "test/ordchr2.ok"
+
+[[imports]]
+upstream = "test/out1.ok"
+local = "test/out1.ok"
+
+[[imports]]
+upstream = "test/out2.ok"
+local = "test/out2.ok"
+
+[[imports]]
+upstream = "test/out3.ok"
+local = "test/out3.ok"
+
+[[imports]]
+upstream = "test/paramasfunc1.awk"
+local = "test/paramasfunc1.awk"
+
+[[imports]]
+upstream = "test/paramasfunc1.ok"
+local = "test/paramasfunc1.ok"
+
+[[imports]]
+upstream = "test/paramasfunc2.awk"
+local = "test/paramasfunc2.awk"
+
+[[imports]]
+upstream = "test/paramasfunc2.ok"
+local = "test/paramasfunc2.ok"
+
+[[imports]]
+upstream = "test/paramdup.awk"
+local = "test/paramdup.awk"
+
+[[imports]]
+upstream = "test/paramdup.ok"
+local = "test/paramdup.ok"
+
+[[imports]]
+upstream = "test/paramres.awk"
+local = "test/paramres.awk"
+
+[[imports]]
+upstream = "test/paramres.ok"
+local = "test/paramres.ok"
+
+[[imports]]
+upstream = "test/paramtyp.awk"
+local = "test/paramtyp.awk"
+
+[[imports]]
+upstream = "test/paramtyp.ok"
+local = "test/paramtyp.ok"
+
+[[imports]]
+upstream = "test/paramuninitglobal.awk"
+local = "test/paramuninitglobal.awk"
+
+[[imports]]
+upstream = "test/paramuninitglobal.ok"
+local = "test/paramuninitglobal.ok"
+
+[[imports]]
+upstream = "test/parse1.awk"
+local = "test/parse1.awk"
+
+[[imports]]
+upstream = "test/parse1.in"
+local = "test/parse1.in"
+
+[[imports]]
+upstream = "test/parse1.ok"
+local = "test/parse1.ok"
+
+[[imports]]
+upstream = "test/parsefld.awk"
+local = "test/parsefld.awk"
+
+[[imports]]
+upstream = "test/parsefld.in"
+local = "test/parsefld.in"
+
+[[imports]]
+upstream = "test/parsefld.ok"
+local = "test/parsefld.ok"
+
+[[imports]]
+upstream = "test/parseme.awk"
+local = "test/parseme.awk"
+
+[[imports]]
+upstream = "test/parseme.ok"
+local = "test/parseme.ok"
+
+[[imports]]
+upstream = "test/patsplit.awk"
+local = "test/patsplit.awk"
+
+[[imports]]
+upstream = "test/patsplit.ok"
+local = "test/patsplit.ok"
+
+[[imports]]
+upstream = "test/pcntplus.awk"
+local = "test/pcntplus.awk"
+
+[[imports]]
+upstream = "test/pcntplus.ok"
+local = "test/pcntplus.ok"
+
+[[imports]]
+upstream = "test/pid.awk"
+local = "test/pid.awk"
+
+[[imports]]
+upstream = "test/pid.ok"
+local = "test/pid.ok"
+
+[[imports]]
+upstream = "test/pid.sh"
+local = "test/pid.sh"
+
+[[imports]]
+upstream = "test/pipeio1.awk"
+local = "test/pipeio1.awk"
+
+[[imports]]
+upstream = "test/pipeio1.ok"
+local = "test/pipeio1.ok"
+
+[[imports]]
+upstream = "test/pipeio2.awk"
+local = "test/pipeio2.awk"
+
+[[imports]]
+upstream = "test/pipeio2.in"
+local = "test/pipeio2.in"
+
+[[imports]]
+upstream = "test/pipeio2.ok"
+local = "test/pipeio2.ok"
+
+[[imports]]
+upstream = "test/pma.ok"
+local = "test/pma.ok"
+
+[[imports]]
+upstream = "test/posix.awk"
+local = "test/posix.awk"
+
+[[imports]]
+upstream = "test/posix.in"
+local = "test/posix.in"
+
+[[imports]]
+upstream = "test/posix.ok"
+local = "test/posix.ok"
+
+[[imports]]
+upstream = "test/posix2008sub.awk"
+local = "test/posix2008sub.awk"
+
+[[imports]]
+upstream = "test/posix2008sub.ok"
+local = "test/posix2008sub.ok"
+
+[[imports]]
+upstream = "test/posix_compare.awk"
+local = "test/posix_compare.awk"
+
+[[imports]]
+upstream = "test/posix_compare.ok"
+local = "test/posix_compare.ok"
+
+[[imports]]
+upstream = "test/poundbang.awk"
+local = "test/poundbang.awk"
+
+[[imports]]
+upstream = "test/prdupval.awk"
+local = "test/prdupval.awk"
+
+[[imports]]
+upstream = "test/prdupval.in"
+local = "test/prdupval.in"
+
+[[imports]]
+upstream = "test/prdupval.ok"
+local = "test/prdupval.ok"
+
+[[imports]]
+upstream = "test/prec.awk"
+local = "test/prec.awk"
+
+[[imports]]
+upstream = "test/prec.ok"
+local = "test/prec.ok"
+
+[[imports]]
+upstream = "test/printf-corners-mpfr.ok"
+local = "test/printf-corners-mpfr.ok"
+
+[[imports]]
+upstream = "test/printf-corners.awk"
+local = "test/printf-corners.awk"
+
+[[imports]]
+upstream = "test/printf-corners.ok"
+local = "test/printf-corners.ok"
+
+[[imports]]
+upstream = "test/printf0.awk"
+local = "test/printf0.awk"
+
+[[imports]]
+upstream = "test/printf0.ok"
+local = "test/printf0.ok"
+
+[[imports]]
+upstream = "test/printf1.awk"
+local = "test/printf1.awk"
+
+[[imports]]
+upstream = "test/printf1.ok"
+local = "test/printf1.ok"
+
+[[imports]]
+upstream = "test/printfbad1.awk"
+local = "test/printfbad1.awk"
+
+[[imports]]
+upstream = "test/printfbad1.ok"
+local = "test/printfbad1.ok"
+
+[[imports]]
+upstream = "test/printfbad2.awk"
+local = "test/printfbad2.awk"
+
+[[imports]]
+upstream = "test/printfbad2.in"
+local = "test/printfbad2.in"
+
+[[imports]]
+upstream = "test/printfbad2.ok"
+local = "test/printfbad2.ok"
+
+[[imports]]
+upstream = "test/printfbad3.awk"
+local = "test/printfbad3.awk"
+
+[[imports]]
+upstream = "test/printfbad3.ok"
+local = "test/printfbad3.ok"
+
+[[imports]]
+upstream = "test/printfbad4.awk"
+local = "test/printfbad4.awk"
+
+[[imports]]
+upstream = "test/printfbad4.ok"
+local = "test/printfbad4.ok"
+
+[[imports]]
+upstream = "test/printfchar.awk"
+local = "test/printfchar.awk"
+
+[[imports]]
+upstream = "test/printfchar.ok"
+local = "test/printfchar.ok"
+
+[[imports]]
+upstream = "test/printfloat.awk"
+local = "test/printfloat.awk"
+
+[[imports]]
+upstream = "test/printhuge.awk"
+local = "test/printhuge.awk"
+
+[[imports]]
+upstream = "test/printhuge.ok"
+local = "test/printhuge.ok"
+
+[[imports]]
+upstream = "test/printlang.awk"
+local = "test/printlang.awk"
+
+[[imports]]
+upstream = "test/prmarscl.awk"
+local = "test/prmarscl.awk"
+
+[[imports]]
+upstream = "test/prmarscl.ok"
+local = "test/prmarscl.ok"
+
+[[imports]]
+upstream = "test/prmreuse.awk"
+local = "test/prmreuse.awk"
+
+[[imports]]
+upstream = "test/prmreuse.ok"
+local = "test/prmreuse.ok"
+
+[[imports]]
+upstream = "test/procinfs.awk"
+local = "test/procinfs.awk"
+
+[[imports]]
+upstream = "test/procinfs.ok"
+local = "test/procinfs.ok"
+
+[[imports]]
+upstream = "test/profile0.awk"
+local = "test/profile0.awk"
+
+[[imports]]
+upstream = "test/profile0.in"
+local = "test/profile0.in"
+
+[[imports]]
+upstream = "test/profile0.ok"
+local = "test/profile0.ok"
+
+[[imports]]
+upstream = "test/profile10.awk"
+local = "test/profile10.awk"
+
+[[imports]]
+upstream = "test/profile10.ok"
+local = "test/profile10.ok"
+
+[[imports]]
+upstream = "test/profile11.awk"
+local = "test/profile11.awk"
+
+[[imports]]
+upstream = "test/profile11.ok"
+local = "test/profile11.ok"
+
+[[imports]]
+upstream = "test/profile12.awk"
+local = "test/profile12.awk"
+
+[[imports]]
+upstream = "test/profile12.in"
+local = "test/profile12.in"
+
+[[imports]]
+upstream = "test/profile12.ok"
+local = "test/profile12.ok"
+
+[[imports]]
+upstream = "test/profile13.awk"
+local = "test/profile13.awk"
+
+[[imports]]
+upstream = "test/profile13.ok"
+local = "test/profile13.ok"
+
+[[imports]]
+upstream = "test/profile14.awk"
+local = "test/profile14.awk"
+
+[[imports]]
+upstream = "test/profile14.ok"
+local = "test/profile14.ok"
+
+[[imports]]
+upstream = "test/profile15.awk"
+local = "test/profile15.awk"
+
+[[imports]]
+upstream = "test/profile15.ok"
+local = "test/profile15.ok"
+
+[[imports]]
+upstream = "test/profile16.awk"
+local = "test/profile16.awk"
+
+[[imports]]
+upstream = "test/profile16.ok"
+local = "test/profile16.ok"
+
+[[imports]]
+upstream = "test/profile17.awk"
+local = "test/profile17.awk"
+
+[[imports]]
+upstream = "test/profile17.ok"
+local = "test/profile17.ok"
+
+[[imports]]
+upstream = "test/profile2.ok"
+local = "test/profile2.ok"
+
+[[imports]]
+upstream = "test/profile3.awk"
+local = "test/profile3.awk"
+
+[[imports]]
+upstream = "test/profile3.ok"
+local = "test/profile3.ok"
+
+[[imports]]
+upstream = "test/profile4.awk"
+local = "test/profile4.awk"
+
+[[imports]]
+upstream = "test/profile4.ok"
+local = "test/profile4.ok"
+
+[[imports]]
+upstream = "test/profile5.awk"
+local = "test/profile5.awk"
+
+[[imports]]
+upstream = "test/profile5.ok"
+local = "test/profile5.ok"
+
+[[imports]]
+upstream = "test/profile6.awk"
+local = "test/profile6.awk"
+
+[[imports]]
+upstream = "test/profile6.ok"
+local = "test/profile6.ok"
+
+[[imports]]
+upstream = "test/profile7.awk"
+local = "test/profile7.awk"
+
+[[imports]]
+upstream = "test/profile7.ok"
+local = "test/profile7.ok"
+
+[[imports]]
+upstream = "test/profile8.awk"
+local = "test/profile8.awk"
+
+[[imports]]
+upstream = "test/profile8.ok"
+local = "test/profile8.ok"
+
+[[imports]]
+upstream = "test/profile9.awk"
+local = "test/profile9.awk"
+
+[[imports]]
+upstream = "test/profile9.ok"
+local = "test/profile9.ok"
+
+[[imports]]
+upstream = "test/prt1eval.awk"
+local = "test/prt1eval.awk"
+
+[[imports]]
+upstream = "test/prt1eval.ok"
+local = "test/prt1eval.ok"
+
+[[imports]]
+upstream = "test/prtoeval.awk"
+local = "test/prtoeval.awk"
+
+[[imports]]
+upstream = "test/prtoeval.ok"
+local = "test/prtoeval.ok"
+
+[[imports]]
+upstream = "test/pty1.awk"
+local = "test/pty1.awk"
+
+[[imports]]
+upstream = "test/pty1.ok"
+local = "test/pty1.ok"
+
+[[imports]]
+upstream = "test/pty2.awk"
+local = "test/pty2.awk"
+
+[[imports]]
+upstream = "test/pty2.ok"
+local = "test/pty2.ok"
+
+[[imports]]
+upstream = "test/rand-mpfr.ok"
+local = "test/rand-mpfr.ok"
+
+[[imports]]
+upstream = "test/rand.awk"
+local = "test/rand.awk"
+
+[[imports]]
+upstream = "test/rand.ok"
+local = "test/rand.ok"
+
+[[imports]]
+upstream = "test/randtest.ok"
+local = "test/randtest.ok"
+
+[[imports]]
+upstream = "test/randtest.sh"
+local = "test/randtest.sh"
+
+[[imports]]
+upstream = "test/range1.awk"
+local = "test/range1.awk"
+
+[[imports]]
+upstream = "test/range1.in"
+local = "test/range1.in"
+
+[[imports]]
+upstream = "test/range1.ok"
+local = "test/range1.ok"
+
+[[imports]]
+upstream = "test/range2.awk"
+local = "test/range2.awk"
+
+[[imports]]
+upstream = "test/range2.ok"
+local = "test/range2.ok"
+
+[[imports]]
+upstream = "test/re_test.awk"
+local = "test/re_test.awk"
+
+[[imports]]
+upstream = "test/re_test.ok"
+local = "test/re_test.ok"
+
+[[imports]]
+upstream = "test/readall.ok"
+local = "test/readall.ok"
+
+[[imports]]
+upstream = "test/readall1.awk"
+local = "test/readall1.awk"
+
+[[imports]]
+upstream = "test/readall2.awk"
+local = "test/readall2.awk"
+
+[[imports]]
+upstream = "test/readbuf.awk"
+local = "test/readbuf.awk"
+
+[[imports]]
+upstream = "test/readbuf.ok"
+local = "test/readbuf.ok"
+
+[[imports]]
+upstream = "test/readdir.awk"
+local = "test/readdir.awk"
+
+[[imports]]
+upstream = "test/readdir0.awk"
+local = "test/readdir0.awk"
+
+[[imports]]
+upstream = "test/readdir_retest.awk"
+local = "test/readdir_retest.awk"
+
+[[imports]]
+upstream = "test/readfile2.awk"
+local = "test/readfile2.awk"
+
+[[imports]]
+upstream = "test/readfile2.ok"
+local = "test/readfile2.ok"
+
+[[imports]]
+upstream = "test/rebrackloc.awk"
+local = "test/rebrackloc.awk"
+
+[[imports]]
+upstream = "test/rebrackloc.in"
+local = "test/rebrackloc.in"
+
+[[imports]]
+upstream = "test/rebrackloc.ok"
+local = "test/rebrackloc.ok"
+
+[[imports]]
+upstream = "test/rebt8b1.awk"
+local = "test/rebt8b1.awk"
+
+[[imports]]
+upstream = "test/rebt8b1.ok"
+local = "test/rebt8b1.ok"
+
+[[imports]]
+upstream = "test/rebt8b2.awk"
+local = "test/rebt8b2.awk"
+
+[[imports]]
+upstream = "test/rebt8b2.ok"
+local = "test/rebt8b2.ok"
+
+[[imports]]
+upstream = "test/rebuf.awk"
+local = "test/rebuf.awk"
+
+[[imports]]
+upstream = "test/rebuf.in"
+local = "test/rebuf.in"
+
+[[imports]]
+upstream = "test/rebuf.ok"
+local = "test/rebuf.ok"
+
+[[imports]]
+upstream = "test/rebuild.awk"
+local = "test/rebuild.awk"
+
+[[imports]]
+upstream = "test/rebuild.in"
+local = "test/rebuild.in"
+
+[[imports]]
+upstream = "test/rebuild.ok"
+local = "test/rebuild.ok"
+
+[[imports]]
+upstream = "test/redfilnm.awk"
+local = "test/redfilnm.awk"
+
+[[imports]]
+upstream = "test/redfilnm.in"
+local = "test/redfilnm.in"
+
+[[imports]]
+upstream = "test/redfilnm.ok"
+local = "test/redfilnm.ok"
+
+[[imports]]
+upstream = "test/reg/Obsolete/exp.awk"
+local = "test/reg/Obsolete/exp.awk"
+
+[[imports]]
+upstream = "test/reg/Obsolete/exp.good"
+local = "test/reg/Obsolete/exp.good"
+
+[[imports]]
+upstream = "test/reg/Obsolete/exp.in"
+local = "test/reg/Obsolete/exp.in"
+
+[[imports]]
+upstream = "test/reg/Obsolete/log.awk"
+local = "test/reg/Obsolete/log.awk"
+
+[[imports]]
+upstream = "test/reg/Obsolete/log.good"
+local = "test/reg/Obsolete/log.good"
+
+[[imports]]
+upstream = "test/reg/Obsolete/log.in"
+local = "test/reg/Obsolete/log.in"
+
+[[imports]]
+upstream = "test/reg/exp-eq.awk"
+local = "test/reg/exp-eq.awk"
+
+[[imports]]
+upstream = "test/reg/exp-eq.good"
+local = "test/reg/exp-eq.good"
+
+[[imports]]
+upstream = "test/reg/exp-eq.in"
+local = "test/reg/exp-eq.in"
+
+[[imports]]
+upstream = "test/reg/func.awk"
+local = "test/reg/func.awk"
+
+[[imports]]
+upstream = "test/reg/func.good"
+local = "test/reg/func.good"
+
+[[imports]]
+upstream = "test/reg/func.in"
+local = "test/reg/func.in"
+
+[[imports]]
+upstream = "test/reg/func2.awk"
+local = "test/reg/func2.awk"
+
+[[imports]]
+upstream = "test/reg/func2.good"
+local = "test/reg/func2.good"
+
+[[imports]]
+upstream = "test/reg/func2.in"
+local = "test/reg/func2.in"
+
+[[imports]]
+upstream = "test/regeq.awk"
+local = "test/regeq.awk"
+
+[[imports]]
+upstream = "test/regeq.in"
+local = "test/regeq.in"
+
+[[imports]]
+upstream = "test/regeq.ok"
+local = "test/regeq.ok"
+
+[[imports]]
+upstream = "test/regex3minus.awk"
+local = "test/regex3minus.awk"
+
+[[imports]]
+upstream = "test/regex3minus.ok"
+local = "test/regex3minus.ok"
+
+[[imports]]
+upstream = "test/regexpbad.awk"
+local = "test/regexpbad.awk"
+
+[[imports]]
+upstream = "test/regexpbad.ok"
+local = "test/regexpbad.ok"
+
+[[imports]]
+upstream = "test/regexpbrack.awk"
+local = "test/regexpbrack.awk"
+
+[[imports]]
+upstream = "test/regexpbrack.in"
+local = "test/regexpbrack.in"
+
+[[imports]]
+upstream = "test/regexpbrack.ok"
+local = "test/regexpbrack.ok"
+
+[[imports]]
+upstream = "test/regexpbrack2.awk"
+local = "test/regexpbrack2.awk"
+
+[[imports]]
+upstream = "test/regexpbrack2.in"
+local = "test/regexpbrack2.in"
+
+[[imports]]
+upstream = "test/regexpbrack2.ok"
+local = "test/regexpbrack2.ok"
+
+[[imports]]
+upstream = "test/regexprange.awk"
+local = "test/regexprange.awk"
+
+[[imports]]
+upstream = "test/regexprange.ok"
+local = "test/regexprange.ok"
+
+[[imports]]
+upstream = "test/regexsub.awk"
+local = "test/regexsub.awk"
+
+[[imports]]
+upstream = "test/regexsub.ok"
+local = "test/regexsub.ok"
+
+[[imports]]
+upstream = "test/reginttrad.awk"
+local = "test/reginttrad.awk"
+
+[[imports]]
+upstream = "test/reginttrad.ok"
+local = "test/reginttrad.ok"
+
+[[imports]]
+upstream = "test/regnul1.awk"
+local = "test/regnul1.awk"
+
+[[imports]]
+upstream = "test/regnul1.ok"
+local = "test/regnul1.ok"
+
+[[imports]]
+upstream = "test/regnul2.awk"
+local = "test/regnul2.awk"
+
+[[imports]]
+upstream = "test/regnul2.ok"
+local = "test/regnul2.ok"
+
+[[imports]]
+upstream = "test/regrange.awk"
+local = "test/regrange.awk"
+
+[[imports]]
+upstream = "test/regrange.ok"
+local = "test/regrange.ok"
+
+[[imports]]
+upstream = "test/regtest.sh"
+local = "test/regtest.sh"
+
+[[imports]]
+upstream = "test/regx8bit.awk"
+local = "test/regx8bit.awk"
+
+[[imports]]
+upstream = "test/regx8bit.ok"
+local = "test/regx8bit.ok"
+
+[[imports]]
+upstream = "test/reindops.awk"
+local = "test/reindops.awk"
+
+[[imports]]
+upstream = "test/reindops.in"
+local = "test/reindops.in"
+
+[[imports]]
+upstream = "test/reindops.ok"
+local = "test/reindops.ok"
+
+[[imports]]
+upstream = "test/reint.awk"
+local = "test/reint.awk"
+
+[[imports]]
+upstream = "test/reint.in"
+local = "test/reint.in"
+
+[[imports]]
+upstream = "test/reint.ok"
+local = "test/reint.ok"
+
+[[imports]]
+upstream = "test/reint2.awk"
+local = "test/reint2.awk"
+
+[[imports]]
+upstream = "test/reint2.in"
+local = "test/reint2.in"
+
+[[imports]]
+upstream = "test/reint2.ok"
+local = "test/reint2.ok"
+
+[[imports]]
+upstream = "test/reparse.awk"
+local = "test/reparse.awk"
+
+[[imports]]
+upstream = "test/reparse.in"
+local = "test/reparse.in"
+
+[[imports]]
+upstream = "test/reparse.ok"
+local = "test/reparse.ok"
+
+[[imports]]
+upstream = "test/resplit.awk"
+local = "test/resplit.awk"
+
+[[imports]]
+upstream = "test/resplit.in"
+local = "test/resplit.in"
+
+[[imports]]
+upstream = "test/resplit.ok"
+local = "test/resplit.ok"
+
+[[imports]]
+upstream = "test/revout.awk"
+local = "test/revout.awk"
+
+[[imports]]
+upstream = "test/revout.ok"
+local = "test/revout.ok"
+
+[[imports]]
+upstream = "test/revtwoway.awk"
+local = "test/revtwoway.awk"
+
+[[imports]]
+upstream = "test/revtwoway.ok"
+local = "test/revtwoway.ok"
+
+[[imports]]
+upstream = "test/rri1.awk"
+local = "test/rri1.awk"
+
+[[imports]]
+upstream = "test/rri1.in"
+local = "test/rri1.in"
+
+[[imports]]
+upstream = "test/rri1.ok"
+local = "test/rri1.ok"
+
+[[imports]]
+upstream = "test/rs.awk"
+local = "test/rs.awk"
+
+[[imports]]
+upstream = "test/rs.in"
+local = "test/rs.in"
+
+[[imports]]
+upstream = "test/rs.ok"
+local = "test/rs.ok"
+
+[[imports]]
+upstream = "test/rscompat.awk"
+local = "test/rscompat.awk"
+
+[[imports]]
+upstream = "test/rscompat.in"
+local = "test/rscompat.in"
+
+[[imports]]
+upstream = "test/rscompat.ok"
+local = "test/rscompat.ok"
+
+[[imports]]
+upstream = "test/rsgetline.awk"
+local = "test/rsgetline.awk"
+
+[[imports]]
+upstream = "test/rsgetline.in"
+local = "test/rsgetline.in"
+
+[[imports]]
+upstream = "test/rsgetline.ok"
+local = "test/rsgetline.ok"
+
+[[imports]]
+upstream = "test/rsglstdin.ok"
+local = "test/rsglstdin.ok"
+
+[[imports]]
+upstream = "test/rsnul1nl.awk"
+local = "test/rsnul1nl.awk"
+
+[[imports]]
+upstream = "test/rsnul1nl.in"
+local = "test/rsnul1nl.in"
+
+[[imports]]
+upstream = "test/rsnul1nl.ok"
+local = "test/rsnul1nl.ok"
+
+[[imports]]
+upstream = "test/rsnulbig.ok"
+local = "test/rsnulbig.ok"
+
+[[imports]]
+upstream = "test/rsnulbig2.ok"
+local = "test/rsnulbig2.ok"
+
+[[imports]]
+upstream = "test/rsnullre.awk"
+local = "test/rsnullre.awk"
+
+[[imports]]
+upstream = "test/rsnullre.in"
+local = "test/rsnullre.in"
+
+[[imports]]
+upstream = "test/rsnullre.ok"
+local = "test/rsnullre.ok"
+
+[[imports]]
+upstream = "test/rsnulw.awk"
+local = "test/rsnulw.awk"
+
+[[imports]]
+upstream = "test/rsnulw.in"
+local = "test/rsnulw.in"
+
+[[imports]]
+upstream = "test/rsnulw.ok"
+local = "test/rsnulw.ok"
+
+[[imports]]
+upstream = "test/rsstart1.awk"
+local = "test/rsstart1.awk"
+
+[[imports]]
+upstream = "test/rsstart1.in"
+local = "test/rsstart1.in"
+
+[[imports]]
+upstream = "test/rsstart1.ok"
+local = "test/rsstart1.ok"
+
+[[imports]]
+upstream = "test/rsstart2.awk"
+local = "test/rsstart2.awk"
+
+[[imports]]
+upstream = "test/rsstart2.in"
+local = "test/rsstart2.in"
+
+[[imports]]
+upstream = "test/rsstart2.ok"
+local = "test/rsstart2.ok"
+
+[[imports]]
+upstream = "test/rsstart3.ok"
+local = "test/rsstart3.ok"
+
+[[imports]]
+upstream = "test/rstest1.awk"
+local = "test/rstest1.awk"
+
+[[imports]]
+upstream = "test/rstest1.ok"
+local = "test/rstest1.ok"
+
+[[imports]]
+upstream = "test/rstest2.awk"
+local = "test/rstest2.awk"
+
+[[imports]]
+upstream = "test/rstest2.ok"
+local = "test/rstest2.ok"
+
+[[imports]]
+upstream = "test/rstest3.awk"
+local = "test/rstest3.awk"
+
+[[imports]]
+upstream = "test/rstest3.ok"
+local = "test/rstest3.ok"
+
+[[imports]]
+upstream = "test/rstest4.awk"
+local = "test/rstest4.awk"
+
+[[imports]]
+upstream = "test/rstest4.ok"
+local = "test/rstest4.ok"
+
+[[imports]]
+upstream = "test/rstest5.awk"
+local = "test/rstest5.awk"
+
+[[imports]]
+upstream = "test/rstest5.ok"
+local = "test/rstest5.ok"
+
+[[imports]]
+upstream = "test/rstest6.awk"
+local = "test/rstest6.awk"
+
+[[imports]]
+upstream = "test/rstest6.in"
+local = "test/rstest6.in"
+
+[[imports]]
+upstream = "test/rstest6.ok"
+local = "test/rstest6.ok"
+
+[[imports]]
+upstream = "test/rswhite.awk"
+local = "test/rswhite.awk"
+
+[[imports]]
+upstream = "test/rswhite.in"
+local = "test/rswhite.in"
+
+[[imports]]
+upstream = "test/rswhite.ok"
+local = "test/rswhite.ok"
+
+[[imports]]
+upstream = "test/rtlen.ok"
+local = "test/rtlen.ok"
+
+[[imports]]
+upstream = "test/rtlen.sh"
+local = "test/rtlen.sh"
+
+[[imports]]
+upstream = "test/rtlen01.ok"
+local = "test/rtlen01.ok"
+
+[[imports]]
+upstream = "test/rtlen01.sh"
+local = "test/rtlen01.sh"
+
+[[imports]]
+upstream = "test/rtlenmb.ok"
+local = "test/rtlenmb.ok"
+
+[[imports]]
+upstream = "test/rwarray.awk"
+local = "test/rwarray.awk"
+
+[[imports]]
+upstream = "test/rwarray.in"
+local = "test/rwarray.in"
+
+[[imports]]
+upstream = "test/rwarray.ok"
+local = "test/rwarray.ok"
+
+[[imports]]
+upstream = "test/sandbox1.awk"
+local = "test/sandbox1.awk"
+
+[[imports]]
+upstream = "test/sandbox1.ok"
+local = "test/sandbox1.ok"
+
+[[imports]]
+upstream = "test/scalar.awk"
+local = "test/scalar.awk"
+
+[[imports]]
+upstream = "test/scalar.ok"
+local = "test/scalar.ok"
+
+[[imports]]
+upstream = "test/sclforin.awk"
+local = "test/sclforin.awk"
+
+[[imports]]
+upstream = "test/sclforin.ok"
+local = "test/sclforin.ok"
+
+[[imports]]
+upstream = "test/sclifin.awk"
+local = "test/sclifin.awk"
+
+[[imports]]
+upstream = "test/sclifin.ok"
+local = "test/sclifin.ok"
+
+[[imports]]
+upstream = "test/setrec0.awk"
+local = "test/setrec0.awk"
+
+[[imports]]
+upstream = "test/setrec0.in"
+local = "test/setrec0.in"
+
+[[imports]]
+upstream = "test/setrec0.ok"
+local = "test/setrec0.ok"
+
+[[imports]]
+upstream = "test/setrec1.awk"
+local = "test/setrec1.awk"
+
+[[imports]]
+upstream = "test/setrec1.ok"
+local = "test/setrec1.ok"
+
+[[imports]]
+upstream = "test/shadow.awk"
+local = "test/shadow.awk"
+
+[[imports]]
+upstream = "test/shadow.ok"
+local = "test/shadow.ok"
+
+[[imports]]
+upstream = "test/shadowbuiltin.awk"
+local = "test/shadowbuiltin.awk"
+
+[[imports]]
+upstream = "test/shadowbuiltin.ok"
+local = "test/shadowbuiltin.ok"
+
+[[imports]]
+upstream = "test/sigpipe1.awk"
+local = "test/sigpipe1.awk"
+
+[[imports]]
+upstream = "test/sigpipe1.ok"
+local = "test/sigpipe1.ok"
+
+[[imports]]
+upstream = "test/sort1.awk"
+local = "test/sort1.awk"
+
+[[imports]]
+upstream = "test/sort1.ok"
+local = "test/sort1.ok"
+
+[[imports]]
+upstream = "test/sortempty.awk"
+local = "test/sortempty.awk"
+
+[[imports]]
+upstream = "test/sortempty.ok"
+local = "test/sortempty.ok"
+
+[[imports]]
+upstream = "test/sortfor.awk"
+local = "test/sortfor.awk"
+
+[[imports]]
+upstream = "test/sortfor.in"
+local = "test/sortfor.in"
+
+[[imports]]
+upstream = "test/sortfor.ok"
+local = "test/sortfor.ok"
+
+[[imports]]
+upstream = "test/sortfor2.awk"
+local = "test/sortfor2.awk"
+
+[[imports]]
+upstream = "test/sortfor2.in"
+local = "test/sortfor2.in"
+
+[[imports]]
+upstream = "test/sortfor2.ok"
+local = "test/sortfor2.ok"
+
+[[imports]]
+upstream = "test/sortglos.awk"
+local = "test/sortglos.awk"
+
+[[imports]]
+upstream = "test/sortglos.in"
+local = "test/sortglos.in"
+
+[[imports]]
+upstream = "test/sortglos.ok"
+local = "test/sortglos.ok"
+
+[[imports]]
+upstream = "test/sortu.awk"
+local = "test/sortu.awk"
+
+[[imports]]
+upstream = "test/sortu.ok"
+local = "test/sortu.ok"
+
+[[imports]]
+upstream = "test/sourcesplit.ok"
+local = "test/sourcesplit.ok"
+
+[[imports]]
+upstream = "test/space.ok"
+local = "test/space.ok"
+
+[[imports]]
+upstream = "test/spacere.awk"
+local = "test/spacere.awk"
+
+[[imports]]
+upstream = "test/spacere.ok"
+local = "test/spacere.ok"
+
+[[imports]]
+upstream = "test/split_after_fpat.awk"
+local = "test/split_after_fpat.awk"
+
+[[imports]]
+upstream = "test/split_after_fpat.in"
+local = "test/split_after_fpat.in"
+
+[[imports]]
+upstream = "test/split_after_fpat.ok"
+local = "test/split_after_fpat.ok"
+
+[[imports]]
+upstream = "test/splitarg4.awk"
+local = "test/splitarg4.awk"
+
+[[imports]]
+upstream = "test/splitarg4.in"
+local = "test/splitarg4.in"
+
+[[imports]]
+upstream = "test/splitarg4.ok"
+local = "test/splitarg4.ok"
+
+[[imports]]
+upstream = "test/splitargv.awk"
+local = "test/splitargv.awk"
+
+[[imports]]
+upstream = "test/splitargv.in"
+local = "test/splitargv.in"
+
+[[imports]]
+upstream = "test/splitargv.ok"
+local = "test/splitargv.ok"
+
+[[imports]]
+upstream = "test/splitarr.awk"
+local = "test/splitarr.awk"
+
+[[imports]]
+upstream = "test/splitarr.ok"
+local = "test/splitarr.ok"
+
+[[imports]]
+upstream = "test/splitdef.awk"
+local = "test/splitdef.awk"
+
+[[imports]]
+upstream = "test/splitdef.ok"
+local = "test/splitdef.ok"
+
+[[imports]]
+upstream = "test/splitvar.awk"
+local = "test/splitvar.awk"
+
+[[imports]]
+upstream = "test/splitvar.in"
+local = "test/splitvar.in"
+
+[[imports]]
+upstream = "test/splitvar.ok"
+local = "test/splitvar.ok"
+
+[[imports]]
+upstream = "test/splitwht.awk"
+local = "test/splitwht.awk"
+
+[[imports]]
+upstream = "test/splitwht.ok"
+local = "test/splitwht.ok"
+
+[[imports]]
+upstream = "test/splitwht2.awk"
+local = "test/splitwht2.awk"
+
+[[imports]]
+upstream = "test/splitwht2.ok"
+local = "test/splitwht2.ok"
+
+[[imports]]
+upstream = "test/sprintfc.awk"
+local = "test/sprintfc.awk"
+
+[[imports]]
+upstream = "test/sprintfc.in"
+local = "test/sprintfc.in"
+
+[[imports]]
+upstream = "test/sprintfc.ok"
+local = "test/sprintfc.ok"
+
+[[imports]]
+upstream = "test/status-close.awk"
+local = "test/status-close.awk"
+
+[[imports]]
+upstream = "test/status-close.ok"
+local = "test/status-close.ok"
+
+[[imports]]
+upstream = "test/strcat1.awk"
+local = "test/strcat1.awk"
+
+[[imports]]
+upstream = "test/strcat1.ok"
+local = "test/strcat1.ok"
+
+[[imports]]
+upstream = "test/strfieldnum.awk"
+local = "test/strfieldnum.awk"
+
+[[imports]]
+upstream = "test/strfieldnum.in"
+local = "test/strfieldnum.in"
+
+[[imports]]
+upstream = "test/strfieldnum.ok"
+local = "test/strfieldnum.ok"
+
+[[imports]]
+upstream = "test/strftfld.awk"
+local = "test/strftfld.awk"
+
+[[imports]]
+upstream = "test/strftfld.in"
+local = "test/strftfld.in"
+
+[[imports]]
+upstream = "test/strftfld.ok"
+local = "test/strftfld.ok"
+
+[[imports]]
+upstream = "test/strftime.awk"
+local = "test/strftime.awk"
+
+[[imports]]
+upstream = "test/strftlng.awk"
+local = "test/strftlng.awk"
+
+[[imports]]
+upstream = "test/strftlng.ok"
+local = "test/strftlng.ok"
+
+[[imports]]
+upstream = "test/strnum1.awk"
+local = "test/strnum1.awk"
+
+[[imports]]
+upstream = "test/strnum1.ok"
+local = "test/strnum1.ok"
+
+[[imports]]
+upstream = "test/strnum2.awk"
+local = "test/strnum2.awk"
+
+[[imports]]
+upstream = "test/strnum2.ok"
+local = "test/strnum2.ok"
+
+[[imports]]
+upstream = "test/strsubscript.awk"
+local = "test/strsubscript.awk"
+
+[[imports]]
+upstream = "test/strsubscript.ok"
+local = "test/strsubscript.ok"
+
+[[imports]]
+upstream = "test/strtod.awk"
+local = "test/strtod.awk"
+
+[[imports]]
+upstream = "test/strtod.in"
+local = "test/strtod.in"
+
+[[imports]]
+upstream = "test/strtod.ok"
+local = "test/strtod.ok"
+
+[[imports]]
+upstream = "test/strtonum.awk"
+local = "test/strtonum.awk"
+
+[[imports]]
+upstream = "test/strtonum.ok"
+local = "test/strtonum.ok"
+
+[[imports]]
+upstream = "test/strtonum1.awk"
+local = "test/strtonum1.awk"
+
+[[imports]]
+upstream = "test/strtonum1.ok"
+local = "test/strtonum1.ok"
+
+[[imports]]
+upstream = "test/stupid1.awk"
+local = "test/stupid1.awk"
+
+[[imports]]
+upstream = "test/stupid1.ok"
+local = "test/stupid1.ok"
+
+[[imports]]
+upstream = "test/stupid2.awk"
+local = "test/stupid2.awk"
+
+[[imports]]
+upstream = "test/stupid2.ok"
+local = "test/stupid2.ok"
+
+[[imports]]
+upstream = "test/stupid3.awk"
+local = "test/stupid3.awk"
+
+[[imports]]
+upstream = "test/stupid3.ok"
+local = "test/stupid3.ok"
+
+[[imports]]
+upstream = "test/stupid4.awk"
+local = "test/stupid4.awk"
+
+[[imports]]
+upstream = "test/stupid4.ok"
+local = "test/stupid4.ok"
+
+[[imports]]
+upstream = "test/stupid5.awk"
+local = "test/stupid5.awk"
+
+[[imports]]
+upstream = "test/stupid5.ok"
+local = "test/stupid5.ok"
+
+[[imports]]
+upstream = "test/subamp.awk"
+local = "test/subamp.awk"
+
+[[imports]]
+upstream = "test/subamp.in"
+local = "test/subamp.in"
+
+[[imports]]
+upstream = "test/subamp.ok"
+local = "test/subamp.ok"
+
+[[imports]]
+upstream = "test/subback.awk"
+local = "test/subback.awk"
+
+[[imports]]
+upstream = "test/subback.in"
+local = "test/subback.in"
+
+[[imports]]
+upstream = "test/subback.ok"
+local = "test/subback.ok"
+
+[[imports]]
+upstream = "test/subi18n.awk"
+local = "test/subi18n.awk"
+
+[[imports]]
+upstream = "test/subi18n.ok"
+local = "test/subi18n.ok"
+
+[[imports]]
+upstream = "test/subsepnm.awk"
+local = "test/subsepnm.awk"
+
+[[imports]]
+upstream = "test/subsepnm.ok"
+local = "test/subsepnm.ok"
+
+[[imports]]
+upstream = "test/subslash.awk"
+local = "test/subslash.awk"
+
+[[imports]]
+upstream = "test/subslash.ok"
+local = "test/subslash.ok"
+
+[[imports]]
+upstream = "test/substr.awk"
+local = "test/substr.awk"
+
+[[imports]]
+upstream = "test/substr.ok"
+local = "test/substr.ok"
+
+[[imports]]
+upstream = "test/swaplns.awk"
+local = "test/swaplns.awk"
+
+[[imports]]
+upstream = "test/swaplns.in"
+local = "test/swaplns.in"
+
+[[imports]]
+upstream = "test/swaplns.ok"
+local = "test/swaplns.ok"
+
+[[imports]]
+upstream = "test/switch2.awk"
+local = "test/switch2.awk"
+
+[[imports]]
+upstream = "test/switch2.ok"
+local = "test/switch2.ok"
+
+[[imports]]
+upstream = "test/symtab1.awk"
+local = "test/symtab1.awk"
+
+[[imports]]
+upstream = "test/symtab1.ok"
+local = "test/symtab1.ok"
+
+[[imports]]
+upstream = "test/symtab10.awk"
+local = "test/symtab10.awk"
+
+[[imports]]
+upstream = "test/symtab10.ok"
+local = "test/symtab10.ok"
+
+[[imports]]
+upstream = "test/symtab11.awk"
+local = "test/symtab11.awk"
+
+[[imports]]
+upstream = "test/symtab11.ok"
+local = "test/symtab11.ok"
+
+[[imports]]
+upstream = "test/symtab12.awk"
+local = "test/symtab12.awk"
+
+[[imports]]
+upstream = "test/symtab12.ok"
+local = "test/symtab12.ok"
+
+[[imports]]
+upstream = "test/symtab2.awk"
+local = "test/symtab2.awk"
+
+[[imports]]
+upstream = "test/symtab2.ok"
+local = "test/symtab2.ok"
+
+[[imports]]
+upstream = "test/symtab3.awk"
+local = "test/symtab3.awk"
+
+[[imports]]
+upstream = "test/symtab3.ok"
+local = "test/symtab3.ok"
+
+[[imports]]
+upstream = "test/symtab4.awk"
+local = "test/symtab4.awk"
+
+[[imports]]
+upstream = "test/symtab4.in"
+local = "test/symtab4.in"
+
+[[imports]]
+upstream = "test/symtab4.ok"
+local = "test/symtab4.ok"
+
+[[imports]]
+upstream = "test/symtab5.awk"
+local = "test/symtab5.awk"
+
+[[imports]]
+upstream = "test/symtab5.in"
+local = "test/symtab5.in"
+
+[[imports]]
+upstream = "test/symtab5.ok"
+local = "test/symtab5.ok"
+
+[[imports]]
+upstream = "test/symtab6.awk"
+local = "test/symtab6.awk"
+
+[[imports]]
+upstream = "test/symtab6.ok"
+local = "test/symtab6.ok"
+
+[[imports]]
+upstream = "test/symtab7.awk"
+local = "test/symtab7.awk"
+
+[[imports]]
+upstream = "test/symtab7.in"
+local = "test/symtab7.in"
+
+[[imports]]
+upstream = "test/symtab7.ok"
+local = "test/symtab7.ok"
+
+[[imports]]
+upstream = "test/symtab8.awk"
+local = "test/symtab8.awk"
+
+[[imports]]
+upstream = "test/symtab8.in"
+local = "test/symtab8.in"
+
+[[imports]]
+upstream = "test/symtab8.ok"
+local = "test/symtab8.ok"
+
+[[imports]]
+upstream = "test/symtab9.awk"
+local = "test/symtab9.awk"
+
+[[imports]]
+upstream = "test/symtab9.ok"
+local = "test/symtab9.ok"
+
+[[imports]]
+upstream = "test/synerr1.awk"
+local = "test/synerr1.awk"
+
+[[imports]]
+upstream = "test/synerr1.ok"
+local = "test/synerr1.ok"
+
+[[imports]]
+upstream = "test/synerr2.awk"
+local = "test/synerr2.awk"
+
+[[imports]]
+upstream = "test/synerr2.ok"
+local = "test/synerr2.ok"
+
+[[imports]]
+upstream = "test/synerr3.awk"
+local = "test/synerr3.awk"
+
+[[imports]]
+upstream = "test/synerr3.ok"
+local = "test/synerr3.ok"
+
+[[imports]]
+upstream = "test/tailrecurse.awk"
+local = "test/tailrecurse.awk"
+
+[[imports]]
+upstream = "test/tailrecurse.ok"
+local = "test/tailrecurse.ok"
+
+[[imports]]
+upstream = "test/testext-mpfr.ok"
+local = "test/testext-mpfr.ok"
+
+[[imports]]
+upstream = "test/testext.ok"
+local = "test/testext.ok"
+
+[[imports]]
+upstream = "test/time.awk"
+local = "test/time.awk"
+
+[[imports]]
+upstream = "test/time.ok"
+local = "test/time.ok"
+
+[[imports]]
+upstream = "test/timeout.awk"
+local = "test/timeout.awk"
+
+[[imports]]
+upstream = "test/timeout.ok"
+local = "test/timeout.ok"
+
+[[imports]]
+upstream = "test/tradanch.awk"
+local = "test/tradanch.awk"
+
+[[imports]]
+upstream = "test/tradanch.in"
+local = "test/tradanch.in"
+
+[[imports]]
+upstream = "test/tradanch.ok"
+local = "test/tradanch.ok"
+
+[[imports]]
+upstream = "test/trailbs.awk"
+local = "test/trailbs.awk"
+
+[[imports]]
+upstream = "test/trailbs.in"
+local = "test/trailbs.in"
+
+[[imports]]
+upstream = "test/trailbs.ok"
+local = "test/trailbs.ok"
+
+[[imports]]
+upstream = "test/tweakfld.awk"
+local = "test/tweakfld.awk"
+
+[[imports]]
+upstream = "test/tweakfld.in"
+local = "test/tweakfld.in"
+
+[[imports]]
+upstream = "test/tweakfld.ok"
+local = "test/tweakfld.ok"
+
+[[imports]]
+upstream = "test/typedregex1.awk"
+local = "test/typedregex1.awk"
+
+[[imports]]
+upstream = "test/typedregex1.ok"
+local = "test/typedregex1.ok"
+
+[[imports]]
+upstream = "test/typedregex2.awk"
+local = "test/typedregex2.awk"
+
+[[imports]]
+upstream = "test/typedregex2.ok"
+local = "test/typedregex2.ok"
+
+[[imports]]
+upstream = "test/typedregex3.awk"
+local = "test/typedregex3.awk"
+
+[[imports]]
+upstream = "test/typedregex3.ok"
+local = "test/typedregex3.ok"
+
+[[imports]]
+upstream = "test/typedregex4.awk"
+local = "test/typedregex4.awk"
+
+[[imports]]
+upstream = "test/typedregex4.ok"
+local = "test/typedregex4.ok"
+
+[[imports]]
+upstream = "test/typedregex5.awk"
+local = "test/typedregex5.awk"
+
+[[imports]]
+upstream = "test/typedregex5.in"
+local = "test/typedregex5.in"
+
+[[imports]]
+upstream = "test/typedregex5.ok"
+local = "test/typedregex5.ok"
+
+[[imports]]
+upstream = "test/typedregex6.awk"
+local = "test/typedregex6.awk"
+
+[[imports]]
+upstream = "test/typedregex6.in"
+local = "test/typedregex6.in"
+
+[[imports]]
+upstream = "test/typedregex6.ok"
+local = "test/typedregex6.ok"
+
+[[imports]]
+upstream = "test/typeof1.awk"
+local = "test/typeof1.awk"
+
+[[imports]]
+upstream = "test/typeof1.ok"
+local = "test/typeof1.ok"
+
+[[imports]]
+upstream = "test/typeof2.awk"
+local = "test/typeof2.awk"
+
+[[imports]]
+upstream = "test/typeof2.ok"
+local = "test/typeof2.ok"
+
+[[imports]]
+upstream = "test/typeof3.awk"
+local = "test/typeof3.awk"
+
+[[imports]]
+upstream = "test/typeof3.ok"
+local = "test/typeof3.ok"
+
+[[imports]]
+upstream = "test/typeof4.awk"
+local = "test/typeof4.awk"
+
+[[imports]]
+upstream = "test/typeof4.ok"
+local = "test/typeof4.ok"
+
+[[imports]]
+upstream = "test/typeof5.awk"
+local = "test/typeof5.awk"
+
+[[imports]]
+upstream = "test/typeof5.in"
+local = "test/typeof5.in"
+
+[[imports]]
+upstream = "test/typeof5.ok"
+local = "test/typeof5.ok"
+
+[[imports]]
+upstream = "test/typeof6.awk"
+local = "test/typeof6.awk"
+
+[[imports]]
+upstream = "test/typeof6.ok"
+local = "test/typeof6.ok"
+
+[[imports]]
+upstream = "test/typeof7.awk"
+local = "test/typeof7.awk"
+
+[[imports]]
+upstream = "test/typeof7.ok"
+local = "test/typeof7.ok"
+
+[[imports]]
+upstream = "test/typeof8.awk"
+local = "test/typeof8.awk"
+
+[[imports]]
+upstream = "test/typeof8.ok"
+local = "test/typeof8.ok"
+
+[[imports]]
+upstream = "test/typeof9.awk"
+local = "test/typeof9.awk"
+
+[[imports]]
+upstream = "test/typeof9.ok"
+local = "test/typeof9.ok"
+
+[[imports]]
+upstream = "test/unicode1.awk"
+local = "test/unicode1.awk"
+
+[[imports]]
+upstream = "test/unicode1.ok"
+local = "test/unicode1.ok"
+
+[[imports]]
+upstream = "test/uninit2.awk"
+local = "test/uninit2.awk"
+
+[[imports]]
+upstream = "test/uninit2.ok"
+local = "test/uninit2.ok"
+
+[[imports]]
+upstream = "test/uninit3.awk"
+local = "test/uninit3.awk"
+
+[[imports]]
+upstream = "test/uninit3.ok"
+local = "test/uninit3.ok"
+
+[[imports]]
+upstream = "test/uninit4.awk"
+local = "test/uninit4.awk"
+
+[[imports]]
+upstream = "test/uninit4.ok"
+local = "test/uninit4.ok"
+
+[[imports]]
+upstream = "test/uninit5.awk"
+local = "test/uninit5.awk"
+
+[[imports]]
+upstream = "test/uninit5.ok"
+local = "test/uninit5.ok"
+
+[[imports]]
+upstream = "test/uninitialized.awk"
+local = "test/uninitialized.awk"
+
+[[imports]]
+upstream = "test/uninitialized.ok"
+local = "test/uninitialized.ok"
+
+[[imports]]
+upstream = "test/unterm.awk"
+local = "test/unterm.awk"
+
+[[imports]]
+upstream = "test/unterm.ok"
+local = "test/unterm.ok"
+
+[[imports]]
+upstream = "test/uparrfs.awk"
+local = "test/uparrfs.awk"
+
+[[imports]]
+upstream = "test/uparrfs.in"
+local = "test/uparrfs.in"
+
+[[imports]]
+upstream = "test/uparrfs.ok"
+local = "test/uparrfs.ok"
+
+[[imports]]
+upstream = "test/uplus.awk"
+local = "test/uplus.awk"
+
+[[imports]]
+upstream = "test/uplus.ok"
+local = "test/uplus.ok"
+
+[[imports]]
+upstream = "test/valgrind.awk"
+local = "test/valgrind.awk"
+
+[[imports]]
+upstream = "test/watchpoint1.awk"
+local = "test/watchpoint1.awk"
+
+[[imports]]
+upstream = "test/watchpoint1.in"
+local = "test/watchpoint1.in"
+
+[[imports]]
+upstream = "test/watchpoint1.ok"
+local = "test/watchpoint1.ok"
+
+[[imports]]
+upstream = "test/watchpoint1.script"
+local = "test/watchpoint1.script"
+
+[[imports]]
+upstream = "test/wideidx.awk"
+local = "test/wideidx.awk"
+
+[[imports]]
+upstream = "test/wideidx.in"
+local = "test/wideidx.in"
+
+[[imports]]
+upstream = "test/wideidx.ok"
+local = "test/wideidx.ok"
+
+[[imports]]
+upstream = "test/wideidx2.awk"
+local = "test/wideidx2.awk"
+
+[[imports]]
+upstream = "test/wideidx2.ok"
+local = "test/wideidx2.ok"
+
+[[imports]]
+upstream = "test/widesub.awk"
+local = "test/widesub.awk"
+
+[[imports]]
+upstream = "test/widesub.ok"
+local = "test/widesub.ok"
+
+[[imports]]
+upstream = "test/widesub2.awk"
+local = "test/widesub2.awk"
+
+[[imports]]
+upstream = "test/widesub2.ok"
+local = "test/widesub2.ok"
+
+[[imports]]
+upstream = "test/widesub3.awk"
+local = "test/widesub3.awk"
+
+[[imports]]
+upstream = "test/widesub3.in"
+local = "test/widesub3.in"
+
+[[imports]]
+upstream = "test/widesub3.ok"
+local = "test/widesub3.ok"
+
+[[imports]]
+upstream = "test/widesub4.awk"
+local = "test/widesub4.awk"
+
+[[imports]]
+upstream = "test/widesub4.ok"
+local = "test/widesub4.ok"
+
+[[imports]]
+upstream = "test/wjposer1.awk"
+local = "test/wjposer1.awk"
+
+[[imports]]
+upstream = "test/wjposer1.in"
+local = "test/wjposer1.in"
+
+[[imports]]
+upstream = "test/wjposer1.ok"
+local = "test/wjposer1.ok"
+
+[[imports]]
+upstream = "test/xref.awk"
+local = "test/xref.awk"
+
+[[imports]]
+upstream = "test/xref.original"
+local = "test/xref.original"
+
+[[imports]]
+upstream = "test/zero2.awk"
+local = "test/zero2.awk"
+
+[[imports]]
+upstream = "test/zero2.ok"
+local = "test/zero2.ok"
+
+[[imports]]
+upstream = "test/zeroe0.awk"
+local = "test/zeroe0.awk"
+
+[[imports]]
+upstream = "test/zeroe0.ok"
+local = "test/zeroe0.ok"
+
+[[imports]]
+upstream = "test/zeroflag.awk"
+local = "test/zeroflag.awk"
+
+[[imports]]
+upstream = "test/zeroflag.ok"
+local = "test/zeroflag.ok"

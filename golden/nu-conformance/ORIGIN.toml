@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "nu-conformance"
+generator = "python3 -I harness/run.py --record --suite nu-conformance"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "f4910c5da41e2a76f6331f0a11cb49f36c90e9affa05af859d5605b92f7a50ac"
+cases_sha256 = "64032f041a2154c14045504ccc38c7bf8f64ea066f4e732559c1d2ff7745a675"
+input_projects = ["nu-conformance"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "nu-conformance"
+origin = "nu-conformance/ORIGIN.toml"
+license = "MIT"
+manifest_sha256 = "9a359865b48659cf9f32f7659146b2766818fe22b32d11e45ed9d4d3a19600e4"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "f4910c5da41e2a76f6331f0a11cb49f36c90e9affa05af859d5605b92f7a50ac"

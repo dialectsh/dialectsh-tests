@@ -1,0 +1,28 @@
+--- a/tests/run_make_tests.pl
++++ b/tests/run_make_tests.pl
+@@ -582,7 +582,7 @@
+     # On VMS pre-setup make to be found with simply 'make'.
+     $make_path = 'make';
+   } else {
+-    create_file('make.mk', 'all:;$(info $(MAKE))');
++    create_file('make.mk', 'all:;@echo $(MAKE)');
+     my $mk = `$make_path -sf make.mk`;
+     unlink('make.mk');
+     $mk =~ s/\r?\n$//;
+@@ -592,7 +592,7 @@
+   ($mpv, $mpd, $mpf) = File::Spec->splitpath($make_path);
+ 
+   # Ask make what shell to use
+-  create_file('shell.mk', 'all:;$(info $(SHELL))');
++  create_file('shell.mk', 'all:;@echo $(SHELL)');
+   $sh_name = `$make_path -sf shell.mk`;
+   unlink('shell.mk');
+   $sh_name =~ s/\r?\n$//;
+@@ -605,6 +605,7 @@
+   }
+ 
+   $string = `$make_path -v`;
++  $string =~ s/^dialectsh \S+ \(GNU make ([^)]+) compatible\)/GNU Make $1/;
+   $string =~ /^(GNU Make [^,\n]*)/ or die "$make_path is not GNU Make.  Version:\n$string";
+   $testee_version = "$1\n";
+ 

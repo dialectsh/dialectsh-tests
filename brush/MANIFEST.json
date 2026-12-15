@@ -1,0 +1,682 @@
+{
+  "LICENSE": {
+    "sha256": "1c2618836a777ebc734928c5a8b3aba0e98a7726d88cb7bdb227c7889e86e902",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/brush/brushctl.yaml": {
+    "sha256": "0939159a0622e34ccacc890b32d65f8fb895ab5bb9bbba7a6e7e6981a14bf406",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/brush/cli.yaml": {
+    "sha256": "5d329a802401303d05f2279e7d7adaaa08030a3ff16eb5a1cd5bba2436f0f421",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/brush/command_substitution.yaml": {
+    "sha256": "87407462d7a7418925f3768c79bd5b82da0ce01aa1dcec5892de534c8a6a8595",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/brush/completion.yaml": {
+    "sha256": "8946ab4ce5b8ec296d6f6f2d80e5f5d07d255c6c747d24785a8a5511dfba355b",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/brush/external_commands.yaml": {
+    "sha256": "65b199f4c991cb66fef0d7ebd7274010a849cc97908b9d68ca024b415917ecc4",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/brush/help.yaml": {
+    "sha256": "00161b857dd6563899d0e982f0431b153782f0fcfe5fbd07206787db85b0d2f8",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/brush/here_documents.yaml": {
+    "sha256": "295236253fa6173ee0933bf0f4c78978ea23f876c6c73b4e817dfaa46e3742e1",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/brush/pipelines.yaml": {
+    "sha256": "1f2b4799f15c3abd2e632bfde91836a9d725b81fd39a867f4d7fd5a05a1f93fb",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/brush/redirection.yaml": {
+    "sha256": "1634f16a8620c56f0fa01ac2bc717e02678aa1a416c08475d119a0acfa06bc8e",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/brush/scripting.yaml": {
+    "sha256": "5d7d55f63bb961857987fd127cd061530a17f5b25b9d013a5cd7f066266758ce",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/brush/snaps/tracing_xtrace-file_captures_trace_output.snap": {
+    "sha256": "1ee53aa698e43288c0234c13a54c042c154b9e624875fb7018c0a5ab43fed571",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/brush/tracing.yaml": {
+    "sha256": "3ef1673e3c3a422c346a86821a5492aabe1fab4f55cd341ba487b85b77856851",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/brush/zsh_hooks.yaml": {
+    "sha256": "bf1a52165702af5daeee0c8d53a1a5fc9046f31ed5ea85dd8680cba8b3f09d65",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/and_or.yaml": {
+    "sha256": "8e292596a1bb64dab9da5f604a0a8bb72e56f032fbb64241527277604ed951e5",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/arguments.yaml": {
+    "sha256": "bfc0672f911003f2bcb0cd7acdef8bdf2c532f8b63dca1ab51f62d7c235b73df",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/arithmetic.yaml": {
+    "sha256": "72c291b320bf872ee260c1e2bb33656ebcb264718286fcd0c07a9e836ab2fd1e",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/arrays.yaml": {
+    "sha256": "26a3b50831ddb33cf9f403e53cca0d010b3b53e69e8d4e9dc6cce24ca65fbcd5",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/assignments.yaml": {
+    "sha256": "92e304e98e479dd2a3edc73d23381f8b02de0d12769c1ee621a67a65daac5421",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/background_jobs.yaml": {
+    "sha256": "eb9297b8e76ed03fe7a040a8ee0d749f9b5e4513369a979e31c87e1b22a1f1fe",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/basic.yaml": {
+    "sha256": "2092ef0fccbd9712c41009e705aad331a5ac566d0c755fa8226f4f9be0e49bf2",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/alias.yaml": {
+    "sha256": "cfba5db9a3c676760da5a56eff402a7e94bfc7aa1f85146eca5055f209c680e9",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/bind.yaml": {
+    "sha256": "ebf6aa141108a2ae54a6348c411a78e117f7116a8295ff513596d5fb717e2d1e",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/builtin.yaml": {
+    "sha256": "0403c424d1b35fa35d94f650baa36e2e5444485411cd8a1d0ceafb290672e144",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/caller.yaml": {
+    "sha256": "d6821fa9aa443759396ab03c3b636b1097b6b9f1bf384e4131a81c70729c764e",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/cd.yaml": {
+    "sha256": "43d305c7aa28644a0461c3150a941a95c857c5627536911082c9e19b27714151",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/colon.yaml": {
+    "sha256": "5720f6408cf189d38f88384c6c354c6c979aa0623062733bac56414929c3c3ed",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/command.yaml": {
+    "sha256": "50891976b8b84422c90fc46467de3461a8d9984f2b6df31db243f1dead97ddb6",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/common.yaml": {
+    "sha256": "d90d0127c2c3d75a5b7ad4afebf9d082aa6081d88b376d8f79720b9287636626",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/compgen.yaml": {
+    "sha256": "96cd23dc384b339b49463b4b0abaf476318c6b11bb2e7d1ea1ad7f59bddc04b1",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/complete.yaml": {
+    "sha256": "9e8b6dcdc8660be432f15fb80952ae9aca82742ad87e2640ab6fe0d10f86b791",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/declare.yaml": {
+    "sha256": "e7f672a7dae9260188207e8ee4909bbecb67da362c2c1efeb564ba568da3aa27",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/dot.yaml": {
+    "sha256": "4d53317c6b389cccf5dda066b4514521ca99a164f7f39669b6ea551d3afa7070",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/echo.yaml": {
+    "sha256": "a66c0f3581b4e25a6af885749565b589634e4c1fd6e0b74d6be1ceaa309634d0",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/enable.yaml": {
+    "sha256": "b323c054d46c88949c6b4c421b17540cf73bd9fdf2eaa91c1e2c02a65b2b6c1b",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/eval.yaml": {
+    "sha256": "452d4cf887d68f1670bd3d3e7f1ff87968de2f231b5e0d52723366c9c9fd94f0",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/exec.yaml": {
+    "sha256": "98b639e7527157c79f63ec88902ce53153f3c98460785d83fa1cce091d468bf5",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/exit.yaml": {
+    "sha256": "25a6882a46d411ce39defa17e765cd327529621d0c02c4825cf5d841d8546131",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/export.yaml": {
+    "sha256": "64e0e971ec0329ddd28a416bd41015874f40f8a2f5222b147b679ae3978604ab",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/fc.yaml": {
+    "sha256": "3251612567f994c9f25a0ce59a499b59b6cfab95580d775c2861043b99db7545",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/getopts.yaml": {
+    "sha256": "c1b9fc4003557d990b32bd0caf6f717ea597948d072f0b3633472459ff359a6d",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/hash.yaml": {
+    "sha256": "096834a0d616d96e7462e028ff28a8bbdc81f0d73eb7a482fbb53766e8451ab7",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/help.yaml": {
+    "sha256": "e9b21922b9da8ae702beb94dbefe87b4158df5700cb3e8fe27aab81b0117df89",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/history.yaml": {
+    "sha256": "f27907b312699baf40da607176bd66f2424cfe99b637e9ea2ef0f9e4780e36ca",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/jobs.yaml": {
+    "sha256": "f6e358e1045b037fbe28da5b7b5ee384e72776fe3fb4089c1f5dd08065f30345",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/kill.yaml": {
+    "sha256": "691fa370b5886318676fd658678eda91c4b684ed9b674b3ee41a057669ec526b",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/let.yaml": {
+    "sha256": "c5fdeafd878c02d5b6d40edc91be455ccb203ea208686ffa374b3c1990cb5e83",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/local.yaml": {
+    "sha256": "44b0499e216e758784b69c3bb1c8ec2061af4e602eb8a3fbc6c086389d49164b",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/mapfile.yaml": {
+    "sha256": "9dbec732f158c754c0b06afaab0674dc402ebf3346d25f07cc95f1d636a74f76",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/printf.yaml": {
+    "sha256": "f071a5bd20bb3acf593707490ecfc919dc13b46273e01180282d8cf8ad89b952",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/ps4.yaml": {
+    "sha256": "8b6bbeeadead3a2fae6417e3547337465e119dafef8bd2fa001a63af00205742",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/pushd_popd_dirs.yaml": {
+    "sha256": "cb0b3dc9ad6006e9024aabe9b6725144e72d7d6dc92f15111f86240a947a9715",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/pwd.yaml": {
+    "sha256": "ac03b9fa0d296f2ba100fda1e87ecffbb04b6aa5822b048c2f480bd1782f613b",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/read.yaml": {
+    "sha256": "ba75077f954b9d24074bd6f46320d7455130b30c8996872d41611af2271a3e0a",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/readonly.yaml": {
+    "sha256": "f827a22c901efa19753527f150de46e7762fc8f02548922200429b1f3d9c5843",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/return.yaml": {
+    "sha256": "4250d5305f9a4f409385a5e4bfe08b00959a0ba90ed3b9346c19e2309e85a9a2",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/set.yaml": {
+    "sha256": "bb538f5f3565c8c938ee4c303f8e609a34a945fe3fa347c2dd7b51583632e932",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/shift.yaml": {
+    "sha256": "aad414489330e903004ec21e9bb03a2a8ba9c4e08a426a69ecf47c38b9b7ac18",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/shopt.yaml": {
+    "sha256": "4255baf36d792ec4c8904c15019a6c56746ed5beef99b4a5d0e70f1ffddbea73",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/suspend.yaml": {
+    "sha256": "4a99f66d53da216f6476c61dcfc7b07b45a04b951dff07409a2b36d4d13cdec2",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/test.yaml": {
+    "sha256": "305ee7ab76709f9d96189afbb7c6a625fc0f82bf1eaea2756656729c8340dea0",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/times.yaml": {
+    "sha256": "e57fd721975da18f45c5e9c219cf37b615f77dc76c7fd7fc0df0a80fa377b167",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/trap.yaml": {
+    "sha256": "2db0020dfba5ce6ef6eb705bb1bbc714e2073d260d547db3f0f9d261c7e79d5e",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/true_false.yaml": {
+    "sha256": "9050b552f295c1cbd83038a0469fa4accf19f5d858f9deb7b85c4fa2c66b9133",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/type.yaml": {
+    "sha256": "296efe0d4dd7d39ca92cc624a00601e34fbe36bf1ac906b702610be82285b2d4",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/typeset.yaml": {
+    "sha256": "03615a75e0f665915718dfff9e83770eb2b35c0f89e27d8373b7e9955efab2ea",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/ulimit.yaml": {
+    "sha256": "464da9a96685dad6350041d2f376842f52b92ecdd7062b59e62eb7ab7bd8fb97",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/umask.yaml": {
+    "sha256": "3bc34a180dcb9738080d99f8c36a7129b03e76c0dc88f8e543cfb8918485576e",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/unalias.yaml": {
+    "sha256": "810e4a11db41df9be5f18164fde5259e65ddb7585a2e0c0a7df9e1aa4ee8efc9",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/unset.yaml": {
+    "sha256": "f6512e6c23597e3bda39550e031d157870cdb743fd2777115f98c44529a16fed",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/builtins/wait.yaml": {
+    "sha256": "f05820b94c35e7ef57a1a6f7f060bbc464c70fd75c54a5bc44ebc62bf781270f",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/callstack.yaml": {
+    "sha256": "1fab7e18f4abff892238f6edc81829dcd388548ab2c83574a06e54ba9cf254c8",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/complete_commands.yaml": {
+    "sha256": "c0a16863aadcfe11c598d540cec2456e44dab5bfcf30cb2895d5392c25cd12fb",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/completion.yaml": {
+    "sha256": "1b489478115bf4ee121e0105c4e852fff3f9ee4975c56a47df54d8902af85eef",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/compound_cmds/arithmetic.yaml": {
+    "sha256": "2c5ee13e5cc024804bdca6b5b80efff586c953b0203a58fdf0da547f67e3e486",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/compound_cmds/arithmetic_for.yaml": {
+    "sha256": "2a61915c263d0c7025c19db7dd5ebfded7ef5748b39c0505ebc3fab427cc1ba0",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/compound_cmds/brace.yaml": {
+    "sha256": "3ce1dc5bedf4290944c80bf7fb27ab6a0411e252d9ee884f7f8a3a6af1d219cb",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/compound_cmds/case.yaml": {
+    "sha256": "28e95f97a77d52ed4d3c73f2dc867f3030572d3efe64838ecc8967e0fc90c242",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/compound_cmds/coproc.yaml": {
+    "sha256": "91f43af14ce4ae02727590f3d6ce62c2beede9ffc21f53ed6fc7375fc34677d3",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/compound_cmds/for.yaml": {
+    "sha256": "abde7ccfb3d105178c302fea1ea3ff3db0993fe564a67e21b7b960e91d3d26ee",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/compound_cmds/if.yaml": {
+    "sha256": "399206181cf6e2e2c696e82162edc19142b272a4207bfca9621d77cf14b00e7f",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/compound_cmds/select.yaml": {
+    "sha256": "ab1417384c2cb1ead78c6bb9f20624ee4a6e44c90f00f8f77b7dd28b6fe59a8e",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/compound_cmds/subshell.yaml": {
+    "sha256": "1a9d50573aba1101e2335ef5606ec3cb02c32ce795f6b22f54c871963b22dde5",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/compound_cmds/until.yaml": {
+    "sha256": "144a061753c20413526c00a6d45ed01e135793e5b443284651d8706f48568118",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/compound_cmds/while.yaml": {
+    "sha256": "08fca799cdb2d3e8d5c923a5f5ca27d60168e6b8f1b33d8f15f0d9d1d6338948",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/errors.yaml": {
+    "sha256": "88c9825f378dc36129f664db2a734485d889ce8dd87123ea18891acb2ff99b98",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/extended_tests.yaml": {
+    "sha256": "8a4fa51cd3e0cbdfe3fb52183a6d9b4d1b8e07bc33b57288b636c7a7d3f1cf53",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/fd_management.yaml": {
+    "sha256": "45c621e4fcf36f1a489130f221c81d7ee10382cf815b26c00fdc792234e2fb94",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/functions.yaml": {
+    "sha256": "f34d7baacf4edca94e004a2cdfe4b2ebe834ab890c87af130a5d22f12d8ffa78",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/here.yaml": {
+    "sha256": "5afc49658407b4c8a10027a75fbcd287ca4a6fb64466e4afb63b78458bd85fdf",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/ifs.yaml": {
+    "sha256": "86832173bc7c4c21c6abf6db81ab27c5ea5ed9d05361ab1c980eed61cadde77b",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/interactive.yaml": {
+    "sha256": "3d9d9f9dd4b0f48bfb09903784860bfdeeabb9d4d92458964d0192a0293e1249",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/line_continuation.yaml": {
+    "sha256": "2a059b65e5b975d1ee9d52dff6817ad65cbecef1b1b0579251fa2e37030459ef",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/list.yaml": {
+    "sha256": "84f317b9e44e80ac50f8425eb68a99cbfc4fc8db0dd40616d0a1fc1ac9194912",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/nameref.yaml": {
+    "sha256": "a1a8493816ec51a1b40a183bf37145a59976dd8778c5f02c0f2967045cc6addd",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/bash_xtracefd.yaml": {
+    "sha256": "983c842f8925c15eb633ecb4cc4152329bc01a2f776bb712906d47862c0d0c63",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/default.yaml": {
+    "sha256": "c0a44ef8414282ecf2bbf583241c758c02d9f128152ad30b34a0a563090fe437",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/errtrace.yaml": {
+    "sha256": "2b6b3d1c41c563ede1ca2413874da375935979dabca14a4f12e9ed81296c7516",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/extdebug.yaml": {
+    "sha256": "457c3ce5e2f811378aaf1327d48d545c48428e922034fc4fb639447fb7a2ef76",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/functrace.yaml": {
+    "sha256": "cbbf3db730d732031baae06466b5c4edced93528030097d9cc101428daffa6ff",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/inherit-errexit.yaml": {
+    "sha256": "40ac38e4ef9a7ec20c70889c905087d579163b5aa2e93c8538e8bb21f3e0c542",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/set-B.yaml": {
+    "sha256": "5550c01fdc423ca0c6f576a0aa6ebd2121b87f194ad5a5b2bd7b12be5f5af17b",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/set-C.yaml": {
+    "sha256": "51b0858c1c2ab0b7ba0a8bca6da46ed7ccd177132f3d0bf0f500c4d5aa80c248",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/set-a.yaml": {
+    "sha256": "d0fe7fe0b14c4f48879bde69369abc2bb0ff8fe27a97090bf180973208336153",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/set-e.yaml": {
+    "sha256": "ca1167ce06502ae63bfc437ee7b5aadfbe5213a895356eac6328d4847b5ee521",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/set-n.yaml": {
+    "sha256": "c5b8c46bcaba58fccd6930c413fb4eb3c3f7d55859d18a67b98534d6ceac1f5d",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/set-t.yaml": {
+    "sha256": "0b9a5d5c62bd38ab0ebad6c55e999915822967f1effdba516b0b146b2e5e348f",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/set-u.yaml": {
+    "sha256": "1f026191f263fd5709127d4bc49e9b663f40982d87657bb11c1f2f0d6c45866f",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/set-x.yaml": {
+    "sha256": "a6038f8cdec18023e69f8af6a50867eb0f0eff29fdb2e0a8da7ba955d0ee1b69",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/shopt-failglob.yaml": {
+    "sha256": "6bd2e875c7e804ae4d4e34df52c9ba5e93c02d6741d6b2e47808deca90313497",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/shopt-lastpipe.yaml": {
+    "sha256": "3df41179d5f0d93fa8362b9514578a0b26aa179216c8b7714abeb6e58abd00d6",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/shopt-login_shell.yaml": {
+    "sha256": "487dd95a00a9c4a49d973c489339bd36f17010636ee47c77eb3ec147a9c34b60",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/options/shopt-nullglob.yaml": {
+    "sha256": "ec4f2882aafeb39a85fb6bf5802eaab7902597249d997de3eb8561675971881a",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/path_search.yaml": {
+    "sha256": "2370b44a65042b094db7388a2e92c347a5c53391101549efc3ce7daaf4cc291b",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/patterns/filename_expansion.yaml": {
+    "sha256": "f4de07301e1af446e4203cb9226543c55fa2df99f904410fcba2bdadbaa4c09e",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/patterns/patterns.yaml": {
+    "sha256": "74779c3e908670b632874f7ff6bc5e256c46bc6cf399fa4252baf88325ed53c6",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/piped_script.yaml": {
+    "sha256": "0c073961773f554249ac1a28ccebe7832c6d382fe861acbb762c0e3b646c24b8",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/pipeline.yaml": {
+    "sha256": "e6f3c8bc99ded51cccccd4f165e82d44ddc703b5fc1da3f9092e0fa5384b5e99",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/process.yaml": {
+    "sha256": "fb5df2c920219a8422519318f78a1458531bb1838ee66ce09fce3f25260a018a",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/prompt.yaml": {
+    "sha256": "b591655dbaddf7e3e55e02ffddb1de3ad195f202c6c4b190d820ca5eeb2172fb",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/redirection.yaml": {
+    "sha256": "b36c12c83f88fabdff329d52aeeaef0c8e9af408adfa36947fd71be9f3ba29c3",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/signals.yaml": {
+    "sha256": "4d0dd4a909e81b0ee16da48cb48fbb8900297a19fdab63c4cae17b26bba57c46",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/simple_commands.yaml": {
+    "sha256": "62dc647251ff183a52bba7b9b47f886ae3f098cce0c862b6e7f5bb4e5a43f7f5",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/special_parameters.yaml": {
+    "sha256": "e3dde53c69c5de956f1231643efdd560e8e05e0eda014df4f61f133459f69884",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/status.yaml": {
+    "sha256": "39d45e23a34e07129f7a172099589f6695e82945ed0c38df61b541447d123d75",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/variables.yaml": {
+    "sha256": "402a41a2a7e5720947f495b5114c9bc9f686dd2b30d53bbc48e2351713a0bae7",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/well_known_vars.yaml": {
+    "sha256": "f84c60c4f5a72cbc554792f032f83bb7464d264c65152d3625f441bccc0c6f64",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/word_expansion/arrays.yaml": {
+    "sha256": "47425914d3653ca2750db912341497c0fd8cf2c6208ae4ca55ef1234578c70f4",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/word_expansion/braces.yaml": {
+    "sha256": "362caa236c1e8a38e024542f40ca12cad1adeb15101d41daf54121c583cb4b58",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/word_expansion/command_substitution.yaml": {
+    "sha256": "fa2657bafd3163eb3ba3742f84fe6bc81b101b1edecad27a069e88ef17a9208d",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/word_expansion/nested_words.yaml": {
+    "sha256": "c1bd33b90356c916a0f9eb090cf88637808b213bb530e3ba96353b45faa5c9c7",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/word_expansion/param_transformation.yaml": {
+    "sha256": "efb852dd745a025a9be5b0f4281bcf30014d961ea57254b8aea415230e316fb6",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/word_expansion/params.yaml": {
+    "sha256": "16b27d553a58b576ba5bb55035bf9160a44781eeb1edf19f55be476480de50ae",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/word_expansion/quotes.yaml": {
+    "sha256": "e09f9262006ec66c71129a524dc5624904a081b0019b7ab52ff186ff476af81f",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/word_expansion/tilde.yaml": {
+    "sha256": "6988aa3ff419a06e91890f02336d113056d423905c03511c1f6a23addd8324c7",
+    "target": "",
+    "type": "file"
+  },
+  "brush-shell/tests/cases/compat/word_expansion/vars.yaml": {
+    "sha256": "2bf1de7e37891bff7d8d4dd414c3115cd87bc47ff647982ab89b9f76e949401b",
+    "target": "",
+    "type": "file"
+  }
+}

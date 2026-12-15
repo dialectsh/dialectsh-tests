@@ -1,0 +1,630 @@
+{"cases_sha256": "e543fba00cca1390bd868f3c2d97a4c145dbcd3c8e0599afe1de4dc4a8afcff3", "format": 1, "reference": {"binary_sha256": "73956f3e085e30b43a49045d199cf9e23c1c2c166663f65982ec314f6915efa9", "recorded": "2026-12-11", "tool": "jq", "version": "jq-1.8.2"}, "suite": "jq"}
+{"id": "jq:8", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:12", "result": {"oracle_pass": true, "timeout": false, "values": [false]}}
+{"id": "jq:16", "result": {"oracle_pass": true, "timeout": false, "values": [null]}}
+{"id": "jq:20", "result": {"oracle_pass": true, "timeout": false, "values": [1]}}
+{"id": "jq:25", "result": {"oracle_pass": true, "timeout": false, "values": [-1]}}
+{"id": "jq:31", "result": {"oracle_pass": true, "timeout": false, "values": [{}]}}
+{"id": "jq:35", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:39", "result": {"oracle_pass": true, "timeout": false, "values": [{"x": -1}, {"x": -1}, {"x": 1}]}}
+{"id": "jq:48", "result": {"oracle_pass": true, "timeout": false, "values": ["byte order mark"]}}
+{"id": "jq:54", "result": {"oracle_pass": true, "timeout": false, "values": ["Aa\r\n\t\b\f\u03bc"]}}
+{"id": "jq:58", "result": {"oracle_pass": true, "timeout": false, "values": ["Aa\r\n\t\b\f\u03bc"]}}
+{"id": "jq:62", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:68", "result": {"oracle_pass": true, "timeout": false, "values": ["interpolation"]}}
+{"id": "jq:72", "result": {"oracle_pass": true, "timeout": false, "values": ["!()<>&'\"\t", "\"!()<>&'\\\"\\t\"", "1,\"!()<>&'\"\"\t\"", "1\t!()<>&'\"\\t", "!()&lt;&gt;&amp;&apos;&quot;\t", "%21%28%29%3C%3E%26%27%22%09", "!()<>&'\"\t", "'!()<>&'\\''\"\t'", "ISgpPD4mJyIJ", "!()<>&'\"\t"]}}
+{"id": "jq:86", "result": {"oracle_pass": true, "timeout": false, "values": ["Zm/Ds2Jhcgo="]}}
+{"id": "jq:90", "result": {"oracle_pass": true, "timeout": false, "values": ["fo\u00f3bar\n"]}}
+{"id": "jq:94", "result": {"oracle_pass": true, "timeout": false, "values": ["%CE%BC"]}}
+{"id": "jq:98", "result": {"oracle_pass": true, "timeout": false, "values": ["\u03bc"]}}
+{"id": "jq:102", "result": {"oracle_pass": true, "timeout": false, "values": ["<b>&lt;script&gt;hax&lt;/script&gt;</b>"]}}
+{"id": "jq:106", "result": {"oracle_pass": true, "timeout": false, "values": [["foo", 1, ["a", 1, "b", 2, {"foo": "bar"}]]]}}
+{"id": "jq:114", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": 1}]}}
+{"id": "jq:118", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": 1, "b": 2, "c": 1, "e": 2}]}}
+{"id": "jq:122", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": 1, "a$2": 4, "b": 2}]}}
+{"id": "jq:126", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:132", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:138", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:148", "result": {"oracle_pass": true, "timeout": false, "values": [42]}}
+{"id": "jq:152", "result": {"oracle_pass": true, "timeout": false, "values": [42]}}
+{"id": "jq:156", "result": {"oracle_pass": true, "timeout": false, "values": [42]}}
+{"id": "jq:160", "result": {"oracle_pass": true, "timeout": false, "values": [2]}}
+{"id": "jq:164", "result": {"oracle_pass": true, "timeout": false, "values": [42]}}
+{"id": "jq:168", "result": {"oracle_pass": true, "timeout": false, "values": [20]}}
+{"id": "jq:172", "result": {"oracle_pass": true, "timeout": false, "values": [1, 2, 2, 4]}}
+{"id": "jq:179", "result": {"oracle_pass": true, "timeout": false, "values": [[3, null, 5]]}}
+{"id": "jq:183", "result": {"oracle_pass": true, "timeout": false, "values": [[4, null]]}}
+{"id": "jq:187", "result": {"oracle_pass": true, "timeout": false, "values": [[[1, [[2]], {"a": [1]}], 1, [[2]], [2], 2, {"a": [1]}, [1], 1]]}}
+{"id": "jq:191", "result": {"oracle_pass": true, "timeout": false, "values": [[1, [2, [[3]]], {}, {"a": [1, [2]]}]]}}
+{"id": "jq:195", "result": {"oracle_pass": true, "timeout": false, "values": [[null, "bc", [], [2, 3], [2]]]}}
+{"id": "jq:200", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 1, 2, 1, 2, 1, 2, "Cannot iterate over number (123)", "Cannot iterate over number (123)"]]}}
+{"id": "jq:205", "result": {"oracle_pass": true, "timeout": false, "values": [["KO", ["b"]]]}}
+{"id": "jq:213", "result": {"oracle_pass": true, "timeout": false, "values": ["Out of bounds negative array index"]}}
+{"id": "jq:217", "result": {"oracle_pass": true, "timeout": false, "values": ["Out of bounds negative array index"]}}
+{"id": "jq:221", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 5]]}}
+{"id": "jq:225", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 5, 2]]}}
+{"id": "jq:229", "result": {"oracle_pass": true, "timeout": false, "values": ["Array index too large"]}}
+{"id": "jq:237", "result": {"oracle_pass": true, "timeout": false, "values": [1, 2, 3]}}
+{"id": "jq:243", "result": {"oracle_pass": true, "timeout": false, "values": [1, 1]}}
+{"id": "jq:248", "result": {"oracle_pass": true, "timeout": false, "values": [1, []]}}
+{"id": "jq:253", "result": {"oracle_pass": true, "timeout": false, "values": [[[2]]]}}
+{"id": "jq:257", "result": {"oracle_pass": true, "timeout": false, "values": [[[2]]]}}
+{"id": "jq:261", "result": {"oracle_pass": true, "timeout": false, "values": [[{}]]}}
+{"id": "jq:265", "result": {"oracle_pass": true, "timeout": false, "values": [["a"]]}}
+{"id": "jq:269", "result": {"oracle_pass": true, "timeout": false, "values": [[["a", "b"], 1, ["a", "b"], "a", "b", 2, 3]]}}
+{"id": "jq:273", "result": {"oracle_pass": true, "timeout": false, "values": [[5, 5, [1, 2, 3], 1, 2, 3]]}}
+{"id": "jq:277", "result": {"oracle_pass": true, "timeout": false, "values": [1, 2, 3]}}
+{"id": "jq:283", "result": {"oracle_pass": true, "timeout": false, "values": [[null, 1, 2, 3, 1, 2, 3, null]]}}
+{"id": "jq:287", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]]}}
+{"id": "jq:291", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 2, 0, 1, 2, 3, 1, 2, 1, 2, 3]]}}
+{"id": "jq:295", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 3, 6, 9]]}}
+{"id": "jq:299", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:303", "result": {"oracle_pass": true, "timeout": false, "values": [[0, -1, -2, -3, -4]]}}
+{"id": "jq:307", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 2, 3, 0, 2, 0, 1, 2, 3, 4, 0, 2, 4, 1, 2, 3, 1, 3, 1, 2, 3, 4, 1, 3]]}}
+{"id": "jq:311", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 4, 8, 16, 32, 64]]}}
+{"id": "jq:315", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, "hi!"]]}}
+{"id": "jq:319", "result": {"oracle_pass": true, "timeout": false, "values": [[0, "hi!"]]}}
+{"id": "jq:323", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:329", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 6, 24, 120]]}}
+{"id": "jq:333", "result": {"oracle_pass": true, "timeout": false, "values": [[11, 22, 33]]}}
+{"id": "jq:337", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 2, 3, 4]]}}
+{"id": "jq:341", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 3, 5]]}}
+{"id": "jq:345", "result": {"oracle_pass": true, "timeout": false, "values": [[-1, -1, -4]]}}
+{"id": "jq:349", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 3, 6]]}}
+{"id": "jq:353", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 3, 3.5, 4.5]]}}
+{"id": "jq:357", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 3, 6]]}}
+{"id": "jq:361", "result": {"oracle_pass": true, "timeout": false, "values": [[11, 22, 33]]}}
+{"id": "jq:365", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:369", "result": {"oracle_pass": true, "timeout": false, "values": [[1]]}}
+{"id": "jq:373", "result": {"oracle_pass": true, "timeout": false, "values": ["limit doesn't support negative count"]}}
+{"id": "jq:377", "result": {"oracle_pass": true, "timeout": false, "values": [[4, 5, 6, 7, 8, 9]]}}
+{"id": "jq:381", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3, 3]]}}
+{"id": "jq:385", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:389", "result": {"oracle_pass": true, "timeout": false, "values": ["skip doesn't support negative count"]}}
+{"id": "jq:393", "result": {"oracle_pass": true, "timeout": false, "values": [1]}}
+{"id": "jq:397", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 9]]}}
+{"id": "jq:401", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:405", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 5, 9, "nth doesn't support negative indices"]]}}
+{"id": "jq:410", "result": {"oracle_pass": true, "timeout": false, "values": [1]}}
+{"id": "jq:420", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 5, 6]]}}
+{"id": "jq:425", "result": {"oracle_pass": true, "timeout": false, "values": [[4, 2]]}}
+{"id": "jq:430", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 2, 0, 3, 0, 2, 0, 0, 0, 1, 3, 1, 1, 1, 1, 1, 2, 2, 2, 2]]}}
+{"id": "jq:435", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 2, 0, 1, 2, 3, 4]]}}
+{"id": "jq:440", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 3, 22, 19, [1, 5, 7, 12, 14, 16, 18, 20, 22], [3, 9, 10, 17, 19]]]}}
+{"id": "jq:445", "result": {"oracle_pass": true, "timeout": false, "values": ["a,b,c,d", "a/b/c/d"]}}
+{"id": "jq:450", "result": {"oracle_pass": true, "timeout": false, "values": [["", "", "a", "aa"]]}}
+{"id": "jq:455", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 2, 3], [0, 1, 2, [3]], [0, 1, [2], [[3]]]]}}
+{"id": "jq:466", "result": {"oracle_pass": true, "timeout": false, "values": [[[], [2, 3], [0, 1, 2, 3, 4], [5, 6], [], []]]}}
+{"id": "jq:470", "result": {"oracle_pass": true, "timeout": false, "values": [["", "", "abcdefg", "hi", "", ""]]}}
+{"id": "jq:474", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 4, 5]]}}
+{"id": "jq:478", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 4, 5, 6, 7], [0, 1, "a", "b", 4, 5, 6, 7], [0, 1, "a", "b", "c", 4, 5, 6, 7]]}}
+{"id": "jq:490", "result": {"oracle_pass": true, "timeout": false, "values": [[null, 65537, 65538, 65539, 65540]]}}
+{"id": "jq:498", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 1]]}}
+{"id": "jq:502", "result": {"oracle_pass": true, "timeout": false, "values": [[5], [6], [7]]}}
+{"id": "jq:508", "result": {"oracle_pass": true, "timeout": false, "values": [43]}}
+{"id": "jq:512", "result": {"oracle_pass": true, "timeout": false, "values": [-3]}}
+{"id": "jq:516", "result": {"oracle_pass": true, "timeout": false, "values": ["x,ay"]}}
+{"id": "jq:520", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 1, 1]]}}
+{"id": "jq:524", "result": {"oracle_pass": true, "timeout": false, "values": [1, 3, null]}}
+{"id": "jq:530", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3]]}}
+{"id": "jq:534", "result": {"oracle_pass": true, "timeout": false, "values": [[null, 1], [2, 1]]}}
+{"id": "jq:539", "result": {"oracle_pass": true, "timeout": false, "values": [0]}}
+{"id": "jq:543", "result": {"oracle_pass": true, "timeout": false, "values": [[0]]}}
+{"id": "jq:547", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:553", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:559", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:565", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:577", "result": {"oracle_pass": true, "timeout": false, "values": [2]}}
+{"id": "jq:581", "result": {"oracle_pass": true, "timeout": false, "values": [2]}}
+{"id": "jq:585", "result": {"oracle_pass": true, "timeout": false, "values": [1]}}
+{"id": "jq:589", "result": {"oracle_pass": true, "timeout": false, "values": [3]}}
+{"id": "jq:593", "result": {"oracle_pass": true, "timeout": false, "values": [2]}}
+{"id": "jq:597", "result": {"oracle_pass": true, "timeout": false, "values": [19]}}
+{"id": "jq:601", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": 42}]}}
+{"id": "jq:605", "result": {"oracle_pass": true, "timeout": false, "values": [null]}}
+{"id": "jq:609", "result": {"oracle_pass": true, "timeout": false, "values": [42]}}
+{"id": "jq:613", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3, null]]}}
+{"id": "jq:617", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": 1, "b": 2, "c": 3}]}}
+{"id": "jq:621", "result": {"oracle_pass": true, "timeout": false, "values": ["asdfjkl;some stringsome stringsome string"]}}
+{"id": "jq:625", "result": {"oracle_pass": true, "timeout": false, "values": ["\u0000 \u0000\u0000 \u0000"]}}
+{"id": "jq:629", "result": {"oracle_pass": true, "timeout": false, "values": [31]}}
+{"id": "jq:633", "result": {"oracle_pass": true, "timeout": false, "values": [[2, 4]]}}
+{"id": "jq:637", "result": {"oracle_pass": true, "timeout": false, "values": [[1, -1]]}}
+{"id": "jq:641", "result": {"oracle_pass": true, "timeout": false, "values": [[200, 5]]}}
+{"id": "jq:645", "result": {"oracle_pass": true, "timeout": false, "values": [10]}}
+{"id": "jq:649", "result": {"oracle_pass": true, "timeout": false, "values": [[2, 8, 10, 14]]}}
+{"id": "jq:653", "result": {"oracle_pass": true, "timeout": false, "values": [1.05e-19]}}
+{"id": "jq:657", "result": {"oracle_pass": true, "timeout": false, "values": [1e+17]}}
+{"id": "jq:661", "result": {"oracle_pass": true, "timeout": false, "values": [Infinity, Infinity, 0.0, 0.0]}}
+{"id": "jq:668", "result": {"oracle_pass": true, "timeout": false, "values": [true, true]}}
+{"id": "jq:674", "result": {"oracle_pass": true, "timeout": false, "values": [true, true, true, true]}}
+{"id": "jq:681", "result": {"oracle_pass": true, "timeout": false, "values": [4]}}
+{"id": "jq:685", "result": {"oracle_pass": true, "timeout": false, "values": [172]}}
+{"id": "jq:689", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 0, 0, 0, 0, -1]]}}
+{"id": "jq:693", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true]]}}
+{"id": "jq:697", "result": {"oracle_pass": true, "timeout": false, "values": [15]}}
+{"id": "jq:701", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"123\\u0000456\") cannot be parsed as a number"]}}
+{"id": "jq:705", "result": {"oracle_pass": true, "timeout": false, "values": [[false, true, false, true]]}}
+{"id": "jq:709", "result": {"oracle_pass": true, "timeout": false, "values": ["null (null) cannot be parsed as a boolean", "number (0) cannot be parsed as a boolean", "string (\"tru\") cannot be parsed as a boolean", "string (\"truee\") cannot be parsed as a boolean", "string (\"fals\") cannot be parsed as a boolean", "string (\"falsee\") cannot be parsed as a boolean", "array ([]) cannot be parsed as a boolean", "object ({}) cannot be parsed as a boolean"]}}
+{"id": "jq:720", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"true\\u0000x\") cannot be parsed as a boolean", "string (\"false\\u0000\") cannot be parsed as a boolean"]}}
+{"id": "jq:725", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true, false, false, false, false, false, false, false], [true, true, false, false, false, false, false, false, false], [false, false, true, true, false, false, false, false, false], [false, false, true, true, false, false, false, false, false], [false, false, false, false, true, false, false, false, false], [false, false, false, false, false, true, false, false, false], [false, false, false, false, false, false, true, false, false], [false, false, false, false, false, false, false, true, false], [false, false, false, false, false, false, false, false, true]]}}
+{"id": "jq:737", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 0, 2, 1, 4, 1]]}}
+{"id": "jq:741", "result": {"oracle_pass": true, "timeout": false, "values": [6]}}
+{"id": "jq:745", "result": {"oracle_pass": true, "timeout": false, "values": [["array ([]) only strings have UTF-8 byte length", "object ({}) only strings have UTF-8 byte length", "array ([1,2]) only strings have UTF-8 byte length", "number (55) only strings have UTF-8 byte length", "boolean (true) only strings have UTF-8 byte length", "boolean (false) only strings have UTF-8 byte length"]]}}
+{"id": "jq:750", "result": {"oracle_pass": true, "timeout": false, "values": [[[], ["abc", "abcd", "abcde"], ["x", "y", "z"]]]}}
+{"id": "jq:754", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3, 4]]}}
+{"id": "jq:758", "result": {"oracle_pass": true, "timeout": false, "values": [[null, 6, "abc", [3, 4, 5, 6], {"a": 3, "b": 2}]]}}
+{"id": "jq:762", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3]]}}
+{"id": "jq:766", "result": {"oracle_pass": true, "timeout": false, "values": [[null, 120, null, 55]]}}
+{"id": "jq:771", "result": {"oracle_pass": true, "timeout": false, "values": [{"arr": [], "sum": null}]}}
+{"id": "jq:775", "result": {"oracle_pass": true, "timeout": false, "values": [["a", "b", "d"]]}}
+{"id": "jq:784", "result": {"oracle_pass": true, "timeout": false, "values": [106, 105]}}
+{"id": "jq:789", "result": {"oracle_pass": true, "timeout": false, "values": [1000, 2000]}}
+{"id": "jq:794", "result": {"oracle_pass": true, "timeout": false, "values": [[2, 2, 1, 1, 1, 1]]}}
+{"id": "jq:798", "result": {"oracle_pass": true, "timeout": false, "values": [[4, 1, 2, 3, 3, 5, 4, 1, 2, 3, 3]]}}
+{"id": "jq:803", "result": {"oracle_pass": true, "timeout": false, "values": [0]}}
+{"id": "jq:808", "result": {"oracle_pass": true, "timeout": false, "values": [[9, 8, 7, 6, 5, 4, 3, 2, 1, 0]]}}
+{"id": "jq:812", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 4, 5]]}}
+{"id": "jq:816", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:820", "result": {"oracle_pass": true, "timeout": false, "values": [null, 1, null]}}
+{"id": "jq:826", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3]]}}
+{"id": "jq:830", "result": {"oracle_pass": true, "timeout": false, "values": [[-2, 1, 1]]}}
+{"id": "jq:834", "result": {"oracle_pass": true, "timeout": false, "values": [[2, 3]]}}
+{"id": "jq:838", "result": {"oracle_pass": true, "timeout": false, "values": [2]}}
+{"id": "jq:847", "result": {"oracle_pass": true, "timeout": false, "values": [3.141592]}}
+{"id": "jq:851", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 0.996917, 0.987688, 0.972369, 0.951056, 0.923879, 0.891006, 0.85264, 0.809017, 0.760406, 0.707106, 0.649448, 0.587785, 0.522498, 0.45399, 0.382683, 0.309017, 0.233445, 0.156434, 0.078459]]}}
+{"id": "jq:855", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 0.078459, 0.156434, 0.233445, 0.309016, 0.382683, 0.45399, 0.522498, 0.587785, 0.649447, 0.707106, 0.760405, 0.809016, 0.85264, 0.891006, 0.923879, 0.951056, 0.972369, 0.987688, 0.996917]]}}
+{"id": "jq:860", "result": {"oracle_pass": true, "timeout": false, "values": [[[[1, 2, 3]]], [[1, 2, 3], 42], [[1, 2, 3, 42]], [1, 2, 3, 42, 42]]}}
+{"id": "jq:868", "result": {"oracle_pass": true, "timeout": false, "values": [[33, 101]]}}
+{"id": "jq:873", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 100, 2100, 100, 2100]]}}
+{"id": "jq:878", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:884", "result": {"oracle_pass": true, "timeout": false, "values": [[[110, 130], [210, 130], [110, 230], [210, 230], [120, 160], [220, 160], [120, 260], [220, 260]]]}}
+{"id": "jq:889", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 6, 24]]}}
+{"id": "jq:899", "result": {"oracle_pass": true, "timeout": false, "values": [7]}}
+{"id": "jq:903", "result": {"oracle_pass": true, "timeout": false, "values": [5]}}
+{"id": "jq:907", "result": {"oracle_pass": true, "timeout": false, "values": [14]}}
+{"id": "jq:911", "result": {"oracle_pass": true, "timeout": false, "values": [[6]]}}
+{"id": "jq:915", "result": {"oracle_pass": true, "timeout": false, "values": [[4.5]]}}
+{"id": "jq:919", "result": {"oracle_pass": true, "timeout": false, "values": [6]}}
+{"id": "jq:924", "result": {"oracle_pass": true, "timeout": false, "values": [null]}}
+{"id": "jq:929", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3]]}}
+{"id": "jq:933", "result": {"oracle_pass": true, "timeout": false, "values": [[1, [2, {"d": 3}], 2, {"d": 3}]]}}
+{"id": "jq:938", "result": {"oracle_pass": true, "timeout": false, "values": [[1, null, 2, 3, null, null], [4, 5, null, null, 7, null], [null, null, null, null, null, "foo"]]}}
+{"id": "jq:945", "result": {"oracle_pass": true, "timeout": false, "values": []}}
+{"id": "jq:949", "result": {"oracle_pass": true, "timeout": false, "values": []}}
+{"id": "jq:953", "result": {"oracle_pass": true, "timeout": false, "values": []}}
+{"id": "jq:957", "result": {"oracle_pass": true, "timeout": false, "values": []}}
+{"id": "jq:961", "result": {"oracle_pass": true, "timeout": false, "values": [[3], [4], [5], 6]}}
+{"id": "jq:968", "result": {"oracle_pass": true, "timeout": false, "values": [[3], [4], [5], 6]}}
+{"id": "jq:975", "result": {"oracle_pass": true, "timeout": false, "values": [[3], [4], [5], 6]}}
+{"id": "jq:982", "result": {"oracle_pass": true, "timeout": false, "values": [[3], [4], [5], 6]}}
+{"id": "jq:989", "result": {"oracle_pass": true, "timeout": false, "values": [[3], [4], [5], 6]}}
+{"id": "jq:996", "result": {"oracle_pass": true, "timeout": false, "values": [[3], [4], [5], 6]}}
+{"id": "jq:1003", "result": {"oracle_pass": true, "timeout": false, "values": [[3], [4], [5], 6]}}
+{"id": "jq:1010", "result": {"oracle_pass": true, "timeout": false, "values": [[3], [4], [5], 6]}}
+{"id": "jq:1017", "result": {"oracle_pass": true, "timeout": false, "values": [[3], [4], [5], 6]}}
+{"id": "jq:1024", "result": {"oracle_pass": true, "timeout": false, "values": [[3], [4], [5], 6]}}
+{"id": "jq:1031", "result": {"oracle_pass": true, "timeout": false, "values": [[3], [4], [5], 6]}}
+{"id": "jq:1038", "result": {"oracle_pass": true, "timeout": false, "values": [[3], [4], [5], 6]}}
+{"id": "jq:1045", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:1049", "result": {"oracle_pass": true, "timeout": false, "values": [false]}}
+{"id": "jq:1053", "result": {"oracle_pass": true, "timeout": false, "values": [false]}}
+{"id": "jq:1057", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:1062", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:1066", "result": {"oracle_pass": true, "timeout": false, "values": [false]}}
+{"id": "jq:1070", "result": {"oracle_pass": true, "timeout": false, "values": [false]}}
+{"id": "jq:1074", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:1078", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:1082", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:1086", "result": {"oracle_pass": true, "timeout": false, "values": [[false, true]]}}
+{"id": "jq:1090", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true]]}}
+{"id": "jq:1094", "result": {"oracle_pass": true, "timeout": false, "values": [[false, false]]}}
+{"id": "jq:1098", "result": {"oracle_pass": true, "timeout": false, "values": [[true, false]]}}
+{"id": "jq:1102", "result": {"oracle_pass": true, "timeout": false, "values": [[true, false]]}}
+{"id": "jq:1110", "result": {"oracle_pass": true, "timeout": false, "values": [["foo", 0], ["foo", 1]]}}
+{"id": "jq:1115", "result": {"oracle_pass": true, "timeout": false, "values": [[1]]}}
+{"id": "jq:1119", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:1123", "result": {"oracle_pass": true, "timeout": false, "values": ["Invalid path expression with result [{\"b\":0}]"]}}
+{"id": "jq:1127", "result": {"oracle_pass": true, "timeout": false, "values": ["Invalid path expression near attempt to access element 0 of [{\"b\":0}]"]}}
+{"id": "jq:1131", "result": {"oracle_pass": true, "timeout": false, "values": ["Invalid path expression near attempt to access element \"c\" of [{\"b\":0}]"]}}
+{"id": "jq:1135", "result": {"oracle_pass": true, "timeout": false, "values": ["Invalid path expression near attempt to iterate through [{\"b\":0}]"]}}
+{"id": "jq:1139", "result": {"oracle_pass": true, "timeout": false, "values": [["a", "b"]]}}
+{"id": "jq:1143", "result": {"oracle_pass": true, "timeout": false, "values": [[[0], [1], [1, 0], [1, 1], [1, 1, "a"]]]}}
+{"id": "jq:1147", "result": {"oracle_pass": true, "timeout": false, "values": ["b", {"bar": 42, "foo": ["a", 20, "c", "d"]}, {"bar": 42, "foo": ["a", "c", "d"]}]}}
+{"id": "jq:1153", "result": {"oracle_pass": true, "timeout": false, "values": [[null, null, 2], [[0, null, 42], [0, 1, 42], [0, 1, 42]], [[0], [0, 1], [0, 1]]]}}
+{"id": "jq:1159", "result": {"oracle_pass": true, "timeout": false, "values": [[[{"x": 1}], [{"bar": 2}]]]}}
+{"id": "jq:1163", "result": {"oracle_pass": true, "timeout": false, "values": [null, {"bar": false, "foo": [null, 20]}, {"bar": false}]}}
+{"id": "jq:1169", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3]]}}
+{"id": "jq:1173", "result": {"oracle_pass": true, "timeout": false, "values": ["Paths must be specified as an array"]}}
+{"id": "jq:1177", "result": {"oracle_pass": true, "timeout": false, "values": [null, {"bar": [0, 1], "foo": [0, 1, 2, 3, 4]}, {"bar": [1], "foo": [1, 4]}, {"bar": [1]}]}}
+{"id": "jq:1184", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 3, 5, 6, 9]]}}
+{"id": "jq:1188", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3]]}}
+{"id": "jq:1192", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3]]}}
+{"id": "jq:1197", "result": {"oracle_pass": true, "timeout": false, "values": [[1]]}}
+{"id": "jq:1201", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": {"b": {"c": null}}}]}}
+{"id": "jq:1205", "result": {"oracle_pass": true, "timeout": false, "values": [[1]]}}
+{"id": "jq:1209", "result": {"oracle_pass": true, "timeout": false, "values": [[[10]]]}}
+{"id": "jq:1214", "result": {"oracle_pass": true, "timeout": false, "values": ["Out of bounds negative array index"]}}
+{"id": "jq:1221", "result": {"oracle_pass": true, "timeout": false, "values": [{"message": "goodbye"}]}}
+{"id": "jq:1225", "result": {"oracle_pass": true, "timeout": false, "values": [{"bar": 42, "foo": 42}]}}
+{"id": "jq:1229", "result": {"oracle_pass": true, "timeout": false, "values": [{"foo": 43}]}}
+{"id": "jq:1233", "result": {"oracle_pass": true, "timeout": false, "values": [[3, 5, 7], [2, 6, 10], [-1, 1, 3], [0.5, 1.5, 2.5], [1, 1, 1]]}}
+{"id": "jq:1241", "result": {"oracle_pass": true, "timeout": false, "values": [[0, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 0]]}}
+{"id": "jq:1245", "result": {"oracle_pass": true, "timeout": false, "values": [{"foo": 4}]}}
+{"id": "jq:1249", "result": {"oracle_pass": true, "timeout": false, "values": [[{"a": {"new": 2, "old": 1}, "b": 2}]]}}
+{"id": "jq:1253", "result": {"oracle_pass": true, "timeout": false, "values": [[{"a": 2, "b": 2}, {"a": 3, "b": 4}, {"a": 8, "b": 8}]]}}
+{"id": "jq:1258", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": [{"b": 5}]}, {"a": [{"b": 5}], "b": 0}, "Cannot index number with number (0)", {"a": [{"b": 5}]}, "Cannot index number with string (\"b\")", "Cannot index object with number (0)", {"a": [{"b": 5}]}, {"a": [{"b": 5, "c": 3}]}]}}
+{"id": "jq:1270", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 0]]}}
+{"id": "jq:1274", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 2, 4]]}}
+{"id": "jq:1278", "result": {"oracle_pass": true, "timeout": false, "values": [{"foo": [0, 5]}]}}
+{"id": "jq:1282", "result": {"oracle_pass": true, "timeout": false, "values": [[4, null, [null, null, null, 1]]]}}
+{"id": "jq:1286", "result": {"oracle_pass": true, "timeout": false, "values": [{"bar": 42, "foo": [11, null, {"bar": 1}]}]}}
+{"id": "jq:1290", "result": {"oracle_pass": true, "timeout": false, "values": ["Invalid path expression near attempt to iterate through [{\"a\":1}]"]}}
+{"id": "jq:1294", "result": {"oracle_pass": true, "timeout": false, "values": ["Invalid path expression near attempt to iterate through [{\"a\":1}]"]}}
+{"id": "jq:1298", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 10, 10]]}}
+{"id": "jq:1302", "result": {"oracle_pass": true, "timeout": false, "values": ["Invalid path expression with result [2,1,0]"]}}
+{"id": "jq:1306", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 1, 1, 1, 1, 1]]}}
+{"id": "jq:1314", "result": {"oracle_pass": true, "timeout": false, "values": [["yep", "yep", "yep", "yep", "nope", "nope", "yep", "nope"]]}}
+{"id": "jq:1318", "result": {"oracle_pass": true, "timeout": false, "values": [["yep", "yep", "yep", "yep", "nope", "nope", "yep", "nope"]]}}
+{"id": "jq:1322", "result": {"oracle_pass": true, "timeout": false, "values": [[3, 4, 3]]}}
+{"id": "jq:1326", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:1330", "result": {"oracle_pass": true, "timeout": false, "values": [[3, 4]]}}
+{"id": "jq:1334", "result": {"oracle_pass": true, "timeout": false, "values": [[5, 6]]}}
+{"id": "jq:1338", "result": {"oracle_pass": true, "timeout": false, "values": [[3]]}}
+{"id": "jq:1342", "result": {"oracle_pass": true, "timeout": false, "values": [[7]]}}
+{"id": "jq:1346", "result": {"oracle_pass": true, "timeout": false, "values": [[7]]}}
+{"id": "jq:1350", "result": {"oracle_pass": true, "timeout": false, "values": [[7]]}}
+{"id": "jq:1354", "result": {"oracle_pass": true, "timeout": false, "values": [[7]]}}
+{"id": "jq:1358", "result": {"oracle_pass": true, "timeout": false, "values": [[-1]]}}
+{"id": "jq:1362", "result": {"oracle_pass": true, "timeout": false, "values": [{"x": 1}]}}
+{"id": "jq:1366", "result": {"oracle_pass": true, "timeout": false, "values": [null]}}
+{"id": "jq:1370", "result": {"oracle_pass": true, "timeout": false, "values": [[[1, 2], [1], [3], [42], [41]]]}}
+{"id": "jq:1374", "result": {"oracle_pass": true, "timeout": false, "values": [["hello", true, "hello", [false], "hello"]]}}
+{"id": "jq:1378", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true], [false, true], [false, true], [false, false]]}}
+{"id": "jq:1385", "result": {"oracle_pass": true, "timeout": false, "values": [[false, false, true, true, false, false]]}}
+{"id": "jq:1390", "result": {"oracle_pass": true, "timeout": false, "values": [[true, false, false, false, false, true]]}}
+{"id": "jq:1394", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true, false, false, true, true]]}}
+{"id": "jq:1399", "result": {"oracle_pass": true, "timeout": false, "values": [[true, false, true, false]]}}
+{"id": "jq:1403", "result": {"oracle_pass": true, "timeout": false, "values": [[true, false, false, true]]}}
+{"id": "jq:1407", "result": {"oracle_pass": true, "timeout": false, "values": [[true, false, false, true]]}}
+{"id": "jq:1411", "result": {"oracle_pass": true, "timeout": false, "values": [[true, false, true, false]]}}
+{"id": "jq:1416", "result": {"oracle_pass": true, "timeout": false, "values": [[true, false]]}}
+{"id": "jq:1421", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true, false]]}}
+{"id": "jq:1426", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true]]}}
+{"id": "jq:1430", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true, true, true, true]]}}
+{"id": "jq:1434", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true, true]]}}
+{"id": "jq:1438", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true, true]]}}
+{"id": "jq:1442", "result": {"oracle_pass": true, "timeout": false, "values": [[false, false, false]]}}
+{"id": "jq:1448", "result": {"oracle_pass": true, "timeout": false, "values": [["foo", "Cannot index number with string (\"a\")", 3]]}}
+{"id": "jq:1452", "result": {"oracle_pass": true, "timeout": false, "values": [[null, null, 1, 1]]}}
+{"id": "jq:1456", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:1460", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:1464", "result": {"oracle_pass": true, "timeout": false, "values": [1]}}
+{"id": "jq:1468", "result": {"oracle_pass": true, "timeout": false, "values": [1, 3]}}
+{"id": "jq:1473", "result": {"oracle_pass": true, "timeout": false, "values": [7]}}
+{"id": "jq:1477", "result": {"oracle_pass": true, "timeout": false, "values": [[-1]]}}
+{"id": "jq:1481", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"foo\") cannot be negated"]}}
+{"id": "jq:1485", "result": {"oracle_pass": true, "timeout": false, "values": [{"x": 1, "y": 2, "z": 3}]}}
+{"id": "jq:1489", "result": {"oracle_pass": true, "timeout": false, "values": [{"x": 3, "y": true, "z": 3}]}}
+{"id": "jq:1493", "result": {"oracle_pass": true, "timeout": false, "values": [1, null, 2]}}
+{"id": "jq:1499", "result": {"oracle_pass": true, "timeout": false, "values": ["{\"file\":\"<top-level>\",\"line\":1}"]}}
+{"id": "jq:1504", "result": {"oracle_pass": true, "timeout": false, "values": [[false, true, false, true, false]]}}
+{"id": "jq:1508", "result": {"oracle_pass": true, "timeout": false, "values": [[false, true, true, false, false]]}}
+{"id": "jq:1512", "result": {"oracle_pass": true, "timeout": false, "values": [[["a,b", "c", "d", "e,f"], ["", "a,b", "c", "d", "e,f", ""]]]}}
+{"id": "jq:1516", "result": {"oracle_pass": true, "timeout": false, "values": [["a", "b", "c"]]}}
+{"id": "jq:1520", "result": {"oracle_pass": true, "timeout": false, "values": [["fo", "", "barfoo", "bar", "afoo"]]}}
+{"id": "jq:1524", "result": {"oracle_pass": true, "timeout": false, "values": [["fo", "", "bar", "foobar", "foob"]]}}
+{"id": "jq:1528", "result": {"oracle_pass": true, "timeout": false, "values": [["fo", "", "bar", "bar", "b"]]}}
+{"id": "jq:1532", "result": {"oracle_pass": true, "timeout": false, "values": [["a", "xx", ""]]}}
+{"id": "jq:1536", "result": {"oracle_pass": true, "timeout": false, "values": [["a", "xx", ""]]}}
+{"id": "jq:1540", "result": {"oracle_pass": true, "timeout": false, "values": [["a", "xx", ""]]}}
+{"id": "jq:1544", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 13, [1, 4, 8, 13]]]}}
+{"id": "jq:1548", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 7, [1, 3, 5, 7]]]}}
+{"id": "jq:1553", "result": {"oracle_pass": true, "timeout": false, "values": ["number (123) cannot be searched, as it is not a string"]}}
+{"id": "jq:1557", "result": {"oracle_pass": true, "timeout": false, "values": ["number (123) is not a string"]}}
+{"id": "jq:1563", "result": {"oracle_pass": true, "timeout": false, "values": [["", "", "", "a", "a", "abc", "abc", "abc", "abc"], ["", "", "", "a", "a ", "abc", "abc  ", "abc", "abc  "], ["", "", "", "a", " a", "abc", "  abc", "  abc", "abc"]]}}
+{"id": "jq:1569", "result": {"oracle_pass": true, "timeout": false, "values": ["abc", "abc\t\n\u000b\f\r \u0085\u00a0\u1680\u2000\u2001\u2002\u2003\u2004\u2005\u2006\u2007\u2008\u2009\u200a\u2028\u2029\u202f\u205f\u3000", "\t\n\u000b\f\r \u0085\u00a0\u1680\u2000\u2001\u2002\u2003\u2004\u2005\u2006\u2007\u2008\u2009\u200a\u2028\u2029\u202f\u205f\u3000abc"]}}
+{"id": "jq:1575", "result": {"oracle_pass": true, "timeout": false, "values": ["trim input must be a string", "trim input must be a string", "trim input must be a string"]}}
+{"id": "jq:1581", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 6]]}}
+{"id": "jq:1585", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 8]]}}
+{"id": "jq:1589", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:1593", "result": {"oracle_pass": true, "timeout": false, "values": [[3, 9, 14]]}}
+{"id": "jq:1597", "result": {"oracle_pass": true, "timeout": false, "values": [14]}}
+{"id": "jq:1601", "result": {"oracle_pass": true, "timeout": false, "values": ["\u6b63"]}}
+{"id": "jq:1605", "result": {"oracle_pass": true, "timeout": false, "values": [[2, 3]]}}
+{"id": "jq:1609", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2]]}}
+{"id": "jq:1613", "result": {"oracle_pass": true, "timeout": false, "values": [[["a", " bc", " def", " ghij", " jklmn", " a", "b", " c", "d", " e", "f"], ["a", "b", "c", "d", " e", "f", "g", "h"]]]}}
+{"id": "jq:1617", "result": {"oracle_pass": true, "timeout": false, "values": [[["a", "bc", "def", "ghij", "jklmn", "a,b", "c,d", "e,f"], ["a,b,c,d", "e,f,g,h"]]]}}
+{"id": "jq:1621", "result": {"oracle_pass": true, "timeout": false, "values": [["aaa", "ababab", "abcabcabc"]]}}
+{"id": "jq:1625", "result": {"oracle_pass": true, "timeout": false, "values": [[null, null, "", "", "abc", "abc", "abcabcabc", "abcabcabcabcabcabcabcabcabcabc"]]}}
+{"id": "jq:1629", "result": {"oracle_pass": true, "timeout": false, "values": [[null, null]]}}
+{"id": "jq:1633", "result": {"oracle_pass": true, "timeout": false, "values": [["abcabcabca", "cabcabcabc"]]}}
+{"id": "jq:1637", "result": {"oracle_pass": true, "timeout": false, "values": [""]}}
+{"id": "jq:1641", "result": {"oracle_pass": true, "timeout": false, "values": ["Repeat string result too long"]}}
+{"id": "jq:1645", "result": {"oracle_pass": true, "timeout": false, "values": [[["a", " bc", " def", " ghij", " jklmn", " a", "b", " c", "d", " e", "f"], ["a", "b", "c", "d", " e", "f", "g", "h"]]]}}
+{"id": "jq:1649", "result": {"oracle_pass": true, "timeout": false, "values": [[["a", "bc", "def", "ghij", "jklmn", "a,b", "c,d", "e,f"], ["a,b,c,d", "e,f,g,h"]]]}}
+{"id": "jq:1653", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true, true, false, false]]}}
+{"id": "jq:1657", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true, false]]}}
+{"id": "jq:1661", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true, false]]}}
+{"id": "jq:1665", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:1669", "result": {"oracle_pass": true, "timeout": false, "values": [false]}}
+{"id": "jq:1673", "result": {"oracle_pass": true, "timeout": false, "values": [[null, null, false, true, 2, 10, 42, "ab", "abc", "abcd", "hello", [2, 5, 3, 11], [2, 5, 6], [2, 6], [3, 10], {}, {"a": 42}, {"a": 42, "b": 2}, {"a": [], "b": 1}]]}}
+{"id": "jq:1677", "result": {"oracle_pass": true, "timeout": false, "values": [[{"a": 0, "b": 2, "c": 43}, {"a": 1, "b": 4, "c": 14}, {"a": 1, "b": 4, "c": 3}, {"a": 4, "b": 1, "c": 3}], [{"a": 0, "b": 2, "c": 43}, {"a": 1, "b": 4, "c": 14}, {"a": 1, "b": 4, "c": 3}, {"a": 4, "b": 1, "c": 3}], [{"a": 4, "b": 1, "c": 3}, {"a": 0, "b": 2, "c": 43}, {"a": 1, "b": 4, "c": 3}, {"a": 1, "b": 4, "c": 14}], [[{"a": 4, "b": 1, "c": 3}], [{"a": 0, "b": 2, "c": 43}], [{"a": 1, "b": 4, "c": 14}, {"a": 1, "b": 4, "c": 3}]], [[{"a": 1, "b": 4, "c": 14}, {"a": 0, "b": 2, "c": 43}], [{"a": 4, "b": 1, "c": 3}, {"a": 1, "b": 4, "c": 3}]]]}}
+{"id": "jq:1685", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3, 5]]}}
+{"id": "jq:1689", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:1693", "result": {"oracle_pass": true, "timeout": false, "values": [[[1, 3, "a"], [4, 2, "a"], [3, 1, "a"], [2, 4, "a"], [4, 2, "a"], [1, 3, "a"]]]}}
+{"id": "jq:1697", "result": {"oracle_pass": true, "timeout": false, "values": [[null, null, null, null]]}}
+{"id": "jq:1701", "result": {"oracle_pass": true, "timeout": false, "values": [4]}}
+{"id": "jq:1705", "result": {"oracle_pass": true, "timeout": false, "values": [{"error": "no, it's OK"}]}}
+{"id": "jq:1709", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": 999}]}}
+{"id": "jq:1713", "result": {"oracle_pass": true, "timeout": false, "values": [[{"key": "a", "value": 1}, {"key": "b", "value": 2}]]}}
+{"id": "jq:1717", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": 1, "b": 2, "c": 3, "d": 4}]}}
+{"id": "jq:1721", "result": {"oracle_pass": true, "timeout": false, "values": [{"KEY_a": 1, "KEY_b": 2}]}}
+{"id": "jq:1725", "result": {"oracle_pass": true, "timeout": false, "values": [[true, false]]}}
+{"id": "jq:1729", "result": {"oracle_pass": true, "timeout": false, "values": [[false, true]]}}
+{"id": "jq:1733", "result": {"oracle_pass": true, "timeout": false, "values": [false]}}
+{"id": "jq:1737", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 2]]}}
+{"id": "jq:1741", "result": {"oracle_pass": true, "timeout": false, "values": [null]}}
+{"id": "jq:1745", "result": {"oracle_pass": true, "timeout": false, "values": [[[1], [1], [1, 2], [1, 2], [1, 2]]]}}
+{"id": "jq:1751", "result": {"oracle_pass": true, "timeout": false, "values": [{"k": {"a": 0, "b": 2, "c": 3}}]}}
+{"id": "jq:1755", "result": {"oracle_pass": true, "timeout": false, "values": [{"hello": 1, "k": {"a": 0, "b": 2, "c": 3}}]}}
+{"id": "jq:1759", "result": {"oracle_pass": true, "timeout": false, "values": [{"hello": {"x": 1}, "k": {"a": 0, "b": 2, "c": 3}}]}}
+{"id": "jq:1763", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": {"b": 2}, "c": {"d": 3, "f": 9}, "e": 5}]}}
+{"id": "jq:1767", "result": {"oracle_pass": true, "timeout": false, "values": [[[], [3, []]]]}}
+{"id": "jq:1771", "result": {"oracle_pass": true, "timeout": false, "values": [[{}]]}}
+{"id": "jq:1775", "result": {"oracle_pass": true, "timeout": false, "values": [[[], [3, []], {}]]}}
+{"id": "jq:1779", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, "foo", true, false, null]]}}
+{"id": "jq:1783", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, "foo", [], [3, []], {}, true, false]]}}
+{"id": "jq:1787", "result": {"oracle_pass": true, "timeout": false, "values": [[true, false]]}}
+{"id": "jq:1791", "result": {"oracle_pass": true, "timeout": false, "values": [[null]]}}
+{"id": "jq:1795", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 2, 3]]}}
+{"id": "jq:1799", "result": {"oracle_pass": true, "timeout": false, "values": [[0, [1], [[2]], [[[3]]]]]}}
+{"id": "jq:1803", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 2, [3]]]}}
+{"id": "jq:1807", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 2, 1, [3], 2]]}}
+{"id": "jq:1811", "result": {"oracle_pass": true, "timeout": false, "values": ["flatten depth must not be negative"]}}
+{"id": "jq:1815", "result": {"oracle_pass": true, "timeout": false, "values": [[[1, 2], [null, 3]]]}}
+{"id": "jq:1819", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:1823", "result": {"oracle_pass": true, "timeout": false, "values": ["USEFUL BUT NOT FOR \u00e9"]}}
+{"id": "jq:1827", "result": {"oracle_pass": true, "timeout": false, "values": [-1, 0, 1, 2, -4]}}
+{"id": "jq:1835", "result": {"oracle_pass": true, "timeout": false, "values": [1]}}
+{"id": "jq:1839", "result": {"oracle_pass": true, "timeout": false, "values": [["KO", "string (\"aa\") cannot be searched from"]]}}
+{"id": "jq:1843", "result": {"oracle_pass": true, "timeout": false, "values": ["2015-03-05T23:51:47Z"]}}
+{"id": "jq:1847", "result": {"oracle_pass": true, "timeout": false, "values": ["Tuesday, June 30, 2015"]}}
+{"id": "jq:1851", "result": {"oracle_pass": true, "timeout": false, "values": ["2024-03-15T00:00:00Z"]}}
+{"id": "jq:1855", "result": {"oracle_pass": true, "timeout": false, "values": [1726876800]}}
+{"id": "jq:1859", "result": {"oracle_pass": true, "timeout": false, "values": [[2015, 2, 5, 23, 51, 47, 4, 63]]}}
+{"id": "jq:1863", "result": {"oracle_pass": true, "timeout": false, "values": [47.25]}}
+{"id": "jq:1868", "result": {"oracle_pass": true, "timeout": false, "values": ["strftime/1 requires parsed datetime inputs"]}}
+{"id": "jq:1872", "result": {"oracle_pass": true, "timeout": false, "values": ["strflocaltime/1 requires parsed datetime inputs"]}}
+{"id": "jq:1876", "result": {"oracle_pass": true, "timeout": false, "values": ["mktime requires parsed datetime inputs"]}}
+{"id": "jq:1881", "result": {"oracle_pass": true, "timeout": false, "values": [["KO", "strftime/1 requires a string format"]]}}
+{"id": "jq:1885", "result": {"oracle_pass": true, "timeout": false, "values": [["KO", "strflocaltime/1 requires a string format"]]}}
+{"id": "jq:1889", "result": {"oracle_pass": true, "timeout": false, "values": [[[2015, 2, 5, 23, 51, 47, 4, 63], 1425599507]]}}
+{"id": "jq:1895", "result": {"oracle_pass": true, "timeout": false, "values": [[2037, 1, 11, 1, 2, 3, 3, 41]]}}
+{"id": "jq:1900", "result": {"oracle_pass": true, "timeout": false, "values": [["a", "b", "c", "a"]]}}
+{"id": "jq:1904", "result": {"oracle_pass": true, "timeout": false, "values": [[0, "acmehbah"]]}}
+{"id": "jq:1908", "result": {"oracle_pass": true, "timeout": false, "values": [[0, "acmehbah"]]}}
+{"id": "jq:1912", "result": {"oracle_pass": true, "timeout": false, "values": ["is a test;is too;is a test;is too"]}}
+{"id": "jq:1917", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": [{"that": "is too", "this": "is a test"}], "b": [{"that": "is too", "this": "is a test"}]}]}}
+{"id": "jq:1921", "result": {"oracle_pass": true, "timeout": false, "values": [2]}}
+{"id": "jq:1925", "result": {"oracle_pass": true, "timeout": false, "values": [3]}}
+{"id": "jq:1929", "result": {"oracle_pass": true, "timeout": false, "values": [[2, 3]]}}
+{"id": "jq:1933", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:1939", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:1945", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:1951", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:1957", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:1963", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:1969", "result": {"oracle_pass": true, "timeout": false, "values": [{"defs": ["a/0", "c/0"], "deps": [{"as": "foo", "is_data": false, "relpath": "a"}, {"as": "d", "is_data": false, "relpath": "d", "search": "./"}, {"as": "d2", "is_data": false, "relpath": "d", "search": "./"}, {"as": "e", "is_data": false, "relpath": "e", "search": "./../lib/jq"}, {"as": "f", "is_data": false, "relpath": "f", "search": "./../lib/jq"}, {"as": "d", "is_data": true, "relpath": "data"}], "whatever": null}]}}
+{"id": "jq:1973", "result": {"oracle_pass": true, "timeout": false, "values": [6]}}
+{"id": "jq:1977", "result": {"oracle_pass": true, "timeout": false, "values": [2]}}
+{"id": "jq:1981", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:1987", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:1993", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:1997", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"very-long-long-long-long...\") cannot be negated"]}}
+{"id": "jq:2001", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"very-long-long-long-long...\") and string (\"very-long-long-long-long...\") cannot be subtracted"]}}
+{"id": "jq:2005", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"\u2606\u2606\u2606\u2606\u2606\u2606\u2606\u2606\") cannot be negated", "string (\"xx\u2606\u2606\u2606\u2606\u2606\u2606\u2606\u2606\") cannot be negated", "string (\"xxxx\u2606\u2606\u2606\u2606\u2606\u2606...\") cannot be negated", "string (\"xxxxxx\u2606\u2606\u2606\u2606\u2606\u2606...\") cannot be negated", "string (\"xxxxxxxx\u2606\u2606\u2606\u2606\u2606...\") cannot be negated", "string (\"xxxxxxxxxx\u2606\u2606\u2606\u2606...\") cannot be negated"]}}
+{"id": "jq:2014", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2018", "result": {"oracle_pass": true, "timeout": false, "values": ["1,2,true,false,3.4"]}}
+{"id": "jq:2022", "result": {"oracle_pass": true, "timeout": false, "values": ["", "", ",", ",,"]}}
+{"id": "jq:2029", "result": {"oracle_pass": true, "timeout": false, "values": ["a,", ",a"]}}
+{"id": "jq:2034", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"1,2,\") and object ({\"a\":{\"b\":{\"c\":33}}}) cannot be added"]}}
+{"id": "jq:2038", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"1,2,\") and array ([3,4,5]) cannot be added"]}}
+{"id": "jq:2042", "result": {"oracle_pass": true, "timeout": false, "values": [{"and": 1, "as": 7, "catch": 12, "def": 8, "elif": 5, "else": 4, "end": 6, "foreach": 10, "if": 0, "import": 14, "include": 15, "label": 13, "module": 16, "or": 2, "reduce": 9, "then": 3, "try": 11}]}}
+{"id": "jq:2046", "result": {"oracle_pass": true, "timeout": false, "values": ["number (1) and number (0) cannot be divided because the divisor is zero"]}}
+{"id": "jq:2050", "result": {"oracle_pass": true, "timeout": false, "values": ["number (1) and number (0) cannot be divided because the divisor is zero"]}}
+{"id": "jq:2054", "result": {"oracle_pass": true, "timeout": false, "values": ["number (0) and number (0) cannot be divided because the divisor is zero"]}}
+{"id": "jq:2058", "result": {"oracle_pass": true, "timeout": false, "values": ["number (1) and number (0) cannot be divided (remainder) because the divisor is zero"]}}
+{"id": "jq:2062", "result": {"oracle_pass": true, "timeout": false, "values": ["number (1) and number (0) cannot be divided (remainder) because the divisor is zero"]}}
+{"id": "jq:2067", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2071", "result": {"oracle_pass": true, "timeout": false, "values": []}}
+{"id": "jq:2074", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:2080", "result": {"compile_failure": true, "oracle_pass": true, "timeout": false}}
+{"id": "jq:2086", "result": {"oracle_pass": true, "timeout": false, "values": []}}
+{"id": "jq:2089", "result": {"oracle_pass": true, "timeout": false, "values": [{"0": [0, "foo0"], "1": [1, "foo1"], "2": [2, "foo2"], "3": [3, "foo3"], "4": [4, "foo4"]}]}}
+{"id": "jq:2093", "result": {"oracle_pass": true, "timeout": false, "values": [[[[5, "foo"], null], [[3, "bar"], [3, "efg"]], [[1, "foobar"], [1, "bcd"]]]]}}
+{"id": "jq:2097", "result": {"oracle_pass": true, "timeout": false, "values": [true, true, true, true, true]}}
+{"id": "jq:2105", "result": {"oracle_pass": true, "timeout": false, "values": [false, true, false, false, true, false, false, false]}}
+{"id": "jq:2116", "result": {"oracle_pass": true, "timeout": false, "values": [false, false]}}
+{"id": "jq:2121", "result": {"oracle_pass": true, "timeout": false, "values": [false]}}
+{"id": "jq:2125", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2130", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": null, "b": "b"}]}}
+{"id": "jq:2135", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": {"b": 1}}]}}
+{"id": "jq:2139", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2143", "result": {"oracle_pass": true, "timeout": false, "values": [false]}}
+{"id": "jq:2147", "result": {"oracle_pass": true, "timeout": false, "values": [false]}}
+{"id": "jq:2152", "result": {"oracle_pass": true, "timeout": false, "values": [null]}}
+{"id": "jq:2157", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2161", "result": {"oracle_pass": true, "timeout": false, "values": [false]}}
+{"id": "jq:2165", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2169", "result": {"oracle_pass": true, "timeout": false, "values": [false]}}
+{"id": "jq:2190", "result": {"oracle_pass": true, "timeout": false, "values": [[true, true, true, true, true, true]]}}
+{"id": "jq:2196", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2200", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2204", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2211", "result": {"oracle_pass": true, "timeout": false, "values": [13911860366432382]}}
+{"id": "jq:2215", "result": {"oracle_pass": true, "timeout": false, "values": [13911860366432382]}}
+{"id": "jq:2219", "result": {"oracle_pass": true, "timeout": false, "values": [13911860366432382]}}
+{"id": "jq:2224", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2228", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2232", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2236", "result": {"oracle_pass": true, "timeout": false, "values": [1]}}
+{"id": "jq:2241", "result": {"oracle_pass": true, "timeout": false, "values": [[-9007199254740992, "-9007199254740992", true], [-9007199254740992, "-9007199254740992", true], [9007199254740992, "9007199254740992", true], [9007199254740992, "9007199254740992", true], [13911860366432392, "13911860366432392", true]]}}
+{"id": "jq:2250", "result": {"oracle_pass": true, "timeout": false, "values": ["abc"]}}
+{"id": "jq:2254", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 0, 10, 1.1]]}}
+{"id": "jq:2258", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 0, 10, 1.1]]}}
+{"id": "jq:2262", "result": {"oracle_pass": true, "timeout": false, "values": [[true]]}}
+{"id": "jq:2267", "result": {"oracle_pass": true, "timeout": false, "values": [[0.1, 1000000000000000002]]}}
+{"id": "jq:2271", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2275", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2281", "result": {"oracle_pass": true, "timeout": false, "values": [123]}}
+{"id": "jq:2285", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 1, 2, 3, 4, 5]]}}
+{"id": "jq:2289", "result": {"oracle_pass": true, "timeout": false, "values": [96]}}
+{"id": "jq:2293", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": 4, "and": 2, "foreach": 1, "or": 3}]}}
+{"id": "jq:2297", "result": {"oracle_pass": true, "timeout": false, "values": [[10, 19, 27, 34]]}}
+{"id": "jq:2304", "result": {"oracle_pass": true, "timeout": false, "values": [{"__loc__": {"file": "<top-level>", "line": 1}, "a": [1, 2, 3], "c": {"hi": "hey"}}]}}
+{"id": "jq:2308", "result": {"oracle_pass": true, "timeout": false, "values": [{"2": 4, "3": 5, "as": 8, "foo": 7, "if": 6, "x": 1}]}}
+{"id": "jq:2315", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2319", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": null}]}}
+{"id": "jq:2324", "result": {"oracle_pass": true, "timeout": false, "values": [true, true, "Invalid numeric literal at EOF at line 1, column 4 (while parsing 'NaN1')", "Invalid numeric literal at EOF at line 1, column 5 (while parsing 'NaN10')", "Invalid numeric literal at EOF at line 1, column 6 (while parsing 'NaN100')", "Invalid numeric literal at EOF at line 1, column 7 (while parsing 'NaN1000')", "Invalid numeric literal at EOF at line 1, column 8 (while parsing 'NaN10000')", "Invalid numeric literal at EOF at line 1, column 9 (while parsing 'NaN100000')"]}}
+{"id": "jq:2337", "result": {"oracle_pass": true, "timeout": false, "values": ["break"]}}
+{"id": "jq:2341", "result": {"oracle_pass": true, "timeout": false, "values": [1]}}
+{"id": "jq:2346", "result": {"oracle_pass": true, "timeout": false, "values": ["caught just right"]}}
+{"id": "jq:2350", "result": {"oracle_pass": true, "timeout": false, "values": ["hi there!"]}}
+{"id": "jq:2354", "result": {"oracle_pass": true, "timeout": false, "values": ["hi there!", "caught outside ho"]}}
+{"id": "jq:2359", "result": {"oracle_pass": true, "timeout": false, "values": ["hi there!"]}}
+{"id": "jq:2363", "result": {"oracle_pass": true, "timeout": false, "values": ["inner catch foo"]}}
+{"id": "jq:2367", "result": {"oracle_pass": true, "timeout": false, "values": ["outer catch inner catch foo"]}}
+{"id": "jq:2372", "result": {"oracle_pass": true, "timeout": false, "values": [null]}}
+{"id": "jq:2377", "result": {"oracle_pass": true, "timeout": false, "values": [{"foo": "bar"}]}}
+{"id": "jq:2382", "result": {"oracle_pass": true, "timeout": false, "values": [2]}}
+{"id": "jq:2386", "result": {"oracle_pass": true, "timeout": false, "values": [2]}}
+{"id": "jq:2390", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 3, 6.7, 0.89, -876, 5.43, 21]]}}
+{"id": "jq:2395", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2403", "result": {"oracle_pass": true, "timeout": false, "values": [[65533, 0, 1, 2, 3, 1114111, 65533, 55295, 65533, 65533, 57344, 1, 1]]}}
+{"id": "jq:2407", "result": {"oracle_pass": true, "timeout": false, "values": [["implode input must be an array", "string (\"a\") can't be imploded, unicode codepoint needs to be numeric", "number (null) can't be imploded, unicode codepoint needs to be numeric"]]}}
+{"id": "jq:2411", "result": {"oracle_pass": true, "timeout": false, "values": ["Cannot index number with string (\"\")"]}}
+{"id": "jq:2416", "result": {"oracle_pass": true, "timeout": false, "values": [{"x": 0}]}}
+{"id": "jq:2420", "result": {"oracle_pass": true, "timeout": false, "values": [1]}}
+{"id": "jq:2425", "result": {"oracle_pass": true, "timeout": false, "values": [[{"x": 0}, 1]]}}
+{"id": "jq:2430", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": 1}]}}
+{"id": "jq:2435", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3]]}}
+{"id": "jq:2439", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3]]}}
+{"id": "jq:2443", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3]]}}
+{"id": "jq:2447", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2, 3, 4, 5, 6, 7, 8, 9]]}}
+{"id": "jq:2451", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:2455", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 1, 1]]}}
+{"id": "jq:2459", "result": {"oracle_pass": true, "timeout": false, "values": [[0, 5, 2, 3, 4]]}}
+{"id": "jq:2463", "result": {"oracle_pass": true, "timeout": false, "values": [[0]]}}
+{"id": "jq:2467", "result": {"oracle_pass": true, "timeout": false, "values": [[1, 2]]}}
+{"id": "jq:2471", "result": {"oracle_pass": true, "timeout": false, "values": [null]}}
+{"id": "jq:2475", "result": {"oracle_pass": true, "timeout": false, "values": ["Cannot set array element at NaN index"]}}
+{"id": "jq:2479", "result": {"oracle_pass": true, "timeout": false, "values": ["Cannot update string slices"]}}
+{"id": "jq:2483", "result": {"oracle_pass": true, "timeout": false, "values": [[0, "xyz", 4, 5, 6, 7, 8, 9]]}}
+{"id": "jq:2487", "result": {"oracle_pass": true, "timeout": false, "values": ["Cannot index string with number (1.5)"]}}
+{"id": "jq:2494", "result": {"oracle_pass": true, "timeout": false, "values": [["ko", "Cannot index object with number (1)"]]}}
+{"id": "jq:2498", "result": {"oracle_pass": true, "timeout": false, "values": ["Invalid string literal; expected \", but got ' at line 1, column 5 (while parsing '{'a': 123}')"]}}
+{"id": "jq:2504", "result": {"oracle_pass": true, "timeout": false, "values": ["ok", "ok"]}}
+{"id": "jq:2509", "result": {"oracle_pass": true, "timeout": false, "values": ["ok", "ok"]}}
+{"id": "jq:2516", "result": {"oracle_pass": true, "timeout": false, "values": [["ko", "startswith() requires string inputs"], ["ko", "startswith() requires string inputs"], ["ok", ""], ["ko", "startswith() requires string inputs"]]}}
+{"id": "jq:2523", "result": {"oracle_pass": true, "timeout": false, "values": [["ko", "endswith() requires string inputs"], ["ko", "endswith() requires string inputs"], ["ok", ""], ["ko", "endswith() requires string inputs"]]}}
+{"id": "jq:2533", "result": {"oracle_pass": true, "timeout": false, "values": [["KO", "Cannot update field at array index of array"]]}}
+{"id": "jq:2538", "result": {"oracle_pass": true, "timeout": false, "values": [1, 3, 2, 4]}}
+{"id": "jq:2548", "result": {"oracle_pass": true, "timeout": false, "values": ["", ""]}}
+{"id": "jq:2558", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "jq:2563", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2568", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2573", "result": {"oracle_pass": true, "timeout": false, "values": [[0]]}}
+{"id": "jq:2577", "result": {"oracle_pass": true, "timeout": false, "values": ["Path too deep"]}}
+{"id": "jq:2581", "result": {"oracle_pass": true, "timeout": false, "values": [null]}}
+{"id": "jq:2585", "result": {"oracle_pass": true, "timeout": false, "values": ["Path too deep"]}}
+{"id": "jq:2589", "result": {"oracle_pass": true, "timeout": false, "values": [null]}}
+{"id": "jq:2593", "result": {"oracle_pass": true, "timeout": false, "values": ["Path too deep"]}}
+{"id": "jq:2598", "result": {"oracle_pass": true, "timeout": false, "values": [true]}}
+{"id": "jq:2602", "result": {"oracle_pass": true, "timeout": false, "values": ["Containment check too deep"]}}
+{"id": "jq:2607", "result": {"oracle_pass": true, "timeout": false, "values": [1]}}
+{"id": "jq:2611", "result": {"oracle_pass": true, "timeout": false, "values": ["Object merge too deep"]}}
+{"id": "jq:2616", "result": {"oracle_pass": true, "timeout": false, "values": ["Equality check too deep"]}}
+{"id": "jq:2621", "result": {"oracle_pass": true, "timeout": false, "values": ["Comparison too deep"]}}
+{"id": "jq:2625", "result": {"oracle_pass": true, "timeout": false, "values": ["Comparison too deep"]}}
+{"id": "jq:2629", "result": {"oracle_pass": true, "timeout": false, "values": ["Comparison too deep"]}}
+{"id": "jq:2633", "result": {"oracle_pass": true, "timeout": false, "values": ["Comparison too deep"]}}
+{"id": "onig:2", "result": {"oracle_pass": true, "timeout": false, "values": [[{"captures": [{"length": 0, "name": null, "offset": -1, "string": null}], "length": 0, "offset": 0, "string": ""}, {"captures": [{"length": 0, "name": null, "offset": -1, "string": null}], "length": 0, "offset": 1, "string": ""}, {"captures": [{"length": 0, "name": null, "offset": -1, "string": null}], "length": 0, "offset": 2, "string": ""}, {"captures": [{"length": 0, "name": null, "offset": -1, "string": null}], "length": 0, "offset": 3, "string": ""}]]}}
+{"id": "onig:6", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "onig:10", "result": {"oracle_pass": true, "timeout": false, "values": [[{"captures": [], "length": 0, "offset": 0, "string": ""}, {"captures": [], "length": 0, "offset": 1, "string": ""}, {"captures": [], "length": 0, "offset": 2, "string": ""}]]}}
+{"id": "onig:14", "result": {"oracle_pass": true, "timeout": false, "values": [[]]}}
+{"id": "onig:18", "result": {"oracle_pass": true, "timeout": false, "values": [[{"captures": [{"length": 3, "name": null, "offset": 4, "string": "bar"}], "length": 3, "offset": 4, "string": "bar"}]]}}
+{"id": "onig:23", "result": {"oracle_pass": true, "timeout": false, "values": [[{"captures": [], "length": 3, "offset": 3, "string": "bar"}]]}}
+{"id": "onig:28", "result": {"oracle_pass": true, "timeout": false, "values": [[{"captures": [], "length": 4, "offset": 2, "string": "ba\u0304r"}]]}}
+{"id": "onig:32", "result": {"oracle_pass": true, "timeout": false, "values": [[{"captures": [], "length": 2, "offset": 0, "string": "a\u0304"}]]}}
+{"id": "onig:36", "result": {"oracle_pass": true, "timeout": false, "values": [[{"captures": [{"length": 3, "name": "bar123", "offset": 4, "string": "bar"}], "length": 11, "offset": 0, "string": "foo bar foo"}, {"captures": [{"length": 0, "name": "bar123", "offset": -1, "string": null}], "length": 8, "offset": 12, "string": "foo  foo"}]]}}
+{"id": "onig:41", "result": {"oracle_pass": true, "timeout": false, "values": [{"x": "a"}, {"x": null}, {"x": null}]}}
+{"id": "onig:47", "result": {"oracle_pass": true, "timeout": false, "values": [{"captures": [{"length": 1, "name": "x", "offset": 0, "string": "a"}], "length": 1, "offset": 0, "string": "a"}, {"captures": [{"length": 0, "name": "x", "offset": -1, "string": null}], "length": 1, "offset": 0, "string": "b"}, {"captures": [{"length": 0, "name": "x", "offset": -1, "string": null}], "length": 0, "offset": 0, "string": ""}]}}
+{"id": "onig:54", "result": {"oracle_pass": true, "timeout": false, "values": [{"x": "a"}, {"x": ""}, {"x": ""}]}}
+{"id": "onig:60", "result": {"oracle_pass": true, "timeout": false, "values": [{"captures": [{"length": 1, "name": "x", "offset": 0, "string": "a"}], "length": 1, "offset": 0, "string": "a"}, {"captures": [{"length": 0, "name": "x", "offset": 0, "string": ""}], "length": 1, "offset": 0, "string": "b"}, {"captures": [{"length": 0, "name": "x", "offset": 0, "string": ""}], "length": 0, "offset": 0, "string": ""}]}}
+{"id": "onig:67", "result": {"oracle_pass": true, "timeout": false, "values": [[false]]}}
+{"id": "onig:71", "result": {"oracle_pass": true, "timeout": false, "values": [[true]]}}
+{"id": "onig:75", "result": {"oracle_pass": true, "timeout": false, "values": [{"a": "xyzzy", "n": "14"}]}}
+{"id": "onig:84", "result": {"oracle_pass": true, "timeout": false, "values": [["a,b:c, d, e,f", ":a,b, c, d, e,f, "]]}}
+{"id": "onig:88", "result": {"oracle_pass": true, "timeout": false, "values": ["Head=a Tail=bcdef"]}}
+{"id": "onig:92", "result": {"oracle_pass": true, "timeout": false, "values": [["a,b:c:d:e,f", ":a,b:c:d:e,f:"]]}}
+{"id": "onig:96", "result": {"oracle_pass": true, "timeout": false, "values": ["a:1;b:2;"]}}
+{"id": "onig:100", "result": {"oracle_pass": true, "timeout": false, "values": ["bbbbb"]}}
+{"id": "onig:104", "result": {"oracle_pass": true, "timeout": false, "values": [""]}}
+{"id": "onig:108", "result": {"oracle_pass": true, "timeout": false, "values": ["a"]}}
+{"id": "onig:112", "result": {"oracle_pass": true, "timeout": false, "values": ["a"]}}
+{"id": "onig:116", "result": {"oracle_pass": true, "timeout": false, "values": ["aaa"]}}
+{"id": "onig:120", "result": {"oracle_pass": true, "timeout": false, "values": ["aa"]}}
+{"id": "onig:124", "result": {"oracle_pass": true, "timeout": false, "values": ["a"]}}
+{"id": "onig:128", "result": {"oracle_pass": true, "timeout": false, "values": ["quux"]}}
+{"id": "onig:132", "result": {"oracle_pass": true, "timeout": false, "values": ["b"]}}
+{"id": "onig:136", "result": {"oracle_pass": true, "timeout": false, "values": ["baa"]}}
+{"id": "onig:141", "result": {"oracle_pass": true, "timeout": false, "values": [["b", "c"]]}}
+{"id": "onig:145", "result": {"oracle_pass": true, "timeout": false, "values": [[", ", ", ", ", ", ", ", ", ", ", ", ", ", ", "]]}}
+{"id": "onig:149", "result": {"oracle_pass": true, "timeout": false, "values": [[[["a:b, c, d, e,f"], ["a:b:c:d:e:f"], [",", ", ", ", ", ", ", ","]], [[":a,b, c, d, e,f, "], [":a:b:c:d:e:f:"], [", ", ",", ", ", ", ", ", ", ",", ", "]]]]}}
+{"id": "onig:153", "result": {"oracle_pass": true, "timeout": false, "values": [[[["a,b:c, d, e,f"], ["a,b:c:d:e,f"], [", ", ", ", ", "]], [[":a,b, c, d, e,f, "], [":a,b:c:d:e,f:"], [", ", ", ", ", ", ", ", ", "]]]]}}
+{"id": "onig:157", "result": {"oracle_pass": true, "timeout": false, "values": [["bBb", "b", "BBB", "bbb"]]}}
+{"id": "onig:162", "result": {"oracle_pass": true, "timeout": false, "values": ["+A-+a-"]}}
+{"id": "onig:166", "result": {"oracle_pass": true, "timeout": false, "values": ["a1 b2 CD"]}}
+{"id": "onig:170", "result": {"oracle_pass": true, "timeout": false, "values": ["aBC dEF"]}}
+{"id": "onig:174", "result": {"oracle_pass": true, "timeout": false, "values": ["ZfooZbarZ"]}}
+{"id": "onig:179", "result": {"oracle_pass": true, "timeout": false, "values": ["\u2019!"]}}
+{"id": "onig:183", "result": {"oracle_pass": true, "timeout": false, "values": [["b", "c"]]}}
+{"id": "onig:187", "result": {"oracle_pass": true, "timeout": false, "values": [["AB", "aB", "cB"]]}}
+{"id": "onig:191", "result": {"oracle_pass": true, "timeout": false, "values": [["AB", "ab", "cc"]]}}
+{"id": "onig:196", "result": {"oracle_pass": true, "timeout": false, "values": [["", "a", "b", ""]]}}
+{"id": "onig:200", "result": {"oracle_pass": true, "timeout": false, "values": [["ab"]]}}
+{"id": "onig:204", "result": {"oracle_pass": true, "timeout": false, "values": [["", "b", "BB", "b", ""]]}}
+{"id": "onig:208", "result": {"oracle_pass": true, "timeout": false, "values": [["a", "AA", "a", "A"]]}}
+{"id": "base64:4", "result": {"oracle_pass": true, "timeout": false, "values": [""]}}
+{"id": "base64:8", "result": {"oracle_pass": true, "timeout": false, "values": ["PD4mJyIJ"]}}
+{"id": "base64:13", "result": {"oracle_pass": true, "timeout": false, "values": ["<>&'\"\t"]}}
+{"id": "base64:18", "result": {"oracle_pass": true, "timeout": false, "values": ["Zm/Ds2Jhcgo="]}}
+{"id": "base64:22", "result": {"oracle_pass": true, "timeout": false, "values": [""]}}
+{"id": "base64:26", "result": {"oracle_pass": true, "timeout": false, "values": [""]}}
+{"id": "base64:30", "result": {"oracle_pass": true, "timeout": false, "values": ["fo\u00f3bar\n"]}}
+{"id": "base64:35", "result": {"oracle_pass": true, "timeout": false, "values": ["qixbaz\n"]}}
+{"id": "base64:40", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"Not base64 data\") is not valid base64 data"]}}
+{"id": "base64:45", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"QUJDa\") trailing base64 byte found"]}}
+{"id": "uri:6", "result": {"oracle_pass": true, "timeout": false, "values": [""]}}
+{"id": "uri:10", "result": {"oracle_pass": true, "timeout": false, "values": ["%08%09%0A%0C%0D%22%5C"]}}
+{"id": "uri:14", "result": {"oracle_pass": true, "timeout": false, "values": ["%2C-.%2F09%3A%3B%3C%3D%3E%3F%40AZ%5B%5C%5D%5E_%60az%7B%7C%7D~%7F"]}}
+{"id": "uri:18", "result": {"oracle_pass": true, "timeout": false, "values": ["a%20%CE%BC%20%E2%88%B0%20%F0%9F%98%8E"]}}
+{"id": "uri:22", "result": {"oracle_pass": true, "timeout": false, "values": ["a%00b%00c"]}}
+{"id": "uri:28", "result": {"oracle_pass": true, "timeout": false, "values": [""]}}
+{"id": "uri:32", "result": {"oracle_pass": true, "timeout": false, "values": ["\b\t\n\f\r\"\\"]}}
+{"id": "uri:36", "result": {"oracle_pass": true, "timeout": false, "values": [",-./09:;<=>?@AZ[\\]^_`az{|}~\u007f"]}}
+{"id": "uri:40", "result": {"oracle_pass": true, "timeout": false, "values": ["a \u03bc \u2230 \ud83d\ude0e"]}}
+{"id": "uri:44", "result": {"oracle_pass": true, "timeout": false, "values": ["a\u0000b\u0000c"]}}
+{"id": "uri:48", "result": {"oracle_pass": true, "timeout": false, "values": ["hello world"]}}
+{"id": "uri:52", "result": {"oracle_pass": true, "timeout": false, "values": ["Kn\u00e4ckebr\u00f6d"]}}
+{"id": "uri:56", "result": {"oracle_pass": true, "timeout": false, "values": ["\u00e4b\u00e7d\u00eb"]}}
+{"id": "uri:60", "result": {"oracle_pass": true, "timeout": false, "values": ["a\u0000b\u0000c"]}}
+{"id": "uri:65", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"abc%\") is not a valid uri encoding"]}}
+{"id": "uri:70", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"abc%f\") is not a valid uri encoding"]}}
+{"id": "uri:75", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"abc%g\") is not a valid uri encoding"]}}
+{"id": "uri:80", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"%FX%9F%98%8E\") is not a valid uri encoding"]}}
+{"id": "uri:85", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"%F0%93%81\") is not a valid uri encoding"]}}
+{"id": "uri:90", "result": {"oracle_pass": true, "timeout": false, "values": ["string (\"%F0%C0%81%8E\") is not a valid uri encoding"]}}
+{"id": "optional:4", "result": {"oracle_pass": true, "timeout": false, "values": [2147483648]}}
+{"id": "optional:9", "result": {"oracle_pass": true, "timeout": false, "values": ["Tuesday, June 30, 2015"]}}

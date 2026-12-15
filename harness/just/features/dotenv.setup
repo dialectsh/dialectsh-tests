@@ -1,0 +1,12 @@
+mkdir sub
+cat > .env <<'EOF'
+# c
+A=1
+export B = two
+C="q x\ny"
+D='s $A'
+E=$A-x
+Q=a #c
+R=${A}r
+S="${B}"
+EOF

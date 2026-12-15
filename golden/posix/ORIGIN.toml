@@ -1,0 +1,37 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "posix"
+generator = "python3 -I harness/run.py --record --suite posix"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "29995a58729d1ebee3936480f5a70d8a50324df630a7eac7dfafc6a7c5f66e21"
+cases_sha256 = "e36f2c6234a40d301e0129e62b2d97e9ac8f9a95b117917e7995f2f6368404e3"
+input_projects = ["freebsd-sh", "oils-spec", "mksh"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "freebsd-sh"
+origin = "freebsd-sh/ORIGIN.toml"
+license = "BSD-2-Clause AND BSD-3-Clause"
+manifest_sha256 = "99f559db1eff96e61610726270cc9ef6013009ff065d2c2b7becc0674bf29b47"
+
+[[inputs]]
+project = "oils-spec"
+origin = "oils-spec/ORIGIN.toml"
+license = "Apache-2.0"
+manifest_sha256 = "c89a15269733b32467a22d07f59d306306da17596ac5d77d3c7012f1f8b5cc63"
+
+[[inputs]]
+project = "mksh"
+origin = "mksh/ORIGIN.toml"
+license = "MirOS AND ISC"
+manifest_sha256 = "d5ab4cbe19b9b2154cd98b0f3fbe1c9ff4d2018dda39b6cf32553f5c97c0a655"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml", "manifest.jsonl", "contested-ids.json"]
+
+[coverage.sha256]
+"observations.jsonl" = "29995a58729d1ebee3936480f5a70d8a50324df630a7eac7dfafc6a7c5f66e21"
+"manifest.jsonl" = "30348cfdae3d5de311d1e1246045c2f08eb4836d4fadeb17533306103c7a3ecd"
+"contested-ids.json" = "b1c317717b1ebc439498eac35beac79a4c794c1e978d059547d7f702746b97ee"

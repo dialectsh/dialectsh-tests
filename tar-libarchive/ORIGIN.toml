@@ -1,0 +1,299 @@
+# SPDX-License-Identifier: MIT
+name = "tar-libarchive"
+upstream_git = "https://github.com/libarchive/libarchive"
+url = "https://www.libarchive.org/downloads/libarchive-3.8.1.tar.xz"
+sha256 = "19f917d42d530f98815ac824d90c7eaf648e9d9a50e4f309c812457ffa5496b5"
+ref = "v3.8.1"
+commit = "9525f90ca4bd14c7b335e2f8c84a4607b0af6bdf"
+commit_date = "2025-06-01T21:26:44+02:00"
+license = "BSD-2-Clause"
+license_files = ["COPYING"]
+notes = "Every mapped byte matches the hash-pinned upstream release and the owner vendor tree; no local changes. Release archive is authoritative; tag commit verified separately."
+imported = "2026-12-11"
+excluded = ["All upstream files outside the explicit mappings."]
+patches = []
+harnesses = ["harness/more_suites.py"]
+
+[[imports]]
+upstream = "COPYING"
+local = "COPYING"
+
+[[imports]]
+upstream = "libarchive/test/test_acl_pax_nfs4.tar.uu"
+local = "libarchive/test/test_acl_pax_nfs4.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_acl_pax_posix1e.tar.uu"
+local = "libarchive/test/test_acl_pax_posix1e.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_gtar_1.tar.uu"
+local = "libarchive/test/test_compat_gtar_1.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_gtar_2.tar.uu"
+local = "libarchive/test/test_compat_gtar_2.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lz4_1.tar.lz4.uu"
+local = "libarchive/test/test_compat_lz4_1.tar.lz4.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lz4_2.tar.lz4.uu"
+local = "libarchive/test/test_compat_lz4_2.tar.lz4.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lz4_3.tar.lz4.uu"
+local = "libarchive/test/test_compat_lz4_3.tar.lz4.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lz4_B4.tar.lz4.uu"
+local = "libarchive/test/test_compat_lz4_B4.tar.lz4.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lz4_B4BD.tar.lz4.uu"
+local = "libarchive/test/test_compat_lz4_B4BD.tar.lz4.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lz4_B4BDBX.tar.lz4.uu"
+local = "libarchive/test/test_compat_lz4_B4BDBX.tar.lz4.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lz4_B5.tar.lz4.uu"
+local = "libarchive/test/test_compat_lz4_B5.tar.lz4.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lz4_B5BD.tar.lz4.uu"
+local = "libarchive/test/test_compat_lz4_B5BD.tar.lz4.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lz4_B6.tar.lz4.uu"
+local = "libarchive/test/test_compat_lz4_B6.tar.lz4.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lz4_B6BD.tar.lz4.uu"
+local = "libarchive/test/test_compat_lz4_B6BD.tar.lz4.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lz4_B7.tar.lz4.uu"
+local = "libarchive/test/test_compat_lz4_B7.tar.lz4.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lz4_B7BD.tar.lz4.uu"
+local = "libarchive/test/test_compat_lz4_B7BD.tar.lz4.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lzop_1.tar.lzo.uu"
+local = "libarchive/test/test_compat_lzop_1.tar.lzo.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lzop_2.tar.lzo.uu"
+local = "libarchive/test/test_compat_lzop_2.tar.lzo.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_lzop_3.tar.lzo.uu"
+local = "libarchive/test/test_compat_lzop_3.tar.lzo.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_mac-1.tar.Z.uu"
+local = "libarchive/test/test_compat_mac-1.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_mac-2.tar.Z.uu"
+local = "libarchive/test/test_compat_mac-2.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_perl_archive_tar.tar.uu"
+local = "libarchive/test/test_compat_perl_archive_tar.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_plexus_archiver_tar.tar.uu"
+local = "libarchive/test/test_compat_plexus_archiver_tar.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_solaris_pax_sparse_1.pax.Z.uu"
+local = "libarchive/test/test_compat_solaris_pax_sparse_1.pax.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_solaris_pax_sparse_2.pax.Z.uu"
+local = "libarchive/test/test_compat_solaris_pax_sparse_2.pax.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_solaris_tar_acl.tar.uu"
+local = "libarchive/test/test_compat_solaris_tar_acl.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_star_acl_nfs4.tar.uu"
+local = "libarchive/test/test_compat_star_acl_nfs4.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_star_acl_posix1e.tar.uu"
+local = "libarchive/test/test_compat_star_acl_posix1e.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_tar_directory_1.tar.uu"
+local = "libarchive/test/test_compat_tar_directory_1.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_tar_hardlink_1.tar.uu"
+local = "libarchive/test/test_compat_tar_hardlink_1.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_uudecode_large.tar.Z.uu"
+local = "libarchive/test/test_compat_uudecode_large.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_zstd_1.tar.zst.uu"
+local = "libarchive/test/test_compat_zstd_1.tar.zst.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_compat_zstd_2.tar.zst.uu"
+local = "libarchive/test/test_compat_zstd_2.tar.zst.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_pax_filename_encoding.tar.uu"
+local = "libarchive/test/test_pax_filename_encoding.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_pax_xattr_header_all.tar.uu"
+local = "libarchive/test/test_pax_xattr_header_all.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_pax_xattr_header_libarchive.tar.uu"
+local = "libarchive/test/test_pax_xattr_header_libarchive.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_pax_xattr_header_schily.tar.uu"
+local = "libarchive/test/test_pax_xattr_header_schily.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_filter_grzip.tar.grz.uu"
+local = "libarchive/test/test_read_filter_grzip.tar.grz.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_filter_lrzip.tar.lrz.uu"
+local = "libarchive/test/test_read_filter_lrzip.tar.lrz.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_filter_lzop.tar.lzo.uu"
+local = "libarchive/test/test_read_filter_lzop.tar.lzo.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_filter_lzop_multiple_parts.tar.lzo.uu"
+local = "libarchive/test/test_read_filter_lzop_multiple_parts.tar.lzo.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_gtar_filename_cp866.tar.Z.uu"
+local = "libarchive/test/test_read_format_gtar_filename_cp866.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_gtar_filename_eucjp.tar.Z.uu"
+local = "libarchive/test/test_read_format_gtar_filename_eucjp.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_gtar_filename_koi8r.tar.Z.uu"
+local = "libarchive/test/test_read_format_gtar_filename_koi8r.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_gtar_redundant_L.tar.Z.uu"
+local = "libarchive/test/test_read_format_gtar_redundant_L.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_gtar_sparse_1_13.tar.uu"
+local = "libarchive/test/test_read_format_gtar_sparse_1_13.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_gtar_sparse_1_17.tar.uu"
+local = "libarchive/test/test_read_format_gtar_sparse_1_17.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_gtar_sparse_1_17_posix00.tar.uu"
+local = "libarchive/test/test_read_format_gtar_sparse_1_17_posix00.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_gtar_sparse_1_17_posix01.tar.uu"
+local = "libarchive/test/test_read_format_gtar_sparse_1_17_posix01.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_gtar_sparse_1_17_posix10.tar.uu"
+local = "libarchive/test/test_read_format_gtar_sparse_1_17_posix10.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_gtar_sparse_1_17_posix10_modified.tar.uu"
+local = "libarchive/test/test_read_format_gtar_sparse_1_17_posix10_modified.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_gtar_sparse_length.tar.Z.uu"
+local = "libarchive/test/test_read_format_gtar_sparse_length.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_gtar_sparse_skip_entry.tar.Z.uu"
+local = "libarchive/test/test_read_format_gtar_sparse_skip_entry.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_tar_concatenated.tar.uu"
+local = "libarchive/test/test_read_format_tar_concatenated.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_tar_empty_filename.tar.uu"
+local = "libarchive/test/test_read_format_tar_empty_filename.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_tar_empty_pax.tar.Z.uu"
+local = "libarchive/test/test_read_format_tar_empty_pax.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_tar_empty_with_gnulabel.tar.uu"
+local = "libarchive/test/test_read_format_tar_empty_with_gnulabel.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_tar_filename_koi8r.tar.Z.uu"
+local = "libarchive/test/test_read_format_tar_filename_koi8r.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_tar_invalid_pax_size.tar.uu"
+local = "libarchive/test/test_read_format_tar_invalid_pax_size.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_tar_mac_metadata_1.tar.uu"
+local = "libarchive/test/test_read_format_tar_mac_metadata_1.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_tar_pax_g_large.tar.uu"
+local = "libarchive/test/test_read_format_tar_pax_g_large.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_tar_pax_large_attr.tar.Z.uu"
+local = "libarchive/test/test_read_format_tar_pax_large_attr.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_tar_pax_negative_time.tar.uu"
+local = "libarchive/test/test_read_format_tar_pax_negative_time.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_ustar_filename_cp866.tar.Z.uu"
+local = "libarchive/test/test_read_format_ustar_filename_cp866.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_ustar_filename_eucjp.tar.Z.uu"
+local = "libarchive/test/test_read_format_ustar_filename_eucjp.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_format_ustar_filename_koi8r.tar.Z.uu"
+local = "libarchive/test/test_read_format_ustar_filename_koi8r.tar.Z.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_pax_empty_val_no_nl.tar.uu"
+local = "libarchive/test/test_read_pax_empty_val_no_nl.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_pax_xattr_rht_security_selinux.tar.uu"
+local = "libarchive/test/test_read_pax_xattr_rht_security_selinux.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_read_pax_xattr_schily.tar.uu"
+local = "libarchive/test/test_read_pax_xattr_schily.tar.uu"
+
+[[imports]]
+upstream = "libarchive/test/test_write_disk_mac_metadata.tar.gz.uu"
+local = "libarchive/test/test_write_disk_mac_metadata.tar.gz.uu"

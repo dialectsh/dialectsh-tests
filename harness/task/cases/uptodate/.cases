@@ -1,0 +1,16 @@
+$T build; $T build
+$T build; rm out.txt; $T build
+$T build; echo 'int c;' > src/a.c; $T build
+$T build; $T --force build
+$T build; $T --status build; echo st=$?
+$T --status build
+$T deep; $T deep; echo x > src/b.c; $T deep
+$T ts; $T ts; touch -d '2030-01-01' src/a.c; $T ts
+$T tsnogen; $T tsnogen
+$T st; $T st
+$T both; $T both
+$T none; $T none
+$T silentup; $T silentup
+$T withdep; $T withdep
+$T --dry build
+$T build; $T --dry build

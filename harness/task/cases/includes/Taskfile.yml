@@ -1,0 +1,40 @@
+version: '3'
+dotenv: ['.env']
+includes:
+  lib: ./lib
+  other:
+    taskfile: ./other.yml
+    vars: {GREET: hi}
+    internal: false
+tasks:
+  build:
+    desc: build it
+    sources: [src/*.c]
+    generates: [out.txt]
+    cmds:
+      - cat src/*.c > out.txt
+  ts:
+    method: timestamp
+    sources: [src/*.c]
+    generates: [ts.txt]
+    cmds:
+      - cat src/*.c > ts.txt
+  st:
+    status:
+      - test -f st.txt
+    cmds:
+      - touch st.txt
+  pre:
+    preconditions:
+      - test -f nofile
+      - sh: test -f nofile2
+        msg: "nofile2 missing"
+    cmds: [echo never]
+  args:
+    cmds:
+      - echo "args=[{{.CLI_ARGS}}]" $DOTV
+  vars:
+    vars:
+      V: '{{.V | default "dv"}}'
+    cmds:
+      - echo V={{.V}}

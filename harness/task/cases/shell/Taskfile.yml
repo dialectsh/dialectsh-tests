@@ -1,0 +1,28 @@
+version: '3'
+tasks:
+  a:
+    cmds:
+      - false; echo one-line-after
+  b:
+    cmds:
+      - false || echo or-ok
+      - if false; then echo no; fi; echo if-ok
+      - |
+        x=$(echo sub)
+        echo "x=$x"
+        f() { false; echo in-func; }
+        f
+  c:
+    cmds:
+      - a=(1 2 3); echo ${a[1]} ${#a[@]}
+      - echo $((2**10)) [[ x == x ]] && echo dbl
+      - '[[ abc == a* ]] && echo glob-match'
+      - echo {1..3}
+  d:
+    set: [pipefail]
+    cmds:
+      - false | true; echo pipe-not-reached
+  e:
+    cmds:
+      - false | true; echo pipe-ok
+      - exit 0; echo not-here

@@ -1,0 +1,11 @@
+cat > .env <<'EOF'
+Y=a#b
+Z=${NOPE}x
+  T  =  t
+U="a" #c
+V='x'y
+G='a
+b'
+X=1
+X=2
+EOF

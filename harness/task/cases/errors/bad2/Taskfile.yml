@@ -1,0 +1,8 @@
+version: '3'
+tasks:
+  badvar:
+    vars:
+      X:
+        nope: 1
+    cmds:
+      - echo x

@@ -1,0 +1,290 @@
+# SPDX-License-Identifier: MIT
+# Registry is documentation; run.py derives implemented suite names from the adapters.
+
+[[suites]]
+name = "bash-cases"
+ownership = "own MIT probes"
+unit = "case"
+cases = 255
+reference = "bash"
+scope = "Mirrored own dialectsh differential fixtures, using the snapshot comparison contract."
+
+[[suites]]
+name = "make-cases"
+ownership = "own MIT probes"
+unit = "case"
+cases = 94
+reference = "make"
+scope = "Mirrored own dialectsh differential fixtures, using the snapshot comparison contract."
+
+[[suites]]
+name = "just-features"
+ownership = "own MIT probes"
+unit = "case"
+cases = 880
+reference = "just"
+scope = "Mirrored own dialectsh differential fixtures, using the snapshot comparison contract."
+
+[[suites]]
+name = "nu-diff"
+ownership = "own MIT probes"
+unit = "case"
+cases = 1898
+reference = "nu"
+scope = "Mirrored own dialectsh differential fixtures, using the snapshot comparison contract."
+
+[[suites]]
+name = "nu-cases"
+ownership = "own MIT probes"
+unit = "case"
+cases = 1046
+reference = "nu"
+scope = "1046 nu-compatible probes. Fifteen production-only manual dialectsh expectations stay out of reference comparisons."
+
+[[suites]]
+name = "nu-conformance"
+ownership = "upstream / upstream build dependency"
+unit = "case"
+cases = 1441
+reference = "nu"
+scope = "1441 active Linux tests; pending/platform-specific tests excluded exactly as snapshot conf.py."
+
+[[suites]]
+name = "jq"
+ownership = "upstream / upstream build dependency"
+unit = "case"
+cases = 629
+reference = "jq"
+scope = "Five jq 1.8.2 files; JSON values and upstream compile-failure expectations; module fixtures included. CLI is used, and deeply nested invalid output is a failure, never a harness crash."
+
+[[suites]]
+name = "posix"
+ownership = "upstream / upstream build dependency"
+unit = "case"
+cases = 2213
+reference = "bash"
+scope = "Original 2920-case manifest, original exclusions/191 contested ids, 2213 selected. Judge stdout/status as the snapshot runner does."
+
+[[suites]]
+name = "zsh-ztst"
+ownership = "upstream / upstream build dependency"
+unit = "case"
+cases = 2110
+reference = "zsh"
+scope = "2110 independently run tests, original prep+stub evaluator. Reference build/static modules/TTY and stateful cross-test dependencies affect the reference ceiling."
+
+[[suites]]
+name = "make-upstream"
+ownership = "upstream / upstream build dependency"
+unit = "upstream driver file"
+cases = 136
+reference = "make"
+scope = "GNU make Perl driver per script file, with declared startup/version patch. Inner assertion counts are also reported."
+
+[[suites]]
+name = "bash-upstream"
+ownership = "upstream / upstream build dependency"
+unit = "upstream driver file"
+cases = 83
+reference = "bash"
+scope = "83 run-* drivers with recho/zecho/printenv/xcase helpers compiled from imported sources. run-jobs can hit the mandatory 60-second limit."
+
+[[suites]]
+name = "busybox-ash"
+ownership = "upstream / upstream build dependency"
+unit = "case"
+cases = 357
+reference = "bash"
+scope = "357 ash .tests programs, compared under bash --posix and dialectsh sh. This does not claim BusyBox applet-test coverage."
+
+[[suites]]
+name = "gawk-programs"
+ownership = "upstream / upstream build dependency"
+unit = "case"
+cases = 608
+reference = "gawk"
+scope = "Additional standalone .awk program smoke comparisons using matching .in files. profile* fixtures are pretty-printed as upstream requires. This is not gawk configured make check."
+
+[[suites]]
+name = "toybox"
+ownership = "upstream / upstream build dependency"
+unit = "upstream driver file"
+cases = 124
+reference = "bash"
+scope = "124 upstream .test files in TEST_HOST mode. Assert counts include PASS/FAIL; optional/missing host applets can be skipped by upstream."
+
+[[suites]]
+name = "bats-core"
+ownership = "upstream / upstream build dependency"
+unit = "upstream driver file"
+cases = 22
+reference = "bash"
+scope = "22 self-test .bats files; inner TAP assertion totals recorded (ok lines include upstream skips). The historical external shim was absent and is reconstructed."
+
+[[suites]]
+name = "ninja-cases"
+ownership = "own MIT probes"
+unit = "case"
+cases = 70
+reference = "ninja"
+scope = "Mirrored own dialectsh differential fixtures, using the snapshot comparison contract."
+
+[[suites]]
+name = "task-cases"
+ownership = "own MIT probes"
+unit = "case"
+cases = 129
+reference = "task"
+scope = "Mirrored own dialectsh differential fixtures, using the snapshot comparison contract."
+
+[[suites]]
+name = "zsh-cases"
+ownership = "own MIT probes"
+unit = "case"
+cases = 93
+reference = "zsh"
+scope = "Mirrored own dialectsh differential fixtures, using the snapshot comparison contract."
+
+[[suites]]
+name = "make-real"
+ownership = "upstream / upstream build dependency"
+unit = "case"
+cases = 7
+reference = "make"
+scope = "Seven available make source workloads, dry run/build/second build. Serial -j1 builds match original real.sh ordering. Preserve Lua/LPeg include flags, use PIC for shared libraries, and normalize zstd config-directory hashes as the original driver does."
+
+[[suites]]
+name = "ninja-real"
+ownership = "upstream / upstream build dependency"
+unit = "case"
+cases = 3
+reference = "ninja"
+scope = "Three available CMake/Ninja source workloads (zlib, zstd, PCRE2), Debug build and second build. Command multisets/file names compared; generated CMakeFiles internals ignored."
+
+[[suites]]
+name = "nu-table"
+ownership = "own MIT probes"
+unit = "case"
+cases = 129
+reference = "nu"
+scope = "129 own table probes, re-recorded from nu 0.117.0; tools/emit-nu-table-legacy.py reconstructs the production store oracle format."
+
+[[archives]]
+project = "brush"
+reason = "No active snapshot runner; retained for provenance, not counted as executed tests."
+
+[[archives]]
+project = "hush"
+reason = "Full original Hush-language corpus archived; four owner-translated runtime probes execute separately as hush-ported."
+
+[[archives]]
+project = "jq"
+reason = "No active snapshot runner; retained for provenance, not counted as executed tests."
+
+[[archives]]
+project = "just-bash"
+reason = "No active snapshot runner; retained for provenance, not counted as executed tests."
+
+[[archives]]
+project = "modernish"
+reason = "No active snapshot runner; retained for provenance, not counted as executed tests."
+
+[[archives]]
+project = "mvdan-sh"
+reason = "No active snapshot runner; retained for provenance, not counted as executed tests."
+
+[[archives]]
+project = "netbsd-sh"
+reason = "No active snapshot runner; retained for provenance, not counted as executed tests."
+
+[[archives]]
+project = "yash"
+reason = "No active snapshot runner; retained for provenance, not counted as executed tests."
+
+[[archives]]
+project = "zlib"
+reason = "No active snapshot runner; retained for provenance, not counted as executed tests."
+
+[[archives]]
+project = "zstd"
+reason = "No active snapshot runner; retained for provenance, not counted as executed tests."
+
+[[suites]]
+name = "hush-ported"
+ownership = "Hush MIT derivatives / owner translations in patch form"
+unit = "translated probe"
+cases = 4
+reference = "retained upstream-derived fixture expectations"
+scope = "Four Hush runtime cases ported by the owner into dialectsh script. Golden and live use the same literal upstream-derived oracle; neither claims to execute a Hush interpreter."
+
+[[suites]]
+name = "tar-go"
+ownership = "upstream BSD-3-Clause"
+unit = "archive"
+cases = 43
+reference = "tar"
+scope = "Every mapped archive, uu decoded in scratch; compare -tf status/output and -xf status, file modes, contents, symlinks and hardlink topology with recorded GNU tar. Resource-limited cases fail explicitly."
+
+[[suites]]
+name = "tar-cpython"
+ownership = "upstream PSF-2.0"
+unit = "archive"
+cases = 2
+reference = "tar"
+scope = "Every mapped archive, uu decoded in scratch; compare -tf status/output and -xf status, file modes, contents, symlinks and hardlink topology with recorded GNU tar. Resource-limited cases fail explicitly."
+
+[[suites]]
+name = "tar-libarchive"
+ownership = "upstream BSD-2-Clause"
+unit = "archive"
+cases = 70
+reference = "tar"
+scope = "Every mapped archive, uu decoded in scratch; compare -tf status/output and -xf status, file modes, contents, symlinks and hardlink topology with recorded GNU tar. Resource-limited cases fail explicitly."
+
+[[suites]]
+name = "tar-busybox"
+ownership = "upstream GPL-2.0-only"
+unit = "archive"
+cases = 1
+reference = "tar"
+scope = "Every mapped archive, uu decoded in scratch; compare -tf status/output and -xf status, file modes, contents, symlinks and hardlink topology with recorded GNU tar. Resource-limited cases fail explicitly."
+
+[[suites]]
+name = "toybox-0.8.15"
+ownership = "upstream 0BSD"
+unit = "driver file"
+cases = 122
+reference = "bash"
+scope = "Exact upstream release drivers with TEST_HOST=1 and argv[0] links; excludes pkill, killall, pgrep and pidof because these files invoke pattern-based process killing."
+
+[[suites]]
+name = "busybox-fixes"
+ownership = "upstream GPL-2.0-only"
+unit = "Bats case"
+cases = 15
+reference = "bash"
+scope = "Verified owner Bats translations in patch form; one named case per invocation; unresolved local follow-ups omitted."
+
+[[suites]]
+name = "busybox-awk-ported"
+ownership = "upstream GPL-2.0-only"
+unit = "Bats case"
+cases = 4
+reference = "bash"
+scope = "Verified owner Bats translations in patch form; one named case per invocation; unresolved local follow-ups omitted."
+
+[[suites]]
+name = "busybox-tar"
+ownership = "upstream GPL-2.0-only"
+unit = "driver file"
+cases = 17
+reference = "bash"
+scope = "BusyBox 1.38.0 tar.tests plus sixteen old-style tests; host Bash runs upstream scripts and every tar call uses target argv[0] links."
+
+[[suites]]
+name = "onetrue-awk-bugs-fixed"
+ownership = "upstream HPND"
+unit = "case"
+cases = 31
+reference = "retained upstream expectations (.ok, .ok2)"
+scope = "Every bugs-fixed/*.awk run as awk -f NAME.awk [NAME.in] with stderr merged, judged as upstream bugs-fixed/REGRESS judges it; ../a.out in the expectations stands for awk."

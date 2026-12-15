@@ -1,0 +1,32 @@
+{"cases_sha256": "5175279a62be5c9030aef259f921ee52b69be5a6390150d2cf58c4eb6d9b3011", "format": 1, "reference": {"recorded": "2026-12-11", "tool": "upstream fixture expectations", "version": "onetrue-awk 72e9b56caddb4a6f8d1405315a5183c26b8650a4 bugs-fixed/*.ok, *.ok2"}, "suite": "onetrue-awk-bugs-fixed"}
+{"id": "a-format", "result": {"expected": ["0x1.5p+5\n"], "oracle_pass": true, "timeout": false}}
+{"id": "concat-assign-same", "result": {"expected": ["12345\n1 2 3 4 5\n"], "oracle_pass": true, "timeout": false}}
+{"id": "decr-NF", "result": {"expected": ["6\na:b:c:d:e\n5\na:b:c:d:e:\n6\n"], "oracle_pass": true, "timeout": false}}
+{"id": "fmt-overflow", "result": {"expected": ["1.2500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\n"], "oracle_pass": true, "timeout": false}}
+{"id": "fs-overflow", "result": {"expected": ["foo\n"], "oracle_pass": true, "timeout": false}}
+{"id": "getline-corruption", "result": {"expected": ["a len=1\n"], "oracle_pass": true, "timeout": false}}
+{"id": "getline-numeric", "result": {"expected": ["120 > 50\n120 > 50\nsame\n"], "oracle_pass": true, "timeout": false}}
+{"id": "inf-nan-torture", "result": {"expected": ["1 -inf -inf\n2 -inform 0\n3 inform 0\n4 -nan -nan\n5 -nancy 0\n6 nancy 0\n7 -123 -123\n8 0 0\n9 123 123\n10 +123 123\n11 nancy 0\n12 +nancy 0\n13 +nan +nan\n14 inform 0\n15 +inform 0\n16 +inf +inf\n"], "oracle_pass": true, "timeout": false}}
+{"id": "matchop-deref", "result": {"expected": ["7\n7\n"], "oracle_pass": true, "timeout": false}}
+{"id": "missing-precision", "result": {"expected": ["awk: not enough args in printf(%*s)\n source line number 1\n"], "oracle_pass": true, "timeout": false}}
+{"id": "negative-nf", "result": {"expected": ["awk: cannot set NF to a negative value\n source line number 1\n"], "oracle_pass": true, "timeout": false}}
+{"id": "nf-self-assign", "result": {"expected": ["a,b,c\n"], "oracle_pass": true, "timeout": false}}
+{"id": "numeric-fs", "result": {"expected": ["2\n3\n4\n"], "oracle_pass": true, "timeout": false}}
+{"id": "numeric-output-seps", "result": {"expected": ["a1b2d1e2"], "oracle_pass": true, "timeout": false}}
+{"id": "numeric-rs", "result": {"expected": ["a\nb\nc\nd\n"], "oracle_pass": true, "timeout": false}}
+{"id": "numeric-subsep", "result": {"expected": ["foo\n"], "oracle_pass": true, "timeout": false}}
+{"id": "ofs-rebuild", "result": {"expected": ["a:b:3333:d:e:f:g\n"], "oracle_pass": true, "timeout": false}}
+{"id": "pfile-overflow", "result": {"expected": ["awk: syntax error at source line 1 source file pfile-overflow.awk\n context is\n\t >>>  <<< \nawk: bailing out at source line 1 source file pfile-overflow.awk\n"], "oracle_pass": true, "timeout": false}}
+{"id": "repetition-no-atom", "result": {"expected": ["awk: illegal primary in regular expression {00} at \n source line number 1 source file repetition-no-atom.awk\n context is\n\t >>> /{00}/ <<< \n"], "oracle_pass": true, "timeout": false}}
+{"id": "repetition-overflow", "result": {"expected": ["awk: repetition count a{256} too large\n source line number 1 source file repetition-overflow.awk\n context is\n\t >>> /a{256}/ <<< \n"], "oracle_pass": true, "timeout": false}}
+{"id": "rs_underflow", "result": {"expected": ["\udcc4\n"], "oracle_pass": true, "timeout": false}}
+{"id": "rstart-rlength", "result": {"expected": ["1\n1 0\n1 1\n2 0\n"], "oracle_pass": true, "timeout": false}}
+{"id": "space", "result": {"expected": ["\" \" ~ [[:blank:]]\n\" \" ~ [[:space:]]\n\\a !~ [[:blank:]]\n\\a !~ [[:space:]]\n\\b !~ [[:blank:]]\n\\b !~ [[:space:]]\n\\f !~ [[:blank:]]\n\\f ~ [[:space:]]\n\\n !~ [[:blank:]]\n\\n ~ [[:space:]]\n\\r !~ [[:blank:]]\n\\r ~ [[:space:]]\n\\t ~ [[:blank:]]\n\\t ~ [[:space:]]\n\\v !~ [[:blank:]]\n\\v ~ [[:space:]]\n"], "oracle_pass": true, "timeout": false}}
+{"id": "split-fs-from-array", "result": {"expected": ["4 l phanti 2\n"], "oracle_pass": true, "timeout": false}}
+{"id": "string-conv", "result": {"expected": ["a = >>12.1234<<\n1 -> 12.1234\n2 -> 12.12\n3 -> 12.1234\n"], "oracle_pass": true, "timeout": false}}
+{"id": "subsep-overflow", "result": {"expected": ["27001\n1\n1\n0\n0\n"], "oracle_pass": true, "timeout": false}}
+{"id": "system-status", "result": {"expected": ["normal status 42\ndeath by signal status 265\ndeath by signal with core dump status 518\n", "normal status 42\ndeath by signal status 265\ndeath by signal with core dump status 262\n"], "oracle_pass": true, "timeout": false}}
+{"id": "unary-plus", "result": {"expected": ["0\n43.1235\n"], "oracle_pass": true, "timeout": false}}
+{"id": "unicode-fs-rs-1", "result": {"expected": ["id,name,age\n1,Bob \"Billy\" Smith,42\n2,Jane\n  Brown,37\n\n"], "oracle_pass": true, "timeout": false}}
+{"id": "unicode-fs-rs-2", "result": {"expected": ["id,name,age\nJane\n  Brown,37\n,\n"], "oracle_pass": true, "timeout": false}}
+{"id": "unicode-null-match", "result": {"expected": ["2 X\u3042X\n"], "oracle_pass": true, "timeout": false}}

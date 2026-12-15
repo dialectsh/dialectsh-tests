@@ -1,0 +1,823 @@
+# SPDX-License-Identifier: MIT
+name = "toybox"
+upstream_git = "https://github.com/landley/toybox"
+url = "https://codeload.github.com/landley/toybox/tar.gz/6a0c0ef5eeb2c43e4feef9781398c1718b8bddcb"
+sha256 = "509706331d6df6e6756a8819a82934bcc801398a8d33a4335a5123ce5921a30a"
+ref = "6a0c0ef5eeb2c43e4feef9781398c1718b8bddcb"
+commit = "6a0c0ef5eeb2c43e4feef9781398c1718b8bddcb"
+commit_date = "2026-10-06T04:55:40Z"
+license = "0BSD"
+imported = "2026-12-11"
+license_files = ["LICENSE"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection.", "tests/files/blkid, tests/files/elf, tests/files/java.class: binary corpora irrelevant to the imported snapshot selection."]
+patches = []
+harnesses = ["harness/adapters.py"]
+notes = "Selected using snapshot filenames; fetched independently from upstream."
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "scripts/portability.sh"
+local = "scripts/portability.sh"
+
+[[imports]]
+upstream = "scripts/runtest.sh"
+local = "scripts/runtest.sh"
+
+[[imports]]
+upstream = "scripts/test.sh"
+local = "scripts/test.sh"
+
+[[imports]]
+upstream = "tests/README.txt"
+local = "tests/README.txt"
+
+[[imports]]
+upstream = "tests/awk.test"
+local = "tests/awk.test"
+
+[[imports]]
+upstream = "tests/base32.test"
+local = "tests/base32.test"
+
+[[imports]]
+upstream = "tests/base64.test"
+local = "tests/base64.test"
+
+[[imports]]
+upstream = "tests/basename.test"
+local = "tests/basename.test"
+
+[[imports]]
+upstream = "tests/bc.test"
+local = "tests/bc.test"
+
+[[imports]]
+upstream = "tests/blkid.test"
+local = "tests/blkid.test"
+
+[[imports]]
+upstream = "tests/bzcat.test"
+local = "tests/bzcat.test"
+
+[[imports]]
+upstream = "tests/cat.test"
+local = "tests/cat.test"
+
+[[imports]]
+upstream = "tests/chattr.test"
+local = "tests/chattr.test"
+
+[[imports]]
+upstream = "tests/chgrp.test"
+local = "tests/chgrp.test"
+
+[[imports]]
+upstream = "tests/chmod.test"
+local = "tests/chmod.test"
+
+[[imports]]
+upstream = "tests/chown.test"
+local = "tests/chown.test"
+
+[[imports]]
+upstream = "tests/cksum.test"
+local = "tests/cksum.test"
+
+[[imports]]
+upstream = "tests/cmp.test"
+local = "tests/cmp.test"
+
+[[imports]]
+upstream = "tests/comm.test"
+local = "tests/comm.test"
+
+[[imports]]
+upstream = "tests/cp.test"
+local = "tests/cp.test"
+
+[[imports]]
+upstream = "tests/cpio.test"
+local = "tests/cpio.test"
+
+[[imports]]
+upstream = "tests/cut.test"
+local = "tests/cut.test"
+
+[[imports]]
+upstream = "tests/date.test"
+local = "tests/date.test"
+
+[[imports]]
+upstream = "tests/dd.test"
+local = "tests/dd.test"
+
+[[imports]]
+upstream = "tests/demo_number.test"
+local = "tests/demo_number.test"
+
+[[imports]]
+upstream = "tests/devmem.test"
+local = "tests/devmem.test"
+
+[[imports]]
+upstream = "tests/diff.test"
+local = "tests/diff.test"
+
+[[imports]]
+upstream = "tests/dirname.test"
+local = "tests/dirname.test"
+
+[[imports]]
+upstream = "tests/du.test"
+local = "tests/du.test"
+
+[[imports]]
+upstream = "tests/echo.test"
+local = "tests/echo.test"
+
+[[imports]]
+upstream = "tests/env.test"
+local = "tests/env.test"
+
+[[imports]]
+upstream = "tests/expand.test"
+local = "tests/expand.test"
+
+[[imports]]
+upstream = "tests/expr.test"
+local = "tests/expr.test"
+
+[[imports]]
+upstream = "tests/factor.test"
+local = "tests/factor.test"
+
+[[imports]]
+upstream = "tests/fallocate.test"
+local = "tests/fallocate.test"
+
+[[imports]]
+upstream = "tests/file.test"
+local = "tests/file.test"
+
+[[imports]]
+upstream = "tests/files/bc/add.txt"
+local = "tests/files/bc/add.txt"
+
+[[imports]]
+upstream = "tests/files/bc/add_results.txt"
+local = "tests/files/bc/add_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/arctan.txt"
+local = "tests/files/bc/arctan.txt"
+
+[[imports]]
+upstream = "tests/files/bc/arctan_results.txt"
+local = "tests/files/bc/arctan_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/arrays.txt"
+local = "tests/files/bc/arrays.txt"
+
+[[imports]]
+upstream = "tests/files/bc/arrays_results.txt"
+local = "tests/files/bc/arrays_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/bessel.txt"
+local = "tests/files/bc/bessel.txt"
+
+[[imports]]
+upstream = "tests/files/bc/bessel_results.txt"
+local = "tests/files/bc/bessel_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/boolean.txt"
+local = "tests/files/bc/boolean.txt"
+
+[[imports]]
+upstream = "tests/files/bc/boolean_results.txt"
+local = "tests/files/bc/boolean_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/cosine.txt"
+local = "tests/files/bc/cosine.txt"
+
+[[imports]]
+upstream = "tests/files/bc/cosine_results.txt"
+local = "tests/files/bc/cosine_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/decimal.txt"
+local = "tests/files/bc/decimal.txt"
+
+[[imports]]
+upstream = "tests/files/bc/decimal_results.txt"
+local = "tests/files/bc/decimal_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/divide.txt"
+local = "tests/files/bc/divide.txt"
+
+[[imports]]
+upstream = "tests/files/bc/divide_results.txt"
+local = "tests/files/bc/divide_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/exponent.txt"
+local = "tests/files/bc/exponent.txt"
+
+[[imports]]
+upstream = "tests/files/bc/exponent_results.txt"
+local = "tests/files/bc/exponent_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/log.txt"
+local = "tests/files/bc/log.txt"
+
+[[imports]]
+upstream = "tests/files/bc/log_results.txt"
+local = "tests/files/bc/log_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/misc.txt"
+local = "tests/files/bc/misc.txt"
+
+[[imports]]
+upstream = "tests/files/bc/misc1.txt"
+local = "tests/files/bc/misc1.txt"
+
+[[imports]]
+upstream = "tests/files/bc/misc1_results.txt"
+local = "tests/files/bc/misc1_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/misc2.txt"
+local = "tests/files/bc/misc2.txt"
+
+[[imports]]
+upstream = "tests/files/bc/misc2_results.txt"
+local = "tests/files/bc/misc2_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/misc_results.txt"
+local = "tests/files/bc/misc_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/modulus.txt"
+local = "tests/files/bc/modulus.txt"
+
+[[imports]]
+upstream = "tests/files/bc/modulus_results.txt"
+local = "tests/files/bc/modulus_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/multiply.txt"
+local = "tests/files/bc/multiply.txt"
+
+[[imports]]
+upstream = "tests/files/bc/multiply_results.txt"
+local = "tests/files/bc/multiply_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/parse.txt"
+local = "tests/files/bc/parse.txt"
+
+[[imports]]
+upstream = "tests/files/bc/parse_results.txt"
+local = "tests/files/bc/parse_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/pi.txt"
+local = "tests/files/bc/pi.txt"
+
+[[imports]]
+upstream = "tests/files/bc/pi_results.txt"
+local = "tests/files/bc/pi_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/power.txt"
+local = "tests/files/bc/power.txt"
+
+[[imports]]
+upstream = "tests/files/bc/power_results.txt"
+local = "tests/files/bc/power_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/print.txt"
+local = "tests/files/bc/print.txt"
+
+[[imports]]
+upstream = "tests/files/bc/print_results.txt"
+local = "tests/files/bc/print_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/script.sh"
+local = "tests/files/bc/script.sh"
+
+[[imports]]
+upstream = "tests/files/bc/sine.txt"
+local = "tests/files/bc/sine.txt"
+
+[[imports]]
+upstream = "tests/files/bc/sine_results.txt"
+local = "tests/files/bc/sine_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/sqrt.txt"
+local = "tests/files/bc/sqrt.txt"
+
+[[imports]]
+upstream = "tests/files/bc/sqrt_results.txt"
+local = "tests/files/bc/sqrt_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/subtract.txt"
+local = "tests/files/bc/subtract.txt"
+
+[[imports]]
+upstream = "tests/files/bc/subtract_results.txt"
+local = "tests/files/bc/subtract_results.txt"
+
+[[imports]]
+upstream = "tests/files/bc/vars.txt"
+local = "tests/files/bc/vars.txt"
+
+[[imports]]
+upstream = "tests/files/bc/vars_results.txt"
+local = "tests/files/bc/vars_results.txt"
+
+[[imports]]
+upstream = "tests/files/bzcat/badcrc.bz2"
+local = "tests/files/bzcat/badcrc.bz2"
+
+[[imports]]
+upstream = "tests/files/bzcat/overflow.bz2"
+local = "tests/files/bzcat/overflow.bz2"
+
+[[imports]]
+upstream = "tests/files/bzcat/runcnt_overflow.bz2"
+local = "tests/files/bzcat/runcnt_overflow.bz2"
+
+[[imports]]
+upstream = "tests/files/tar/dir.tar"
+local = "tests/files/tar/dir.tar"
+
+[[imports]]
+upstream = "tests/files/tar/long_path.tar"
+local = "tests/files/tar/long_path.tar"
+
+[[imports]]
+upstream = "tests/files/tar/oldsparse.tgz"
+local = "tests/files/tar/oldsparse.tgz"
+
+[[imports]]
+upstream = "tests/files/tar/tar.7z"
+local = "tests/files/tar/tar.7z"
+
+[[imports]]
+upstream = "tests/files/tar/tar.tar"
+local = "tests/files/tar/tar.tar"
+
+[[imports]]
+upstream = "tests/files/tar/tar.tbz2"
+local = "tests/files/tar/tar.tbz2"
+
+[[imports]]
+upstream = "tests/files/tar/tar.tgz"
+local = "tests/files/tar/tar.tgz"
+
+[[imports]]
+upstream = "tests/files/tar/tar.txz"
+local = "tests/files/tar/tar.txz"
+
+[[imports]]
+upstream = "tests/files/utf8/0xabad1dea.txt"
+local = "tests/files/utf8/0xabad1dea.txt"
+
+[[imports]]
+upstream = "tests/files/utf8/arabic.txt"
+local = "tests/files/utf8/arabic.txt"
+
+[[imports]]
+upstream = "tests/files/utf8/bad.txt"
+local = "tests/files/utf8/bad.txt"
+
+[[imports]]
+upstream = "tests/files/utf8/japan.txt"
+local = "tests/files/utf8/japan.txt"
+
+[[imports]]
+upstream = "tests/files/utf8/test1.txt"
+local = "tests/files/utf8/test1.txt"
+
+[[imports]]
+upstream = "tests/files/utf8/test2.txt"
+local = "tests/files/utf8/test2.txt"
+
+[[imports]]
+upstream = "tests/files/zip/d1/d2/a.txt"
+local = "tests/files/zip/d1/d2/a.txt"
+
+[[imports]]
+upstream = "tests/files/zip/d1/d2/b.txt"
+local = "tests/files/zip/d1/d2/b.txt"
+
+[[imports]]
+upstream = "tests/files/zip/d1/d2/c.txt"
+local = "tests/files/zip/d1/d2/c.txt"
+
+[[imports]]
+upstream = "tests/files/zip/d1/d2/empty.txt"
+local = "tests/files/zip/d1/d2/empty.txt"
+
+[[imports]]
+upstream = "tests/files/zip/d1/d2/x.txt"
+local = "tests/files/zip/d1/d2/x.txt"
+
+[[imports]]
+upstream = "tests/files/zip/example.zip"
+local = "tests/files/zip/example.zip"
+
+[[imports]]
+upstream = "tests/find.test"
+local = "tests/find.test"
+
+[[imports]]
+upstream = "tests/fmt.test"
+local = "tests/fmt.test"
+
+[[imports]]
+upstream = "tests/fold.test"
+local = "tests/fold.test"
+
+[[imports]]
+upstream = "tests/fstype.test"
+local = "tests/fstype.test"
+
+[[imports]]
+upstream = "tests/getfattr.test"
+local = "tests/getfattr.test"
+
+[[imports]]
+upstream = "tests/getopt.test"
+local = "tests/getopt.test"
+
+[[imports]]
+upstream = "tests/grep.test"
+local = "tests/grep.test"
+
+[[imports]]
+upstream = "tests/groupadd.test"
+local = "tests/groupadd.test"
+
+[[imports]]
+upstream = "tests/groupdel.test"
+local = "tests/groupdel.test"
+
+[[imports]]
+upstream = "tests/gunzip.test"
+local = "tests/gunzip.test"
+
+[[imports]]
+upstream = "tests/gzip.test"
+local = "tests/gzip.test"
+
+[[imports]]
+upstream = "tests/head.test"
+local = "tests/head.test"
+
+[[imports]]
+upstream = "tests/hexdump.test"
+local = "tests/hexdump.test"
+
+[[imports]]
+upstream = "tests/hostname.test"
+local = "tests/hostname.test"
+
+[[imports]]
+upstream = "tests/httpd.test"
+local = "tests/httpd.test"
+
+[[imports]]
+upstream = "tests/iconv.test"
+local = "tests/iconv.test"
+
+[[imports]]
+upstream = "tests/id.test"
+local = "tests/id.test"
+
+[[imports]]
+upstream = "tests/ifconfig.test"
+local = "tests/ifconfig.test"
+
+[[imports]]
+upstream = "tests/install.test"
+local = "tests/install.test"
+
+[[imports]]
+upstream = "tests/kill.test"
+local = "tests/kill.test"
+
+[[imports]]
+upstream = "tests/killall.test"
+local = "tests/killall.test"
+
+[[imports]]
+upstream = "tests/link.test"
+local = "tests/link.test"
+
+[[imports]]
+upstream = "tests/ln.test"
+local = "tests/ln.test"
+
+[[imports]]
+upstream = "tests/losetup.test"
+local = "tests/losetup.test"
+
+[[imports]]
+upstream = "tests/ls.test"
+local = "tests/ls.test"
+
+[[imports]]
+upstream = "tests/lsattr.test"
+local = "tests/lsattr.test"
+
+[[imports]]
+upstream = "tests/man.test"
+local = "tests/man.test"
+
+[[imports]]
+upstream = "tests/md5sum.test"
+local = "tests/md5sum.test"
+
+[[imports]]
+upstream = "tests/mkdir.test"
+local = "tests/mkdir.test"
+
+[[imports]]
+upstream = "tests/mkfifo.test"
+local = "tests/mkfifo.test"
+
+[[imports]]
+upstream = "tests/mkpasswd.test"
+local = "tests/mkpasswd.test"
+
+[[imports]]
+upstream = "tests/mktemp.test"
+local = "tests/mktemp.test"
+
+[[imports]]
+upstream = "tests/modinfo.test"
+local = "tests/modinfo.test"
+
+[[imports]]
+upstream = "tests/more.test"
+local = "tests/more.test"
+
+[[imports]]
+upstream = "tests/mount.test"
+local = "tests/mount.test"
+
+[[imports]]
+upstream = "tests/mv.test"
+local = "tests/mv.test"
+
+[[imports]]
+upstream = "tests/nbd-client.test"
+local = "tests/nbd-client.test"
+
+[[imports]]
+upstream = "tests/netcat.test"
+local = "tests/netcat.test"
+
+[[imports]]
+upstream = "tests/nl.test"
+local = "tests/nl.test"
+
+[[imports]]
+upstream = "tests/paste.test"
+local = "tests/paste.test"
+
+[[imports]]
+upstream = "tests/patch.test"
+local = "tests/patch.test"
+
+[[imports]]
+upstream = "tests/pgrep.test"
+local = "tests/pgrep.test"
+
+[[imports]]
+upstream = "tests/pidof.test"
+local = "tests/pidof.test"
+
+[[imports]]
+upstream = "tests/pkill.test"
+local = "tests/pkill.test"
+
+[[imports]]
+upstream = "tests/printf.test"
+local = "tests/printf.test"
+
+[[imports]]
+upstream = "tests/ps.test"
+local = "tests/ps.test"
+
+[[imports]]
+upstream = "tests/pwd.test"
+local = "tests/pwd.test"
+
+[[imports]]
+upstream = "tests/readelf.test"
+local = "tests/readelf.test"
+
+[[imports]]
+upstream = "tests/readlink.test"
+local = "tests/readlink.test"
+
+[[imports]]
+upstream = "tests/realpath.test"
+local = "tests/realpath.test"
+
+[[imports]]
+upstream = "tests/renice.test"
+local = "tests/renice.test"
+
+[[imports]]
+upstream = "tests/rev.test"
+local = "tests/rev.test"
+
+[[imports]]
+upstream = "tests/rm.test"
+local = "tests/rm.test"
+
+[[imports]]
+upstream = "tests/rmdir.test"
+local = "tests/rmdir.test"
+
+[[imports]]
+upstream = "tests/sed.test"
+local = "tests/sed.test"
+
+[[imports]]
+upstream = "tests/seq.test"
+local = "tests/seq.test"
+
+[[imports]]
+upstream = "tests/setfattr.test"
+local = "tests/setfattr.test"
+
+[[imports]]
+upstream = "tests/sh.test"
+local = "tests/sh.test"
+
+[[imports]]
+upstream = "tests/sha1sum.test"
+local = "tests/sha1sum.test"
+
+[[imports]]
+upstream = "tests/sha224sum.test"
+local = "tests/sha224sum.test"
+
+[[imports]]
+upstream = "tests/sha256sum.test"
+local = "tests/sha256sum.test"
+
+[[imports]]
+upstream = "tests/sha384sum.test"
+local = "tests/sha384sum.test"
+
+[[imports]]
+upstream = "tests/sha3sum.test"
+local = "tests/sha3sum.test"
+
+[[imports]]
+upstream = "tests/sha512sum.test"
+local = "tests/sha512sum.test"
+
+[[imports]]
+upstream = "tests/skeleton.test"
+local = "tests/skeleton.test"
+
+[[imports]]
+upstream = "tests/sort.test"
+local = "tests/sort.test"
+
+[[imports]]
+upstream = "tests/split.test"
+local = "tests/split.test"
+
+[[imports]]
+upstream = "tests/stat.test"
+local = "tests/stat.test"
+
+[[imports]]
+upstream = "tests/strings.test"
+local = "tests/strings.test"
+
+[[imports]]
+upstream = "tests/tac.test"
+local = "tests/tac.test"
+
+[[imports]]
+upstream = "tests/tail.test"
+local = "tests/tail.test"
+
+[[imports]]
+upstream = "tests/tar.test"
+local = "tests/tar.test"
+
+[[imports]]
+upstream = "tests/taskset.test"
+local = "tests/taskset.test"
+
+[[imports]]
+upstream = "tests/tee.test"
+local = "tests/tee.test"
+
+[[imports]]
+upstream = "tests/test.test"
+local = "tests/test.test"
+
+[[imports]]
+upstream = "tests/timeout.test"
+local = "tests/timeout.test"
+
+[[imports]]
+upstream = "tests/top.test"
+local = "tests/top.test"
+
+[[imports]]
+upstream = "tests/touch.test"
+local = "tests/touch.test"
+
+[[imports]]
+upstream = "tests/tr.test"
+local = "tests/tr.test"
+
+[[imports]]
+upstream = "tests/truncate.test"
+local = "tests/truncate.test"
+
+[[imports]]
+upstream = "tests/tsort.test"
+local = "tests/tsort.test"
+
+[[imports]]
+upstream = "tests/unicode.test"
+local = "tests/unicode.test"
+
+[[imports]]
+upstream = "tests/unzip.test"
+local = "tests/unzip.test"
+
+[[imports]]
+upstream = "tests/uptime.test"
+local = "tests/uptime.test"
+
+[[imports]]
+upstream = "tests/useradd.test"
+local = "tests/useradd.test"
+
+[[imports]]
+upstream = "tests/uudecode.test"
+local = "tests/uudecode.test"
+
+[[imports]]
+upstream = "tests/uuencode.test"
+local = "tests/uuencode.test"
+
+[[imports]]
+upstream = "tests/uuidgen.test"
+local = "tests/uuidgen.test"
+
+[[imports]]
+upstream = "tests/vi.test"
+local = "tests/vi.test"
+
+[[imports]]
+upstream = "tests/wc.test"
+local = "tests/wc.test"
+
+[[imports]]
+upstream = "tests/xargs.test"
+local = "tests/xargs.test"
+
+[[imports]]
+upstream = "tests/xxd.test"
+local = "tests/xxd.test"
+
+[[imports]]
+upstream = "tests/xzcat.test"
+local = "tests/xzcat.test"
+
+[[imports]]
+upstream = "tests/zcat.test"
+local = "tests/zcat.test"
+
+[[imports]]
+upstream = "configure"
+local = "configure"

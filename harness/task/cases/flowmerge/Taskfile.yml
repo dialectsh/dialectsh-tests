@@ -1,0 +1,8 @@
+version: '3'
+# merge keys in flow mappings (lib/rt/yaml.lua)
+x-base: &base {cmds: [echo ran], desc: base}
+x-o: &o {desc: other, silent: true}
+tasks:
+  merged: {<<: *base}
+  merged2: {<<: [*base, *o], desc: own}
+  merged3: {desc: own, <<: *o, cmds: [echo three]}

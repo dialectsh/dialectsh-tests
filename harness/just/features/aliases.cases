@@ -1,0 +1,11 @@
+--list
+--list -u
+--summary
+h
+--show a1
+--show nodoc
+--show nodoc2
+--show x
+x
+a
+--show l

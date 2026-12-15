@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "nu-diff"
+generator = "python3 -I harness/run.py --record --suite nu-diff"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "c731a76b6f5e15d61d6b2dec4e9c02a0ff43147a48664345265474ef9867ddc0"
+cases_sha256 = "07f703927053ba74a1106bafec4652fac81b8d448da85fdf254d9ed44681e35d"
+input_projects = []
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+covered_files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "c731a76b6f5e15d61d6b2dec4e9c02a0ff43147a48664345265474ef9867ddc0"

@@ -1,0 +1,17 @@
+{
+  "LICENSE-SOURCE": {
+    "sha256": "06dd9bb1b522df986d17ea4760921d95bf8a040f306323f4eee13e2016346ae2",
+    "target": "",
+    "type": "file"
+  },
+  "check.pl": {
+    "sha256": "714b8a009f6231a55d0f0fc1cca938761ccf63c4e55f69d058cd1940fe56e7cb",
+    "target": "",
+    "type": "file"
+  },
+  "check.t": {
+    "sha256": "06dd9bb1b522df986d17ea4760921d95bf8a040f306323f4eee13e2016346ae2",
+    "target": "",
+    "type": "file"
+  }
+}

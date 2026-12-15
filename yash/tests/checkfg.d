@@ -1,0 +1,1 @@
+checkfg.o: checkfg.c

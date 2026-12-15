@@ -1,0 +1,2719 @@
+# SPDX-License-Identifier: MIT
+name = "bash"
+upstream_git = "https://github.com/bminor/bash"
+url = "https://mirrors.kernel.org/gnu/bash/bash-5.2.37.tar.gz"
+sha256 = "9599b22ecd1d5787ad7d3b7bf0c59f312b3396d1e281175dd1f8a4014da621ff"
+ref = "bash-5.2.37"
+commit = ""
+commit_date = ""
+license = "GPL-3.0-or-later"
+imported = "2026-12-11"
+license_files = ["COPYING"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = []
+harnesses = ["harness/adapters.py"]
+notes = "Imported for formerly untracked suite or real-build dependency."
+
+[[imports]]
+upstream = "COPYING"
+local = "COPYING"
+
+[[imports]]
+upstream = "tests/COPYRIGHT"
+local = "tests/COPYRIGHT"
+
+[[imports]]
+upstream = "tests/README"
+local = "tests/README"
+
+[[imports]]
+upstream = "tests/alias.right"
+local = "tests/alias.right"
+
+[[imports]]
+upstream = "tests/alias.tests"
+local = "tests/alias.tests"
+
+[[imports]]
+upstream = "tests/alias1.sub"
+local = "tests/alias1.sub"
+
+[[imports]]
+upstream = "tests/alias2.sub"
+local = "tests/alias2.sub"
+
+[[imports]]
+upstream = "tests/alias3.sub"
+local = "tests/alias3.sub"
+
+[[imports]]
+upstream = "tests/alias4.sub"
+local = "tests/alias4.sub"
+
+[[imports]]
+upstream = "tests/alias5.sub"
+local = "tests/alias5.sub"
+
+[[imports]]
+upstream = "tests/alias6.sub"
+local = "tests/alias6.sub"
+
+[[imports]]
+upstream = "tests/appendop.right"
+local = "tests/appendop.right"
+
+[[imports]]
+upstream = "tests/appendop.tests"
+local = "tests/appendop.tests"
+
+[[imports]]
+upstream = "tests/appendop1.sub"
+local = "tests/appendop1.sub"
+
+[[imports]]
+upstream = "tests/appendop2.sub"
+local = "tests/appendop2.sub"
+
+[[imports]]
+upstream = "tests/arith-for.right"
+local = "tests/arith-for.right"
+
+[[imports]]
+upstream = "tests/arith-for.tests"
+local = "tests/arith-for.tests"
+
+[[imports]]
+upstream = "tests/arith.right"
+local = "tests/arith.right"
+
+[[imports]]
+upstream = "tests/arith.tests"
+local = "tests/arith.tests"
+
+[[imports]]
+upstream = "tests/arith1.sub"
+local = "tests/arith1.sub"
+
+[[imports]]
+upstream = "tests/arith2.sub"
+local = "tests/arith2.sub"
+
+[[imports]]
+upstream = "tests/arith3.sub"
+local = "tests/arith3.sub"
+
+[[imports]]
+upstream = "tests/arith4.sub"
+local = "tests/arith4.sub"
+
+[[imports]]
+upstream = "tests/arith5.sub"
+local = "tests/arith5.sub"
+
+[[imports]]
+upstream = "tests/arith6.sub"
+local = "tests/arith6.sub"
+
+[[imports]]
+upstream = "tests/arith7.sub"
+local = "tests/arith7.sub"
+
+[[imports]]
+upstream = "tests/arith8.sub"
+local = "tests/arith8.sub"
+
+[[imports]]
+upstream = "tests/array-at-star"
+local = "tests/array-at-star"
+
+[[imports]]
+upstream = "tests/array.right"
+local = "tests/array.right"
+
+[[imports]]
+upstream = "tests/array.tests"
+local = "tests/array.tests"
+
+[[imports]]
+upstream = "tests/array1.sub"
+local = "tests/array1.sub"
+
+[[imports]]
+upstream = "tests/array10.sub"
+local = "tests/array10.sub"
+
+[[imports]]
+upstream = "tests/array11.sub"
+local = "tests/array11.sub"
+
+[[imports]]
+upstream = "tests/array12.sub"
+local = "tests/array12.sub"
+
+[[imports]]
+upstream = "tests/array13.sub"
+local = "tests/array13.sub"
+
+[[imports]]
+upstream = "tests/array14.sub"
+local = "tests/array14.sub"
+
+[[imports]]
+upstream = "tests/array15.sub"
+local = "tests/array15.sub"
+
+[[imports]]
+upstream = "tests/array16.sub"
+local = "tests/array16.sub"
+
+[[imports]]
+upstream = "tests/array17.sub"
+local = "tests/array17.sub"
+
+[[imports]]
+upstream = "tests/array18.sub"
+local = "tests/array18.sub"
+
+[[imports]]
+upstream = "tests/array19.sub"
+local = "tests/array19.sub"
+
+[[imports]]
+upstream = "tests/array2.right"
+local = "tests/array2.right"
+
+[[imports]]
+upstream = "tests/array2.sub"
+local = "tests/array2.sub"
+
+[[imports]]
+upstream = "tests/array20.sub"
+local = "tests/array20.sub"
+
+[[imports]]
+upstream = "tests/array21.sub"
+local = "tests/array21.sub"
+
+[[imports]]
+upstream = "tests/array22.sub"
+local = "tests/array22.sub"
+
+[[imports]]
+upstream = "tests/array23.sub"
+local = "tests/array23.sub"
+
+[[imports]]
+upstream = "tests/array24.sub"
+local = "tests/array24.sub"
+
+[[imports]]
+upstream = "tests/array25.sub"
+local = "tests/array25.sub"
+
+[[imports]]
+upstream = "tests/array26.sub"
+local = "tests/array26.sub"
+
+[[imports]]
+upstream = "tests/array27.sub"
+local = "tests/array27.sub"
+
+[[imports]]
+upstream = "tests/array28.sub"
+local = "tests/array28.sub"
+
+[[imports]]
+upstream = "tests/array29.sub"
+local = "tests/array29.sub"
+
+[[imports]]
+upstream = "tests/array3.sub"
+local = "tests/array3.sub"
+
+[[imports]]
+upstream = "tests/array30.sub"
+local = "tests/array30.sub"
+
+[[imports]]
+upstream = "tests/array4.sub"
+local = "tests/array4.sub"
+
+[[imports]]
+upstream = "tests/array5.sub"
+local = "tests/array5.sub"
+
+[[imports]]
+upstream = "tests/array6.sub"
+local = "tests/array6.sub"
+
+[[imports]]
+upstream = "tests/array7.sub"
+local = "tests/array7.sub"
+
+[[imports]]
+upstream = "tests/array8.sub"
+local = "tests/array8.sub"
+
+[[imports]]
+upstream = "tests/array9.sub"
+local = "tests/array9.sub"
+
+[[imports]]
+upstream = "tests/assoc.right"
+local = "tests/assoc.right"
+
+[[imports]]
+upstream = "tests/assoc.tests"
+local = "tests/assoc.tests"
+
+[[imports]]
+upstream = "tests/assoc1.sub"
+local = "tests/assoc1.sub"
+
+[[imports]]
+upstream = "tests/assoc10.sub"
+local = "tests/assoc10.sub"
+
+[[imports]]
+upstream = "tests/assoc11.sub"
+local = "tests/assoc11.sub"
+
+[[imports]]
+upstream = "tests/assoc12.sub"
+local = "tests/assoc12.sub"
+
+[[imports]]
+upstream = "tests/assoc13.sub"
+local = "tests/assoc13.sub"
+
+[[imports]]
+upstream = "tests/assoc14.sub"
+local = "tests/assoc14.sub"
+
+[[imports]]
+upstream = "tests/assoc15.sub"
+local = "tests/assoc15.sub"
+
+[[imports]]
+upstream = "tests/assoc16.sub"
+local = "tests/assoc16.sub"
+
+[[imports]]
+upstream = "tests/assoc17.sub"
+local = "tests/assoc17.sub"
+
+[[imports]]
+upstream = "tests/assoc18.sub"
+local = "tests/assoc18.sub"
+
+[[imports]]
+upstream = "tests/assoc2.sub"
+local = "tests/assoc2.sub"
+
+[[imports]]
+upstream = "tests/assoc3.sub"
+local = "tests/assoc3.sub"
+
+[[imports]]
+upstream = "tests/assoc4.sub"
+local = "tests/assoc4.sub"
+
+[[imports]]
+upstream = "tests/assoc5.sub"
+local = "tests/assoc5.sub"
+
+[[imports]]
+upstream = "tests/assoc6.sub"
+local = "tests/assoc6.sub"
+
+[[imports]]
+upstream = "tests/assoc7.sub"
+local = "tests/assoc7.sub"
+
+[[imports]]
+upstream = "tests/assoc8.sub"
+local = "tests/assoc8.sub"
+
+[[imports]]
+upstream = "tests/assoc9.sub"
+local = "tests/assoc9.sub"
+
+[[imports]]
+upstream = "tests/attr.right"
+local = "tests/attr.right"
+
+[[imports]]
+upstream = "tests/attr.tests"
+local = "tests/attr.tests"
+
+[[imports]]
+upstream = "tests/attr1.sub"
+local = "tests/attr1.sub"
+
+[[imports]]
+upstream = "tests/attr2.sub"
+local = "tests/attr2.sub"
+
+[[imports]]
+upstream = "tests/braces.right"
+local = "tests/braces.right"
+
+[[imports]]
+upstream = "tests/braces.tests"
+local = "tests/braces.tests"
+
+[[imports]]
+upstream = "tests/builtins.right"
+local = "tests/builtins.right"
+
+[[imports]]
+upstream = "tests/builtins.tests"
+local = "tests/builtins.tests"
+
+[[imports]]
+upstream = "tests/builtins1.sub"
+local = "tests/builtins1.sub"
+
+[[imports]]
+upstream = "tests/builtins2.sub"
+local = "tests/builtins2.sub"
+
+[[imports]]
+upstream = "tests/builtins3.sub"
+local = "tests/builtins3.sub"
+
+[[imports]]
+upstream = "tests/builtins4.sub"
+local = "tests/builtins4.sub"
+
+[[imports]]
+upstream = "tests/builtins5.sub"
+local = "tests/builtins5.sub"
+
+[[imports]]
+upstream = "tests/builtins6.sub"
+local = "tests/builtins6.sub"
+
+[[imports]]
+upstream = "tests/builtins7.sub"
+local = "tests/builtins7.sub"
+
+[[imports]]
+upstream = "tests/case.right"
+local = "tests/case.right"
+
+[[imports]]
+upstream = "tests/case.tests"
+local = "tests/case.tests"
+
+[[imports]]
+upstream = "tests/case1.sub"
+local = "tests/case1.sub"
+
+[[imports]]
+upstream = "tests/case2.sub"
+local = "tests/case2.sub"
+
+[[imports]]
+upstream = "tests/case3.sub"
+local = "tests/case3.sub"
+
+[[imports]]
+upstream = "tests/case4.sub"
+local = "tests/case4.sub"
+
+[[imports]]
+upstream = "tests/casemod.right"
+local = "tests/casemod.right"
+
+[[imports]]
+upstream = "tests/casemod.tests"
+local = "tests/casemod.tests"
+
+[[imports]]
+upstream = "tests/complete.right"
+local = "tests/complete.right"
+
+[[imports]]
+upstream = "tests/complete.tests"
+local = "tests/complete.tests"
+
+[[imports]]
+upstream = "tests/comsub-eof.right"
+local = "tests/comsub-eof.right"
+
+[[imports]]
+upstream = "tests/comsub-eof.tests"
+local = "tests/comsub-eof.tests"
+
+[[imports]]
+upstream = "tests/comsub-eof0.sub"
+local = "tests/comsub-eof0.sub"
+
+[[imports]]
+upstream = "tests/comsub-eof1.sub"
+local = "tests/comsub-eof1.sub"
+
+[[imports]]
+upstream = "tests/comsub-eof2.sub"
+local = "tests/comsub-eof2.sub"
+
+[[imports]]
+upstream = "tests/comsub-eof3.sub"
+local = "tests/comsub-eof3.sub"
+
+[[imports]]
+upstream = "tests/comsub-eof4.sub"
+local = "tests/comsub-eof4.sub"
+
+[[imports]]
+upstream = "tests/comsub-eof5.sub"
+local = "tests/comsub-eof5.sub"
+
+[[imports]]
+upstream = "tests/comsub-eof6.sub"
+local = "tests/comsub-eof6.sub"
+
+[[imports]]
+upstream = "tests/comsub-posix.right"
+local = "tests/comsub-posix.right"
+
+[[imports]]
+upstream = "tests/comsub-posix.tests"
+local = "tests/comsub-posix.tests"
+
+[[imports]]
+upstream = "tests/comsub-posix1.sub"
+local = "tests/comsub-posix1.sub"
+
+[[imports]]
+upstream = "tests/comsub-posix2.sub"
+local = "tests/comsub-posix2.sub"
+
+[[imports]]
+upstream = "tests/comsub-posix3.sub"
+local = "tests/comsub-posix3.sub"
+
+[[imports]]
+upstream = "tests/comsub-posix5.sub"
+local = "tests/comsub-posix5.sub"
+
+[[imports]]
+upstream = "tests/comsub-posix6.sub"
+local = "tests/comsub-posix6.sub"
+
+[[imports]]
+upstream = "tests/comsub.right"
+local = "tests/comsub.right"
+
+[[imports]]
+upstream = "tests/comsub.tests"
+local = "tests/comsub.tests"
+
+[[imports]]
+upstream = "tests/comsub1.sub"
+local = "tests/comsub1.sub"
+
+[[imports]]
+upstream = "tests/comsub2.sub"
+local = "tests/comsub2.sub"
+
+[[imports]]
+upstream = "tests/comsub3.sub"
+local = "tests/comsub3.sub"
+
+[[imports]]
+upstream = "tests/comsub4.sub"
+local = "tests/comsub4.sub"
+
+[[imports]]
+upstream = "tests/comsub5.sub"
+local = "tests/comsub5.sub"
+
+[[imports]]
+upstream = "tests/comsub6.sub"
+local = "tests/comsub6.sub"
+
+[[imports]]
+upstream = "tests/cond-regexp1.sub"
+local = "tests/cond-regexp1.sub"
+
+[[imports]]
+upstream = "tests/cond-regexp2.sub"
+local = "tests/cond-regexp2.sub"
+
+[[imports]]
+upstream = "tests/cond-regexp3.sub"
+local = "tests/cond-regexp3.sub"
+
+[[imports]]
+upstream = "tests/cond.right"
+local = "tests/cond.right"
+
+[[imports]]
+upstream = "tests/cond.tests"
+local = "tests/cond.tests"
+
+[[imports]]
+upstream = "tests/coproc.right"
+local = "tests/coproc.right"
+
+[[imports]]
+upstream = "tests/coproc.tests"
+local = "tests/coproc.tests"
+
+[[imports]]
+upstream = "tests/cprint.right"
+local = "tests/cprint.right"
+
+[[imports]]
+upstream = "tests/cprint.tests"
+local = "tests/cprint.tests"
+
+[[imports]]
+upstream = "tests/dbg-support.right"
+local = "tests/dbg-support.right"
+
+[[imports]]
+upstream = "tests/dbg-support.sub"
+local = "tests/dbg-support.sub"
+
+[[imports]]
+upstream = "tests/dbg-support.tests"
+local = "tests/dbg-support.tests"
+
+[[imports]]
+upstream = "tests/dbg-support2.right"
+local = "tests/dbg-support2.right"
+
+[[imports]]
+upstream = "tests/dbg-support2.tests"
+local = "tests/dbg-support2.tests"
+
+[[imports]]
+upstream = "tests/dbg-support3.sub"
+local = "tests/dbg-support3.sub"
+
+[[imports]]
+upstream = "tests/dollar-at-star"
+local = "tests/dollar-at-star"
+
+[[imports]]
+upstream = "tests/dollar-at-star1.sub"
+local = "tests/dollar-at-star1.sub"
+
+[[imports]]
+upstream = "tests/dollar-at-star10.sub"
+local = "tests/dollar-at-star10.sub"
+
+[[imports]]
+upstream = "tests/dollar-at-star11.sub"
+local = "tests/dollar-at-star11.sub"
+
+[[imports]]
+upstream = "tests/dollar-at-star2.sub"
+local = "tests/dollar-at-star2.sub"
+
+[[imports]]
+upstream = "tests/dollar-at-star3.sub"
+local = "tests/dollar-at-star3.sub"
+
+[[imports]]
+upstream = "tests/dollar-at-star4.sub"
+local = "tests/dollar-at-star4.sub"
+
+[[imports]]
+upstream = "tests/dollar-at-star5.sub"
+local = "tests/dollar-at-star5.sub"
+
+[[imports]]
+upstream = "tests/dollar-at-star6.sub"
+local = "tests/dollar-at-star6.sub"
+
+[[imports]]
+upstream = "tests/dollar-at-star7.sub"
+local = "tests/dollar-at-star7.sub"
+
+[[imports]]
+upstream = "tests/dollar-at-star8.sub"
+local = "tests/dollar-at-star8.sub"
+
+[[imports]]
+upstream = "tests/dollar-at-star9.sub"
+local = "tests/dollar-at-star9.sub"
+
+[[imports]]
+upstream = "tests/dollar-at1.sub"
+local = "tests/dollar-at1.sub"
+
+[[imports]]
+upstream = "tests/dollar-at2.sub"
+local = "tests/dollar-at2.sub"
+
+[[imports]]
+upstream = "tests/dollar-at3.sub"
+local = "tests/dollar-at3.sub"
+
+[[imports]]
+upstream = "tests/dollar-at4.sub"
+local = "tests/dollar-at4.sub"
+
+[[imports]]
+upstream = "tests/dollar-at5.sub"
+local = "tests/dollar-at5.sub"
+
+[[imports]]
+upstream = "tests/dollar-at6.sub"
+local = "tests/dollar-at6.sub"
+
+[[imports]]
+upstream = "tests/dollar-at7.sub"
+local = "tests/dollar-at7.sub"
+
+[[imports]]
+upstream = "tests/dollar-star1.sub"
+local = "tests/dollar-star1.sub"
+
+[[imports]]
+upstream = "tests/dollar-star10.sub"
+local = "tests/dollar-star10.sub"
+
+[[imports]]
+upstream = "tests/dollar-star2.sub"
+local = "tests/dollar-star2.sub"
+
+[[imports]]
+upstream = "tests/dollar-star3.sub"
+local = "tests/dollar-star3.sub"
+
+[[imports]]
+upstream = "tests/dollar-star4.sub"
+local = "tests/dollar-star4.sub"
+
+[[imports]]
+upstream = "tests/dollar-star5.sub"
+local = "tests/dollar-star5.sub"
+
+[[imports]]
+upstream = "tests/dollar-star6.sub"
+local = "tests/dollar-star6.sub"
+
+[[imports]]
+upstream = "tests/dollar-star7.sub"
+local = "tests/dollar-star7.sub"
+
+[[imports]]
+upstream = "tests/dollar-star8.sub"
+local = "tests/dollar-star8.sub"
+
+[[imports]]
+upstream = "tests/dollar-star9.sub"
+local = "tests/dollar-star9.sub"
+
+[[imports]]
+upstream = "tests/dollar.right"
+local = "tests/dollar.right"
+
+[[imports]]
+upstream = "tests/dstack.right"
+local = "tests/dstack.right"
+
+[[imports]]
+upstream = "tests/dstack.tests"
+local = "tests/dstack.tests"
+
+[[imports]]
+upstream = "tests/dstack2.right"
+local = "tests/dstack2.right"
+
+[[imports]]
+upstream = "tests/dstack2.tests"
+local = "tests/dstack2.tests"
+
+[[imports]]
+upstream = "tests/dynvar.right"
+local = "tests/dynvar.right"
+
+[[imports]]
+upstream = "tests/dynvar.tests"
+local = "tests/dynvar.tests"
+
+[[imports]]
+upstream = "tests/errors.right"
+local = "tests/errors.right"
+
+[[imports]]
+upstream = "tests/errors.tests"
+local = "tests/errors.tests"
+
+[[imports]]
+upstream = "tests/errors1.sub"
+local = "tests/errors1.sub"
+
+[[imports]]
+upstream = "tests/errors2.sub"
+local = "tests/errors2.sub"
+
+[[imports]]
+upstream = "tests/errors3.sub"
+local = "tests/errors3.sub"
+
+[[imports]]
+upstream = "tests/errors4.sub"
+local = "tests/errors4.sub"
+
+[[imports]]
+upstream = "tests/errors5.sub"
+local = "tests/errors5.sub"
+
+[[imports]]
+upstream = "tests/errors6.sub"
+local = "tests/errors6.sub"
+
+[[imports]]
+upstream = "tests/errors7.sub"
+local = "tests/errors7.sub"
+
+[[imports]]
+upstream = "tests/errors8.sub"
+local = "tests/errors8.sub"
+
+[[imports]]
+upstream = "tests/errors9.sub"
+local = "tests/errors9.sub"
+
+[[imports]]
+upstream = "tests/exec.right"
+local = "tests/exec.right"
+
+[[imports]]
+upstream = "tests/exec1.sub"
+local = "tests/exec1.sub"
+
+[[imports]]
+upstream = "tests/exec10.sub"
+local = "tests/exec10.sub"
+
+[[imports]]
+upstream = "tests/exec11.sub"
+local = "tests/exec11.sub"
+
+[[imports]]
+upstream = "tests/exec12.sub"
+local = "tests/exec12.sub"
+
+[[imports]]
+upstream = "tests/exec13.sub"
+local = "tests/exec13.sub"
+
+[[imports]]
+upstream = "tests/exec14.sub"
+local = "tests/exec14.sub"
+
+[[imports]]
+upstream = "tests/exec2.sub"
+local = "tests/exec2.sub"
+
+[[imports]]
+upstream = "tests/exec3.sub"
+local = "tests/exec3.sub"
+
+[[imports]]
+upstream = "tests/exec4.sub"
+local = "tests/exec4.sub"
+
+[[imports]]
+upstream = "tests/exec5.sub"
+local = "tests/exec5.sub"
+
+[[imports]]
+upstream = "tests/exec6.sub"
+local = "tests/exec6.sub"
+
+[[imports]]
+upstream = "tests/exec7.sub"
+local = "tests/exec7.sub"
+
+[[imports]]
+upstream = "tests/exec8.sub"
+local = "tests/exec8.sub"
+
+[[imports]]
+upstream = "tests/exec9.sub"
+local = "tests/exec9.sub"
+
+[[imports]]
+upstream = "tests/execscript"
+local = "tests/execscript"
+
+[[imports]]
+upstream = "tests/exp.right"
+local = "tests/exp.right"
+
+[[imports]]
+upstream = "tests/exp.tests"
+local = "tests/exp.tests"
+
+[[imports]]
+upstream = "tests/exp1.sub"
+local = "tests/exp1.sub"
+
+[[imports]]
+upstream = "tests/exp10.sub"
+local = "tests/exp10.sub"
+
+[[imports]]
+upstream = "tests/exp11.sub"
+local = "tests/exp11.sub"
+
+[[imports]]
+upstream = "tests/exp12.sub"
+local = "tests/exp12.sub"
+
+[[imports]]
+upstream = "tests/exp13.sub"
+local = "tests/exp13.sub"
+
+[[imports]]
+upstream = "tests/exp2.sub"
+local = "tests/exp2.sub"
+
+[[imports]]
+upstream = "tests/exp3.sub"
+local = "tests/exp3.sub"
+
+[[imports]]
+upstream = "tests/exp4.sub"
+local = "tests/exp4.sub"
+
+[[imports]]
+upstream = "tests/exp5.sub"
+local = "tests/exp5.sub"
+
+[[imports]]
+upstream = "tests/exp6.sub"
+local = "tests/exp6.sub"
+
+[[imports]]
+upstream = "tests/exp7.sub"
+local = "tests/exp7.sub"
+
+[[imports]]
+upstream = "tests/exp8.sub"
+local = "tests/exp8.sub"
+
+[[imports]]
+upstream = "tests/exp9.sub"
+local = "tests/exp9.sub"
+
+[[imports]]
+upstream = "tests/exportfunc.right"
+local = "tests/exportfunc.right"
+
+[[imports]]
+upstream = "tests/exportfunc.tests"
+local = "tests/exportfunc.tests"
+
+[[imports]]
+upstream = "tests/exportfunc1.sub"
+local = "tests/exportfunc1.sub"
+
+[[imports]]
+upstream = "tests/exportfunc2.sub"
+local = "tests/exportfunc2.sub"
+
+[[imports]]
+upstream = "tests/exportfunc3.sub"
+local = "tests/exportfunc3.sub"
+
+[[imports]]
+upstream = "tests/extglob.right"
+local = "tests/extglob.right"
+
+[[imports]]
+upstream = "tests/extglob.tests"
+local = "tests/extglob.tests"
+
+[[imports]]
+upstream = "tests/extglob1.sub"
+local = "tests/extglob1.sub"
+
+[[imports]]
+upstream = "tests/extglob1a.sub"
+local = "tests/extglob1a.sub"
+
+[[imports]]
+upstream = "tests/extglob2.right"
+local = "tests/extglob2.right"
+
+[[imports]]
+upstream = "tests/extglob2.sub"
+local = "tests/extglob2.sub"
+
+[[imports]]
+upstream = "tests/extglob2.tests"
+local = "tests/extglob2.tests"
+
+[[imports]]
+upstream = "tests/extglob3.right"
+local = "tests/extglob3.right"
+
+[[imports]]
+upstream = "tests/extglob3.sub"
+local = "tests/extglob3.sub"
+
+[[imports]]
+upstream = "tests/extglob3.tests"
+local = "tests/extglob3.tests"
+
+[[imports]]
+upstream = "tests/extglob4.sub"
+local = "tests/extglob4.sub"
+
+[[imports]]
+upstream = "tests/extglob5.sub"
+local = "tests/extglob5.sub"
+
+[[imports]]
+upstream = "tests/extglob6.sub"
+local = "tests/extglob6.sub"
+
+[[imports]]
+upstream = "tests/extglob7.sub"
+local = "tests/extglob7.sub"
+
+[[imports]]
+upstream = "tests/func.right"
+local = "tests/func.right"
+
+[[imports]]
+upstream = "tests/func.tests"
+local = "tests/func.tests"
+
+[[imports]]
+upstream = "tests/func1.sub"
+local = "tests/func1.sub"
+
+[[imports]]
+upstream = "tests/func2.sub"
+local = "tests/func2.sub"
+
+[[imports]]
+upstream = "tests/func3.sub"
+local = "tests/func3.sub"
+
+[[imports]]
+upstream = "tests/func4.sub"
+local = "tests/func4.sub"
+
+[[imports]]
+upstream = "tests/getopts.right"
+local = "tests/getopts.right"
+
+[[imports]]
+upstream = "tests/getopts.tests"
+local = "tests/getopts.tests"
+
+[[imports]]
+upstream = "tests/getopts1.sub"
+local = "tests/getopts1.sub"
+
+[[imports]]
+upstream = "tests/getopts10.sub"
+local = "tests/getopts10.sub"
+
+[[imports]]
+upstream = "tests/getopts2.sub"
+local = "tests/getopts2.sub"
+
+[[imports]]
+upstream = "tests/getopts3.sub"
+local = "tests/getopts3.sub"
+
+[[imports]]
+upstream = "tests/getopts4.sub"
+local = "tests/getopts4.sub"
+
+[[imports]]
+upstream = "tests/getopts5.sub"
+local = "tests/getopts5.sub"
+
+[[imports]]
+upstream = "tests/getopts6.sub"
+local = "tests/getopts6.sub"
+
+[[imports]]
+upstream = "tests/getopts7.sub"
+local = "tests/getopts7.sub"
+
+[[imports]]
+upstream = "tests/getopts8.sub"
+local = "tests/getopts8.sub"
+
+[[imports]]
+upstream = "tests/getopts9.sub"
+local = "tests/getopts9.sub"
+
+[[imports]]
+upstream = "tests/glob.right"
+local = "tests/glob.right"
+
+[[imports]]
+upstream = "tests/glob.tests"
+local = "tests/glob.tests"
+
+[[imports]]
+upstream = "tests/glob1.sub"
+local = "tests/glob1.sub"
+
+[[imports]]
+upstream = "tests/glob10.sub"
+local = "tests/glob10.sub"
+
+[[imports]]
+upstream = "tests/glob2.sub"
+local = "tests/glob2.sub"
+
+[[imports]]
+upstream = "tests/glob3.sub"
+local = "tests/glob3.sub"
+
+[[imports]]
+upstream = "tests/glob4.sub"
+local = "tests/glob4.sub"
+
+[[imports]]
+upstream = "tests/glob5.sub"
+local = "tests/glob5.sub"
+
+[[imports]]
+upstream = "tests/glob6.sub"
+local = "tests/glob6.sub"
+
+[[imports]]
+upstream = "tests/glob7.sub"
+local = "tests/glob7.sub"
+
+[[imports]]
+upstream = "tests/glob8.sub"
+local = "tests/glob8.sub"
+
+[[imports]]
+upstream = "tests/glob9.sub"
+local = "tests/glob9.sub"
+
+[[imports]]
+upstream = "tests/globstar.right"
+local = "tests/globstar.right"
+
+[[imports]]
+upstream = "tests/globstar.tests"
+local = "tests/globstar.tests"
+
+[[imports]]
+upstream = "tests/globstar1.sub"
+local = "tests/globstar1.sub"
+
+[[imports]]
+upstream = "tests/globstar2.sub"
+local = "tests/globstar2.sub"
+
+[[imports]]
+upstream = "tests/globstar3.sub"
+local = "tests/globstar3.sub"
+
+[[imports]]
+upstream = "tests/heredoc.right"
+local = "tests/heredoc.right"
+
+[[imports]]
+upstream = "tests/heredoc.tests"
+local = "tests/heredoc.tests"
+
+[[imports]]
+upstream = "tests/heredoc1.sub"
+local = "tests/heredoc1.sub"
+
+[[imports]]
+upstream = "tests/heredoc2.sub"
+local = "tests/heredoc2.sub"
+
+[[imports]]
+upstream = "tests/heredoc3.sub"
+local = "tests/heredoc3.sub"
+
+[[imports]]
+upstream = "tests/heredoc4.sub"
+local = "tests/heredoc4.sub"
+
+[[imports]]
+upstream = "tests/heredoc5.sub"
+local = "tests/heredoc5.sub"
+
+[[imports]]
+upstream = "tests/heredoc6.sub"
+local = "tests/heredoc6.sub"
+
+[[imports]]
+upstream = "tests/heredoc7.sub"
+local = "tests/heredoc7.sub"
+
+[[imports]]
+upstream = "tests/herestr.right"
+local = "tests/herestr.right"
+
+[[imports]]
+upstream = "tests/herestr.tests"
+local = "tests/herestr.tests"
+
+[[imports]]
+upstream = "tests/herestr1.sub"
+local = "tests/herestr1.sub"
+
+[[imports]]
+upstream = "tests/histexp.right"
+local = "tests/histexp.right"
+
+[[imports]]
+upstream = "tests/histexp.tests"
+local = "tests/histexp.tests"
+
+[[imports]]
+upstream = "tests/histexp1.sub"
+local = "tests/histexp1.sub"
+
+[[imports]]
+upstream = "tests/histexp2.sub"
+local = "tests/histexp2.sub"
+
+[[imports]]
+upstream = "tests/histexp3.sub"
+local = "tests/histexp3.sub"
+
+[[imports]]
+upstream = "tests/histexp4.sub"
+local = "tests/histexp4.sub"
+
+[[imports]]
+upstream = "tests/histexp5.sub"
+local = "tests/histexp5.sub"
+
+[[imports]]
+upstream = "tests/histexp6.sub"
+local = "tests/histexp6.sub"
+
+[[imports]]
+upstream = "tests/histexp7.sub"
+local = "tests/histexp7.sub"
+
+[[imports]]
+upstream = "tests/history.list"
+local = "tests/history.list"
+
+[[imports]]
+upstream = "tests/history.right"
+local = "tests/history.right"
+
+[[imports]]
+upstream = "tests/history.tests"
+local = "tests/history.tests"
+
+[[imports]]
+upstream = "tests/history1.sub"
+local = "tests/history1.sub"
+
+[[imports]]
+upstream = "tests/history2.sub"
+local = "tests/history2.sub"
+
+[[imports]]
+upstream = "tests/history3.sub"
+local = "tests/history3.sub"
+
+[[imports]]
+upstream = "tests/history4.sub"
+local = "tests/history4.sub"
+
+[[imports]]
+upstream = "tests/history5.sub"
+local = "tests/history5.sub"
+
+[[imports]]
+upstream = "tests/history6.sub"
+local = "tests/history6.sub"
+
+[[imports]]
+upstream = "tests/ifs-posix.right"
+local = "tests/ifs-posix.right"
+
+[[imports]]
+upstream = "tests/ifs-posix.tests"
+local = "tests/ifs-posix.tests"
+
+[[imports]]
+upstream = "tests/ifs.right"
+local = "tests/ifs.right"
+
+[[imports]]
+upstream = "tests/ifs.tests"
+local = "tests/ifs.tests"
+
+[[imports]]
+upstream = "tests/ifs1.sub"
+local = "tests/ifs1.sub"
+
+[[imports]]
+upstream = "tests/input-line.sh"
+local = "tests/input-line.sh"
+
+[[imports]]
+upstream = "tests/input-line.sub"
+local = "tests/input-line.sub"
+
+[[imports]]
+upstream = "tests/input.right"
+local = "tests/input.right"
+
+[[imports]]
+upstream = "tests/intl.right"
+local = "tests/intl.right"
+
+[[imports]]
+upstream = "tests/intl.tests"
+local = "tests/intl.tests"
+
+[[imports]]
+upstream = "tests/intl1.sub"
+local = "tests/intl1.sub"
+
+[[imports]]
+upstream = "tests/intl2.sub"
+local = "tests/intl2.sub"
+
+[[imports]]
+upstream = "tests/intl3.sub"
+local = "tests/intl3.sub"
+
+[[imports]]
+upstream = "tests/invert.right"
+local = "tests/invert.right"
+
+[[imports]]
+upstream = "tests/invert.tests"
+local = "tests/invert.tests"
+
+[[imports]]
+upstream = "tests/iquote.right"
+local = "tests/iquote.right"
+
+[[imports]]
+upstream = "tests/iquote.tests"
+local = "tests/iquote.tests"
+
+[[imports]]
+upstream = "tests/iquote1.sub"
+local = "tests/iquote1.sub"
+
+[[imports]]
+upstream = "tests/jobs.right"
+local = "tests/jobs.right"
+
+[[imports]]
+upstream = "tests/jobs.tests"
+local = "tests/jobs.tests"
+
+[[imports]]
+upstream = "tests/jobs1.sub"
+local = "tests/jobs1.sub"
+
+[[imports]]
+upstream = "tests/jobs2.sub"
+local = "tests/jobs2.sub"
+
+[[imports]]
+upstream = "tests/jobs3.sub"
+local = "tests/jobs3.sub"
+
+[[imports]]
+upstream = "tests/jobs4.sub"
+local = "tests/jobs4.sub"
+
+[[imports]]
+upstream = "tests/jobs5.sub"
+local = "tests/jobs5.sub"
+
+[[imports]]
+upstream = "tests/jobs6.sub"
+local = "tests/jobs6.sub"
+
+[[imports]]
+upstream = "tests/jobs7.sub"
+local = "tests/jobs7.sub"
+
+[[imports]]
+upstream = "tests/lastpipe.right"
+local = "tests/lastpipe.right"
+
+[[imports]]
+upstream = "tests/lastpipe.tests"
+local = "tests/lastpipe.tests"
+
+[[imports]]
+upstream = "tests/lastpipe1.sub"
+local = "tests/lastpipe1.sub"
+
+[[imports]]
+upstream = "tests/lastpipe2.sub"
+local = "tests/lastpipe2.sub"
+
+[[imports]]
+upstream = "tests/lastpipe3.sub"
+local = "tests/lastpipe3.sub"
+
+[[imports]]
+upstream = "tests/mapfile.data"
+local = "tests/mapfile.data"
+
+[[imports]]
+upstream = "tests/mapfile.right"
+local = "tests/mapfile.right"
+
+[[imports]]
+upstream = "tests/mapfile.tests"
+local = "tests/mapfile.tests"
+
+[[imports]]
+upstream = "tests/mapfile1.sub"
+local = "tests/mapfile1.sub"
+
+[[imports]]
+upstream = "tests/mapfile2.sub"
+local = "tests/mapfile2.sub"
+
+[[imports]]
+upstream = "tests/misc/dev-tcp.tests"
+local = "tests/misc/dev-tcp.tests"
+
+[[imports]]
+upstream = "tests/misc/perf-script"
+local = "tests/misc/perf-script"
+
+[[imports]]
+upstream = "tests/misc/perftest"
+local = "tests/misc/perftest"
+
+[[imports]]
+upstream = "tests/misc/read-nchars.tests"
+local = "tests/misc/read-nchars.tests"
+
+[[imports]]
+upstream = "tests/misc/redir-t2.sh"
+local = "tests/misc/redir-t2.sh"
+
+[[imports]]
+upstream = "tests/misc/run-r2.sh"
+local = "tests/misc/run-r2.sh"
+
+[[imports]]
+upstream = "tests/misc/sigint-1.sh"
+local = "tests/misc/sigint-1.sh"
+
+[[imports]]
+upstream = "tests/misc/sigint-2.sh"
+local = "tests/misc/sigint-2.sh"
+
+[[imports]]
+upstream = "tests/misc/sigint-3.sh"
+local = "tests/misc/sigint-3.sh"
+
+[[imports]]
+upstream = "tests/misc/sigint-4.sh"
+local = "tests/misc/sigint-4.sh"
+
+[[imports]]
+upstream = "tests/misc/test-minus-e.1"
+local = "tests/misc/test-minus-e.1"
+
+[[imports]]
+upstream = "tests/misc/test-minus-e.2"
+local = "tests/misc/test-minus-e.2"
+
+[[imports]]
+upstream = "tests/misc/wait-bg.tests"
+local = "tests/misc/wait-bg.tests"
+
+[[imports]]
+upstream = "tests/more-exp.right"
+local = "tests/more-exp.right"
+
+[[imports]]
+upstream = "tests/more-exp.tests"
+local = "tests/more-exp.tests"
+
+[[imports]]
+upstream = "tests/nameref.right"
+local = "tests/nameref.right"
+
+[[imports]]
+upstream = "tests/nameref.tests"
+local = "tests/nameref.tests"
+
+[[imports]]
+upstream = "tests/nameref1.sub"
+local = "tests/nameref1.sub"
+
+[[imports]]
+upstream = "tests/nameref10.sub"
+local = "tests/nameref10.sub"
+
+[[imports]]
+upstream = "tests/nameref11.sub"
+local = "tests/nameref11.sub"
+
+[[imports]]
+upstream = "tests/nameref12.sub"
+local = "tests/nameref12.sub"
+
+[[imports]]
+upstream = "tests/nameref13.sub"
+local = "tests/nameref13.sub"
+
+[[imports]]
+upstream = "tests/nameref14.sub"
+local = "tests/nameref14.sub"
+
+[[imports]]
+upstream = "tests/nameref15.sub"
+local = "tests/nameref15.sub"
+
+[[imports]]
+upstream = "tests/nameref16.sub"
+local = "tests/nameref16.sub"
+
+[[imports]]
+upstream = "tests/nameref17.sub"
+local = "tests/nameref17.sub"
+
+[[imports]]
+upstream = "tests/nameref18.sub"
+local = "tests/nameref18.sub"
+
+[[imports]]
+upstream = "tests/nameref19.sub"
+local = "tests/nameref19.sub"
+
+[[imports]]
+upstream = "tests/nameref2.sub"
+local = "tests/nameref2.sub"
+
+[[imports]]
+upstream = "tests/nameref20.sub"
+local = "tests/nameref20.sub"
+
+[[imports]]
+upstream = "tests/nameref21.sub"
+local = "tests/nameref21.sub"
+
+[[imports]]
+upstream = "tests/nameref22.sub"
+local = "tests/nameref22.sub"
+
+[[imports]]
+upstream = "tests/nameref23.sub"
+local = "tests/nameref23.sub"
+
+[[imports]]
+upstream = "tests/nameref3.sub"
+local = "tests/nameref3.sub"
+
+[[imports]]
+upstream = "tests/nameref4.sub"
+local = "tests/nameref4.sub"
+
+[[imports]]
+upstream = "tests/nameref5.sub"
+local = "tests/nameref5.sub"
+
+[[imports]]
+upstream = "tests/nameref6.sub"
+local = "tests/nameref6.sub"
+
+[[imports]]
+upstream = "tests/nameref7.sub"
+local = "tests/nameref7.sub"
+
+[[imports]]
+upstream = "tests/nameref8.sub"
+local = "tests/nameref8.sub"
+
+[[imports]]
+upstream = "tests/nameref9.sub"
+local = "tests/nameref9.sub"
+
+[[imports]]
+upstream = "tests/new-exp.right"
+local = "tests/new-exp.right"
+
+[[imports]]
+upstream = "tests/new-exp.tests"
+local = "tests/new-exp.tests"
+
+[[imports]]
+upstream = "tests/new-exp1.sub"
+local = "tests/new-exp1.sub"
+
+[[imports]]
+upstream = "tests/new-exp10.sub"
+local = "tests/new-exp10.sub"
+
+[[imports]]
+upstream = "tests/new-exp11.sub"
+local = "tests/new-exp11.sub"
+
+[[imports]]
+upstream = "tests/new-exp12.sub"
+local = "tests/new-exp12.sub"
+
+[[imports]]
+upstream = "tests/new-exp13.sub"
+local = "tests/new-exp13.sub"
+
+[[imports]]
+upstream = "tests/new-exp14.sub"
+local = "tests/new-exp14.sub"
+
+[[imports]]
+upstream = "tests/new-exp15.sub"
+local = "tests/new-exp15.sub"
+
+[[imports]]
+upstream = "tests/new-exp16.sub"
+local = "tests/new-exp16.sub"
+
+[[imports]]
+upstream = "tests/new-exp2.sub"
+local = "tests/new-exp2.sub"
+
+[[imports]]
+upstream = "tests/new-exp3.sub"
+local = "tests/new-exp3.sub"
+
+[[imports]]
+upstream = "tests/new-exp4.sub"
+local = "tests/new-exp4.sub"
+
+[[imports]]
+upstream = "tests/new-exp5.sub"
+local = "tests/new-exp5.sub"
+
+[[imports]]
+upstream = "tests/new-exp6.sub"
+local = "tests/new-exp6.sub"
+
+[[imports]]
+upstream = "tests/new-exp7.sub"
+local = "tests/new-exp7.sub"
+
+[[imports]]
+upstream = "tests/new-exp8.sub"
+local = "tests/new-exp8.sub"
+
+[[imports]]
+upstream = "tests/new-exp9.sub"
+local = "tests/new-exp9.sub"
+
+[[imports]]
+upstream = "tests/nquote.right"
+local = "tests/nquote.right"
+
+[[imports]]
+upstream = "tests/nquote.tests"
+local = "tests/nquote.tests"
+
+[[imports]]
+upstream = "tests/nquote1.right"
+local = "tests/nquote1.right"
+
+[[imports]]
+upstream = "tests/nquote1.sub"
+local = "tests/nquote1.sub"
+
+[[imports]]
+upstream = "tests/nquote1.tests"
+local = "tests/nquote1.tests"
+
+[[imports]]
+upstream = "tests/nquote2.right"
+local = "tests/nquote2.right"
+
+[[imports]]
+upstream = "tests/nquote2.sub"
+local = "tests/nquote2.sub"
+
+[[imports]]
+upstream = "tests/nquote2.tests"
+local = "tests/nquote2.tests"
+
+[[imports]]
+upstream = "tests/nquote3.right"
+local = "tests/nquote3.right"
+
+[[imports]]
+upstream = "tests/nquote3.sub"
+local = "tests/nquote3.sub"
+
+[[imports]]
+upstream = "tests/nquote3.tests"
+local = "tests/nquote3.tests"
+
+[[imports]]
+upstream = "tests/nquote4.right"
+local = "tests/nquote4.right"
+
+[[imports]]
+upstream = "tests/nquote4.sub"
+local = "tests/nquote4.sub"
+
+[[imports]]
+upstream = "tests/nquote4.tests"
+local = "tests/nquote4.tests"
+
+[[imports]]
+upstream = "tests/nquote5.right"
+local = "tests/nquote5.right"
+
+[[imports]]
+upstream = "tests/nquote5.sub"
+local = "tests/nquote5.sub"
+
+[[imports]]
+upstream = "tests/nquote5.tests"
+local = "tests/nquote5.tests"
+
+[[imports]]
+upstream = "tests/parser.right"
+local = "tests/parser.right"
+
+[[imports]]
+upstream = "tests/parser.tests"
+local = "tests/parser.tests"
+
+[[imports]]
+upstream = "tests/parser1.sub"
+local = "tests/parser1.sub"
+
+[[imports]]
+upstream = "tests/posix2.right"
+local = "tests/posix2.right"
+
+[[imports]]
+upstream = "tests/posix2.tests"
+local = "tests/posix2.tests"
+
+[[imports]]
+upstream = "tests/posix2syntax.sub"
+local = "tests/posix2syntax.sub"
+
+[[imports]]
+upstream = "tests/posixexp.right"
+local = "tests/posixexp.right"
+
+[[imports]]
+upstream = "tests/posixexp.tests"
+local = "tests/posixexp.tests"
+
+[[imports]]
+upstream = "tests/posixexp1.sub"
+local = "tests/posixexp1.sub"
+
+[[imports]]
+upstream = "tests/posixexp2.right"
+local = "tests/posixexp2.right"
+
+[[imports]]
+upstream = "tests/posixexp2.sub"
+local = "tests/posixexp2.sub"
+
+[[imports]]
+upstream = "tests/posixexp2.tests"
+local = "tests/posixexp2.tests"
+
+[[imports]]
+upstream = "tests/posixexp3.sub"
+local = "tests/posixexp3.sub"
+
+[[imports]]
+upstream = "tests/posixexp4.sub"
+local = "tests/posixexp4.sub"
+
+[[imports]]
+upstream = "tests/posixexp5.sub"
+local = "tests/posixexp5.sub"
+
+[[imports]]
+upstream = "tests/posixexp6.sub"
+local = "tests/posixexp6.sub"
+
+[[imports]]
+upstream = "tests/posixexp7.sub"
+local = "tests/posixexp7.sub"
+
+[[imports]]
+upstream = "tests/posixexp8.sub"
+local = "tests/posixexp8.sub"
+
+[[imports]]
+upstream = "tests/posixpat.right"
+local = "tests/posixpat.right"
+
+[[imports]]
+upstream = "tests/posixpat.tests"
+local = "tests/posixpat.tests"
+
+[[imports]]
+upstream = "tests/posixpipe.right"
+local = "tests/posixpipe.right"
+
+[[imports]]
+upstream = "tests/posixpipe.tests"
+local = "tests/posixpipe.tests"
+
+[[imports]]
+upstream = "tests/prec.right"
+local = "tests/prec.right"
+
+[[imports]]
+upstream = "tests/precedence.tests"
+local = "tests/precedence.tests"
+
+[[imports]]
+upstream = "tests/printf.right"
+local = "tests/printf.right"
+
+[[imports]]
+upstream = "tests/printf.tests"
+local = "tests/printf.tests"
+
+[[imports]]
+upstream = "tests/printf1.sub"
+local = "tests/printf1.sub"
+
+[[imports]]
+upstream = "tests/printf2.sub"
+local = "tests/printf2.sub"
+
+[[imports]]
+upstream = "tests/printf3.sub"
+local = "tests/printf3.sub"
+
+[[imports]]
+upstream = "tests/printf4.sub"
+local = "tests/printf4.sub"
+
+[[imports]]
+upstream = "tests/procsub.right"
+local = "tests/procsub.right"
+
+[[imports]]
+upstream = "tests/procsub.tests"
+local = "tests/procsub.tests"
+
+[[imports]]
+upstream = "tests/procsub1.sub"
+local = "tests/procsub1.sub"
+
+[[imports]]
+upstream = "tests/procsub2.sub"
+local = "tests/procsub2.sub"
+
+[[imports]]
+upstream = "tests/quote.right"
+local = "tests/quote.right"
+
+[[imports]]
+upstream = "tests/quote.tests"
+local = "tests/quote.tests"
+
+[[imports]]
+upstream = "tests/quote1.sub"
+local = "tests/quote1.sub"
+
+[[imports]]
+upstream = "tests/quote2.sub"
+local = "tests/quote2.sub"
+
+[[imports]]
+upstream = "tests/quote3.sub"
+local = "tests/quote3.sub"
+
+[[imports]]
+upstream = "tests/quote4.sub"
+local = "tests/quote4.sub"
+
+[[imports]]
+upstream = "tests/quotearray.right"
+local = "tests/quotearray.right"
+
+[[imports]]
+upstream = "tests/quotearray.tests"
+local = "tests/quotearray.tests"
+
+[[imports]]
+upstream = "tests/quotearray1.sub"
+local = "tests/quotearray1.sub"
+
+[[imports]]
+upstream = "tests/quotearray2.sub"
+local = "tests/quotearray2.sub"
+
+[[imports]]
+upstream = "tests/quotearray3.sub"
+local = "tests/quotearray3.sub"
+
+[[imports]]
+upstream = "tests/quotearray4.sub"
+local = "tests/quotearray4.sub"
+
+[[imports]]
+upstream = "tests/quotearray5.sub"
+local = "tests/quotearray5.sub"
+
+[[imports]]
+upstream = "tests/read.right"
+local = "tests/read.right"
+
+[[imports]]
+upstream = "tests/read.tests"
+local = "tests/read.tests"
+
+[[imports]]
+upstream = "tests/read1.sub"
+local = "tests/read1.sub"
+
+[[imports]]
+upstream = "tests/read2.sub"
+local = "tests/read2.sub"
+
+[[imports]]
+upstream = "tests/read3.sub"
+local = "tests/read3.sub"
+
+[[imports]]
+upstream = "tests/read4.sub"
+local = "tests/read4.sub"
+
+[[imports]]
+upstream = "tests/read5.sub"
+local = "tests/read5.sub"
+
+[[imports]]
+upstream = "tests/read6.sub"
+local = "tests/read6.sub"
+
+[[imports]]
+upstream = "tests/read7.sub"
+local = "tests/read7.sub"
+
+[[imports]]
+upstream = "tests/read8.sub"
+local = "tests/read8.sub"
+
+[[imports]]
+upstream = "tests/redir.right"
+local = "tests/redir.right"
+
+[[imports]]
+upstream = "tests/redir.tests"
+local = "tests/redir.tests"
+
+[[imports]]
+upstream = "tests/redir1.sub"
+local = "tests/redir1.sub"
+
+[[imports]]
+upstream = "tests/redir10.sub"
+local = "tests/redir10.sub"
+
+[[imports]]
+upstream = "tests/redir11.sub"
+local = "tests/redir11.sub"
+
+[[imports]]
+upstream = "tests/redir2.sub"
+local = "tests/redir2.sub"
+
+[[imports]]
+upstream = "tests/redir3.in1"
+local = "tests/redir3.in1"
+
+[[imports]]
+upstream = "tests/redir3.in2"
+local = "tests/redir3.in2"
+
+[[imports]]
+upstream = "tests/redir3.sub"
+local = "tests/redir3.sub"
+
+[[imports]]
+upstream = "tests/redir4.in1"
+local = "tests/redir4.in1"
+
+[[imports]]
+upstream = "tests/redir4.sub"
+local = "tests/redir4.sub"
+
+[[imports]]
+upstream = "tests/redir5.sub"
+local = "tests/redir5.sub"
+
+[[imports]]
+upstream = "tests/redir6.sub"
+local = "tests/redir6.sub"
+
+[[imports]]
+upstream = "tests/redir7.sub"
+local = "tests/redir7.sub"
+
+[[imports]]
+upstream = "tests/redir8.sub"
+local = "tests/redir8.sub"
+
+[[imports]]
+upstream = "tests/redir9.sub"
+local = "tests/redir9.sub"
+
+[[imports]]
+upstream = "tests/rhs-exp.right"
+local = "tests/rhs-exp.right"
+
+[[imports]]
+upstream = "tests/rhs-exp.tests"
+local = "tests/rhs-exp.tests"
+
+[[imports]]
+upstream = "tests/rhs-exp1.sub"
+local = "tests/rhs-exp1.sub"
+
+[[imports]]
+upstream = "tests/rsh.right"
+local = "tests/rsh.right"
+
+[[imports]]
+upstream = "tests/rsh.tests"
+local = "tests/rsh.tests"
+
+[[imports]]
+upstream = "tests/rsh1.sub"
+local = "tests/rsh1.sub"
+
+[[imports]]
+upstream = "tests/rsh2.sub"
+local = "tests/rsh2.sub"
+
+[[imports]]
+upstream = "tests/run-alias"
+local = "tests/run-alias"
+
+[[imports]]
+upstream = "tests/run-all"
+local = "tests/run-all"
+
+[[imports]]
+upstream = "tests/run-appendop"
+local = "tests/run-appendop"
+
+[[imports]]
+upstream = "tests/run-arith"
+local = "tests/run-arith"
+
+[[imports]]
+upstream = "tests/run-arith-for"
+local = "tests/run-arith-for"
+
+[[imports]]
+upstream = "tests/run-array"
+local = "tests/run-array"
+
+[[imports]]
+upstream = "tests/run-array2"
+local = "tests/run-array2"
+
+[[imports]]
+upstream = "tests/run-assoc"
+local = "tests/run-assoc"
+
+[[imports]]
+upstream = "tests/run-attr"
+local = "tests/run-attr"
+
+[[imports]]
+upstream = "tests/run-braces"
+local = "tests/run-braces"
+
+[[imports]]
+upstream = "tests/run-builtins"
+local = "tests/run-builtins"
+
+[[imports]]
+upstream = "tests/run-case"
+local = "tests/run-case"
+
+[[imports]]
+upstream = "tests/run-casemod"
+local = "tests/run-casemod"
+
+[[imports]]
+upstream = "tests/run-complete"
+local = "tests/run-complete"
+
+[[imports]]
+upstream = "tests/run-comsub"
+local = "tests/run-comsub"
+
+[[imports]]
+upstream = "tests/run-comsub-eof"
+local = "tests/run-comsub-eof"
+
+[[imports]]
+upstream = "tests/run-comsub-posix"
+local = "tests/run-comsub-posix"
+
+[[imports]]
+upstream = "tests/run-cond"
+local = "tests/run-cond"
+
+[[imports]]
+upstream = "tests/run-coproc"
+local = "tests/run-coproc"
+
+[[imports]]
+upstream = "tests/run-cprint"
+local = "tests/run-cprint"
+
+[[imports]]
+upstream = "tests/run-dbg-support"
+local = "tests/run-dbg-support"
+
+[[imports]]
+upstream = "tests/run-dbg-support2"
+local = "tests/run-dbg-support2"
+
+[[imports]]
+upstream = "tests/run-dirstack"
+local = "tests/run-dirstack"
+
+[[imports]]
+upstream = "tests/run-dollars"
+local = "tests/run-dollars"
+
+[[imports]]
+upstream = "tests/run-dynvar"
+local = "tests/run-dynvar"
+
+[[imports]]
+upstream = "tests/run-errors"
+local = "tests/run-errors"
+
+[[imports]]
+upstream = "tests/run-execscript"
+local = "tests/run-execscript"
+
+[[imports]]
+upstream = "tests/run-exp-tests"
+local = "tests/run-exp-tests"
+
+[[imports]]
+upstream = "tests/run-exportfunc"
+local = "tests/run-exportfunc"
+
+[[imports]]
+upstream = "tests/run-extglob"
+local = "tests/run-extglob"
+
+[[imports]]
+upstream = "tests/run-extglob2"
+local = "tests/run-extglob2"
+
+[[imports]]
+upstream = "tests/run-extglob3"
+local = "tests/run-extglob3"
+
+[[imports]]
+upstream = "tests/run-func"
+local = "tests/run-func"
+
+[[imports]]
+upstream = "tests/run-getopts"
+local = "tests/run-getopts"
+
+[[imports]]
+upstream = "tests/run-glob-test"
+local = "tests/run-glob-test"
+
+[[imports]]
+upstream = "tests/run-globstar"
+local = "tests/run-globstar"
+
+[[imports]]
+upstream = "tests/run-heredoc"
+local = "tests/run-heredoc"
+
+[[imports]]
+upstream = "tests/run-herestr"
+local = "tests/run-herestr"
+
+[[imports]]
+upstream = "tests/run-histexpand"
+local = "tests/run-histexpand"
+
+[[imports]]
+upstream = "tests/run-history"
+local = "tests/run-history"
+
+[[imports]]
+upstream = "tests/run-ifs"
+local = "tests/run-ifs"
+
+[[imports]]
+upstream = "tests/run-ifs-posix"
+local = "tests/run-ifs-posix"
+
+[[imports]]
+upstream = "tests/run-input-test"
+local = "tests/run-input-test"
+
+[[imports]]
+upstream = "tests/run-intl"
+local = "tests/run-intl"
+
+[[imports]]
+upstream = "tests/run-invert"
+local = "tests/run-invert"
+
+[[imports]]
+upstream = "tests/run-iquote"
+local = "tests/run-iquote"
+
+[[imports]]
+upstream = "tests/run-jobs"
+local = "tests/run-jobs"
+
+[[imports]]
+upstream = "tests/run-lastpipe"
+local = "tests/run-lastpipe"
+
+[[imports]]
+upstream = "tests/run-mapfile"
+local = "tests/run-mapfile"
+
+[[imports]]
+upstream = "tests/run-minimal"
+local = "tests/run-minimal"
+
+[[imports]]
+upstream = "tests/run-more-exp"
+local = "tests/run-more-exp"
+
+[[imports]]
+upstream = "tests/run-nameref"
+local = "tests/run-nameref"
+
+[[imports]]
+upstream = "tests/run-new-exp"
+local = "tests/run-new-exp"
+
+[[imports]]
+upstream = "tests/run-nquote"
+local = "tests/run-nquote"
+
+[[imports]]
+upstream = "tests/run-nquote1"
+local = "tests/run-nquote1"
+
+[[imports]]
+upstream = "tests/run-nquote2"
+local = "tests/run-nquote2"
+
+[[imports]]
+upstream = "tests/run-nquote3"
+local = "tests/run-nquote3"
+
+[[imports]]
+upstream = "tests/run-nquote4"
+local = "tests/run-nquote4"
+
+[[imports]]
+upstream = "tests/run-nquote5"
+local = "tests/run-nquote5"
+
+[[imports]]
+upstream = "tests/run-parser"
+local = "tests/run-parser"
+
+[[imports]]
+upstream = "tests/run-posix2"
+local = "tests/run-posix2"
+
+[[imports]]
+upstream = "tests/run-posixexp"
+local = "tests/run-posixexp"
+
+[[imports]]
+upstream = "tests/run-posixexp2"
+local = "tests/run-posixexp2"
+
+[[imports]]
+upstream = "tests/run-posixpat"
+local = "tests/run-posixpat"
+
+[[imports]]
+upstream = "tests/run-posixpipe"
+local = "tests/run-posixpipe"
+
+[[imports]]
+upstream = "tests/run-precedence"
+local = "tests/run-precedence"
+
+[[imports]]
+upstream = "tests/run-printf"
+local = "tests/run-printf"
+
+[[imports]]
+upstream = "tests/run-procsub"
+local = "tests/run-procsub"
+
+[[imports]]
+upstream = "tests/run-quote"
+local = "tests/run-quote"
+
+[[imports]]
+upstream = "tests/run-quotearray"
+local = "tests/run-quotearray"
+
+[[imports]]
+upstream = "tests/run-read"
+local = "tests/run-read"
+
+[[imports]]
+upstream = "tests/run-redir"
+local = "tests/run-redir"
+
+[[imports]]
+upstream = "tests/run-rhs-exp"
+local = "tests/run-rhs-exp"
+
+[[imports]]
+upstream = "tests/run-rsh"
+local = "tests/run-rsh"
+
+[[imports]]
+upstream = "tests/run-set-e"
+local = "tests/run-set-e"
+
+[[imports]]
+upstream = "tests/run-set-x"
+local = "tests/run-set-x"
+
+[[imports]]
+upstream = "tests/run-shopt"
+local = "tests/run-shopt"
+
+[[imports]]
+upstream = "tests/run-strip"
+local = "tests/run-strip"
+
+[[imports]]
+upstream = "tests/run-test"
+local = "tests/run-test"
+
+[[imports]]
+upstream = "tests/run-tilde"
+local = "tests/run-tilde"
+
+[[imports]]
+upstream = "tests/run-tilde2"
+local = "tests/run-tilde2"
+
+[[imports]]
+upstream = "tests/run-trap"
+local = "tests/run-trap"
+
+[[imports]]
+upstream = "tests/run-type"
+local = "tests/run-type"
+
+[[imports]]
+upstream = "tests/run-varenv"
+local = "tests/run-varenv"
+
+[[imports]]
+upstream = "tests/run-vredir"
+local = "tests/run-vredir"
+
+[[imports]]
+upstream = "tests/set-e.right"
+local = "tests/set-e.right"
+
+[[imports]]
+upstream = "tests/set-e.tests"
+local = "tests/set-e.tests"
+
+[[imports]]
+upstream = "tests/set-e1.sub"
+local = "tests/set-e1.sub"
+
+[[imports]]
+upstream = "tests/set-e2.sub"
+local = "tests/set-e2.sub"
+
+[[imports]]
+upstream = "tests/set-e3.sub"
+local = "tests/set-e3.sub"
+
+[[imports]]
+upstream = "tests/set-e3a.sub"
+local = "tests/set-e3a.sub"
+
+[[imports]]
+upstream = "tests/set-x.right"
+local = "tests/set-x.right"
+
+[[imports]]
+upstream = "tests/set-x.tests"
+local = "tests/set-x.tests"
+
+[[imports]]
+upstream = "tests/set-x1.sub"
+local = "tests/set-x1.sub"
+
+[[imports]]
+upstream = "tests/shopt.right"
+local = "tests/shopt.right"
+
+[[imports]]
+upstream = "tests/shopt.tests"
+local = "tests/shopt.tests"
+
+[[imports]]
+upstream = "tests/shopt1.sub"
+local = "tests/shopt1.sub"
+
+[[imports]]
+upstream = "tests/source1.sub"
+local = "tests/source1.sub"
+
+[[imports]]
+upstream = "tests/source2.sub"
+local = "tests/source2.sub"
+
+[[imports]]
+upstream = "tests/source3.sub"
+local = "tests/source3.sub"
+
+[[imports]]
+upstream = "tests/source4.sub"
+local = "tests/source4.sub"
+
+[[imports]]
+upstream = "tests/source5.sub"
+local = "tests/source5.sub"
+
+[[imports]]
+upstream = "tests/source6.sub"
+local = "tests/source6.sub"
+
+[[imports]]
+upstream = "tests/source7.sub"
+local = "tests/source7.sub"
+
+[[imports]]
+upstream = "tests/strip.right"
+local = "tests/strip.right"
+
+[[imports]]
+upstream = "tests/strip.tests"
+local = "tests/strip.tests"
+
+[[imports]]
+upstream = "tests/test-glue-functions"
+local = "tests/test-glue-functions"
+
+[[imports]]
+upstream = "tests/test.right"
+local = "tests/test.right"
+
+[[imports]]
+upstream = "tests/test.tests"
+local = "tests/test.tests"
+
+[[imports]]
+upstream = "tests/test1.sub"
+local = "tests/test1.sub"
+
+[[imports]]
+upstream = "tests/tilde.right"
+local = "tests/tilde.right"
+
+[[imports]]
+upstream = "tests/tilde.tests"
+local = "tests/tilde.tests"
+
+[[imports]]
+upstream = "tests/tilde2.right"
+local = "tests/tilde2.right"
+
+[[imports]]
+upstream = "tests/tilde2.tests"
+local = "tests/tilde2.tests"
+
+[[imports]]
+upstream = "tests/tilde3.sub"
+local = "tests/tilde3.sub"
+
+[[imports]]
+upstream = "tests/trap.right"
+local = "tests/trap.right"
+
+[[imports]]
+upstream = "tests/trap.tests"
+local = "tests/trap.tests"
+
+[[imports]]
+upstream = "tests/trap1.sub"
+local = "tests/trap1.sub"
+
+[[imports]]
+upstream = "tests/trap2.sub"
+local = "tests/trap2.sub"
+
+[[imports]]
+upstream = "tests/trap2a.sub"
+local = "tests/trap2a.sub"
+
+[[imports]]
+upstream = "tests/trap3.sub"
+local = "tests/trap3.sub"
+
+[[imports]]
+upstream = "tests/trap4.sub"
+local = "tests/trap4.sub"
+
+[[imports]]
+upstream = "tests/trap5.sub"
+local = "tests/trap5.sub"
+
+[[imports]]
+upstream = "tests/trap6.sub"
+local = "tests/trap6.sub"
+
+[[imports]]
+upstream = "tests/type.right"
+local = "tests/type.right"
+
+[[imports]]
+upstream = "tests/type.tests"
+local = "tests/type.tests"
+
+[[imports]]
+upstream = "tests/type1.sub"
+local = "tests/type1.sub"
+
+[[imports]]
+upstream = "tests/type2.sub"
+local = "tests/type2.sub"
+
+[[imports]]
+upstream = "tests/type3.sub"
+local = "tests/type3.sub"
+
+[[imports]]
+upstream = "tests/type4.sub"
+local = "tests/type4.sub"
+
+[[imports]]
+upstream = "tests/unicode1.sub"
+local = "tests/unicode1.sub"
+
+[[imports]]
+upstream = "tests/unicode2.sub"
+local = "tests/unicode2.sub"
+
+[[imports]]
+upstream = "tests/unicode3.sub"
+local = "tests/unicode3.sub"
+
+[[imports]]
+upstream = "tests/varenv.right"
+local = "tests/varenv.right"
+
+[[imports]]
+upstream = "tests/varenv.tests"
+local = "tests/varenv.tests"
+
+[[imports]]
+upstream = "tests/varenv1.sub"
+local = "tests/varenv1.sub"
+
+[[imports]]
+upstream = "tests/varenv10.sub"
+local = "tests/varenv10.sub"
+
+[[imports]]
+upstream = "tests/varenv11.sub"
+local = "tests/varenv11.sub"
+
+[[imports]]
+upstream = "tests/varenv12.sub"
+local = "tests/varenv12.sub"
+
+[[imports]]
+upstream = "tests/varenv13.sub"
+local = "tests/varenv13.sub"
+
+[[imports]]
+upstream = "tests/varenv14.sub"
+local = "tests/varenv14.sub"
+
+[[imports]]
+upstream = "tests/varenv15.in"
+local = "tests/varenv15.in"
+
+[[imports]]
+upstream = "tests/varenv15.sub"
+local = "tests/varenv15.sub"
+
+[[imports]]
+upstream = "tests/varenv16.sub"
+local = "tests/varenv16.sub"
+
+[[imports]]
+upstream = "tests/varenv17.sub"
+local = "tests/varenv17.sub"
+
+[[imports]]
+upstream = "tests/varenv18.sub"
+local = "tests/varenv18.sub"
+
+[[imports]]
+upstream = "tests/varenv19.sub"
+local = "tests/varenv19.sub"
+
+[[imports]]
+upstream = "tests/varenv2.sub"
+local = "tests/varenv2.sub"
+
+[[imports]]
+upstream = "tests/varenv20.sub"
+local = "tests/varenv20.sub"
+
+[[imports]]
+upstream = "tests/varenv21.sub"
+local = "tests/varenv21.sub"
+
+[[imports]]
+upstream = "tests/varenv22.sub"
+local = "tests/varenv22.sub"
+
+[[imports]]
+upstream = "tests/varenv3.sub"
+local = "tests/varenv3.sub"
+
+[[imports]]
+upstream = "tests/varenv4.sub"
+local = "tests/varenv4.sub"
+
+[[imports]]
+upstream = "tests/varenv5.sub"
+local = "tests/varenv5.sub"
+
+[[imports]]
+upstream = "tests/varenv6.sub"
+local = "tests/varenv6.sub"
+
+[[imports]]
+upstream = "tests/varenv7.sub"
+local = "tests/varenv7.sub"
+
+[[imports]]
+upstream = "tests/varenv8.sub"
+local = "tests/varenv8.sub"
+
+[[imports]]
+upstream = "tests/varenv9.sub"
+local = "tests/varenv9.sub"
+
+[[imports]]
+upstream = "tests/version"
+local = "tests/version"
+
+[[imports]]
+upstream = "tests/version.mini"
+local = "tests/version.mini"
+
+[[imports]]
+upstream = "tests/vredir.right"
+local = "tests/vredir.right"
+
+[[imports]]
+upstream = "tests/vredir.tests"
+local = "tests/vredir.tests"
+
+[[imports]]
+upstream = "tests/vredir1.sub"
+local = "tests/vredir1.sub"
+
+[[imports]]
+upstream = "tests/vredir2.sub"
+local = "tests/vredir2.sub"
+
+[[imports]]
+upstream = "tests/vredir3.sub"
+local = "tests/vredir3.sub"
+
+[[imports]]
+upstream = "tests/vredir4.sub"
+local = "tests/vredir4.sub"
+
+[[imports]]
+upstream = "tests/vredir5.sub"
+local = "tests/vredir5.sub"
+
+[[imports]]
+upstream = "tests/vredir6.sub"
+local = "tests/vredir6.sub"
+
+[[imports]]
+upstream = "tests/vredir7.sub"
+local = "tests/vredir7.sub"
+
+[[imports]]
+upstream = "tests/vredir8.sub"
+local = "tests/vredir8.sub"
+
+[[imports]]
+upstream = "support/recho.c"
+local = "support/recho.c"
+
+[[imports]]
+upstream = "support/zecho.c"
+local = "support/zecho.c"
+
+[[imports]]
+upstream = "support/printenv.c"
+local = "support/printenv.c"
+
+[[imports]]
+upstream = "support/xcase.c"
+local = "support/xcase.c"
+
+[[imports]]
+upstream = "include/ansi_stdlib.h"
+local = "include/ansi_stdlib.h"
+
+[[imports]]
+upstream = "include/stdc.h"
+local = "include/stdc.h"
+
+[[imports]]
+upstream = "bashansi.h"
+local = "bashansi.h"

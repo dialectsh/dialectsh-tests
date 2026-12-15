@@ -1,0 +1,407 @@
+{
+  "LICENSE": {
+    "sha256": "9e9ff7d6c8a90491622fa67b18fa97b3ebd3e00db838237b9fa9f55cf77f1ab9",
+    "target": "",
+    "type": "file"
+  },
+  "examples/hush/heap.hsh": {
+    "sha256": "ce28a5ac73bdd4763e6ff5eb5277bf221ab241f3c402b09ebcd878c5e6ccddc7",
+    "target": "",
+    "type": "file"
+  },
+  "examples/hush/iterator.hsh": {
+    "sha256": "f0fc958ed6e4df8fd0439ed604d0221684d5ed3c4ae739d96c4317f0ff1ec9d8",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/negative/asserts/assert.hsh": {
+    "sha256": "40e0eea3233602fb76d3e9fbc69aa0ffbead5ad95c3a1563818f7f6122cda848",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/negative/asserts/closures.hsh": {
+    "sha256": "735e52ef64b6f5aeea4eace49d2d28b2d21e1857911403418115d42c1bd21cb8",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/negative/asserts/iter-fun.hsh": {
+    "sha256": "f866bdf6c27f3a92b9c2c41662a532cc6d684a554702b85d995c57cc389405de",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/negative/asserts/self.hsh": {
+    "sha256": "a1a9c299a575934bf9373df7cb8aac18b5c0492ebd4a0deaffaefd5cee0ccfab",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/negative/asserts/type.hsh": {
+    "sha256": "2b794dd0da974c7209c69cf5be6d05121a790c649f785513e21d1512df4c5e4d",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/negative/assign-error-field.hsh": {
+    "sha256": "69c4814b91e62e7a7b162c86e443c8fe5087b6cd70b5477a494684c33e05d836",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/negative/compare-int-float.hsh": {
+    "sha256": "d4ff20004fb18f5b32bfc5d1369dff176d88bb52eaaa0be9bcc6031b10328543",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/assert.hsh": {
+    "sha256": "d34104aa568db9a9040167c70377962a1e3e84d267a9e9550f5e1a819d4f5d82",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/bind.hsh": {
+    "sha256": "837fe819bf9767eb5166a13c8eea42cbae9802643cefd6067db80bc8bab9ca61",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/capture-large.hsh": {
+    "sha256": "abed6d5d5b31d4397b1681f5b326e80e584acb5820af89ae5613861769f009ad",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/capture.hsh": {
+    "sha256": "6bc485fdab078fe134be0dceb10596980c3866f10b354657093825da899e2b24",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/catch.hsh": {
+    "sha256": "28dab1082da028b345ad98b15fb6e7a68383ad8cdb2d79e76de7b313e77dffc4",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/closures.hsh": {
+    "sha256": "78a8635a3a9291fdca999a74989d0a206307952c91257ef4be7f32f3f66aa4d2",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/command-bail.hsh": {
+    "sha256": "ac3f5e3ecaf13ebf2e06d273d759f7903755ee3396f0855ca3ee3537330c594d",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/contains.hsh": {
+    "sha256": "29ba9e14e6ce20127a69e574e38f8d84ada2461e8975e59efc9c20d7c0fa3451",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/dict-iter.hsh": {
+    "sha256": "9545b4c711f63639785e55be0f8d20858078b86463b03cc28d5d34d73ca23fee",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/env.hsh": {
+    "sha256": "e61200427b0e8f7835bd4fd64f6890169ff81f65c2a622a35dd15e22fd70c312",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/factorial.hsh": {
+    "sha256": "6c19d20f8cae0a89202959eb72eea6a2c01c24cc5e696768c033b83337c5e20c",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/float.hsh": {
+    "sha256": "e7b1821774547f0933c2397d909841dfa4121eb0488bc705fcc7dd0ef2d69262",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/int-float-hash.hsh": {
+    "sha256": "e091dc0c2093595c7984260e607ee36e37f332d248b7c0d28adfeddb9d72f09e",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/int.hsh": {
+    "sha256": "a215644af6371178c94fa16abdb3f5c612826a663d6aa2e9f7323013149fdbf3",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/iter-fun.hsh": {
+    "sha256": "5db56455ddcc77a6cc19fe06d2cb6d456f56a83da96647b442b8c84d51c7f350",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/iter-lib.hsh": {
+    "sha256": "f8b5bc1589130e0431677d872e961cdde4b9fd7b04cd247b4ff43864106e96e0",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/pipeline.hsh": {
+    "sha256": "3c9541d38abed0aac931429ec453457bb7ba0b4d6bdfadfcdc76b32af05e0da4",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/print.hsh": {
+    "sha256": "b01c4cf7b0e490f268a5f23f792c08601e17679ff30a2172c6b8625a0f2886f6",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/redirections.hsh": {
+    "sha256": "01701095072b1f48899b31ffd311a1e0f1a8979013f3e09706bd133be07b2684",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/self.hsh": {
+    "sha256": "50519c38a8aaad440cbf15c61ac0949916455a82c6f73eaa4ab4a2f10b055f19",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/sort.hsh": {
+    "sha256": "feea2ca6fa15edc0f3400bd1b4a827dfcbbeeda693f6ed3f5115e56e2528258b",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/split.hsh": {
+    "sha256": "6f28c2a349197a5531b1d567cfad7d3d2bac18ff8ec7973e5fb04327be4d6ede",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/try.hsh": {
+    "sha256": "cd2659ddf97732eb71dd8889d67b16eb9f74269f4c8f141152415ee8e95048da",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/type.hsh": {
+    "sha256": "bd9e30c0fa70e76006a1fad076a87146552cc5ee2cddce591c4a348a976f0f84",
+    "target": "",
+    "type": "file"
+  },
+  "src/runtime/tests/data/positive/typecheck.hsh": {
+    "sha256": "8ff9f04b76409464cd6e5e84a6b6f156826e062d0e7c37c53b17cf6a62015148",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/negative/async-builtin-1.hsh": {
+    "sha256": "03fe9dc88aa4a386065c9d5fb216ffd9b1fb96f049f611f6b8eba1174bebffbc",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/negative/async-builtin-2.hsh": {
+    "sha256": "77e3a8187a464281dced0b04b5e5b05f0f470dbb08320a9b6f32e926f0d43972",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/negative/async-builtin-3.hsh": {
+    "sha256": "03d28a63f3b0009de14c4d89a568b3065c23bca8301b572cb4dae5ae2388cb35",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/negative/break-outside-loop-1.hsh": {
+    "sha256": "176468ede19a42164d947cef996363235a7e2367be978d791970875f0ad2ad8b",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/negative/break-outside-loop-2.hsh": {
+    "sha256": "d9eb1179fa3ae07246516749e358f4c37c911167748c4df279997d0efd25fa81",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/negative/duplicate-dict-keys-1.hsh": {
+    "sha256": "93ce81e4f4c9f8d5d8d31cc07b635d298022afe609b7c95962cddf5b031fd582",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/negative/invalid-assignment-1.hsh": {
+    "sha256": "f99a3c7db82aba8342114cf424d679d9acab921dbac2955267d1328c76debea3",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/negative/invalid-assignment-2.hsh": {
+    "sha256": "33a5c2698a1721ab0576e2de9c3207e4049ec2b4e1cbd6843b6ad770feab4eff",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/negative/return-outside-function-1.hsh": {
+    "sha256": "9b58000953e206cd4bebebfa5bf9b51c827797a5dc3d99f8b2f70b39409b4360",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/negative/try-outside-function.hsh": {
+    "sha256": "7be22a6d05601bef5d922d8dc71d781d66702818a312c6dafd11d6a48145dd1e",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/negative/undeclared-variable-1.hsh": {
+    "sha256": "2207753cde8ea781ecd573c3ce44562b6dc28de46576540c4a8cbef0045daea2",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/negative/undeclared-variable-2.hsh": {
+    "sha256": "4580c5469193177ecf38610255343c074c9375a69d9bf3603613abaf774659d4",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/negative/undeclared-variable-3.hsh": {
+    "sha256": "f1a0f05b4fd88fa04398c0106c94f4d4b12016c8dd250d72ccb4c172097c80a0",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/positive/closures.hsh": {
+    "sha256": "7c542b56030c4171e8e648c853ebc94047ac4cfcbf767a4edea767271edb14a5",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/positive/scope.hsh": {
+    "sha256": "c9db443329e9a52ee8fd1f0fd7240c04c0d3c72dbce9b8bc4bf0a23d35e33b3a",
+    "target": "",
+    "type": "file"
+  },
+  "src/semantic/tests/data/positive/try.hsh": {
+    "sha256": "2aec0ec0bdb9c7735879dc1c73a2d30f1526ac7a2feb2bc0ec2c6368dadd46ef",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/command-block-1.hsh": {
+    "sha256": "8ca573f37126c540838acb06e27b877c5245d98cdcfd48baf96ac4d35371c9fb",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/command-block-2.hsh": {
+    "sha256": "b545135715e0705a8f07bcc532a60a2319cf6c12d5c47277f62df5839d1d2c36",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/command-block-3.hsh": {
+    "sha256": "7e11ea93f22e882b1377651dec382cc9fbdeeff22135d7aacd86d930ca29e967",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/conditionals-1.hsh": {
+    "sha256": "1340bd2fe15ca1aba49ce4bce887b26c73e77a9d9ce70a49e3ff16da4572413a",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/conditionals-2.hsh": {
+    "sha256": "c49db9dc2fc2ac1bcaf7bdac8538b773ef2a44db6b300324760cb3ff4417fc2e",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/dollar-1.hsh": {
+    "sha256": "e92fcac4032150fbc57efe1d29363d774fe19a1b14e90f404817f058cdbe8756",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/dollar-2.hsh": {
+    "sha256": "9762f51ed78a5feec3df5627ea7e40460123c861893f3124e492f4ec9a3d401e",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/dollar-3.hsh": {
+    "sha256": "1d6b4f003f3f31e9aba4a4f4b029ec0ef346c994fcf549be057b33b5a9bc6946",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/expr-1.hsh": {
+    "sha256": "2ace8b3f717a315565490bfd62349e0cf89de737f0533cf1c9148bb3038d0ce3",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/expr-2.hsh": {
+    "sha256": "8a95fa750d004f1b250503e1092c655f9d83845b4958ab4edfb529f7860d334d",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/expr-3.hsh": {
+    "sha256": "e492d3445e658a07ede89bcc483cf8dc4c3bbd907705bdce1dd6642e0b017d26",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/for-loop-1.hsh": {
+    "sha256": "4f192b56d2fec3a7a9cd96e96252f28aa832b545793be9e64d97e7f2162380ab",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/for-loop-is-not-an-expression.hsh": {
+    "sha256": "3e9573347a6ca80a7901d1c09a267b56c5836114412d9539c9e87547e2c17570",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/funcall-1.hsh": {
+    "sha256": "f4f9c5ab89c4931664634d5aa935a9196d684cd757cd163171001a5460cc16e6",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/funcall-2.hsh": {
+    "sha256": "0ef93c42905df5ff2bd1a26b3790d2c5f195b67a00382ccc6683adad3feac092",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/statement-1.hsh": {
+    "sha256": "1b170628c44eed0d00c65070d41240dcd51af58064fe66d8d68f9933e127fb3e",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/while-loop-1.hsh": {
+    "sha256": "d9b21faf44d96c9b1b8688f721bf51f315540a564ce9004da1b4373f96432908",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/negative/while-loop-is-not-an-expression.hsh": {
+    "sha256": "7d8e3206513817b88d413758291f05cd5e3f870bbf298bfa5f914751d2d92498",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/positive/command-block.hsh": {
+    "sha256": "d521c71e406a8e51357fadaa6401459818a4d6cad638bc6be521407a17a35db4",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/positive/conditionals.hsh": {
+    "sha256": "7d0f065c726bcd77213461ede7708c48cb2aa301c378c147232b5c3c79fb63ea",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/positive/funcall.hsh": {
+    "sha256": "7a91c6a370f2505b14156b6e9a831aea7d3aebc37ed815b8933b697108cc31f7",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/positive/keywords.hsh": {
+    "sha256": "412353201de8df8de13f46ef6534457af57cbf26a3997dc50ad0c1c2ddec860f",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/positive/literals/arrays.hsh": {
+    "sha256": "8bbdc444bcf4033f19e7f1461e9fb5da224e763fe15ca239ad67f94643dfcfdf",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/positive/literals/basic.hsh": {
+    "sha256": "50364776460594dcfb5427c918341d83420a67eacba6c8e2d3452b1e9547e5a1",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/positive/literals/chars.hsh": {
+    "sha256": "5f1fbaf982decdb58435b24cb03f2494defe6750dd358cbe56d9bd5a83724623",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/positive/literals/dicts.hsh": {
+    "sha256": "018b04e2fe94535f492f973b47ccc0cdd101bc48afef6ade7280a291a66b8966",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/positive/literals/functions.hsh": {
+    "sha256": "6dd1192078fa98b2f2980f1de7fd45a9d88f93b610fce704f8470e92dd1e2ffd",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/positive/literals/strings.hsh": {
+    "sha256": "50d6465f7326d4de79a47e3061f27e9ae9870685cba715fa51f0470df36bc09d",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/positive/operators.hsh": {
+    "sha256": "c5d785f85d6baca068b4d6c32cc997d36aad5cf6f6826382119fdeb692da14a6",
+    "target": "",
+    "type": "file"
+  },
+  "src/syntax/tests/data/positive/variables.hsh": {
+    "sha256": "0a31a378f3ae15eb63bfa26f5374e4d52328f52a5110f587f46be5b010d75d02",
+    "target": "",
+    "type": "file"
+  }
+}

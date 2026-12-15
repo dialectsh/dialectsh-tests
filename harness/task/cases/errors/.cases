@@ -1,0 +1,17 @@
+$T callsmissing
+$T depmissing
+$T shfail
+$T callshfail
+$T nested
+$T -x nested
+$T nocmd
+$T -y asked
+$T --dry asked
+$T req
+$T req A=1
+$T req A=1 B=2
+@nostderr $T -t bad2/Taskfile.yml badvar
+$T internal
+$T --summary asked
+$T --summary req
+@nostderr $T -t bad/Taskfile.yml

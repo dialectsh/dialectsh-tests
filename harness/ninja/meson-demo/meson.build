@@ -1,0 +1,8 @@
+project('demo', 'c', version : '1.0')
+conf = configuration_data()
+conf.set('GREETING', '"hello"')
+configure_file(output : 'config.h', configuration : conf)
+gen = custom_target('table', output : 'table.c', command : ['sh', '-c', 'echo "int table[] = {1, 2, 3};" > @OUTPUT@'])
+lib = static_library('util', 'src/util.c', gen)
+exe = executable('demo', 'src/main.c', link_with : lib)
+test('runs', exe)

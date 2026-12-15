@@ -1,0 +1,3972 @@
+#tables
+'' | save a.txt; 'xx' | save b.md; mkdir sub; ls | get name | sort | to nuon
+@@
+'' | save a.txt; 'xx' | save b.md; mkdir sub; ls | where type == file | get name | to nuon
+@@
+'' | save a.txt; 'hello' | save b.md; ls | sort-by size | get name | to nuon
+@@
+'' | save a.txt; 'hello' | save b.md; ls | select name size | sort-by name | to nuon
+@@
+'' | save a.txt; mkdir d1; ls | where type == dir | length
+@@
+'1234' | save a.txt; ls | get size | first | into int
+@@
+'' | save x.nu; '' | save y.nu; '' | save z.txt; ls *.nu | length
+@@
+'' | save x.nu; '' | save y.nu; ls | where name =~ '\.nu$' | get name | str join ','
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | where age > 30 | get name | to nuon
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | sort-by age | get name | to nuon
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | sort-by age -r | first | get name
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | sort-by -r age | to nuon
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | select name | to nuon
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | get age | math sum
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | get 1 | to nuon
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | get 1.name
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | length
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | first 2 | to nuon
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | last | to nuon
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | last 2 | get name | to nuon
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | each {|r| $"($r.name):($r.age)"} | str join ' '
+@@
+[[name age]; [ann 31] [bob 25] [cy 40]] | reduce -f 0 {|r, acc| $acc + $r.age}
+@@
+[[name dept]; [ann a] [bob b] [cy a]] | group-by dept | to nuon
+@@
+[[name dept]; [ann a] [bob b] [cy a]] | group-by dept | get a | length
+@@
+[[name dept]; [ann a] [bob b] [cy a]] | group-by dept | transpose k v | get k | to nuon
+@@
+[[name dept]; [ann a] [bob b] [cy a]] | get dept | uniq | to nuon
+@@
+[[name dept]; [ann a] [bob b] [cy a]] | uniq-by dept | get name | to nuon
+@@
+[[name dept]; [ann a] [bob b] [cy a]] | group-by dept --to-table | to nuon
+@@
+[[a b]; [1 2] [3 4]] | update a {|r| $r.a * 10} | to nuon
+@@
+[[a b]; [1 2] [3 4]] | insert c {|r| $r.a + $r.b} | to nuon
+@@
+[[a b]; [1 2] [3 4]] | upsert b 0 | to nuon
+@@
+[[a b]; [1 2] [3 4]] | reject b | to nuon
+@@
+[[a b]; [1 2] [3 4]] | rename x y | to nuon
+@@
+[[a b]; [1 2] [3 4]] | columns | to nuon
+@@
+[[a b]; [1 2] [3 4]] | where b > 2 | get a.0
+@@
+[[a b]; [1 2] [3 4]] | where {|r| $r.a == 1} | length
+@@
+[[a b]; [1 2] [3 4]] | each {|r| $r.a * $r.b} | math sum
+@@
+[[a b]; [1 2] [3 4]] | to json -r
+@@
+[[a b]; [1 2] [3 4]] | to csv
+@@
+[[a b]; [1 2] [3 4]] | enumerate | each {|e| $e.index + $e.item.a} | to nuon
+@@
+[[a b]; [1 2] [3 4]] | append {a: 5, b: 6} | length
+@@
+[[a b]; [1 2] [3 4]] | get b | math max
+@@
+[[a b]; [1 2] [3 4]] | transpose | to nuon
+@@
+[[k v]; [x 1] [y 2]] | transpose -r | to nuon
+@@
+[[k v]; [x 1] [y 2]] | transpose -rd | to nuon
+@@
+[[a]; [3] [1] [2]] | sort-by a | get a | to nuon
+@@
+[[a b]; [1 x] [1 y] [2 z]] | sort-by a b -r | get b | to nuon
+@@
+[[n]; [b] [A] [c]] | sort-by n | get n | to nuon
+@@
+[[n]; [b] [A] [c]] | sort-by -i n | get n | to nuon
+@@
+[{a: 1} {a: 2, b: 3}] | to nuon
+@@
+[{a: 1} {b: 2}] | get a -o | to nuon
+@@
+[[a b]; [1 2]] | merge {c: 3} | to nuon
+@@
+[[a]; [1] [2] [3] [4]] | skip 1 | take 2 | get a | to nuon
+@@
+[[a]; [1] [null] [3]] | where a != null | length
+@@
+[[a]; [1] [2]] | is-empty
+@@
+[[name size]; [a 10] [b 20]] | where size > 5 and name == b | get name.0
+@@
+[[a]; [1] [2]] | each {|it| {a: $it.a, sq: ($it.a * $it.a)}} | to nuon
+@@
+[[a b]; [1 2]] | values | to nuon
+@@
+[[a b]; [1 2] [3 4]] | flatten | to nuon
+@@
+[[x]; [[1 2]] [[3]]] | get x | flatten | to nuon
+@@
+[[x y]; [a [1 2]] [b [3]]] | flatten y | to nuon
+@@
+[[a b]; [1 2] [3 4]] | select a | rename z | to nuon
+@@
+[[a b]; [1 2] [3 4]] | default 0 c | to nuon
+@@
+[[a]; [1] [2] [2] [3]] | uniq | length
+@@
+[1 2 2 3 3 3] | uniq -c | to nuon
+@@
+[[a b]; [1 2] [3 4]] | find 3 | to nuon
+@@
+[[a b]; [1 2] [3 4]] | wrap row | to nuon
+@@
+[[a b]; [1 2] [3 4]] | get a b | to nuon
+@@
+[[a b]; [1 2] [3 4]] | select 1 | to nuon
+@@
+[[a b]; [1 2] [3 4]] | drop | to nuon
+@@
+[[a b]; [1 2] [3 4]] | sort-by b -r | get b.0
+@@
+[[a]; [1] [2] [3]] | math sum | to nuon
+@@
+[[a]; [1] [2] [3]] | get a | math avg
+@@
+[[name]; [x]] | get name | first
+@@
+#lists
+[1 2 3] | each {|x| $x * 2} | to nuon
+@@
+[1 2 3] | where $it > 1 | to nuon
+@@
+[1 2 3] | where {|x| $x mod 2 == 1} | to nuon
+@@
+[3 1 2] | sort | to nuon
+@@
+[3 1 2] | sort -r | to nuon
+@@
+[3 1 2] | sort --reverse | first
+@@
+[1 2 3 4] | reduce {|x, acc| $acc + $x}
+@@
+[1 2 3 4] | reduce --fold 10 {|x, acc| $acc + $x}
+@@
+[a b c] | length
+@@
+[a b c] | first
+@@
+[a b c] | last
+@@
+[a b c] | first 2 | to nuon
+@@
+[a b c] | get 1
+@@
+[a b c] | reverse | to nuon
+@@
+[a b c] | append d | to nuon
+@@
+[a b c] | prepend z | to nuon
+@@
+[a b c] | str join '-'
+@@
+[a b c] | enumerate | to nuon
+@@
+[a b c] | enumerate | where index > 0 | get item | to nuon
+@@
+[1 2 3] | zip [a b c] | to nuon
+@@
+[1 [2 3] [4 [5]]] | flatten | to nuon
+@@
+[1 2 3 4 5] | skip 2 | to nuon
+@@
+[1 2 3 4 5] | take 2 | to nuon
+@@
+[1 2 3 4 5] | skip while {|x| $x < 3} | to nuon
+@@
+[1 2 3 4 5] | take while {|x| $x < 3} | to nuon
+@@
+[1 2 3 4 5] | slice 1..2 | to nuon
+@@
+[1 2 3 4 5] | slice 1.. | to nuon
+@@
+[1 2 3 4 5] | chunks 2 | to nuon
+@@
+[1 2 3 4 5] | window 2 | length
+@@
+[1 2 3] | any {|x| $x > 2}
+@@
+[1 2 3] | all {|x| $x > 0}
+@@
+[1 2 3] | is-empty
+@@
+[] | is-empty
+@@
+[1 2 3] | is-not-empty
+@@
+[1 2 3] | math sum
+@@
+[1 2 3] | math avg
+@@
+[1 2 3] | math max
+@@
+[4 2 9] | math min
+@@
+[1 2 3 4] | math median
+@@
+[1 2 3 4] | math product
+@@
+[1 null 2] | compact | to nuon
+@@
+[1 2 3] | each {|x| if $x == 2 { null } else { $x } } | to nuon
+@@
+[1 2 3] | each {|x| if $x != 2 { $x } } | to nuon
+@@
+[1 2 3] | describe
+@@
+[a 1] | describe
+@@
+[1 2 3] | to json -r
+@@
+[1 2 3] | to json
+@@
+[1 2] ++ [3] | to nuon
+@@
+[1 2 3] | any {|x| $x == 2}
+@@
+2 in [1 2 3]
+@@
+5 not-in [1 2 3]
+@@
+[1 2 3] | each {|x| [$x $x]} | flatten | to nuon
+@@
+[[1 2] [3 4]] | each {|p| $p.0 + $p.1} | to nuon
+@@
+[1 2 3] | each --keep-empty {|x| null } | length
+@@
+let xs = [1 2 3]; $xs.1
+@@
+let xs = [1 2 3]; $xs | get 0
+@@
+let xs = [1 2 3]; $xs.5? | to nuon
+@@
+[1 2 3] | get 5
+@@
+[b a c] | sort | str join
+@@
+[1 2 3] | drop 1 | to nuon
+@@
+[1 2 3] | drop nth 1 | to nuon
+@@
+[1 2 3] | insert 1 9 | to nuon
+@@
+[1 2 3] | update 0 9 | to nuon
+@@
+[1 2 3 1] | uniq | to nuon
+@@
+['a' 'b'] | wrap name | to nuon
+@@
+[1 2 3] | shuffle | length
+@@
+[1 2 3] | every 2 | to nuon
+@@
+seq 1 5 | to nuon
+@@
+1..5 | to nuon
+@@
+1..3 | each {|i| $i * $i} | math sum
+@@
+(1..10 | where {|x| $x mod 3 == 0}) | to nuon
+@@
+[1 2 3] | each {|x| $x} | collect | length
+@@
+[1 2 3] | length | $in * 2
+@@
+[3 2 1] | sort | get 0
+@@
+[apple banana cherry] | find an | to nuon
+@@
+[apple banana cherry] | where $it =~ 'an' | to nuon
+@@
+[apple banana cherry] | where ($it | str starts-with b) | to nuon
+@@
+[1 2 3] | items {|k, v| $k} | to nuon
+@@
+#records
+{a: 1, b: 2} | get a
+@@
+{a: 1, b: 2} | to nuon
+@@
+{a: 1, b: 2} | to json -r
+@@
+{a: 1, b: {c: 3}} | get b.c
+@@
+let r = {a: 1, b: {c: 3}}; $r.b.c
+@@
+let r = {a: 1}; $r.z? | to nuon
+@@
+{a: 1} | get z
+@@
+{a: 1, b: 2} | columns | to nuon
+@@
+{a: 1, b: 2} | values | to nuon
+@@
+{a: 1, b: 2} | transpose k v | to nuon
+@@
+{a: 1, b: 2} | items {|k, v| $"($k)=($v)"} | str join ' '
+@@
+{a: 1, b: 2} | merge {b: 3, c: 4} | to nuon
+@@
+{a: 1} | insert b 2 | to nuon
+@@
+{a: 1} | upsert a 5 | to nuon
+@@
+{a: 1} | update a {|r| $r.a + 1} | to nuon
+@@
+{a: 1, b: 2} | reject a | to nuon
+@@
+{a: 1, b: 2} | select b | to nuon
+@@
+{a: 1, b: 2} | rename x | to nuon
+@@
+{a: 1, b: 2} | rename -c {a: z} | to nuon
+@@
+{a: 1, b: 2} | length
+@@
+{a: 1} | describe
+@@
+{a: 1, b: 2} | is-empty
+@@
+{} | is-empty
+@@
+{a: {b: {c: 1}}} | get a.b | to nuon
+@@
+{a: [1 2 3]} | get a.1
+@@
+{a: 1} | merge {a: 2} | get a
+@@
+let r = {name: x, n: 2}; $"($r.name) has ($r.n)"
+@@
+{a: 1, b: null} | default 5 b | to nuon
+@@
+{a: 1} | default 7 c | get c
+@@
+let r = {a: 1}; let r2 = ($r | insert b 2); $r2 | to nuon
+@@
+mut r = {a: 1}; $r.a = 5; $r | to nuon
+@@
+mut r = {a: 1}; $r.b = 5; $r | to nuon
+@@
+mut r = {a: {b: 1}}; $r.a.b = 9; $r | to nuon
+@@
+{a: 1, b: 2} | transpose | to nuon
+@@
+{a: 1, b: 2} | to csv
+@@
+{x: 1} | wrap v | to nuon
+@@
+{a: 1, b: 2} | items {|k v| $v * 10} | math sum
+@@
+[{a: 1} {a: 2}] | each {|r| $r | insert b ($r.a * 2)} | to nuon
+@@
+{a: 1} | to yaml
+@@
+{"spaced key": 1} | get "spaced key"
+@@
+{a: 1} | get -o b | to nuon
+@@
+{a: 1, b: 2} | columns | length
+@@
+#strings
+let name = "world"; $"hello ($name)"
+@@
+let n = 3; $"n+1 = ($n + 1)"
+@@
+$"list: ([1 2] | str join ',')"
+@@
+$'single (1 + 2)'
+@@
+"abc" | str length
+@@
+"  pad  " | str trim
+@@
+"  pad  " | str trim -l | to json -r
+@@
+"xxhixx" | str trim -c 'x'
+@@
+"Hello" | str downcase
+@@
+"Hello" | str upcase
+@@
+"hello world" | str capitalize
+@@
+"Hello" | str uppercase
+@@
+"Hello" | str lowercase
+@@
+"hello" | str contains ell
+@@
+"hello" | str contains -i ELL
+@@
+"hello" | str starts-with he
+@@
+"hello" | str ends-with lo
+@@
+"hello" | str index-of l
+@@
+"hello" | str reverse
+@@
+"hello" | str substring 1..3
+@@
+"hello" | str substring 1..<3
+@@
+"a-b-c" | str replace '-' '+'
+@@
+"a-b-c" | str replace -a '-' '+'
+@@
+"a1b22c" | str replace -ar '\d+' '#'
+@@
+"abc" | str replace -r '(b)' '[$1]'
+@@
+"hello" | str length --grapheme-clusters
+@@
+"a,b,c" | split row ',' | to nuon
+@@
+"a b  c" | split row ' ' | to nuon
+@@
+"a b  c" | split words | to nuon
+@@
+"abc" | split chars | to nuon
+@@
+"a=1" | split column '=' k v | to nuon
+@@
+"a,b;c" | split row -r '[,;]' | to nuon
+@@
+"a\nb\nc" | lines | to nuon
+@@
+"a\nb\n" | lines | length
+@@
+"name: bob, age: 30" | parse "name: {name}, age: {age}" | to nuon
+@@
+"v1.2.3" | parse "v{major}.{minor}.{patch}" | get major.0
+@@
+"k1=v1 k2=v2" | split row ' ' | parse '{k}={v}' | to nuon
+@@
+"2024-01-05" | parse -r '(?<y>\d+)-(?<m>\d+)-(?<d>\d+)' | to nuon
+@@
+"abc" | fill -a left -w 5 | to json -r
+@@
+"7" | fill -a r -w 3 -c '0'
+@@
+"ab" | fill -w 5 -c '.'
+@@
+"ab" | fill -a center -w 6 -c '*'
+@@
+"x" | fill -w 3 -c "x"
+@@
+"hello" | str starts-with -i HE
+@@
+"a b" | str replace ' ' '_' | str upcase
+@@
+"Hello World" | str snake-case
+@@
+"hello_world" | str camel-case
+@@
+"hello world" | str kebab-case
+@@
+"hello world" | str title-case
+@@
+"hello" | str length | $in * 2
+@@
+"abc" =~ "b"
+@@
+"abc" !~ "z"
+@@
+"abc" like "a"
+@@
+"foo" + "bar"
+@@
+"foo" ++ "bar"
+@@
+"a" < "b"
+@@
+"3" | into int | $in + 1
+@@
+"hello" | str substring 0..0
+@@
+"héllo" | str length
+@@
+"héllo" | str length -g
+@@
+"hello" | str distance "hallo"
+@@
+"one two" | str replace -a 'o' '0'
+@@
+"x=1;y=2" | split row ';' | each {|kv| $kv | split row '=' | get 1 | into int} | math sum
+@@
+"line1\nline2" | lines | each {|l| $"> ($l)"} | str join "\n"
+@@
+'He said "hi"' | to json -r
+@@
+"a\tb" | split row "\t" | length
+@@
+"abc" | str contains b | to nuon
+@@
+"ABC" | str downcase | str capitalize
+@@
+"hello" | str index-of z
+@@
+"a/b/c" | split row "/" | last
+@@
+"  x  " | str trim -r | to json -r
+@@
+"hello world" | str replace "world" "nu" | str length
+@@
+["a" "b"] | each {|s| $s ++ "!"} | to nuon
+@@
+"%" | str replace -a "%" "%%"
+@@
+"abc" | encode utf8 | length
+@@
+"aGk=" | decode base64 | decode utf8
+@@
+"hi" | encode base64
+@@
+"hello" | hash md5
+@@
+"hello" | hash sha256
+@@
+["a"] | str join ','
+@@
+(char nl) | str length
+@@
+$"tab(char tab)x" | to json -r
+@@
+"Number: 42" | parse "Number: {n}" | get n.0 | into int | $in * 2
+@@
+'[1,2]' | from json | to nuon
+@@
+"ab" | split chars | reverse | str join
+@@
+#closures
+let f = {|x| $x + 1}; do $f 4
+@@
+let f = {|x, y| $x * $y}; do $f 3 4
+@@
+let add = {|a| {|b| $a + $b}}; do (do $add 2) 5
+@@
+[1 2 3] | each {|x| $x + 1} | to nuon
+@@
+let base = 10; [1 2] | each {|x| $x + $base} | to nuon
+@@
+let f = {|| 42}; do $f
+@@
+let f = {$in * 2}; 5 | do $f
+@@
+[1 2 3] | each { $in * 3 } | to nuon
+@@
+def apply [f: closure, v] { do $f $v }; apply {|x| $x * 7} 6
+@@
+let fs = [{|x| $x + 1} {|x| $x * 2}]; $fs | each {|f| do $f 10} | to nuon
+@@
+{|x| $x} | describe
+@@
+let f = {|x = 5| $x}; do $f
+@@
+let f = {|...xs| $xs | math sum}; do $f 1 2 3
+@@
+do { 1 + 1 }
+@@
+do {|x| $x * 3} 3
+@@
+let c = {|x| if $x > 1 { "big" } else { "small" }}; [1 2] | each $c | to nuon
+@@
+[1 2 3] | each {|x| $x | into string } | str join ''
+@@
+let count = 3; 1..$count | each {|i| $i * 10} | to nuon
+@@
+#def
+def greet [name] { $"hi ($name)" }; greet bob
+@@
+def greet [name: string] { $"hi ($name)" }; greet "bob b"
+@@
+def add [a: int, b: int] { $a + $b }; add 2 3
+@@
+def add [a: int, b: int = 10] { $a + $b }; add 2
+@@
+def f [x?] { $x | to nuon }; f
+@@
+def f [--flag] { $flag }; f --flag
+@@
+def f [--flag] { $flag }; f
+@@
+def f [--count (-c): int = 1] { $count * 2 }; f -c 4
+@@
+def f [--count (-c): int = 1] { $count * 2 }; f
+@@
+def f [--name: string] { $name | to nuon }; f
+@@
+def f [--name: string] { $name }; f --name=x
+@@
+def f [...rest] { $rest | length }; f a b c
+@@
+def f [a, ...rest: int] { $rest | math sum }; f x 1 2 3
+@@
+def f [] { [1 2 3] | each {|x| $x * 2} }; f | to nuon
+@@
+def f [] { $in | math sum }; [1 2 3] | f
+@@
+def f []: list<int> -> int { $in | math sum }; [4 5] | f
+@@
+def fib [n: int] { if $n < 2 { $n } else { (fib ($n - 1)) + (fib ($n - 2)) } }; fib 15
+@@
+def f [x] { if $x > 0 { return "pos" }; "nonpos" }; [(f 1) (f (-1))] | to nuon
+@@
+def "math double" [x] { $x * 2 }; math double 21
+@@
+# a documented command
+def f [
+  x: int # the x
+  --verbose (-v) # talk more
+] { if $verbose { $"x=($x)" } else { $x } }
+f 3 -v
+@@
+def --env setit [] { $env.FOO = "bar" }; setit; $env.FOO
+@@
+def f [] { $env.FOO = "bar" }; f; $env.FOO? | to nuon
+@@
+def f [x: int] { $x }; f "notint"
+@@
+def f [x: int] { $x }; f
+@@
+def f [] { error make {msg: "boom"} }; try { f } catch {|e| $e.msg }
+@@
+def f [] { 1 }; def g [] { (f) + 1 }; g
+@@
+def f [x: string = "d"] { $x }; f
+@@
+def f [--n: int] { if $n == null { "none" } else { $n } }; f
+@@
+def f [x: list] { $x | length }; f [1 2 3]
+@@
+def f [r: record] { $r.a }; f {a: 7}
+@@
+#:file
+def main [] { print "main ran" }
+@@
+#:file bob
+def main [name: string] { print $"hi ($name)" }
+@@
+#:file bob --loud
+def main [name: string, --loud] { if $loud { print ($name | str uppercase) } else { print $name } }
+@@
+#:file 3 4
+def main [a: int, b: int] { print ($a + $b) }
+@@
+#:file
+print "top"
+def main [] { print "main" }
+@@
+#:file sub x
+def "main sub" [v] { print $"sub ($v)" }
+def main [] { print "plain" }
+@@
+#:file
+def helper [] { 5 }
+print (helper)
+@@
+#vars
+let x = 5; $x
+@@
+let x: int = 5; $x + 1
+@@
+mut x = 1; $x = $x + 1; $x
+@@
+mut x = 1; $x += 4; $x
+@@
+mut x = 10; $x -= 3; $x *= 2; $x
+@@
+mut l = []; for i in 1..3 { $l = ($l | append $i) }; $l | to nuon
+@@
+mut l = [1]; $l ++= [2]; $l | to nuon
+@@
+let x = 1; let x = $x + 1; $x
+@@
+const C = 7; $C * 2
+@@
+let x = (1 + 2) * 3; $x
+@@
+let s = "a" + "b"; $s
+@@
+let x = 1; do { let x = 2 }; $x
+@@
+let x = [1 2 3] | math sum; $x
+@@
+let x = if true { "y" } else { "n" }; $x
+@@
+let x = 5; $x = 6
+@@
+$undefined_var
+@@
+let r = {a: 1}; let a = $r.a; $a
+@@
+#control
+if 1 > 0 { "yes" } else { "no" }
+@@
+if false { "a" } else if true { "b" } else { "c" }
+@@
+let x = 5; if $x mod 2 == 0 { "even" } else { "odd" }
+@@
+mut s = 0; for i in 1..10 { $s += $i }; $s
+@@
+mut s = 0; for x in [1 2 3] { $s = $s + $x }; $s
+@@
+mut i = 0; while $i < 5 { $i += 1 }; $i
+@@
+mut i = 0; loop { $i += 1; if $i >= 3 { break } }; $i
+@@
+mut s = 0; for i in 1..10 { if $i mod 2 == 0 { continue }; $s += $i }; $s
+@@
+match 3 { 1 => "one", 3 => "three", _ => "other" }
+@@
+match "b" { "a" => 1, "b" => 2 }
+@@
+match 7 { 1..5 => "low", _ => "high" }
+@@
+match {a: 1} { {a: $v} => $v, _ => 0 }
+@@
+match [1 2 3] { [$h, ..$t] => $t, _ => [] } | to nuon
+@@
+let x = 5; match $x { $n if $n > 3 => "gt3", _ => "le3" }
+@@
+match null { null => "nothing", _ => "x" }
+@@
+match "x" { "a" | "x" => "hit", _ => "miss" }
+@@
+for r in [[a]; [1] [2]] { print $r.a }
+@@
+for x in [a b] { print $x }
+@@
+[1 2] | each {|x| print $x } | ignore
+@@
+for i in 0..<3 { print -n $i }
+@@
+if ([] | is-empty) { "empty" }
+@@
+if true { } | to nuon
+@@
+let v = if false { 1 }; $v | to nuon
+@@
+mut found = false; for x in [1 5 9] { if $x == 5 { $found = true; break } }; $found
+@@
+#formats
+{a: 1, b: [1 2]} | to json | save x.json; open x.json | get b.1
+@@
+'{"a": {"b": 3}}' | save x.json; open x.json | get a.b
+@@
+'[{"n": 1}, {"n": 2}]' | save x.json; open x.json | get n | math sum
+@@
+'{"a": 1}' | save x.json; open x.json --raw | from json | get a
+@@
+'{"a": 1}' | save x.json; open --raw x.json | str length
+@@
+"a,b\n1,2\n3,4\n" | save x.csv; open x.csv | get b | math sum
+@@
+"a,b\n1,2\n3,4\n" | save x.csv; open x.csv | to nuon
+@@
+"a,b\nx,2\n" | from csv | to json -r
+@@
+"a,b\nx,2\n" | from csv --noheaders | to nuon
+@@
+"a;b\nx;2\n" | from csv --separator ';' | to nuon
+@@
+"a\tb\nx\t2\n" | from tsv | to nuon
+@@
+"name = \"x\"\nport = 8080\n[db]\nhost = \"h\"\n" | save c.toml; open c.toml | get db.host
+@@
+"name = \"x\"\nport = 8080\n" | save c.toml; open c.toml | get port | $in + 1
+@@
+"a = 1\nb = [1, 2]\n" | from toml | to nuon
+@@
+{a: 1, b: "x"} | to toml
+@@
+{a: 1, t: {x: 2}} | to toml
+@@
+"a: 1\nb: [x, y]\n" | from yaml | to nuon
+@@
+{a: 1} | to yaml
+@@
+"a: 1\n" | save c.yaml; open c.yaml | get a
+@@
+[[a b]; [1 2]] | to csv | save t.csv; open t.csv | to nuon
+@@
+[[a b]; [1 2]] | to tsv
+@@
+[[a b]; [1 2]] | to md
+@@
+"x" | save -f f.txt; "y" | save -f f.txt; open f.txt
+@@
+"x\n" | save f.txt; "y\n" | save -a f.txt; open f.txt
+@@
+"l1\nl2\n" | save f.txt; open f.txt | lines | length
+@@
+{a: 1} | save r.json; open r.json | to nuon
+@@
+{a: 1} | save r.nuon; open r.nuon | get a
+@@
+[1 2 3] | save r.json; open --raw r.json
+@@
+'{"a":[1,2]}' | from json | to json -r
+@@
+'{"a":1.5,"b":true,"c":null}' | from json | to nuon
+@@
+'[1,2' | from json
+@@
+'{a: 1, b: [x y]}' | from nuon | to json -r
+@@
+{a: 1} | to json --indent 4
+@@
+[1 "a" true null 1.5] | to nuon
+@@
+{a: 1.0} | to json -r
+@@
+"hello" | save h.txt; open h.txt | str upcase
+@@
+open nosuch.json
+@@
+"1\n2\n3\n" | lines | into int | math sum
+@@
+#math
+1 + 2 * 3
+@@
+(1 + 2) * 3
+@@
+7 / 2
+@@
+7 // 2
+@@
+7 mod 3
+@@
+(-7) mod 3
+@@
+2 ** 10
+@@
+10 / 2
+@@
+1.5 * 2
+@@
+0.1 + 0.2
+@@
+3.14159 | math round -p 2
+@@
+2.5 | math round
+@@
+2.7 | math floor
+@@
+2.1 | math ceil
+@@
+(-5) | math abs
+@@
+16 | math sqrt
+@@
+[1 2 3 4] | math stddev
+@@
+[1 2 3 4] | math variance
+@@
+[1 1 2] | math mode | to nuon
+@@
+10 | math log 10
+@@
+1 / 3
+@@
+1e10
+@@
+1_000_000
+@@
+100 * 1.1
+@@
+2 ** 0.5
+@@
+5 bit-and 3
+@@
+1 << 4
+@@
+1 == 1.0
+@@
+9223372036854775807 + 1
+@@
+1 / 0
+@@
+[] | math sum
+@@
+[1.5 2.5] | math sum
+@@
+(-3) | math abs | $in * 2
+@@
+[10 20 30] | math avg | into int
+@@
+#convert
+"42" | into int
+@@
+"3.5" | into float
+@@
+42 | into string
+@@
+3.0 | into string
+@@
+1.5 | into int
+@@
+"true" | into bool
+@@
+1 | into bool
+@@
+"abc" | into int
+@@
+"0x1f" | into int
+@@
+"ff" | into int -r 16
+@@
+255 | into string
+@@
+[1 "2" 3] | each {|x| $x | into int} | math sum
+@@
+"1kb" | into filesize
+@@
+1024 | into filesize
+@@
+1kb + 1kb
+@@
+1KiB | into int
+@@
+2min | into int
+@@
+1hr + 30min
+@@
+1day | into string
+@@
+"10" | into int | describe
+@@
+1.0 | describe
+@@
+"x" | describe
+@@
+true | describe
+@@
+{a: 1} | describe
+@@
+[[a]; [1]] | describe
+@@
+1..3 | describe
+@@
+null | describe
+@@
+2kb | describe
+@@
+"2024-01-02" | into datetime | format date "%Y/%m/%d"
+@@
+"2024-01-02T03:04:05Z" | into datetime | date to-timezone UTC | format date "%H:%M"
+@@
+0 | into datetime | format date "%Y"
+@@
+[1 2] | into string | to nuon
+@@
+[[a]; ["1"] ["2"]] | into int a | get a | math sum
+@@
+{a: "5"} | into int a | get a
+@@
+"1,234" | str replace ',' '' | into int
+@@
+42 | into binary | describe
+@@
+#path
+"/a/b/c.txt" | path basename
+@@
+"/a/b/c.txt" | path dirname
+@@
+"/a/b/c.txt" | path parse | to nuon
+@@
+"/a/b/c.txt" | path parse | get extension
+@@
+"c.tar.gz" | path parse | get stem
+@@
+"/a" | path join b c.txt
+@@
+["/a" b c] | path join
+@@
+"a/b/../c" | path expand | str ends-with "a/c"
+@@
+"/a/b" | path split | to nuon
+@@
+"nosuch" | path exists
+@@
+"" | save f.txt; "f.txt" | path exists
+@@
+"" | save f.txt; "f.txt" | path type
+@@
+mkdir d; "d" | path type
+@@
+"/a/b/c.txt" | path basename -r "x.md"
+@@
+"/a/b/c.txt" | path dirname -n 2
+@@
+["/x/y" "/z/w"] | path basename | to nuon
+@@
+"a" | path join "b" | path split | length
+@@
+{parent: "/a", stem: "f", extension: "txt"} | path join
+@@
+"/a/b/c" | path relative-to "/a"
+@@
+#errors
+try { error make {msg: "bad"} } catch {|e| $e.msg }
+@@
+try { {Name:"present"} | get --ignore-case name } catch { "missing" }
+@@
+do -i { {Name:"present"} | get --ignore-case name }; print continued
+@@
+try { 1 / 0 } catch { "caught" }
+@@
+try { [1 2] | get 9 } catch { "nope" }
+@@
+try { "x" | into int } catch { -1 }
+@@
+try { 5 }
+@@
+try { error make {msg: "x"} }; "after"
+@@
+let r = try { error make {msg: "e1"} } catch {|e| $"got ($e.msg)" }; $r
+@@
+error make {msg: "fatal"}
+@@
+error make {msg: "fatal"}; print "unreached"
+@@
+do -i { error make {msg: "x"} }; "ok"
+@@
+try { ^false } catch { "ext failed" }
+@@
+^false; "after"
+@@
+let x = (do -i { ^false } | complete); $x.exit_code
+@@
+exit 3
+@@
+def f [] { exit 4 }; f
+@@
+print "a"; exit 0; print "b"
+@@
+try { error make {msg: "inner"} } catch {|e| error make {msg: $"outer: ($e.msg)"} }
+@@
+[1 2 3] | each {|x| if $x == 2 { error make {msg: "two"} } else { $x } } | to nuon
+@@
+try { [1 2 3] | each {|x| if $x == 2 { error make {msg: "two"} } else { $x } } } catch {|e| $e.msg }
+@@
+"abc" | get 0
+@@
+let x: int = "s"
+@@
+1 + "a"
+@@
+nosuchcommand_xyz
+@@
+try { nosuchcommand_xyz } catch { "no cmd" }
+@@
+#external
+^echo hello
+@@
+^echo hello | str trim
+@@
+^echo hello | str upcase
+@@
+^printf 'a\nb\n' | lines | to nuon
+@@
+let out = (^echo hi | str trim); $"got ($out)"
+@@
+^echo hi | complete | to nuon
+@@
+^sh -c 'echo err >&2; exit 2' | complete | to nuon
+@@
+^sh -c 'exit 3' | complete | get exit_code
+@@
+^sh -c 'exit 3'
+@@
+^sh -c 'exit 3'; print after
+@@
+let r = (^sh -c 'echo out; echo err >&2' | complete); $r.stdout | str trim
+@@
+echo hello
+@@
+"a\nb\n" | ^wc -l | str trim | into int
+@@
+"hello" | ^tr a-z A-Z
+@@
+^ls nosuchdir | complete | get exit_code | $in != 0
+@@
+'x' | save f.txt; ^cat f.txt
+@@
+^seq 1 3 | lines | into int | math sum
+@@
+[1 2 3] | to text | ^sort -r | lines | to nuon
+@@
+[c a b] | str join "\n" | ^sort | lines | to nuon
+@@
+run-external "echo" "via run-external"
+@@
+let cmd = "echo"; ^$cmd dyn
+@@
+$env.FOO = "bar"; ^sh -c 'echo $FOO'
+@@
+with-env {X: "1"} { ^sh -c 'echo $X' }
+@@
+^echo a b | split row " " | length
+@@
+^sh -c 'printf "x\ty\n"' | split column "\t" | to nuon
+@@
+(^echo 5 | into int) + 1
+@@
+^echo '{"a":1}' | from json | get a
+@@
+^env | lines | where $it starts-with "PATH=" | length
+@@
+#env
+$env.HOME | path exists
+@@
+$env.FOO = "x"; $env.FOO
+@@
+$env.FOO? | to nuon
+@@
+$env.NOPE
+@@
+"FOO" in $env
+@@
+$env.FOO = "x"; "FOO" in $env
+@@
+load-env {A: "1", B: "2"}; $env.A + $env.B
+@@
+with-env {Y: "z"} { $env.Y }
+@@
+do { $env.Q = 1 }; $env.Q? | to nuon
+@@
+$env.PATH | describe
+@@
+$env.PATH | length | $in > 0
+@@
+$env.PWD == (pwd)
+@@
+mkdir d; cd d; pwd | path basename
+@@
+mkdir d; cd d; cd ..; ls | get name | to nuon
+@@
+hide-env HOME; $env.HOME? | to nuon
+@@
+$env.N = 5; $env.N | describe
+@@
+$env.config? | describe | str starts-with record
+@@
+$nu.home-path | path exists
+@@
+$nu.os-info.name
+@@
+#programs
+let data = [[name score]; [a 90] [b 72] [c 85] [d 60]]
+let passed = $data | where score >= 70
+$"($passed | length) passed, avg ($passed | get score | math avg)"
+@@
+let words = "the cat and the dog and the bird" | split row " "
+$words | uniq -c | sort-by count -r | first | get value
+@@
+let words = "the cat and the dog" | split row " "
+$words | group-by | transpose w l | each {|r| {w: $r.w, n: ($r.l | length)}} | sort-by w | to nuon
+@@
+def count-lines [file: string] { open $file | lines | length }
+"a\nb\nc\n" | save f.txt
+count-lines f.txt
+@@
+"a,1\nb,2\n" | save d.csv
+open d.csv --raw | lines | split column "," k v | each {|r| $r.v | into int } | math sum
+@@
+let cfg = {name: "app", ver: "1.2.3"}
+let parts = $cfg.ver | split row "." | each { into int }
+$"($cfg.name) v($parts.0).($parts.1 + 1).0"
+@@
+mut acc = {}
+for w in [a b a c a] { $acc = ($acc | upsert $w (($acc | get -o $w | default 0) + 1)) }
+$acc | to nuon
+@@
+[1 2 3 4 5 6] | each {|x| if $x mod 2 == 0 { $x * $x } } | compact | math sum
+@@
+let t = [[f s]; [a.txt 10] [b.log 20] [c.txt 5]]
+$t | where f ends-with ".txt" | get s | math sum
+@@
+def to-celsius [f: float] { ($f - 32) * 5 / 9 | math round -p 1 }
+[32.0 212.0 98.6] | each {|f| to-celsius $f } | to nuon
+@@
+let s = "The quick brown fox"
+$s | split row " " | each {|w| $w | str length } | math max
+@@
+let xs = (1..20 | each {|i| $i * 3 })
+$xs | where $it mod 2 == 0 | length
+@@
+def is-prime [n: int] {
+  if $n < 2 { return false }
+  for i in 2..($n - 1) { if $i * $i > $n { break }; if $n mod $i == 0 { return false } }
+  true
+}
+1..30 | where {|n| is-prime $n } | to nuon
+@@
+let env_list = [[k v]; [A 1] [B 2]]
+$env_list | reduce -f {} {|r, acc| $acc | insert $r.k $r.v } | to nuon
+@@
+"name,qty\napple,3\npear,5\napple,2\n" | from csv | group-by name | items {|k, v| {name: $k, qty: ($v.qty | math sum)}} | sort-by name | to nuon
+@@
+let text = "error: a\ninfo: b\nerror: c"
+$text | lines | where ($it | str starts-with "error") | length
+@@
+'{"items":[{"id":1,"tags":["x","y"]},{"id":2,"tags":[]}]}' | from json | get items | where ($it.tags | length) > 0 | get id | to nuon
+@@
+def greet [name: string, --excited (-e)] {
+  let base = $"Hello, ($name)"
+  if $excited { $base + "!" } else { $base }
+}
+[(greet a) (greet b -e)] | to nuon
+@@
+[3 1 2] | sort | each {|x| $x | into string } | str join ", "
+@@
+1..5 | reduce {|x, acc| $acc * $x}
+@@
+let d = {a: 1, b: 2, c: 3}
+$d | transpose k v | where v > 1 | get k | str join
+@@
+seq 1 10 | where $it mod 3 == 0 | each {|x| $x * 2} | to nuon
+@@
+let m = {x: 10}
+let k = "x"
+$m | get $k
+@@
+let m = {x: 10}
+let k = "x"
+$m | get $k | $in + 1
+@@
+[[name ext]; [a txt] [b md] [c txt]] | where ext == txt | each {|r| $"($r.name).($r.ext)"} | to nuon
+@@
+"3\n1\n2" | lines | sort | str join ""
+@@
+let s = "Mississippi"
+$s | split chars | uniq -c | where count > 1 | get value | to nuon
+@@
+#misc
+print "a"; print "b"
+@@
+print -n "a"; print "b"
+@@
+print -e "to stderr"; "out"
+@@
+echo [1 2] | to nuon
+@@
+1; 2
+@@
+[1 2 3] | ignore
+@@
+"x" | describe
+@@
+seq 1 3 | each {|x| $x } | to nuon
+@@
+seq 0 2 10 | to nuon
+@@
+generate {|s| if $s < 3 { {out: $s, next: ($s + 1)} } } 0 | to nuon
+@@
+"abc" | str length | into string | str length
+@@
+date now | describe
+@@
+(date now) - (date now) | describe
+@@
+version | get version
+@@
+sleep 10ms; "slept"
+@@
+[1 2] | to text
+@@
+{a: 1} | to text
+@@
+help commands | length | $in > 10
+@@
+which ls | length
+@@
+random int 1..1
+@@
+1..3 | each {|x| $x} | wrap n | to nuon
+@@
+"a" | tee { save t.txt } | str upcase
+@@
+[1 2 3] | par-each {|x| $x * 2} | sort | to nuon
+@@
+alias ll = ls; ll | length
+@@
+let x = 5; $x | into string | str length
+@@
+"abc" | bytes length
+@@
+[1 2 3] | length | describe
+@@
+1 | to nuon
+@@
+"a b" | to nuon
+@@
+[[a b]; [1 2]] | to nuon
+@@
+{a: 1} | get a | describe
+@@
+["a" "b" "c"] | str join (char nl)
+@@
+1..3 | to nuon
+@@
+$in | describe
+@@
+def f [x: float] { $x }; f 1 | describe
+@@
+def f [x: float] { $x }; f 1
+@@
+#:file x y
+def main [...args] { print ($args | length) }
+@@
+#:file --name=z
+def main [--name: string] { print $name }
+@@
+#:file
+def main [x: int] { print $x }
+@@
+#scripts
+# collect stats from a CSV
+"name,dept,salary\nann,eng,100\nbob,ops,80\ncy,eng,120\ndee,ops,90\n" | save emp.csv
+open emp.csv
+| group-by dept
+| transpose dept rows
+| each {|g| {dept: $g.dept, total: ($g.rows.salary | math sum), n: ($g.rows | length)}}
+| sort-by total -r
+| to nuon
+@@
+def log [level: string, msg: string] {
+  $"[($level | str upcase)] ($msg)"
+}
+[(log info "start") (log warn "disk")] | str join "\n"
+@@
+let cfg = {name: "svc", ports: [80 443], env: {DEBUG: "1"}}
+$cfg.ports | each {|p| $"($cfg.name):($p)"} | str join ","
+@@
+mut total = 0
+for line in ("10\n20\nx\n30" | lines) {
+  let n = try { $line | into int } catch { 0 }
+  $total += $n
+}
+$total
+@@
+def safe-div [a: int, b: int] {
+  if $b == 0 { error make {msg: "division by zero"} }
+  $a / $b
+}
+try { safe-div 1 0 } catch {|e| $"error: ($e.msg)" }
+@@
+let files = [a.txt b.log c.txt d.md]
+$files | where ($it | path parse | get extension) == "txt" | to nuon
+@@
+"a.txt\nb.txt" | lines | each {|f| $f | str replace ".txt" ".bak"} | to nuon
+@@
+mkdir out; ["x" "y"] | each {|n| $"data ($n)" | save $"out/($n).txt"}; ls out | get name | sort | to nuon
+@@
+mkdir out; "a" | save out/1.txt; "bb" | save out/2.txt; ls out | get size | math sum | into int
+@@
+"" | save a.txt; ls | where name == "a.txt" | get 0.type
+@@
+'{"users":[{"name":"a","roles":["admin","dev"]},{"name":"b","roles":["dev"]}]}' | from json | get users | where ("admin" in $it.roles) | get name | to nuon
+@@
+'{"users":[{"name":"a","age":30},{"name":"b"}]}' | from json | get users | each {|u| $u.age? | default 0} | to nuon
+@@
+'{"a":{"b":{"c":[1,2,3]}}}' | from json | get a.b.c | math sum
+@@
+let data = '{"k": "v"}' | from json
+$data | upsert k2 "v2" | to json -r
+@@
+[{name: a, tags: [x y]} {name: b, tags: [y]}] | flatten tags | to nuon
+@@
+[{name: a, v: 1} {name: b, v: 2}] | reduce -f {} {|it, acc| $acc | insert $it.name $it.v} | to nuon
+@@
+[3 1 2] | sort | reverse | first 2 | to nuon
+@@
+let xs = [1 2 3 4 5]
+{min: ($xs | math min), max: ($xs | math max), avg: ($xs | math avg)} | to nuon
+@@
+1..5 | each {|i| if $i mod 2 == 0 { "even" } else { "odd" }} | uniq -c | to nuon
+@@
+[[k v]; [a 1] [b 2]] | each {|r| {($r.k): $r.v}} | reduce {|it, acc| $acc | merge $it} | to nuon
+@@
+let name = "x"; {$name: 1} | to nuon
+@@
+{a: 1} | merge {b: 2} | merge {c: 3} | columns | str join
+@@
+"key1=val1\nkey2=val2" | lines | parse "{key}={value}" | transpose -r -d | to nuon
+@@
+"Name: Alice\nAge: 30" | lines | split column ": " key value | to nuon
+@@
+"  a  b  " | str trim | split row -r '\s+' | to nuon
+@@
+"hello world" | split row " " | each {|w| $w | str capitalize} | str join " "
+@@
+"CamelCaseString" | str snake-case
+@@
+"/usr/local/bin/tool" | path basename | str upcase
+@@
+$env.HOME | path join ".config" "app" | str ends-with "/.config/app"
+@@
+[1 2 3] | each {|x| {n: $x, sq: ($x ** 2)}} | where sq > 2 | get n | to nuon
+@@
+seq 1 20 | where {|x| $x mod 3 == 0 and $x mod 2 == 0} | to nuon
+@@
+seq 1 5 | each {|x| $x * 1.5} | math sum
+@@
+[1.5 2.25] | each {|x| $x | math round -p 1} | to nuon
+@@
+10 / 4 | math floor
+@@
+(10 / 4 | math ceil) + 1
+@@
+1kb * 3 | into int
+@@
+[1mb 2kb] | math sum
+@@
+1024 | into filesize
+@@
+5sec + 2min | into string
+@@
+3600sec | into string
+@@
+[1sec 2sec] | math sum
+@@
+(2min | into int) / 1_000_000_000
+@@
+"5" | into int | $in * 2 | into string | $in + "!"
+@@
+[1 2 3] | into string | str join "-"
+@@
+true | into string
+@@
+"yes" | into bool
+@@
+[a b c] | enumerate | each {|e| $"($e.index):($e.item)"} | str join " "
+@@
+let m = {a: 1, b: 2}
+$m | items {|k, v| [$k $v]} | flatten | to nuon
+@@
+let m = {a: 1, b: 2}
+$m | columns | each {|c| $m | get $c} | math sum
+@@
+let t = [[a b]; [1 2] [3 4]]
+$t | each {|row| $row | values | math sum} | to nuon
+@@
+[[a b]; [1 2] [3 4]] | select b a | to nuon
+@@
+[[a b]; [1 2] [3 4]] | move b --before a | to nuon
+@@
+[[a b]; [1 null] [3 4]] | where b != null | length
+@@
+[[a b]; [1 null] [3 4]] | default 0 b | get b | to nuon
+@@
+[{a: 1} {a: 2}] | update a {|r| $r.a + 100} | get a | to nuon
+@@
+[{a: 1} {a: 2}] | insert b {|r| $r.a * 2} | to nuon
+@@
+[{a: 1} {a: 2}] | upsert a {|r| $r.a * 2} | to nuon
+@@
+[[a]; [1] [2] [3]] | where a in [1 3] | length
+@@
+[[a]; ["x1"] ["y2"]] | where a =~ '^x' | get a.0
+@@
+[[a]; ["x1"] ["y2"]] | where ($it.a | str starts-with "y") | get a.0
+@@
+[[a]; ["x1"] ["y2"]] | where not ($it.a | str starts-with "y") | get a.0
+@@
+[[n v]; [a 3] [b 1] [c 2]] | sort-by v | first | get n
+@@
+[[n v]; [a 3] [b 1] [c 2]] | sort-by {|r| 0 - $r.v} | get n | to nuon
+@@
+[[n v]; [a 3] [b 1] [c 2]] | get v | math max
+@@
+[[n v]; [a 3] [b 1]] | get v | math sum
+@@
+[a b c] | each {|x| $x} | last 2 | to nuon
+@@
+[1 2 3] | take 10 | length
+@@
+[1 2 3] | first 10 | length
+@@
+[] | first | to nuon
+@@
+[] | last | to nuon
+@@
+[[a]; [1]] | get a.0 | describe
+@@
+"abc" | str substring 1..
+@@
+"abc" | str substring ..1
+@@
+"abcdef" | str substring 2..-1
+@@
+"a,b,,c" | split row "," | compact --empty | to nuon
+@@
+"a b c" | split row " " | length
+@@
+"x" | str length | $in == 1
+@@
+"hello" | str replace -a "l" "L"
+@@
+"a.b.c" | str replace -a "." "/"
+@@
+"one two three" | str replace -r '(\w+) (\w+)' '$2 $1'
+@@
+"x=1" | str contains "="
+@@
+"abc" | str index-of "c"
+@@
+"abc" | str starts-with ""
+@@
+["x" "y"] | str join
+@@
+$"(1 + 1) apples"
+@@
+$"nested ($"inner (2 * 3)")"
+@@
+$"list: ([1 2 3] | each {|x| $x * 2} | str join ',')"
+@@
+let r = {a: {b: "deep"}}; $"value: ($r.a.b)"
+@@
+$"escaped \(paren\)"
+@@
+'literal $(x)'
+@@
+"multi
+line" | lines | length
+@@
+"tab\tsep" | split row "\t" | get 1
+@@
+"unicode: ü" | str length
+@@
+"a" | str upcase | str downcase | str upcase
+@@
+def greet [name = "world"] { $"hello ($name)" }; greet
+@@
+def f [--verbose (-v)] { if $verbose { "loud" } else { "quiet" } }; [(f) (f -v) (f --verbose)] | to nuon
+@@
+def f [a: int, --scale: int = 2] { $a * $scale }; [(f 3) (f 3 --scale 10)] | to nuon
+@@
+def f [...xs: string] { $xs | str join "+" }; f a b c
+@@
+def f [x: any] { $x | describe }; f 1.5
+@@
+def f [] { [1 2 3] }; f | length
+@@
+def f [] { "x" }; (f) + "y"
+@@
+def f [] { 1; 2; 3 }; f
+@@
+def f [] { print "side"; 42 }; let v = f; $v
+@@
+def outer [] { def inner [] { 5 }; inner }; outer
+@@
+def f [n: int] { if $n <= 0 { [] } else { [$n] ++ (f ($n - 1)) } }; f 3 | to nuon
+@@
+def f [x: string]: nothing -> string { $x + "!" }; f hi
+@@
+def --env goto [p: string] { cd $p }; mkdir sub; goto sub; pwd | path basename
+@@
+let add = {|a, b| $a + $b}; do $add 1 2
+@@
+let compose = {|f, g| {|x| do $f (do $g $x)}}; let h = do $compose {|x| $x + 1} {|x| $x * 2}; do $h 5
+@@
+[1 2 3] | each {|x| do {|y| $y * 10} $x} | to nuon
+@@
+let counter = {|xs| $xs | length}; do $counter [1 2 3]
+@@
+let f = {|x| $x * 2}; [1 2] | each $f | to nuon
+@@
+[[1 2] [3 4]] | each {|row| $row | each {|x| $x * 10}} | to nuon
+@@
+let x = 5; let y = if $x > 3 { "big" } else { "small" }; $y
+@@
+let v = match 2 { 1 => "a", 2 => "b", _ => "c" }; $v
+@@
+match [1 2] { [$a, $b] => ($a + $b), _ => 0 }
+@@
+match {name: "x", age: 3} { {name: $n} => $n }
+@@
+match 5 { 0 => "zero", $x if $x < 0 => "neg", _ => "pos" }
+@@
+match "abc" { $s if ($s | str starts-with "a") => "a-word", _ => "other" }
+@@
+mut i = 0; mut out = []; while $i < 3 { $out = ($out | append $i); $i += 1 }; $out | to nuon
+@@
+mut s = ""; for c in [a b c] { $s = $s + $c }; $s
+@@
+mut s = ""; for c in [a b c] { $s += $c }; $s
+@@
+for x in [1 2 3] { if $x == 2 { continue }; print $x }
+@@
+for x in 1..10 { if $x > 2 { break }; print $x }
+@@
+mut r = {}; for k in [a b] { $r = ($r | insert $k 1) }; $r | to nuon
+@@
+let res = (for x in [1 2] { $x }); $res | to nuon
+@@
+try { error make {msg: "a"} } catch {|err| $err | describe | str starts-with "record" }
+@@
+try { error make {msg: "custom", label: {text: "here", span: (metadata 1).span}} } catch {|e| $e.msg }
+@@
+try { error make --unspanned {msg: "u"} } catch {|e| $e.msg }
+@@
+let r = (try { "ok" } catch { "bad" }); $r
+@@
+try { ^nonexistent-cmd-xyz } catch { "missing" }
+@@
+try { [1] | get 3 } catch {|e| "caught" }
+@@
+try { {a: 1} | get b } catch { "no b" }
+@@
+let r = do -i { error make {msg: "x"} }; $r | to nuon
+@@
+^sh -c "echo a; echo b" | lines | to nuon
+@@
+^sh -c "printf 'x y\n'" | split row " " | to nuon
+@@
+let out = (^sh -c "echo 42" | into int); $out + 1
+@@
+^sh -c "echo '[1,2]'" | from json | math sum
+@@
+^sh -c "exit 1" | complete | get exit_code
+@@
+^sh -c "echo oops >&2; exit 2" | complete | get stderr | str trim
+@@
+^sh -c "echo out" | complete | get stdout
+@@
+"in" | ^cat
+@@
+[a b] | str join "\n" | ^cat | lines | to nuon
+@@
+$env.MYVAR = "v1"; ^sh -c 'printf %s "$MYVAR"'
+@@
+with-env {A: "x", B: "y"} { ^sh -c 'printf %s "$A$B"' }
+@@
+$env.LIST = "a:b"; $env.LIST | split row ":" | length
+@@
+$env.PATH = ($env.PATH | prepend "/nonexistent"); $env.PATH | first
+@@
+$env.N = 3; $env.N + 1
+@@
+$env.X = "1"; do { $env.X = "2" }; $env.X
+@@
+def --env setx [] { $env.X = "inner" }; setx; $env.X
+@@
+$env | describe | str starts-with "record"
+@@
+$env | columns | any {|c| $c == "HOME"}
+@@
+"x" | save -f f.txt; open f.txt | describe
+@@
+"a\nb" | save -f f.txt; open f.txt | lines | to nuon
+@@
+[[a b]; [1 2]] | save t.json; open t.json | to nuon
+@@
+[[a b]; [1 2]] | save t.csv; open --raw t.csv
+@@
+{a: 1} | to json | save r.json; open r.json | get a
+@@
+"x" | save f.txt; "y" | save f.txt
+@@
+mkdir d; "x" | save d/f.txt; "d/f.txt" | path exists
+@@
+"" | save a.txt; rm a.txt; "a.txt" | path exists
+@@
+mkdir -p a/b/c; "a/b/c" | path type
+@@
+"" | save a.txt; cp a.txt b.txt; ls | length
+@@
+"" | save a.txt; mv a.txt b.txt; ls | get name | to nuon
+@@
+glob *.nothing | length
+@@
+"" | save x1.txt; "" | save x2.txt; glob *.txt | length
+@@
+"" | save x1.txt; ls *.txt | get name.0
+@@
+mkdir d; cd d; "" | save f.txt; cd ..; ls d | length
+@@
+"[1, 2]" | from nuon | math sum
+@@
+{a: [1 {b: 2}]} | to nuon
+@@
+{a: 1} | to json --raw
+@@
+[{a: 1}] | to json -r
+@@
+"x" | to json
+@@
+1.0 | to json
+@@
+null | to json
+@@
+[1 2] | to text
+@@
+{a: "b c"} | to nuon
+@@
+["a b" c] | to nuon
+@@
+"a,b\n1,2" | from csv | get a.0 | describe
+@@
+"a,b\n1.5,x" | from csv | get 0 | to nuon
+@@
+"a,b\n\"q,1\",2" | from csv | get a.0
+@@
+[[a b]; ["x,y" 2]] | to csv
+@@
+[[a]; [true]] | to csv
+@@
+[{a: 1} {b: 2}] | to csv
+@@
+"col1  col2\nv1    v2" | detect columns | to nuon
+@@
+1..3 | wrap n | to nuon
+@@
+[1 2 3] | math sum | describe
+@@
+1 + 2.0 | describe
+@@
+3 / 1 | describe
+@@
+6 // 4 | describe
+@@
+2 ** 3 | describe
+@@
+"abc" | describe
+@@
+{} | describe
+@@
+[] | describe
+@@
+[[a]; [1]] | first | describe
+@@
+{|x| $x} | describe
+@@
+1kb | describe
+@@
+1sec | describe
+@@
+0x[ff] | describe
+@@
+#more
+print $"(ansi green)ok(ansi reset)"
+@@
+print $"(ansi red_bold)bad(ansi reset)"
+@@
+$"(ansi yellow)w(ansi reset)" | ansi strip
+@@
+{name: "x", n: 2} | format pattern "{name}-{n}"
+@@
+[[a b]; [1 2] [3 4]] | format pattern "{a}/{b}" | to nuon
+@@
+alias l = length; [1 2] | l
+@@
+"abc" | str contains -n "z"?
+@@
+"a-b" | str replace --all "-" "_"
+@@
+[1 2 3] | each -k {|x| if $x > 1 { $x } } | to nuon
+@@
+"x" | str starts-with x | into string
+@@
+[1 2 3] | reduce -f [] {|x, acc| [$x] ++ $acc} | to nuon
+@@
+let s = [1 2 3] | each {|x| $x * 2} | where $it > 2
+$s | to nuon
+@@
+def main-ish [] { "not main" }; main-ish
+@@
+[a b] | each {|x| $x | str upcase} | to nuon
+@@
+"1 2 3" | split row " " | into int | math sum
+@@
+[1 2 3] | math sum | $in / 3
+@@
+$in | describe
+@@
+"" | is-empty
+@@
+null | is-empty
+@@
+null | default "d"
+@@
+"" | default "d"
+@@
+[null 1] | each {|x| $x | default 0} | to nuon
+@@
+let x = null; $x | to nuon
+@@
+let x = null; if $x == null { "null" } else { "not" }
+@@
+[1 2 3] | where {|x| $x > 1} | first
+@@
+{a: 1} | get a? | to nuon
+@@
+{a: {b: null}} | get a.b.c? | to nuon
+@@
+[[a]; [1]] | get a.1? | to nuon
+@@
+1..3 | each {|i| print $"line ($i)"} | ignore
+@@
+seq 1 3 | str join ","
+@@
+1..3 | each { $in + 1 } | to nuon
+@@
+[1 2] | each {|x| [$x, ($x * 10)] } | flatten | math sum
+@@
+[1 2 3] | skip until {|x| $x == 2} | to nuon
+@@
+[1 2 3 4] | take until {|x| $x == 3} | to nuon
+@@
+[{a: 1, b: 2}] | reject a b | to nuon
+@@
+[{a: 1, b: 2}] | select -o c | to nuon
+@@
+{a: 1} | select a b? | to nuon
+@@
+[1 2 3] | length | into string | fill -a r -w 4 -c 0
+@@
+"name" | fill -w 10 | $in + "|"
+@@
+[[name n]; [alpha 1] [b 22]] | each {|r| $"($r.name | fill -w 6)($r.n | fill -a r -w 3)"} | str join "\n"
+@@
+"%d items" | str replace "%d" (3 | into string)
+@@
+let v = 3; if ($v | describe) == "int" { "int!" }
+@@
+[1 "a" 2.5 true] | each {|x| $x | describe} | to nuon
+@@
+"ab" | split chars | each {|c| $c | into binary | describe} | first
+@@
+"hello" | str substring 0..<3 | str upcase
+@@
+"key: value" | parse "{k}: {v}" | get 0.v
+@@
+"a1 b2 c3" | parse -r '(?P<l>[a-z])(?P<d>\d)' | get d | into int | math sum
+@@
+"2024-05-06" | parse "{y}-{m}-{d}" | get 0 | values | into int | math sum
+@@
+"error at line 5" | parse -r 'line (\d+)' | get capture0.0
+@@
+"a:b:c" | split column ":" | get column2.0
+@@
+"a b" | split column " " x y | get y.0
+@@
+ls | length
+@@
+mkdir src; "" | save src/a.nu; "" | save src/b.txt; ls src | where name ends-with ".nu" | length
+@@
+mkdir src; "x" | save src/a.nu; ls src/*.nu | get name.0 | path basename
+@@
+"" | save a.txt; ls | where type == file | sort-by name | get name | to nuon
+@@
+"" | save a.txt; (ls | first).modified | describe
+@@
+"" | save a.txt; ls | where modified > ((date now) - 1day) | length
+@@
+"abc" | save a.txt; ls | where size > 1b | length
+@@
+"" | save a.txt; ls -a | where name == "a.txt" | length
+@@
+[1 2] | to json -r | from json | to nuon
+@@
+"x" | to nuon | from nuon
+@@
+{a: 1} | to nuon | from nuon | get a
+@@
+open --raw nosuch.txt
+@@
+try { open nosuch.txt } catch { "no file" }
+@@
+if ("nosuch.txt" | path exists) { "yes" } else { "no" }
+@@
+$env.FOO? | default "unset"
+@@
+$env.FOO = "set"; $env.FOO? | default "unset"
+@@
+$env.HOME | str length | $in > 0
+@@
+cd /; pwd
+@@
+cd /tmp; cd -; pwd | path basename | str length | $in > 0
+@@
+[1 2 3] | par-each {|x| $x + 1} | math sum
+@@
+let start = date now; let d = (date now) - $start; $d | describe
+@@
+sleep 1ms; "ok"
+@@
+2sec | into int
+@@
+[3sec 1sec] | sort | first | into string
+@@
+1.5 | into int
+@@
+(-1.5) | into int
+@@
+"1e3" | into float
+@@
+"0.1" | into float | $in * 10
+@@
+10 | into string | str length
+@@
+[a b c] | to text | lines | length
+@@
+"a\r\nb" | lines | to nuon
+@@
+"x y z" | split row " " | last
+@@
+"one" | str length | $in + 1 | $in * 2
+@@
+1..3 | reduce {|x acc| $acc + $x}
+@@
+[1 2 3] | zip [4 5 6] | each {|p| $p.0 * $p.1} | math sum
+@@
+[[a b]; [1 2]] | merge [[c]; [3]] | to nuon
+@@
+[a b c] | wrap letter | enumerate | each {|e| $e.item.letter + ($e.index | into string)} | str join
+@@
+{x: 1} | transpose key value | get key.0
+@@
+[[key value]; [a 1] [b 2]] | transpose -r -d | to nuon
+@@
+[1 2 3] | window 2 | each {|w| $w | math sum} | to nuon
+@@
+[1 2 3 4 5] | chunks 2 | each {|c| $c | length} | to nuon
+@@
+[a b c d] | every 2 --skip | to nuon
+@@
+[3 1 2] | sort-by {|x| $x} | to nuon
+@@
+[b A c] | sort -i | to nuon
+@@
+["b10" "b9" "b1"] | sort --natural | to nuon
+@@
+[1 2 3] | each {|x| $x} | reverse | to nuon
+@@
+{a: 1, b: 2} | items {|k v| $"($k)($v)"} | to nuon
+@@
+let r = {a: 1}; $r | upsert b {|x| $x.a + 1} | to nuon
+@@
+[1 2 3] | any {|x| $x == 5}
+@@
+[] | all {|x| $x > 0}
+@@
+[1 2 3] | find -v 2 | to nuon
+@@
+["Apple" "banana"] | find -i apple | length
+@@
+[1 2 3] | uniq | length | $in == 3
+@@
+[[a]; [1] [1]] | uniq | length
+@@
+"abc" | split chars | uniq --count | length
+@@
+[1 2 3] | describe -d | get type
+@@
+"x" | str length
+@@
+#yaml
+{a: 1, b: "x", c: [1 2 {d: 3}], e: {f: null, g: true, h: 1.5}, i: [], j: {}, k: "multi\nline"} | to yaml
+@@
+{l: "yes", m: "1", n: "", o: "a: b", p: " lead", q: [[1 2] [3]], s: -3, t: "null", u: "#x", v: "- x", w: "~"} | to yaml
+@@
+["true" "1.5" "-x" "x:" "x #y" "@a" "a'b" "{a" "*a" "!a" "?" "0x1" "1_000" "+1" ".5" "inf" "NaN" "no" "2024-01-02" "a\tb" "a " "x:y" "a,b" "-" "#" "---" "12:30" "1e3" "\\"] | to yaml
+@@
+[[a b]; [1 2] [3 4]] | to yaml
+@@
+{s: "a\n\nb", t: "x\ny\n", u: ["p\nq", "r"], k: "a\n\n"} | to yaml
+@@
+[2000.0 123.456 1e15 1e16 0.0001 0.00001 1234567.125 0.1 1e-6 1e300 -1.5 -0.0] | to yaml
+@@
+{r: 1kb, d: 2min} | to yaml
+@@
+{"a b": 1, "1": 2, "": 3, "true": 4, "-x": 5} | to yaml
+@@
+[] | to yaml
+@@
+"x" | to yaml
+@@
+"a: 1\nb: [x, y]\nc: {d: 1, e: 'q'}\nf:\n  - 1\n  - 2.5\n  - true\n  - null\n  - ~\ni: 0x1F\nj: 1e3\nk: .inf\nl: 2024-01-02\nm: yes\n" | from yaml | to nuon
+@@
+"g: |\n  line1\n  line2\nh: >\n  fold\n  me\n\n  para\n" | from yaml | to nuon
+@@
+"a: |+\n  x\n\nb: >-\n  one\n  two\n\n  three\n    four\n  five\nc: |2\n    indented\n  base\n" | from yaml | to nuon
+@@
+"- a\n- b: 1\n  c: 2\n- - x\n  - y\n" | from yaml | to nuon
+@@
+"a:\n  - 1\n  - x: 2\n    y: [3, 4]\nb:\n  c:\n    d: e\n" | from yaml | to nuon
+@@
+"'q k': 1\n\"d\\tk\": 2\nspaced key: 3\n" | from yaml | to nuon
+@@
+"l: [1, 2,\n  3, {a: b}]\nm: {x: 1,\n  y: [a, 'b c']}\n" | from yaml | to nuon
+@@
+"plain: this is\n  continued here\nnext: 1\n" | from yaml | to nuon
+@@
+"a:\nb: ~\nc: null\nd: ''\ne: \"\"\n" | from yaml | to nuon
+@@
+"x: -1\ny: +2\nz: -.5\nw: 1.0e-3\nv: 0o17\nu: -.inf\n" | from yaml | to nuon
+@@
+"a: 1\n---\nb: 2\n" | from yaml | to nuon
+@@
+"---\nfoo\n" | from yaml
+@@
+"# c\nx: 1 # trailing\ny: 'a # b'\nz: a#b\n" | from yaml | to nuon
+@@
+"a: 'it''s'\nb: \"say \\\"hi\\\" \\u00e9\"\n" | from yaml | to nuon
+@@
+"list:\n- a\n- b\nafter: 1\n" | from yaml | to nuon
+@@
+"a: 1\r\nb: 2\r\n" | from yaml | to nuon
+@@
+"key: value with: colon\n" | from yaml
+@@
+{nested: {deep: {deeper: [1, {k: v}]}}} | to yaml | from yaml | to nuon
+@@
+"v: 1.5\nw: 2e3\n" | from yaml | to yaml
+@@
+{a: [1 2], b: {c: "d"}} | save x.yaml; open x.yaml | to nuon
+@@
+"- 1\n- 2\n" | save x.yml; open x.yml | math sum
+@@
+"a: &x 1\nb: *x\n" | from yaml | to nuon
+@@
+"base: &b {x: 1, y: 2}\nc:\n  <<: *b\n  y: 3\n" | from yaml | to nuon
+@@
+"b1: &a {x: 1}\nb2: &b {y: 2, x: 5}\nc:\n  q: 0\n  <<: [*a, *b]\n" | from yaml | to nuon
+@@
+"a: !!str 1\n" | from yaml
+@@
+{a: 2024-01-02} | to yaml
+#blocks
+5 | do { } | to nuon
+@@
+5 | if true { } | to nuon
+@@
+[1 2] | each {|x| } | to nuon
+@@
+1..3 | each {||} | to nuon
+@@
+def f [] { }; 5 | f
+@@
+5 | try { } | to nuon
+@@
+5 | do { let y = 1 } | to nuon
+@@
+5 | ( ) | to nuon
+@@
+1..3 | each {||} | do { ($in | describe) + " " + ($in | length | into string) }
+@@
+1..3 | each {||} | do { match $in { _ => ($in | describe) } }
+@@
+1..3 | each {||} | do { let x = $in; [($x | describe) ($in | describe)] } | to nuon
+@@
+def f [] { let a = $in; $a + ($in | math sum) }; 1..3 | each {||} | f
+@@
+[3 1 2] | sort | let sorted | length
+@@
+[3 1 2] | sort | let sorted
+$sorted | to nuon
+@@
+10 | let x | $x + 5
+@@
+"hello" | let msg | str length | print
+$msg
+@@
+5 | let x
+@@
+[1 2] | let x | each {|y| $y + 1 } | to nuon
+@@
+let y = (10 | let x | $x + 5); $y
+@@
+print before; return 5; print after
+@@
+if true { return 7 }; 8
+@@
+do { return 5 }; 6
+@@
+$env.FOO = 'orig'
+try { error make {msg: x} } catch { $env.FOO = 'changed' }
+$env.FOO
+@@
+def double [] { each {|num| 2 * $num } }
+1.. | each {||} | double | first 3 | to nuon
+@@
+let x = 1; let f = {|| $x}; let x = 2; [(do $f) $x] | to nuon
+@@
+{: 1} | describe
+@@
+[{a: {x: 1}}] | where a.x == 1 | to nuon
+@@
+[{a: 1} {a: 2}] | where a? == 2 | to nuon
+@@
+[{a: {x: 1}} {b: 1}] | where a?.x? == 1 | to nuon
+@@
+#values
+{a: 1, b: 2} == {b: 2, a: 1}
+@@
+[{a: 1, b: 2}] == [{b: 2, a: 1}]
+@@
+[[a b]; [1 2]] == [[b a]; [2 1]]
+@@
+{a: 1, b: 2} in [{b: 2, a: 1}]
+@@
+{x: {a: 1, b: 2}} != {x: {b: 2, a: 1}}
+@@
+[{a: 1, b: 2} {b: 2, a: 1}] | uniq | to nuon
+@@
+[{a: 1, b: 2} {b: 2, a: 1}] | uniq -c | to nuon
+@@
+[{a: 1, b: 2}] | where {|r| $r == {b: 2, a: 1}} | length
+@@
+1..5 == 1..5
+@@
+[(1..5 == 1..2..5) (1..5 == 1..<6) (1.0..5 == 1..5) (5..1 == 5..4..1)] | to nuon
+@@
+(..5) == (0..5)
+@@
+2022-02-02T14:30:00+05:00 == 2022-02-02T09:30:00Z
+@@
+2022-02-02T14:30:00+05:00 in [2022-02-02T09:30:00Z]
+@@
+0.1 + 0.2 == 0.3
+@@
+2022-02-02 | to nuon
+@@
+2022-02-02T14:30:00 | to nuon
+@@
+2022-02-02T14:30:00.123456789+01:00 | to nuon
+@@
+2022-02-02T14:30:00.123456789+01:00 | into int
+@@
+2022-02-02T14:30:00.123456789+01:00 | into record | to nuon
+@@
+1643808600123456789 | into datetime | to nuon
+@@
+2022-02-02T14:30:00.123456789+01:00 + 1ns | to nuon
+@@
+2022-02-02T14:30:00.123456789+01:00 - 2022-02-02T14:30:00Z
+@@
+2022-02-02 | date to-timezone "+02:00" | to nuon
+@@
+"2022-02-02T10:00:00" | into datetime | to nuon
+@@
+2022-02-02T14:30:05.123+01:00 | format date "%+|%v|%.f|%.3f|%3f|%f|%.9f|%::z"
+@@
+2022-01-01 | format date '%v'
+@@
+2022-02-02T14:30:05+01:00 | format date "%x|%X|%r|%c"
+@@
+[2022-02-02 2022-11-30] | format date "%q"| to nuon
+@@
+[1 2.0] | describe
+@@
+[1 "a" 2.0 true] | describe
+@@
+[{a: 1} {a: "x"} {a: 2.0}] | describe
+@@
+[{a: 1} {b: 2}] | describe
+@@
+[{a: 1, b: 2} {a: 1}] | describe
+@@
+[{a: {b: 1}} {a: {c: 1}}] | describe
+@@
+[[] [1]] | describe
+@@
+{a: [1 2.0]} | describe
+@@
+1..5 | collect | describe
+@@
+[1GiB 999999B -1500B 1KiB 1kB] | each {|x| $x | into string} | to nuon
+@@
+[1e23 1e22 1.5] | to nuon
+@@
+1e23 | into string
+@@
+[(-1 bit-shr 1) (-16 bit-shr 2) (-1 bit-shr 63) (1 bit-shl 63)] | to nuon
+@@
+1 bit-shl 64
+@@
+1 bit-shr -1
+@@
+(-9223372036854775807 - 1) - 1
+@@
+(-9223372036854775807 - 1) // -1
+@@
+(-9223372036854775807 - 1) mod -1
+@@
+[[a b]; [1 {x: 1, y: 2}]] | flatten | to nuon
+@@
+[[a b]; [1 [[c]; [2] [3]]]] | flatten | to nuon
+@@
+[{a: 1, b: {a: 9}}] | flatten | to nuon
+@@
+{a: 1, b: {c: 2}} | flatten | to nuon
+@@
+[[a b c]; [1 [[a]; [2] [3]] 4]] | flatten --all | to nuon
+@@
+[[a b]; [1 {c: 2}]] | to csv
+@@
+[[a b]; [1 [2]]] | to tsv
+@@
+$"([[a]; [1]])"
+@@
+$"x(['a b' c null true 1.5 1kb])y"
+@@
+$"({a: 'x y', b: null})"
+@@
+$"(0x[01 ff])"
+@@
+0x[01 ff] | to json -r
+@@
+{a: 1..3} | to json -r
+@@
+0x[41 42] | into string
+@@
+["1e3" "1,000" " 12 " "0x10" "1.9" "-1.9" "9223372036854775808" "nan"] | each {|s| $s | into int} | to nuon
+@@
+"1_000" | into int
+@@
+[" 2.5" "inf" "-inf" "1,5" ".5"] | each {|s| $s | into float} | to nuon
+@@
+"1,000.5" | into float
+@@
+["1" "0" " true " "-1" "0.0"] | each {|s| $s | into bool} | to nuon
+@@
+"yes" | into bool
+@@
+let x = null; $x | into string
+@@
+["äöüß" "ǅ straße" "ﬁ" "привет"] | each {|s| $s | str upcase} | to nuon
+@@
+["ÄÖÜ" "Σ ΑΣ" "ÉCOLE"] | each {|s| $s | str downcase} | to nuon
+@@
+["é" "ßa" "ǆ"] | each {|s| $s | str capitalize} | to nuon
+@@
+[3 "a" 1.5 true null 2] | sort | to nuon
+@@
+[{a: 2} {a: 1}] | sort | to nuon
+@@
+[[2] [1 2] [1]] | sort | to nuon
+@@
+[{a: 2} 1 "x"] | sort -r | to nuon
+@@
+[1 1.0] | sort -r | to nuon
+@@
+[{b: 1} {a: 2}] | sort
+@@
+[[a]; [3] [1] ["x"]] | sort-by a | to nuon
+#errcodes
+def c [f] { try { do $f; "no error" } catch {|e| [$e.msg $e.details.code] | to nuon } }
+[
+  (c { 1 / 0 }) (c { 7 mod 0 }) (c { 1.0 // 0 }) (c { 9223372036854775807 + 1 }) (c { 9223372036854775807 * 2 })
+  (c { 2 ** 63 }) (c { 2 ** -1 }) (c { 1 bit-shl 64 }) (c { let x: any = 1; $x + "a" }) (c { let x: any = 1; $x < "a" })
+  (c { let x: any = 1; $x xor true }) (c { let x: any = 1; true and $x }) (c { let x: any = 1; $x or true })
+  (c { let x: any = 1; $x =~ "a" }) (c { let x: any = [1]; $x ++ 2 }) (c { let x: any = "a"; -$x }) (c { let x: any = 1; not $x })
+] | str join "\n"
+@@
+def c [f] { try { do $f; "no error" } catch {|e| [$e.msg $e.details.code] | to nuon } }
+[
+  (c { let x: any = 1; if $x { 2 } }) (c { let x: any = null; while $x { break } }) (c { let r = {a: 1}; $r.b })
+  (c { let l = [a b]; $l.5 }) (c { let l = []; $l.0 }) (c { let x = null; $x.a }) (c { let x = 5; $x.a }) (c { let x = {a: 1}; $x.0 })
+  (c { mut l = [1 2]; $l.3 = 9 }) (c { [1 2] | update 5 9 }) (c { {a: 1} | insert a 2 }) (c { {a: 1} | reject b })
+  (c { let x = 5; [...$x] }) (c { let x: list<int> = ("[1 a]" | from nuon) })
+  (c { 1..0..5 | describe }) (c { 1..1..5 | describe }) (c { "abc" =~ "[" }) (c { nu-rc-no-such-command })
+] | str join "\n"
+@@
+def c [f] { try { do $f; "no error" } catch {|e| [$e.msg $e.details.code] | to nuon } }
+[
+  (c { "abc" | into int }) (c { "x" | into float }) (c { "maybe" | into bool }) (c { {a: 1} | into bool }) (c { "x" | into filesize })
+  (c { [] | math sum }) (c { let x: any = 5; $x | lines }) (c { let x: any = 5; $x | str length }) (c { [1 2] | first -1 })
+  (c { hide-env NU_RC_NOPE }) (c { seq 1 0 5 }) (c { cd /nonexistent-nu-rc }) (c { open nonexistent-nu-rc.txt })
+  (c { let x: any = 1; [1] | each $x }) (c { {a: {||}} | to json }) (c { let x = [1]; ^echo $x }) (c { def f [] { f }; f })
+] | str join "\n"
+@@
+try { error make {msg: "disk full", help: "free space"} } catch {|e| [$e.msg $e.details.help $e.details.code ($e | columns)] | to nuon }
+@@
+try { error make {msg: "x", code: "my::code"} } catch {|e| $e.details.code }
+@@
+try { ^false } catch {|e| [$e.exit_code $e.details.code ($e | columns)] | to nuon }
+@@
+try { try { 1 / 0 } catch {|e| $e.raw } } catch {|e| $e.msg }
+#tools
+mkdir a/b/c; mkdir a; ls a | get name | to nuon
+@@
+def c [f] { try { do $f; "ok" } catch {|e| $e.details.code } }
+[(c { mkdir }) (c { touch f; mkdir f }) (c { mkdir --fail-if-exists g; mkdir --fail-if-exists g }) (c { rm nope }) (c { rm *.zz })
+ (c { rm "*.txt" }) (c { rm -f nope *.zz }) (c { mkdir d/e; rm d }) (c { cp }) (c { cp f }) (c { cp nope x }) (c { cp d e })
+ (c { cp d/* x }) (c { cp f f2 g }) (c { mv nope x }) (c { mv f }) (c { mv f f2 g }) (c { touch }) (c { touch *.zz })
+ (c { touch -r nope f }) (c { mktemp x }) (c { mktemp aXXX/bXXX }) (c { kill }) (c { kill -f -s 9 1 })] | to nuon
+@@
+touch a.txt b.txt c.md; mkdir e d/x; rm *.txt e; rm -r d; ls | get name | to nuon
+@@
+touch a.txt b.txt; rm `*.txt`; touch "*.txt" c.txt; rm "*.txt"; ls | get name | to nuon
+@@
+mkdir d; touch d/.h d/v; rm d/*; ls -a d | get name | to nuon
+@@
+'x' | save a; 'y' | save b; mkdir d; cp a b d; cp -n a b; mkdir s; 'z' | save s/f; cp -r s t; [(open b) (open t/f) (ls d | get name)] | to nuon
+@@
+touch a b; mkdir d; mv a x; mv x b d; ls -a d | get name | sort | to nuon
+@@
+'x' | save a; ^ln -s a l; mkdir d; ^ln -s ../a d/l; cp -r d e; cp l m; [(ls e | get type) (ls m | get type)] | to nuon
+@@
+touch -c x; touch -t 2019-08-24T12:30:30+00:00 f; touch -d '2019-08-24T10:00:00Z' g; touch -m -r f h; [(ls | get name | sort) ([f g h] | each {|p| ls $p | get modified.0 | into int })] | to nuon
+@@
+let p = mktemp aXXX; mkdir tq; let q = mktemp -d -p tq nuXXXXXX; let r = mktemp --dry bXXX; [($p | path basename | str length) ($p | path type) ($q | path type) ($r | path exists) ($p | str starts-with "/")] | to nuon
+@@
+[(whoami | describe) (uname | describe) (uname | get kernel-name)] | to nuon
+@@
+[(["abc" "x"] | hash md5) (["abc" "x"] | hash sha256) ("abc" | into binary | hash md5) (try { ["abc" ("abc" | into binary)] | hash md5 } catch {|e| $e.details.code })] | to nuon
+@@
+kill -q 999999; "after"
+@@
+#runtime
+echo a o> f.txt; echo b o>> f.txt; open --raw f.txt | to nuon
+@@
+echo [1.0 2.5] o> f.txt; [1] | each {|x| []} o>> f.txt; echo 2024-01-01 o>> f.txt; open --raw f.txt | to nuon
+@@
+echo {a: 1} o> f.txt
+@@
+echo [null] o> f.txt
+@@
+[INF infinity nan NAN "-nan" "+Inf" true "true" "a\u{0}b" "a\u{a0}b"] | to nuon
+@@
+0x[48656c6c6f2c20776f726c64210a0001787a7fc3a930313233343536373839]
+@@
+print -n 0x[41]; print -n 0x[42]
+@@
+[(0.1..0.5 | to nuon) (0.1..0.15 | to nuon) (1..0.5 | to nuon) (0.5..-0.5..-3 | to nuon) (0.2..0.3 | to nuon)] | to nuon
+@@
+[(0.1..0.5 | each {|x| $x}) (0..0.15..0.6 | each {|x| $x}) (-0.35..0 | each {|x| $x}) ((1 / 3)..1 | each {|x| $x}) (0..1.333..5 | each {|x| $x})] | to nuon
+@@
+[(0..0.1..<0.3 | each {|x| $x}) (0.5..0.6.. | first 3) (10.25..10.5 | each {|x| $x})] | to nuon
+@@
+[(0.3 in 0.1..0.5) (0.4 in 0.1..0.5) (2 in 1.0..3.0) (3 in 1.0..<3.0)] | to nuon
+@@
+0.1..0.1
+@@
+[1 2 3] | slice 0.0..1.0
+@@
+def f [] { "s" }; f | first
+@@
+def f [] { 1..5 }; f | skip 1
+@@
+def f [] { 0x[0102] }; f | reverse
+@@
+[(0x[010203] | first) (0x[010203] | last) (0x[010203] | first 2) (0x[010203] | skip 1) (0x[010203] | drop 5) (^echo abc | first)] | to nuon
+@@
+^echo abc | take 1
+@@
+[1 2 3] | skip -1
+@@
+[1 2] | reject 5
+@@
+{a: 1} | reject 0
+@@
+def f [x] { "a1c" | str replace $x z }; f 1
+@@
+def f [x] { "a1c" | str replace 1 $x }; f 2
+@@
+def f [x] { ["a" "b"] | str join $x }; f 1
+@@
+["abcbc" | str replace -a "b" {|x| $x + "X"}, "abcbc" | str replace -r "(b)(c)" {|x| $x + "X"}, "abc" | str replace -r "(a)(b)" {|x y| $y + $x }] | to nuon
+@@
+[1.5e300 -1.5e300 NaN inf -inf 2.9 -2.9] | into int | to nuon
+@@
+[0x[0001] 0x[80]] | into int | append (0x[80] | into int -s) | append (0x[0001] | into int -e big) | to nuon
+@@
+0x[010203040506070809] | into int
+@@
+"ff" | into int -r 40
+@@
+"A" | str downcase; "B" | str upcase
+
+#tables
+[[a b c]; [1 x 2.5] [2 y null]] | select c a | to nuon
+@@
+[[a b]; [1 2]] | select a a | to nuon
+@@
+[{a: 1} {a: 2, b: 3}] | select a b | to nuon
+@@
+[[a b]; [1 2]] | select a | describe
+@@
+"a,b\n1,2\n3,4" | from csv | select b | to nuon
+@@
+[[a b c]; [1 2 3] [4 5 6]] | reject a c | to nuon
+@@
+[{a: 1} {a: 2, b: 3}] | reject b | to nuon
+@@
+[[k v]; [1 a]] | reject k v | to nuon
+@@
+[[a b]; [1 2]] | reject a | describe
+@@
+[[a b]; [1 2] [3 4]] | rename x | to nuon
+@@
+[[a b]; [1 2]] | rename x y z | to nuon
+@@
+[[a b]; [1 2]] | rename b b | to nuon
+@@
+[[a b]; [1 2]] | rename -c {a: x} | to nuon
+@@
+[[a b]; [1 2]] | rename -c {z: x} | to nuon
+@@
+[{a: 1, b: 2} {b: 3, a: 4}] | rename x y | to nuon
+@@
+[[a]; [3] [1] [2]] | sort-by a -r | to nuon
+@@
+[[a b]; [2 x] [1 y] [2 a] [1 b]] | sort-by a b | to nuon
+@@
+[[a b]; [2 x] [1 y] [2 a] [1 b]] | sort-by a b -r | to nuon
+@@
+[[a]; [b] [A] [c]] | sort-by -i a | to nuon
+@@
+[[a]; [b] [1] [true] [null] [1.5]] | sort-by a | to nuon
+@@
+[[a]; [b] [1] [true] [null] [1.5]] | sort-by -r a | to nuon
+@@
+[[a]; [2] [NaN] [null] [1] [-inf] [inf]] | sort-by a | to nuon
+@@
+[{a: 2} {b: 1}] | sort-by a | to nuon
+@@
+[{a: 2} {a: 1, b: 3}] | sort-by a | to nuon
+@@
+"a,b\nx,3\ny,1\nz,2" | from csv | sort-by b | get a | to nuon
+@@
+[[k v]; [b 1] [a 2] [b 3]] | group-by k | to nuon
+@@
+[[k v]; [b 1] [a 2] [b 3]] | group-by k --to-table | to nuon
+@@
+[[k v]; [1 a] [null b] ["1" c]] | group-by k | to nuon
+@@
+[[k v]; [1 a] [null b] ["1" c]] | group-by k --to-table | to nuon
+@@
+[[k v]; [1 a] [1.0 b] ["1" c]] | group-by k --to-table | to nuon
+@@
+[{k: 1} {v: 2}] | group-by k | to nuon
+@@
+"k,v\nb,1\na,2\nb,3" | from csv | group-by k | to nuon
+@@
+"k,v\nb,1\na,2\nb,3" | from csv | group-by k --to-table | to nuon
+@@
+[[a b]; [1 2] [1 2] [3 4]] | uniq | to nuon
+@@
+[[k]; [1] [1.0] ["1"] [1]] | uniq | to nuon
+@@
+"a\n1\n2\n1" | from csv | uniq | to nuon
+@@
+[[k a]; [1 10] [2 20] [null 30]] | join [[k b]; [1 100] [3 300] [null 400]] k | to nuon
+@@
+[[k a]; [1 10] [2 20]] | join -l [[k b]; [1 100] [3 300]] k | to nuon
+@@
+[[k a]; [1 10] [2 20]] | join -r [[k b]; [1 100] [3 300]] k | to nuon
+@@
+[[k a]; [1 10] [2 20]] | join -o [[k b]; [1 100] [3 300]] k | to nuon
+@@
+[[k a]; [1 10] [2 20]] | join -a [[k b]; [1 100] [3 300]] k | to nuon
+@@
+[[k a]; [1 10] [2 20]] | join [[j a]; [1 100] [3 300]] k j | to nuon
+@@
+[[k a]; [1 10] [2 20]] | join -s _r [[k a]; [1 100] [3 300]] k | to nuon
+@@
+[[k a]; [1 10] [2 20]] | join -p l_ [[k a]; [1 100] [3 300]] k | to nuon
+@@
+[[k a a_]; [1 2 3]] | join [[k a]; [1 9]] k | to nuon
+@@
+[[k a a_r]; [1 2 3]] | join -s _r [[k a]; [1 9]] k | to nuon
+@@
+[[k a]; [1 10] [1 11]] | join [[k b]; [1 100] [1 200]] k | to nuon
+@@
+[[k a]; [1 10] [1 11]] | join -l [[k b]; [1 100] [1 200]] k | to nuon
+@@
+[[k a]; [1 10] [2 11]] | join -o [[k b]; [3 100] [1 200]] k | to nuon
+@@
+[[k a]; [1 2]] | join -o [[j b]; [1 3] [5 6]] k j | to nuon
+@@
+[[k a]; [1 10]] | join [[k b]; ["1" 3]] k | to nuon
+@@
+[[k a]; [1.0 10]] | join [[k b]; [1 3]] k | to nuon
+@@
+[[k a]; [1 10]] | join [[x b]; [1 3]] k | to nuon
+@@
+[[k a]; [1 10]] | join -i -l [[k b]; [1 3]] k
+@@
+[[k a]; [1 10]] | join [] k | to nuon
+@@
+[] | join [[k b]; [1 3]] k | to nuon
+@@
+[] | join -r [[k b]; [1 3]] k | to nuon
+@@
+[[k a]; [1 10]] | join -l [] k | to nuon
+@@
+[[k a]; [1 2]] | join [[k b]; [1 3]] k | describe
+@@
+"k,a\n1,x\n2,y" | from csv | join ("k,b\n2,z" | from csv) k | to nuon
+@@
+[[a b]; [1 2] [3 4]] | update b 0 | to nuon
+@@
+"a,b\n1,2\n3,4" | from csv | update b {|r| $r.a * 10} | to nuon
+@@
+"a,b\n1,2\n3,4" | from csv | upsert c {|r| $r.a + $r.b} | to nuon
+@@
+"a,b\n1,2\n3,4" | from csv | insert c 7 | to nuon
+@@
+"a,b\n1,2\n3,4" | from csv | insert a 7 | to nuon
+@@
+"a,b\n1,2\n3,4" | from csv | update x 7 | to nuon
+@@
+[{a: 1} {a: 2, b: 3}] | update b 5 | to nuon
+@@
+[{a: 1} {a: 2, b: 3}] | insert b 5 | to nuon
+@@
+[{a: 1} {a: 2, b: 3}] | upsert b 5 | to nuon
+@@
+"a,b\n1,2\n3,4\n5,6" | from csv | where a > 1 | to nuon
+@@
+"a,b\n1,2\n3,4\n5,6" | from csv | where b == 4 | get a | to nuon
+@@
+"a,b\n1,2\n3,4\n5,6" | from csv | first | to nuon
+@@
+"a,b\n1,2\n3,4\n5,6" | from csv | first 2 | to nuon
+@@
+"a,b\n1,2\n3,4\n5,6" | from csv | take 2 | to nuon
+@@
+"a,b\n1,2\n3,4\n5,6" | from csv | skip 1 | to nuon
+@@
+"a,b\n1,2\n3,4\n5,6" | from csv | last | to nuon
+@@
+"a,b\n1,2\n3,4\n5,6" | from csv | last 2 | to nuon
+@@
+"a,b\n1,2\n3,4\n5,6" | from csv | length
+@@
+"a\n" | from csv | length
+@@
+"a,b\n1,2\n3,4\n5,6" | from csv | select a | sort-by a -r | first 2 | to nuon
+@@
+"a,b\n1" | from csv | to nuon
+@@
+"a,b\n1,2,3" | from csv | to nuon
+@@
+"a,b\n\n1,2\n" | from csv | to nuon
+@@
+"a,b\ntrue,.5\n5.,1e3\n-0,+1" | from csv | to nuon
+@@
+"a,b\n x , y \n" | from csv | to nuon
+@@
+"a\n2024-01-01\n" | from csv | describe
+@@
+"a,b\n\"x,1\",\"say \"\"hi\"\"\"\n" | from csv | to nuon
+@@
+"a;b\n1;2" | from csv -s ";" | to nuon
+@@
+"1,2\n3,4" | from csv --noheaders | to nuon
+@@
+"a,b\n1,2" | from csv --no-infer | to nuon
+@@
+"a\tb\n1\t2\n" | from tsv | to nuon
+@@
+"a,b\n1,x y\n2,\"q\"\"\"" | from csv | to csv
+@@
+"a,b\n1,2" | from csv | to tsv
+@@
+[[a b]; [" x" 1.0] [y 2.5]] | to csv
+@@
+[[a b]; [1kb 2sec] [null true]] | to csv
+@@
+[{a: 1} {b: 2}] | to csv
+@@
+[[a b]; [1 x] [2 y]] | table
+@@
+[[a b]; [1 x] [2 y]] | table -i false
+@@
+[[a b]; [1 {x: 1}] [2 [1 2]]] | table
+@@
+[a b] | table
+@@
+[] | table
+@@
+{} | table
+@@
+{a: 1, b: [1 2]} | table
+@@
+"x" | table
+@@
+1..30 | each {|i| {a: $i}} | table | lines | last 4 | str join "\n"
+@@
+[[a b c]; [1.5 1kb 3sec] [-2.25 1500b 1day] [null 0b 0sec]] | table
+@@
+[{a: 1} {b: 2}] | table
+@@
+{a: 1} | ^od -c
+@@
+[1] | ^od -c
+@@
+1..2 | ^cat
+@@
+"a\nb" | lines | ^cat
+@@
+5 | ^od -c
+@@
+[] | ^cat
+@@
+{} | ^cat
+@@
+0x[41] | ^cat
+@@
+"abc" | ^cat
+@@
+[1 [2 3]] | ^cat
+@@
+[[a b]; [1 {x: 1}]] | ^cat
+@@
+[[a];[1]] | each {|r| $r} | ^cat
+@@
+[{a: 1} {b: 2}] | ^cat
+@@
+1..1200 | ^tail -3
+@@
+1..30 | each {|i| {a: $i}} | ^tail -4
+@@
+[[a]; ["multi\nline"]] | ^cat
+@@
+[[name]; ["日本語"]] | ^cat
+@@
+[1.0 2.5 1e10 -0.0] | ^cat
+@@
+let now = (date now); [0sec 30sec 50sec 100sec 46min 100min 30hr 47hr 7day 25day 30day 46day 350day 550day] | each {|d| {t: ($now - $d)}} | ^cat
+@@
+let now = (date now); [5min 3day] | each {|d| {t: ($now + $d)}} | ^cat
+@@
+$env.config.plugins.dialectsh = {external_table: "table"}; [[a b]; [1 x]] | ^cat
+@@
+$env.config = {show_banner: false}; $env.config.table.mode
+@@
+$env.config.table.foo = 1
+@@
+$env.config.foo = 1
+@@
+$env.config = 5
+@@
+do { $env.config.show_banner = false }; $env.config.show_banner
+@@
+def --env f [] { $env.config.show_banner = false }; f; $env.config.show_banner
+@@
+$env.config.show_banner = "short"; $env.config.show_banner
+@@
+$env.config.plugins = {x: 1}; $env.config.plugins | to nuon
+@@
+$env.config.plugins.dialectsh.external_table = "table"; $env.config.plugins | to nuon
+@@
+$env.config.float_precision
+@@
+$env.config | columns | length
+@@
+$env.FOO = {a: 1}; $env.FOO.b = 2; $env.FOO | to nuon
+@@
+$env.FOO.b = 2; $env.FOO | to nuon
+@@
+$env.FOO = {a: {b: 1}}; $env.FOO.a.c = 5; $env.FOO | to nuon
+#mainvalues
+#:file
+"x"
+def main [] { "outer" }
+@@
+#:file
+def main [] { "m" }
+42
+@@
+#:file
+^echo hi
+def main [] { "m" }
+@@
+#:file
+print p
+def main [] { "m" }
+"last"
+@@
+print p; def main [] { "m" }
+@@
+^echo a; "x" | save -f side.txt; def main [] { ls | length }
+@@
+const x = 5; def main [] { $x }
+@@
+def "main x" [] { "mx" }; "top"
+@@
+#:file x
+def "main x" [] { "mx" }
+"top"
+@@
+#:file sub
+"x"
+def "main sub" [] { "s" }
+def main [] { "m" }
+#rangehead
+..5 | to nuon
+@@
+..-2 | to nuon
+@@
+..<3 | to nuon
+@@
+[(..2)] | to nuon
+@@
+$"(..5)"
+@@
+..{a: }
+@@
+..{a: =}
+@@
+..{ 1 }
+@@
+..[1]
+@@
+1..$nope
+@@
+..{a: 1}
+@@
+{a: =} | to nuon
+@@
+{a: 1 =} | to nuon
+@@
+{a: |} | to nuon
+#tableheader
+let k = "x"; [[$k]; [1]] | to nuon
+@@
+let k = "x"; [[$k y]; [1 2]] | to nuon
+@@
+let k = "x"; [[$"($k)z"]; [1]] | to nuon
+@@
+def f [k: any] { [[$k]; [1]] | to nuon }; f 3
+@@
+def f [k: any] { [[$k]; [1]] | to nuon }; f [1]
+@@
+def f [k: any] { [[$k]; [1]] | to nuon }; f 1sec
+@@
+def f [k: any, j: any] { [[$k $j]; [1 2]] | to nuon }; f a a
+@@
+let k = "x"; [[$k x]; [1 2]] | to nuon
+@@
+let k = 3; [[$k]; [1]] | to nuon
+@@
+[[(true)]; [1]] | to nuon
+#p5misc
+[1 2 3] | where {|x| $it > 1} | to nuon
+@@
+[1 2 3] | where {|x| $x > 1 and $it > 0} | to nuon
+@@
+if true { 1 }
+else { 2 }
+@@
+nosuchcmd { 2 }
+@@
+nosuchcmd (print hi)
+@@
+^echo { 2 }
+@@
+def --wrapped f [...rest] { $rest }; f { 1 }
+@@
+def --wrapped f [...rest] { $rest }; f x { 1 }
+@@
+def --wrapped f [...rest] { $rest }; f {a: 1} (1) [1] $"x" 3 | to nuon
+@@
+def --wrapped f [...rest] { $rest }; f 1kb true null 1..3 "q" `b t` -x --y=3 -1 | to nuon
+@@
+def --wrapped f [a: int, ...rest] { [$a $rest] }; f 1 2 3 | to nuon
+@@
+def --wrapped f [...rest] { ^echo ...$rest }; f a 3 -x
+@@
+def --wrapped f [...rest] { $rest }; f {} | to nuon
+@@
+use std/math PI; $PI | math round --precision 2
+@@
+use std/math; $math | to nuon
+@@
+use std/math [E TAU]; $E + $TAU
+@@
+use std/math *; $GAMMA
+@@
+use std/math NOPE
+@@
+"1 + 1" | nu-check
+@@
+"let x =" | nu-check
+@@
+"$x" | nu-check -d
+@@
+'let y = 3' | save -f t.nu; nu-check t.nu
+@@
+nu-check nonexist.nu
+@@
+1 + 2
+@@
+ñame
+@@
+#sources
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls e m | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls m e | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls e/ | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls ./e | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls a.txt | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls a.txt e/x.rs | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls *.txt e | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls **/*.rs | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -s **/*.rs | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls ** | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls e/** | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls **/sub | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls * | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -a * | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls .h* | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls e/s?b | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls [ab]* | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls */*.rs | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls e* | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls *.txt *.txt | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -a | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -a e | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -a .hid | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls empty | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -s e | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -D e | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -D e m a.txt | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -D | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -D . | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -D ./e | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -D ldir | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -D e/s* | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -D *.txt | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -d | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -d a.txt e | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -D -d e | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -d lnk ldir | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -m | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -m a.txt e/x.rs m/z B.md | get type | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -m -D e lnk | get type | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls ldir | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls ldir/x.rs | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls e/sub/../x.rs | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls e/sub/ | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls ./*.txt | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -s ./e/sub | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -f e | get name | str replace $env.PWD P | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -f *.txt e/sub | get name | str replace $env.PWD P | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -sf e | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls ($env.PWD | path join e) | get name | str replace $env.PWD P | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; cd e; ls .. | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; cd e; ls ../m | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; cd e; ls ../*.txt | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; cd e; ls -D .. | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -l a.txt e | reject accessed inode user group | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -l lnk broken ldir | select name type target readonly mode size | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -l | columns | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -l -a | where name == .dot | get 0.mode
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -l a.txt | get 0.user == (^id -un | str trim)
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -l a.txt | get 0.accessed | format date '%Y'
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls | describe
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -l | describe
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls -t | length
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls | where type == dir | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls | sort-by size name | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls | where size > 2b | select name size | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls | get 0.modified | format date '%Y-%m-%d %H:%M:%S %z'
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; alias ll = ls -l; (ll -a | columns) == (ls -l -a | columns)
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls nope
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls e nope
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls *.zzz
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls "e/*.rs"
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; let p = 'e/*.rs'; ls $p
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls "a.txt" | get name | to nuon
+@@
+mkdir e/sub m .hid empty; "hi\n" | save a.txt; "hello\n" | save e/x.rs; "1\n" | save e/sub/y.rs; touch .dot m/z B.md; ^ln -s a.txt lnk; ^ln -s e ldir; ^ln -s nowhere broken; ^touch -h -d "2026-01-02 03:04:05" a.txt e/sub/y.rs e/x.rs e/sub e m/z m .dot .hid empty B.md lnk ldir broken .; ls e/{sub,x.rs}
+@@
+ps | where pid == $nu.pid | describe
+@@
+ps -l | where pid == $nu.pid | describe
+@@
+ps | columns | to nuon
+@@
+ps -l | columns | to nuon
+@@
+ps | where pid == $nu.pid | length
+@@
+ps -l | where pid == $nu.pid | get 0.cwd == $env.PWD
+@@
+ps | get pid | all {|p| $p > 0}
+@@
+(ps | length) > 1
+@@
+ps -l | where pid == $nu.pid | get 0.user_id | describe
+@@
+[[a b c d e f g h]; [1 x 1.5 true 2026-12-09T10:00:00+01:00 3kb 5sec 0x[01ff]] [2 null 2.5 false 2026-01-01T00:00:00Z 0b 1ms 0x[]]] | into sqlite n.db -t tt; open n.db | query db 'select * from tt' | to nuon
+@@
+[[a b c d e f g h]; [1 x 1.5 true 2026-12-09T10:00:00+01:00 3kb 5sec 0x[01ff]]] | into sqlite n.db -t tt; open n.db | schema | to nuon
+@@
+[[a]; [1]] | into sqlite n.db; open n.db | describe
+@@
+[[a]; [1]] | into sqlite n.db; open n.db | to nuon
+@@
+[[a]; [1]] | into sqlite n.db -t one; [[b]; [2] [3]] | into sqlite n.db -t two; open n.db | columns | to nuon
+@@
+[[a b]; [1 x] [2 y]] | into sqlite n.db; open n.db | get main.a | to nuon
+@@
+[[a b]; [1 x] [2 y]] | into sqlite n.db; (open n.db).main.1 | to nuon
+@@
+[[a b]; [1 x] [2 y]] | into sqlite n.db; open n.db | get main | length
+@@
+[[a b]; [1 x] [2 y]] | into sqlite n.db; open n.db | get main | where a > 1 | to nuon
+@@
+[[a b]; [1 x] [2 y]] | into sqlite n.db; open n.db | query db 'select * from main where a = ?' -p [2] | to nuon
+@@
+[[a b]; [1 x] [2 y]] | into sqlite n.db; open n.db | query db 'select * from main where a = :x' -p {x: 1} | to nuon
+@@
+[[a b]; [1 x] [2 y]] | into sqlite n.db; open n.db | query db 'select b from main where a > :lo and a < :hi' -p {lo: 0, hi: 5} | to nuon
+@@
+[[a b]; [1 x] [2 y]] | into sqlite n.db; open n.db | query db 'select * from main' | describe
+@@
+[[a b]; [1 x] [2 y]] | into sqlite n.db; open n.db | query db 'select a from main' | sort-by a -r | to nuon
+@@
+[[a]; [1]] | into sqlite n.db; open n.db | query db "select 1 as x, 2.5 as y, null as z, x'00' as w" | to nuon
+@@
+[[a]; [1]] | into sqlite n.db; open n.db | query db 'create table u(x)' | to nuon
+@@
+[[a]; [1]] | into sqlite n.db; open n.db | query db 'insert into main values (?)' -p [5]; open n.db | query db 'select * from main' | to nuon
+@@
+[[a]; [1]] | into sqlite r.db; ^chmod 444 r.db; try { open r.db | query db 'insert into main values (2)' } catch {|e| print $e.msg }; open r.db | query db 'select count(*) as n from main' | to nuon
+@@
+[[a]; [1]] | into sqlite n.db; open n.db | query db 'select ? as a, ? as b' -p [1.5 null] | to nuon
+@@
+[[a]; [1]] | into sqlite n.db; open n.db | query db 'select ? as a, ? as b, ? as c, ? as d' -p [2026-01-01 5sec true 1kb] | to nuon
+@@
+[[d]; [2026-12-09T10:00:00.123456789+01:00] [2026-12-09T10:00:00.5-03:30]] | into sqlite n.db; open n.db | query db 'select * from main' | to nuon
+@@
+[[x]; [1]] | into sqlite n.db; [[x]; [2]] | into sqlite n.db; open n.db | query db 'select * from main' | to nuon
+@@
+{p: 1, q: [1 2], r: {a: 1}} | into sqlite n.db; open n.db | query db 'select * from main' | to nuon
+@@
+{p: 1, q: [1 2]} | into sqlite n.db; open n.db | get main.0.q | to nuon
+@@
+[[a b]; [null 1] [x 2]] | into sqlite n.db; open n.db | schema | get tables.main.columns | select name type | to nuon
+@@
+[] | into sqlite n.db; ls n.db | length
+@@
+ls | into sqlite n.db; open n.db | schema | get tables.main.columns | select name type | to nuon
+@@
+[[a]; [1]] | into sqlite n.db; open n.db | query db 'select 1; select 2'
+@@
+[[a]; [1]] | into sqlite n.db; open n.db | query db 'selectx'
+@@
+[[a]; [1]] | into sqlite n.db; open n.db | query db 'select * from main' -p [1]
+@@
+[[x]; [1]] | into sqlite n.db; [[y]; [2]] | into sqlite n.db
+@@
+query db 'select 1'
+@@
+"hi\n" | save fake.db; open fake.db
+@@
+[[a]; [7]] | into sqlite n.db; ^cp n.db n.bin; open n.bin | query db 'select * from main' | to nuon
+@@
+[[a b]; [1 x] [2 y]] | into sqlite r.db; ^chmod 444 r.db; open r.db | query db 'select * from main' | to nuon
+@@
+[[a b]; [1 x] [2 y]] | into sqlite r.db; ^chmod 444 r.db; open r.db | columns | to nuon
+@@
+[[a b]; [1 x] [2 y]] | into sqlite r.db; ^chmod 444 r.db; open r.db | schema | get tables.main.columns | get name | to nuon
+@@
+[[a]; [1]] | into sqlite r.db; ^chmod 444 r.db; open r.db | query db 'insert into main values (2)'
+@@
+"a,\"b\n1,2\n" | save q.csv; open q.csv | to nuon
+@@
+"a,\"b\"x\n1,2\n" | save q.csv; open q.csv | to nuon
+@@
+"a,,c\n1,2,3\n" | save q.csv; open q.csv | to nuon
+@@
+"a\tb\n1\t2\n" | save q.tsv; open q.tsv | to nuon
+@@
+"a,b\n1,2\n3\n" | save q.csv; open q.csv | to nuon
+@@
+#blind2
+'{"a":1}' | from json --strict | to nuon
+@@
+'[1,2,]' | from json --strict
+@@
+'{"a":1,}' | from json -s
+@@
+"// c\n{\"a\":1}" | from json --strict
+@@
+'{"a":1 /* x */}' | from json --strict
+@@
+'[1,2' | from json --strict
+@@
+'01' | from json --strict
+@@
+'1.5e400' | from json --strict
+@@
+"\"a\tb\"" | from json --strict
+@@
+'' | from json --strict | to nuon
+@@
+'{"b":[1,{"c":null}],"a":-1.5e-3}' | from json --strict | to nuon
+@@
+'{"a":1,}' | from json | to nuon
+@@
+"# c\n[1, /* x */ 2, // y\n3,]" | from json | to nuon
+@@
+"{a: 1\n\"b\": 2}" | from json | to nuon
+@@
+['01' 'tru' '-' 'NaN'] | each {|s| $s | from json } | to nuon
+@@
+'[01]' | from json
+@@
+'"\ud800"' | from json
+@@
+mkdir d/s/t; 'x' | save d/a.txt; 'x' | save d/b.md; 'x' | save d/s/c.txt; 'x' | save d/s/t/e.txt; glob d/** | each {|p| $p | path relative-to (pwd)} | sort | to nuon
+@@
+mkdir d/s/t; 'x' | save d/a.txt; 'x' | save d/b.md; 'x' | save d/s/c.txt; 'x' | save d/s/t/e.txt; glob d/** --no-dir | each {|p| $p | path relative-to (pwd)} | sort | to nuon
+@@
+mkdir d/s/t; 'x' | save d/a.txt; 'x' | save d/s/c.txt; glob d/** --no-file | each {|p| $p | path relative-to (pwd)} | sort | to nuon
+@@
+mkdir d/s/t; 'x' | save d/a.txt; 'x' | save d/s/c.txt; 'x' | save d/s/t/e.txt; glob d/** --depth 2 | each {|p| $p | path relative-to (pwd)} | sort | to nuon
+@@
+mkdir d/s/t; 'x' | save d/a.txt; 'x' | save d/s/c.txt; 'x' | save d/s/t/e.txt; 'x' | save t.txt; glob **/*.txt | each {|p| $p | path relative-to (pwd)} | sort | to nuon
+@@
+mkdir d/s/t; 'x' | save d/a.txt; 'x' | save d/s/c.txt; 'x' | save d/s/t/e.txt; glob d/**/*.txt --exclude [s/**] | each {|p| $p | path relative-to (pwd)} | sort | to nuon
+@@
+mkdir d/s; 'x' | save d/a.txt; 'x' | save d/s/c.txt; ^ln -s a.txt d/l.txt; glob d/** --no-symlink | each {|p| $p | path relative-to (pwd)} | sort | to nuon
+@@
+mkdir d/s; 'x' | save d/a.txt; 'x' | save d/s/c.txt; glob d/**/* | each {|p| $p | path relative-to (pwd)} | sort | to nuon
+@@
+mkdir d/s; 'x' | save d/a.txt; 'x' | save d/.h; glob d/* | each {|p| $p | path relative-to (pwd)} | sort | to nuon
+@@
+mkdir d; 'x' | save d/a.txt; (glob d/a.txt | first) == ((pwd) | path join d a.txt)
+@@
+mkdir d; 'x' | save d/a.txt; glob ./d/*.txt | first | str starts-with (pwd)
+@@
+glob nothing/** | to nuon
+@@
+glob d//a.txt
+@@
+[[name age]; [ann 31] [bob 5] [cy null]] | to md
+@@
+[[name age 'long header']; [ann 31 x] [bob 5 'a much longer cell'] [cy null 'z|w']] | to md --pretty
+@@
+{a: 1, b: 'two', c: [1 2]} | to md
+@@
+{a: 1, bbbbb: 'two'} | to md -p
+@@
+[1 'two' 3.5] | to md
+@@
+'hello *world*' | to md
+@@
+[a b c] | to md --list ordered
+@@
+[[a b]; ["x\ny" 'p\q'] [{x: 1} 1kb]] | to md
+@@
+[{a: 1} {b: 2}] | to md -p
+@@
+[] | to md | to nuon
+#tablewrap
+["10.0.0.2 - - [12/Mar/2026:10:00:01 +0000] \"GET /index.html HTTP/1.1\" 200 37" "10.0.0.3 - - [12/Mar/2026:10:00:02 +0000] \"GET /index.html HTTP/1.1\" 200 74"] | table
+@@
+["short", "a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z"] | table
+@@
+["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"] | table
+@@
+["two  spaces  between  words  here  and  there  and  everywhere  so  that  it  wraps  around"] | table
+@@
+["héllo wörld ünïcode tëxt ïs hëre änd thërë änd ëvërÿwhërë sö thät ït wräps äröünd thë lïnë"] | table
+@@
+["日本語のテキストはとても長いのでテーブルの幅を超えてしまいますから折り返しが必要になりますね本当に"] | table
+@@
+[[a b c]; [("x" | fill -w 50 -c "a") ("x" | fill -w 50 -c "b") ("x" | fill -w 50 -c "c")]] | table
+@@
+[[a b c]; [1 ("lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore") 3]] | table
+@@
+[[alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu]; [1 2 3 4 5 6 7 8 9 10 11 12]] | table
+@@
+[[a b c d e f g]; [("x" | fill -w 30 -c "a") ("x" | fill -w 30 -c "b") ("x" | fill -w 30 -c "c") ("x" | fill -w 30 -c "d") ("x" | fill -w 30 -c "e") ("x" | fill -w 30 -c "f") ("x" | fill -w 30 -c "g")]] | table
+@@
+[[a b c d e f]; [("x" | fill -w 30 -c "a") ("x" | fill -w 30 -c "b") ("x" | fill -w 30 -c "c") ("x" | fill -w 30 -c "d") ("x" | fill -w 30 -c "e") 1]] | table
+@@
+[[a b]; [("x" | fill -w 30 -c "a") ("x" | fill -w 70 -c "b")]] | table
+@@
+{("k" | fill -w 50 -c "k"): ("v" | fill -w 50 -c "v"), b: 1} | table
+@@
+[[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]; [1]] | table
+@@
+1..30 | each {|i| {name: $"row($i)", text: ("lorem ipsum dolor sit amet " | fill -w 90 -c "q")} } | table
+@@
+[("lorem ipsum dolor sit amet consectetur " | fill -w 100 -c "z") "b"] | ^cat
+@@
+[("lorem ipsum dolor sit amet consectetur " | fill -w 100 -c "z") "b"] | head 3 | print
+#bytesin
+^printf 'b\na\n' | sort
+@@
+^printf 'b\na\n' | sort-by {|x| $x} | to json -r
+@@
+^printf 'b\na\n' | uniq | to json -r
+@@
+^printf 'b\na\n' | uniq -c | to json -r
+@@
+^printf 'b\na\n' | group-by | to json -r
+@@
+^printf 'b\na\n' | each {|x| $x} | to json -r
+@@
+^printf 'b\na\n' | where $it != "" | to json -r
+@@
+^printf 'b\na\n' | reduce {|x, a| $a} | to json -r
+@@
+^printf 'b\na\n' | enumerate | to json -r
+@@
+^printf 'b\na\n' | reverse | to json -r
+@@
+^printf 'b\na\n' | append x | to json -r
+@@
+^printf 'b\na\n' | flatten | to json -r
+@@
+^printf 'b\na\n' | compact | to json -r
+@@
+^printf 'b\na\n' | chunks 2 | to json -r
+@@
+^printf 'b\na\n' | str join "," | to json -r
+@@
+^printf 'b\na\n' | window 1
+@@
+^printf 'b\na\n' | chunk-by {|x| $x}
+@@
+0x[620a610a] | chunks 1 | to json -r
+@@
+[1] | uniq-by
+@@
+[1] | sort-by
+#sortcustom
+[3 1 2] | sort-by -c {|a, b| $a < $b} | to json -r
+@@
+[3 1 2] | sort-by --custom {|a, b| $a > $b} | to json -r
+@@
+[3 1 2] | sort-by -c -r {|a, b| $a < $b} | to json -r
+@@
+[[n v]; [a 2] [b 1] [c 2] [d 1]] | sort-by -c {|a, b| $a.v < $b.v} | to json -r
+@@
+[[n v]; [a 2] [b 1] [c 2] [d 1]] | sort-by -c {|a, b| $a.v > $b.v} | to json -r
+@@
+[3 1 2] | sort-by -c {|a, b| 1} | to json -r
+@@
+[3 1 2] | sort-by -c {|a, b| null} | to json -r
+@@
+[3 1 2] | sort-by -c {|a| $a} | to json -r
+@@
+[3 1 2] | sort-by -c | to json -r
+@@
+{b: 1, a: 2} | sort-by -c {|a, b| $a < $b}
+@@
+["B" "a" "C"] | sort-by -c -i {|a, b| $a < $b} | to json -r
+@@
+[3 1 2] | sort-by -c {|a, b| error make {msg: boom}}
+@@
+[5 3 1 4 2 9 8 7 6 0 11 15 13 12 14 10 16 19 18 17 25 21 23 22 24 20] | sort-by -c {|a, b| ($a mod 3) < ($b mod 3)} | to json -r
+@@
+#:file players.csv --by goals
+def main [file: string, --top: int = 2, --by: string = "score"] {
+  [[name score goals]; [ana 71 4] [ben 88 9] [cyd 64 12]] | sort-by -c {|a, b| ($a | get $by) > ($b | get $by) } | first $top | get name | each {|n| print $n } | ignore
+}
+#printbytes
+print null; print a
+@@
+print a null b
+@@
+let x = null; print $x; print b
+@@
+def main [--x: int] { print $x; print c }
+@@
+^printf y | print; print "--"
+@@
+^printf 'y\n' | print; print "--"
+@@
+"x" | str join | print; print "--"
+@@
+'y' | save f.txt; open --raw f.txt | print; print "--"; print (open --raw f.txt); print "--"
+@@
+'a' | save -f t.txt
+open --raw t.txt
+print done
+@@
+'a' | save -f t.txt
+[1 2] | str join
+open t.txt
+print done
+@@
+^printf 'ext\n'
+print done
+@@
+#:file
+def main [file: string] { print $file }
+@@
+print hi
+def main [file: string, --top: int = 3] { print $file }
+@@
+#probe2
+[12.3 12 0.125 1.005 2.675 -2.5 1e20 "x" true] | each {|x| $x | into string -d 2} | to nuon
+@@
+[3.5 4.5] | each {|x| $x | into string --decimals 0} | to nuon
+@@
+[12345.678 3 -2.5 0.1 1e21 255 3.0 -1 1e-7 0.0 1e16 1.5e15 -0.0 0] | each {|x| $x | format number} | to nuon
+@@
+[-5 12.5] | each {|x| $x | format number -n} | to nuon
+@@
+['https://User:pw@Example.COM:8080/a/b?x=1&y=two%20w&x=3#frag' 'http://example.com' 'file:///tmp/x' 'http://example.com:80/x' 'HTTPS://x.org/p?q=a+b&z' 'http://[::1]:9/' 'mailto:joe@x.org' 'http://u@h/%7Efoo?a=%41#f%20g' 'http://h/a b' 'http://h?k=v=w&&e='] | each {|u| $u | url parse} | to nuon
+@@
+'example.com/x' | url parse
+@@
+[{d: a, l: 1, v: 1} {d: a, l: 2, v: 2} {d: b, l: 1, v: 3} {d: a, l: 1, v: 4}] | group-by d l | to nuon
+@@
+[{d: a, l: 1, v: 1} {d: a, l: 2, v: 2} {d: b, l: 1, v: 3} {d: a, l: 1, v: 4}] | group-by d l --to-table | to nuon
+@@
+[{d: a, l: 1} {d: null, l: 2} {d: b, l: null}] | group-by l {|r| $r.d} {|r| 1} --to-table | to nuon
+@@
+[{d: a, l: 1} {d: null, l: 2} {d: b, l: null}] | group-by d l | to nuon
+@@
+[{d: a, l: 1} {d: b, l: 2}] | group-by {|r| $r.d} --to-table | to nuon
+@@
+[([a 1] | into cell-path), ([{value: a, optional: true}] | into cell-path), (1 | into cell-path)] | to nuon
+@@
+{a: {b: 1}} | upsert ([a c] | into cell-path) 5 | to nuon
+@@
+[a 1] | into cell-path | describe
+@@
+[({a: 1, b: 2} | reject -o c b), ({a: 1, b: 2} | reject --optional c), ([{a: 1} {b: 2}] | reject -o a), ("a,b\n1,2" | from csv | reject -o b c)] | to nuon
+@@
+{a: 1, b: 2} | reject c
+@@
+[{a: {b: [1 2]}, c: [[x y]; [1 [1 2 3]]]}] | table -e
+@@
+{a: "x\ny", b: {c: [1 2], d: {}}, e: []} | table --expand
+@@
+[("k=a v=1 q=\"x y\"" | parse --regex '(?:k=(?<k>\w+))|(?:q="(?<q>[^"]*)")'), ("a=1" | parse -r '(\w)=(\d)(x)?')] | to nuon
+@@
+"{size: 10mb, t: 5min, n: -2kib, f: 1.5gb, u: 3µs}" | from nuon | to nuon
+@@
+"[2.5MB 1wk]" | from nuon | each {|x| $x | describe} | to nuon
+@@
+{size: 10mb} | save s.nuon; open s.nuon | get size | describe
+@@
+{a: [1 2], "b c": {d: "x y"}, t: [[p q]; [1 2]], e: []} | to nuon --raw
+@@
+{port: 8080, features: {beta: true, metrics: false}} | update features {|f| $in | reject beta} | to nuon
+@@
+1..7 | par-each --threads 3 {|x| $x * 2 } | sort | to nuon
+@@
+#sol1
+[(-1.0) 12 15 -15 1.25 -1.25 -2.5 2.675 1.5] | each {|x| [($x | math round -p 0) ($x | math round -p -1) ($x | math round -p 2) ($x | math round)]} | to nuon
+@@
+1e300 | math round
+@@
+["é" "ǅungla" "straße ǆx"] | each {|w| [($w | str title-case) ($w | str snake-case) ($w | str camel-case) ($w | str pascal-case) ($w | str screaming-snake-case) ($w | str kebab-case)]} | to nuon
+@@
+"a2B C2D x2y AB2c ABc 2a 中文Ab éÉ ÀB_c HTMLFile fooBar" | split row " " | each {|w| [($w | str snake-case) ($w | str camel-case) ($w | str title-case)]} | to nuon
+@@
+["é" "e\u{301}x😀"] | each {|s| $s | str reverse | into binary} | to nuon
+@@
+["àé" "éaé" "\t x \n"] | each {str trim -c é | into binary} | to nuon
+@@
+[" \u{a0}a\u{3000} x " "\t x \u{b}\n" " a "] | each {|s| [($s | str trim) ($s | str trim -c "")]} | to nuon
+@@
+"a" | str trim -c ab
+@@
+["e\u{301}" "e\u{301}x" "\r\nab" "日本" "a😀b"] | each {|s| [($s | str length -g) ($s | str length -c) ($s | str length)]} | to nuon
+@@
+["é" "a" "axb" "aaa" "abc"] | each {|s| [($s | str replace -ar "" x) ($s | str replace -ar "a*" x) ($s | str replace -ar "x*" "-") ($s | str replace -ar "a*?" "-") ($s | str replace -r "" "-")]} | to nuon
+@@
+"abc" | str replace -ar "(?<n>b)?" "[$n]"
+@@
+["a" "axb" "ab" "" "éa" "a,b,,c"] | each {|s| [($s | split row -r "") ($s | split row -r "x*") ($s | split row -r ",")]} | to nuon
+@@
+[("abc" | split row -r "" -n 2) ("a,b,c" | split row -r "," -n 2) ("a,b,c" | split row -r "," -n 1)] | to nuon
+@@
+"aⅧb e\u{301}x ½ a'b '' g_h x😀y 1.5 a😀" | split words | to nuon
+@@
+["2000-01-01" "[2000-01-01T01:02:03+02:00, 2000-01-01T01:02:03Z, 1, 2000-01-01T01:02:03.123456789z]" "{a: 2000-01-01T01:02:03.5, b: 2000-02-29}" "[[a]; [2001-02-03T04:05:06-01:30]]"] | each {|s| $s | from nuon | to nuon} | to nuon
+@@
+"2000-01-01" | from nuon | describe
+@@
+"2000-13-01" | from nuon
+@@
+date now | to nuon | from nuon | describe
+@@
+[(0 | into datetime --timezone America/Los_Angeles) (0 | into datetime -z u) (1700000000000000000 | into datetime -z Europe/Berlin) ("2020-07-01" | into datetime -f "%Y-%m-%d" -z America/Los_Angeles)] | to nuon
+@@
+0 | into datetime -z bogus
+@@
+["./a/b" "a/./b" "a//b/" "/" "//a" "." "./" "../a/.." "a/." "" "a//b/c" ".//x" "x.tar.gz/" ".bashrc" "a." "..x"] | each {|p| {s: ($p | path split) d: ($p | path dirname) b: ($p | path basename) p: ($p | path parse)}} | to nuon
+@@
+[("" | path join b) ("a" | path join b) ("/" | path join b) ("a/" | path join b) (["a" "" "b"] | path join) ("" | path join "" "") (["a" ""] | path join) ("a/" | path join "/b" "c/")] | to nuon
+@@
+[("a/./b" | path basename -r x) ("/" | path basename -r x) ("a/b/c" | path dirname -r x) ("a/b/c" | path dirname -n 2 -r x/) ("/a/b/c/" | path dirname -n 2 -r y) ("/a" | path dirname -n 3 -r y) ("a/b/c" | path dirname -n 5) ("/a/b" | path dirname -n 5)] | to nuon
+@@
+'x' | save a.txt; ^ln -s a.txt link; ^ln -s nowhere dead; mkdir d; ["a.txt" "link" "dead" "d" "missing" "" "/dev/null"] | each {|p| $p | path type} | to nuon
+@@
+"missing" | path type | to nuon
+@@
+'x' | save a.txt; ^ln -s a.txt link; [("link" | path expand | path basename) ("link" | path expand -n | path basename) ("./link/" | path expand | path basename) ("missing/../x/" | path expand | str ends-with "/x/") ("/a/../b/./c" | path expand)] | to nuon
+@@
+{a: 1 b: 2} | rename -c {a: b}
+@@
+{a: 1 b: 2} | rename b
+@@
+[({a: 1 b: 2} | rename x b) ({a: 1 b: 2} | rename -c {a: b, b: a})] | to nuon
+@@
+do {|x| $x}
+@@
+do {|x y| $x} 1
+@@
+[(do {|x y?| $y} 1) (do {|x y = 3| $y} 1) (do {|x ...r| $r} 1) (do -i {|x| $x})] | to nuon
+@@
+[1] | each {|x y| $y}
+@@
+{a: 1} | items {|k v w| $k}
+@@
+[1] | reduce {|a b c| $a}
+@@
+[1] | each {|x ...r| $r} | to nuon
+@@
+[] | window 0
+@@
+[1 2] | window -1
+@@
+[] | chunks 0
+@@
+0x[01] | chunks 0
+@@
+[1 2 3] | chunks -1
+@@
+[([1 2 3] | every 0) ([1 2 3] | every 0 -s) ([1 2 3] | every 2)] | to nuon
+@@
+[1 2 3] | every -1
+@@
+0 | math ln
+@@
+[-1] | math sqrt
+@@
+8 | math log 1
+@@
+0 | math log 2
+@@
+[(8 | math log 2) ([1 4] | math sqrt)] | to nuon
+@@
+^false | ignore; 7
+@@
+do { ^false } | ignore; 8
+@@
+do -c { ^false } | complete
+@@
+try { do -c { ^false } | complete } catch {|e| $e.msg}
+@@
+[(do -c { ^sh -c "echo a; echo b >&2" } | complete) (do -c { ^echo hi } | lines) (do -c { 5 })] | to nuon
+@@
+[([{a: 1}] | math mode) ([1 1 2 2 2.0 3] | math mode) ([{a:1 b:2} {a:1 b:3}] | math mode) ([1sec 1sec 2sec] | math mode)] | to nuon
+@@
+[([1 3] | math variance) ([{a: 1} {a: 3}] | math variance) ([{a: 1} {a: 3}] | math stddev) ([1kb 3kb] | math variance) ([1kb 3kb] | math stddev) ([1sec 4sec] | math stddev) ([1sec 4sec] | math variance) ({a: [1 3]} | math variance)] | to nuon
+@@
+[1 "a"] | math variance
+@@
+[([1 null] | math min) ([1 null] | math max) ([1 "a"] | math max) ([true 1] | math min) ([3 2.5] | math min)] | to nuon
+@@
+[true false 1.5 1kb 1sec] | each {into binary} | to nuon
+@@
+[1.5 -2.7 1e30 "5" "1.5" "1sec 1ms" "1e3" " -1 " "-1" " 5sec " "1_000" "1.5sec" "1min 30sec" "-1sec -1ms" "1sec1ms" "+5" "1.5e3"] | each {|x| try { $x | into duration } catch { "ERR" }} | to nuon
+@@
+[1.5 -2.7 "1" "1.5" " 1kb" "-5" "1 kb" "1.5kb" "1e3" "+3" "1_000" "0x10"] | each {|x| try { $x | into filesize } catch { "ERR" }} | to nuon
+@@
+"a" | fill -w 0 -a bad
+@@
+["l" "LEFT" "r" "c" "m" "mr" "cr" "Center"] | each {|al| "ab" | fill -w 7 -a $al -c "*"} | to nuon
+#sol2
+[[a b]; ["x%y" "p]q"] ["1" "2"]] | to csv -s "%"
+@@
+[[a b]; ["x%y" "p]q"]] | to csv -s "]"
+@@
+[[a]; [""] [null] [x]] | to csv
+@@
+[[a]; [""] [y]] | to tsv
+@@
+[NaN inf -inf {x: NaN, y: [inf 1.5]} 1.5] | to json -r
+@@
+[NaN -inf] | to json
+@@
+0x[22 ff 22] | save -r x.json; open --raw x.json | from json --strict
+@@
+0x[22 ff 22] | save -r x.json; ^cat x.json | from json
+@@
+0x[22 c0 af 22] | save -r x.json; open --raw x.json | from json
+@@
+0x[22 ed a0 80 22] | save -r x.json; open --raw x.json | from json
+@@
+"\u{feff}{\"a\": 1}" | from json | to nuon
+@@
+"\u{feff}[1, 2]" | from json --strict | to nuon
+@@
+0x[ef bb bf 7b 22 61 22 3a 31 7d] | save -r x.json; open --raw x.json | from json | to nuon
+@@
+"a\r1" | from csv | to nuon
+@@
+"a\r1\r\n2\n3" | from csv | to nuon
+@@
+"a,b\r\"x\ry\",2\r3,4" | from csv | to nuon
+@@
+"a\r\r1\r" | from csv | to nuon
+@@
+"a\tb\r1\t2" | from tsv | to nuon
+@@
+"a,b\nNaN,inf\n-inf,Infinity\n9223372036854775808,1e5\n1_0,0x10\n-Infinity,nan\n+5,1.\n.5,-0\n" | from csv | to nuon
+@@
+"a\nINF\n+inf\n-99999999999999999999\n" | from csv | to nuon
+@@
+"a\nNaN\nx\n" | from csv --no-infer | to nuon
+@@
+['"a\tb"' '"\u{1F600}"' '"A"' '"\/\$\#\|\~\ "' '"\e\0"' "'x'"] | each {from nuon} | to nuon
+@@
+['"\q"' '"\u{110000}"' '"\u{d800}"' '"\ud800"'] | each {|s| try { $s | from nuon } catch { "ERR" }} | to nuon
+@@
+["0x[ff 1]" "0b[1 0000_0001]" "0o[377]" "0x[]" "0b[101]"] | each {from nuon} | to nuon
+@@
+["0x[gg]" "0o[400]" "0b[2]"] | each {|s| try { $s | from nuon } catch { "ERR" }} | to nuon
+@@
+"{a: 1, a: 2}" | from nuon
+@@
+"[[a a]; [1 2]]" | from nuon
+@@
+"[[a b]; [1]]" | from nuon
+@@
+"[[a b];]" | from nuon
+@@
+["1_000" "0x10" "-0b11" "0o17" "1_0.5" "1..3" "1..2..9" "1..<4" "[[[]]]" "[[1]]" "null" "true" "" "  "] | each {from nuon | to nuon} | to nuon
+@@
+"abc" | from nuon
+@@
+"9223372036854775808" | from nuon
+@@
+["0xffffffffffffffff" "0x7fffffffffffffff" "0x-10" "0xzz" "0b2" "0o9"] | each {|s| try { $s | into int } catch { "ERR" }} | to nuon
+@@
+"0xffffffffffffffff" | into int
+@@
+"10000000000000000" | into int -r 16
+@@
+["7fffffffffffffff" "-8000000000000000" "-8000000000000001" "1,5" " 15" "-1z"] | each {|s| try { $s | into int -r 16 } catch { "ERR" }} | to nuon
+@@
+["1.," "1.2,3" "1,000.5" "1.5," "1,5" "1.5" "-1e3" "9223372036854775808"] | each {|s| try { $s | into int } catch { "ERR" }} | to nuon
+@@
+"1.," | into int
+#sol3
+"x" | save x; open --raw x | save -f x
+@@
+"x" | save x; open x | save -a x
+@@
+"x" | save x; mkdir d; open --raw x | save -f d/../x
+@@
+"x" | save x; def f [] { open --raw x }; f | save -f x
+@@
+"x" | save x; open --raw x | collect | save -f x; open --raw x
+@@
+"x" | save x; let c = open --raw x; $c | save -f x; open --raw x
+@@
+{a: 1, b: {c: [1 2]}} | save x.toml; open --raw x.toml
+@@
+"a\nb" | save x.ini; open x.ini | describe
+@@
+[({} | to csv) ({} | to tsv) ([{} {}] | to csv) ([] | to csv) ({} | to csv --noheaders)] | to json -r
+@@
+{} | to csv | from csv | to json -r
+@@
+{} | to tsv | from tsv | to json -r
+@@
+["e\u{301}" "👨‍👩‍👧" "中" ab] | each { fill -w 3 -a r } | to json -r
+@@
+"" | fill -w -1
+@@
+[{a: null, b: 1} {a: null, b: 1, c: ""} {a: [], b: {}, c: 2} {}] | each { compact -e } | to json -r
+@@
+{a: null, b: 1, c: ""} | compact a | to json -r
+@@
+{a: null, b: {c: null}} | compact | to json -r
+@@
+[x001 x01 x1 x2 a02 a2 a1b02 a1b2 a01b2] | sort -n | to json -r
+@@
+[x001 x01 x1 x2] | sort -n -r | to json -r
+@@
+[[x]; [a02] [a2] [A2]] | sort-by -n -i x | to json -r
+@@
+["\e]x\e\\" "\e(Bx" "a\e]8;;http://x\e\\link\e]8;;\e\\b" "\e[1;31mred\e[0m \e[?25lq" "a\e]0;t\ab" "a\e7b\e8c" "a\e[" "a\e]open" "a\ePq\e\\b"] | ansi strip | to json -r
+@@
+"a\u{a0}b" | split column -r "\\s" | to json -r
+@@
+"a\u{2003}b\u{85}c\u{2028}d\u{3000}e f" | split row -r "\\s" | to json -r
+@@
+"a\u{2003}b" | split row -r "\\S+" | to json -r
+@@
+[("héllo wörld" | split row -r "[éö]") ("aéb" | str replace -ra "[^a]" "X") ("日本語" | str replace -ra "\\w" "X") ("aéb" | str replace -r "[à-ê]" "X")] | to json -r
+@@
+[({} | format pattern "{{}}"), ({a: 1} | format pattern "{{a}} {a}"), ({a: 1} | format pattern "x}}y{{{a}}}")] | to json -r
+@@
+{a: 1} | format pattern "a}b"
+@@
+{a: 1} | format pattern "a{b"
+@@
+let l = [1 2 3 4 5 6 7]; [($l | window 2 -s 3) ($l | window 2 -s 3 -r) ($l | window 3 -r) ($l | window 9 -r)] | to json -r
+@@
+[1 2 3] | window 2 -s 0
+@@
+let t = [[a b]; [x 1] [X 2] [y 3] [x 4]]; [($t | uniq-by -c a) ($t | uniq-by -i a) ($t | uniq-by -d a) ($t | uniq-by -u a) ($t | uniq-by -l a) ($t | uniq-by -i -c a)] | to json -r
+@@
+[(char -u "41" "1f600"), (char -i 65 66), (char pipe), (char lparen), (char hamburger), (char crlf), (char -l | length)] | to json -r
+@@
+char -l | to json -r
+@@
+char -u zz
+@@
+char -i 1114112
+@@
+char nosuchname
+#sol5
+def x [] { 0 }; module a { export def x [] { 1 } }; overlay use a; overlay hide a; x
+@@
+def x [] { 0 }; module a { export def x [] { 1 } }; module b { export def x [] { 2 } }; overlay use a; overlay use b; overlay hide b; x
+@@
+module a { export def echo [x] { "A" } }; overlay use a; overlay hide a; echo 0
+@@
+overlay new a; def f [] { 5 }; overlay hide a; f
+@@
+$env.X = 0; overlay new a; $env.X = 1; overlay hide a; $env.X
+@@
+overlay new a; $env.Y = 1; overlay hide a; $env.Y? | describe
+@@
+$env.X = 0; overlay new a; $env.X = 1; overlay new b; $env.X = 2; overlay hide a; $env.X
+@@
+$env.X = 0; overlay new a; $env.X = 1; overlay new b; $env.X = 2; overlay hide b; $env.X
+@@
+module p1 { export-env { $env.PROF = "one" } }; module p2 { export-env { $env.PROF = "two" } }; overlay use p1; overlay use p2; overlay hide p2; $env.PROF
+@@
+def --env g [] { $env.Q = 3 }; overlay new a; g; overlay hide a; $env.Q? | describe
+@@
+let d = (pwd); overlay new a; cd /; overlay hide a; (pwd) == $d
+@@
+{a: 2000-01-01T00:00:00Z} | to json -r
+@@
+{a: 2000-01-01T00:00:00+02:00, b: 1} | to json -r
+@@
+{a: 2000-01-01T00:00:00Z b: 3} | to json -r
+@@
+{a: 2000-01-01T00:00Z} | to json -r
+@@
+{a: b:c} | to json -r
+@@
+#unicode-fold
+[é É] | uniq -i | to json -r
+@@
+[é É] | sort -i | to json -r
+@@
+[[x]; [é] [É]] | sort-by -i x | to json -r
+@@
+[[a]; [É] [é]] | uniq-by -i a | to json -r
+@@
+[É] | find -i é | length
+@@
+'é' | str substring -g 0..0
+@@
+'éZ' | str index-of -g Z
+@@
+"e\u{301}xy" | str substring -g 0..1
+@@
+"e\u{301}xy" | str index-of -g y
+@@
+'abc' | str substring -g (-1)..(-1)
+@@
+'aéb' | str substring -b 1..2
+@@
+#sol6nustd
+"1e19" | into datetime -f %s
+@@
+"9000000000000" | into datetime -f %s
+@@
+"1.5" | into datetime -f %s | format date %T
+@@
+"10eb" | into filesize | into binary
+@@
+"9223372036854775808ns" | into duration | into binary
+@@
+"10000000000sec" | into duration | into int
+@@
+"9223372036854775807ns" | into duration | into int
+@@
+"9223372036854775807ns 1ns" | into duration | into int
+@@
+"8eb" | into filesize | into int
+@@
+"-0.1ns" | into duration | into int
+@@
+"-0.1b" | into filesize | into int
+@@
+"-1.5kb" | into filesize | into int
+@@
+"a//b" | path relative-to a
+@@
+"/a" | path relative-to /
+@@
+"a" | path relative-to /
+@@
+"/a/b/c" | path relative-to /a//b
+@@
+"/abc" | path relative-to /ab
+@@
+'...' | path relative-to .
+@@
+{x: a} | path join
+@@
+{parent: a} | path join
+@@
+{parent: a, stem: b, extension: c} | path join
+@@
+[{parent: a, stem: b} {prefix: c}] | path join
+@@
+"..." | path expand | str ends-with "..."
+@@
+"a/..../b" | path expand -n | path basename
+@@
+"./" | path expand -n | str ends-with /
+@@
+"nox/" | path expand -n | str ends-with /
+@@
+'' | save file; 'file/' | path expand | str ends-with 'file/'
+@@
+"." | path expand -s | str length | $in > 0
+@@
+"nox" | path expand -s
+@@
+'' | save file; 'file/' | path expand -s
+@@
+"a.tar.gz" | path parse -e tar.gz | to nuon
+@@
+".bashrc" | path parse -e bashrc | to nuon
+@@
+"a.b" | path parse -e "" | to nuon
+@@
+[(-1.0 | into bool) (-0.1 | into bool) (0.5 | into bool) (-1 | into bool) ("-1" | into bool)] | to nuon
+@@
+"1970-01-01T00:00:00+00:60" | into datetime | format date %z
+@@
+"1970-01-01T00:00:00+24:00" | into datetime | format date %z
+@@
+"Mon, 32 Jan 2024 00:00:00 +0000" | into datetime | format date %F
+@@
+"Mon, 31 Jan 2024 25:00:00 +0000" | into datetime | format date %F
+@@
+"2024-01-01T23:59:60Z" | into datetime | format date %F
+@@
+2000-01-01 | date to-timezone +0060 | format date %z
+@@
+2000-01-01 | date to-timezone +05:60 | format date %z
+@@
+2024-07-01T12:00:00Z | date to-timezone Z | format date %z
+@@
+"2000-01-01 00:00:00 +0060" | into datetime -f "%Y-%m-%d %H:%M:%S %z" | format date %z
+@@
+["70-1-1" "99-1-1" "69-1-1" "00-1-1"] | each { into datetime -f %y-%m-%d | format date %Y } | to nuon
+@@
+"2000" | into datetime -f %Y | format date %F
+@@
+"2000-01" | into datetime -f %Y-%m | format date %F
+@@
+"2000-01-05 10" | into datetime -f "%Y-%m-%d %H" | format date %+
+@@
+("00:00:00" | into datetime -f %T | format date %F) == (date now | format date %F)
+@@
+"2000-01-01T00:00:00Z" | into datetime -f %+ | format date %+
+@@
+"2000-01-01T00:00:00.5+05:30" | into datetime -f %+ | format date %+
+@@
+"2000-01-01 00:00:00Z" | into datetime -f %+ | format date %+
+@@
+"10:11:12 PM" | into datetime -f %r | format date %T
+@@
+"12/31/16 12:05 AM" | into datetime -f "%m/%d/%y %I:%M %p" | format date %+
+@@
+"0" | into datetime | format date %+
+@@
+"-1" | into datetime | format date %+
+@@
+"1000000000000000000" | into datetime | format date %+
+@@
+"@5" | into datetime | format date %+
+@@
+"@0" | into datetime -z Europe/Prague | format date %+
+@@
+["1µs" "1μs" "1e1ns" "1.5e2sec" "1sec 1e3ms"] | each { into duration | into int } | to nuon
+@@
+"1SEC" | into duration
+@@
+"1e400ns" | into duration
+@@
+[1 1.5 "2" "3ms"] | each { into duration -u sec | into int } | to nuon
+@@
+1 | into duration --unit day | into int
+@@
+1 | into duration -u xx
+@@
+1ns | into duration -u sec
+@@
+10000000000 | into duration -u sec
+@@
+[1ns 0ns -90061001001001ns (365day + 8wk)] | each { into record } | to nuon
+@@
+[{} {second: 1} {week: 1, day: 2, hour: 3, minute: 4, second: 5, millisecond: 6, microsecond: 7, nanosecond: 8, sign: "-"}] | into duration | into int | to nuon
+@@
+{year: 1} | into duration
+@@
+{second: -1} | into duration
+@@
+{second: 1.5} | into duration
+@@
+{sign: x} | into duration
+@@
+with-env {PATH: "/usr/bin:/bin"} { which -a echo ls } | to nuon
+@@
+with-env {PATH: "/usr/bin:/bin"} { which ^echo "^ls" } | to nuon
+@@
+which if for let | to nuon
+@@
+def x [] {}; alias y = ls -l; extern z []; which x y z | to nuon
+@@
+def ls [] {}; with-env {PATH: "/usr/bin:/bin"} { which -a ls } | to nuon
+@@
+mkdir sub; '' | save f.sh; chmod +x f.sh; which / sub/ ./f.sh "" | get command | to nuon
+
+#more-g
+[1] | each --flatten { [2 3] } | to json -r
+@@
+[1 2] | each -f { [[1 2] [3]] } | to json -r
+@@
+[1 null 2] | each -f -k {|x| $x} | to json -r
+@@
+[1] | each -f { [null 2 null] } | to json -r
+@@
+[1] | each -f { [] } | to json -r
+@@
+[1] | each -f { 2..4 } | to json -r
+@@
+[1] | each -f { 2.. } | first 3 | to json -r
+@@
+[1] | each -f { echo 2 3 | each { $in } } | to json -r
+@@
+[1] | each -f { {a: 1} } | to json -r
+@@
+[1] | each -f { ^printf 'a\nb\n' } | to json -r
+@@
+[1] | each -f { ^printf '\377' } | to nuon
+@@
+[1] | each -f { ^printf '' } | to json -r
+@@
+[1 2] | reduce {|it| $in + $it}
+@@
+[1 2] | reduce -f 10 {|it| $in + $it}
+@@
+[1 2] | reduce -f 10 {|it acc| [$in $it $acc] } | to json -r
+@@
+[{a: 1} {b: 2}] | reduce {|it| merge $it} | to json -r
+@@
+[] | reduce -f 10 {|it| $in + $it}
+@@
+(1 +
+ 2)
+@@
+(1
+ + 2)
+@@
+(true
+ and false)
+@@
+([1]
+ ++ [2]) | to json -r
+@@
+def f [x: int] { $x + 1 }; (f
+ 2)
+@@
+(echo
+ 1
+ 2) | to json -r
+@@
+(1 + # comment
+ 2)
+@@
+(1;
+ 2)
+@@
+[1] | each { (
+ $in +
+ 2
+) } | to json -r
+@@
+(1
+ 2)
+@@
+[[a 1]] | into record | to json -r
+@@
+[a b] | zip [1 2] | into record | to json -r
+@@
+[[a 1] [a 2] [b null]] | into record | to json -r
+@@
+[[true 1] [1.0 2] [1e-8 3]] | into record | to json -r
+@@
+[[2020-01-01 1] [0x[6162] 2]] | into record | to json -r
+@@
+[null [a 1] null] | into record | to json -r
+@@
+[null {a: 1}] | into record | to json -r
+@@
+[[a]] | into record | to json -r
+@@
+[[a 1 2]] | into record | to json -r
+@@
+[[a 1] {b: 2}] | into record | to json -r
+@@
+[{a: 1} [b 2]] | into record | to json -r
+@@
+[[null 1]] | into record | to json -r
+@@
+[[[a b] 1]] | into record | to json -r
+@@
+'"\uD83D\uDE00"' | from yaml | to json -r
+@@
+'["\uD83D\uDE00", "\uD800\uDC00", "\uDBFF\uDFFF"]' | from yaml | to json -r
+@@
+'x: "\uD83D\uDE00"' | from yaml | to json -r
+@@
+'"start
+  \uD83D\uDE00 end"' | from yaml | to json -r
+@@
+'"\U0001F600"' | from yaml | to json -r
+@@
+'"\uD800"' | from yaml | to json -r
+@@
+'"\uDC00"' | from yaml | to json -r
+@@
+'["\uDE00\uD83D"]' | from yaml | to json -r
+@@
+'"\uD800\u0041"' | from yaml | to json -r
+@@
+'"\U0000D800"' | from yaml | to json -r
+@@
+'"\uD83D\U0000DE00"' | from yaml | to json -r
+@@
+'"start
+  \uD800 end"' | from yaml | to json -r
+@@
+[1] | each -f -k { [null 2 null] } | to json -r
+@@
+1 | each -f { [null 2 null] } | to json -r
+@@
+1 | each -f -k { [null 2 null] } | to json -r
+@@
+1 | each -f { [[1 2] [3]] } | to json -r
+@@
+[1] | each -f -k { null } | to json -r
+@@
+[[0x[ff] 1]] | into record | to json -r
+@@
+[1] | each -f { [] | str join } | to json -r
+@@
+[1] | each -f -k { [''] | str join } | to json -r
+@@
+[1] | each -f { '' | to text } | to json -r

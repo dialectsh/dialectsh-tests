@@ -1,0 +1,4 @@
+mkdir -p sub/deeper alt multi
+printf 'alt:\n    echo alt-recipe\n    pwd\n' > alt/justfile
+printf 'hidden:\n    echo dot-justfile\n' > sub/deeper/.justfile
+printf 'a:\n' > multi/justfile; printf 'b:\n' > multi/JUSTFILE

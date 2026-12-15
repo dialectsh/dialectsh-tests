@@ -1,0 +1,179 @@
+# SPDX-License-Identifier: MIT
+name = "jq"
+upstream_git = "https://github.com/jqlang/jq"
+url = "https://codeload.github.com/jqlang/jq/tar.gz/5c001b18d7237cce1fdba63608732163f978dd23"
+sha256 = "5d827db10276646e0241db22cf94db4a09672a482c8f33ebbeb94efe4d39c3ed"
+ref = "5c001b18d7237cce1fdba63608732163f978dd23"
+commit = "5c001b18d7237cce1fdba63608732163f978dd23"
+commit_date = "2026-11-02T07:08:10Z"
+license = "MIT"
+imported = "2026-12-11"
+license_files = ["COPYING"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection.", "tests/man.test, tests/manonig.test, tests/mantest, tests/manonigtest: generated manual material (CC-BY-3.0) is not part of this test selection.", "tests/jq_fuzz_*.c, *.cpp and *.supp: fuzz drivers/suppressions not used by dialectsh."]
+patches = []
+harnesses = []
+notes = "Selected using snapshot filenames; fetched independently from upstream. Archived test material: no active dialectsh harness found in the snapshot; not presented as an executed suite."
+
+[[imports]]
+upstream = "COPYING"
+local = "COPYING"
+
+[[imports]]
+upstream = "tests/base64.test"
+local = "tests/base64.test"
+
+[[imports]]
+upstream = "tests/base64test"
+local = "tests/base64test"
+
+[[imports]]
+upstream = "tests/jq-f-test.sh"
+local = "tests/jq-f-test.sh"
+
+[[imports]]
+upstream = "tests/jq.test"
+local = "tests/jq.test"
+
+[[imports]]
+upstream = "tests/jqtest"
+local = "tests/jqtest"
+
+[[imports]]
+upstream = "tests/modules/a.jq"
+local = "tests/modules/a.jq"
+
+[[imports]]
+upstream = "tests/modules/b/b.jq"
+local = "tests/modules/b/b.jq"
+
+[[imports]]
+upstream = "tests/modules/c/c.jq"
+local = "tests/modules/c/c.jq"
+
+[[imports]]
+upstream = "tests/modules/c/d.jq"
+local = "tests/modules/c/d.jq"
+
+[[imports]]
+upstream = "tests/modules/cycle_a.jq"
+local = "tests/modules/cycle_a.jq"
+
+[[imports]]
+upstream = "tests/modules/cycle_b.jq"
+local = "tests/modules/cycle_b.jq"
+
+[[imports]]
+upstream = "tests/modules/cycle_self.jq"
+local = "tests/modules/cycle_self.jq"
+
+[[imports]]
+upstream = "tests/modules/data.json"
+local = "tests/modules/data.json"
+
+[[imports]]
+upstream = "tests/modules/deep1.jq"
+local = "tests/modules/deep1.jq"
+
+[[imports]]
+upstream = "tests/modules/deep2a.jq"
+local = "tests/modules/deep2a.jq"
+
+[[imports]]
+upstream = "tests/modules/deep2b.jq"
+local = "tests/modules/deep2b.jq"
+
+[[imports]]
+upstream = "tests/modules/deep3.jq"
+local = "tests/modules/deep3.jq"
+
+[[imports]]
+upstream = "tests/modules/home1/.jq"
+local = "tests/modules/home1/.jq"
+
+[[imports]]
+upstream = "tests/modules/home2/.jq/g.jq"
+local = "tests/modules/home2/.jq/g.jq"
+
+[[imports]]
+upstream = "tests/modules/lib/jq/e/e.jq"
+local = "tests/modules/lib/jq/e/e.jq"
+
+[[imports]]
+upstream = "tests/modules/lib/jq/f.jq"
+local = "tests/modules/lib/jq/f.jq"
+
+[[imports]]
+upstream = "tests/modules/shadow1.jq"
+local = "tests/modules/shadow1.jq"
+
+[[imports]]
+upstream = "tests/modules/shadow2.jq"
+local = "tests/modules/shadow2.jq"
+
+[[imports]]
+upstream = "tests/modules/syntaxerror/syntaxerror.jq"
+local = "tests/modules/syntaxerror/syntaxerror.jq"
+
+[[imports]]
+upstream = "tests/modules/test_bind_order.jq"
+local = "tests/modules/test_bind_order.jq"
+
+[[imports]]
+upstream = "tests/modules/test_bind_order0.jq"
+local = "tests/modules/test_bind_order0.jq"
+
+[[imports]]
+upstream = "tests/modules/test_bind_order1.jq"
+local = "tests/modules/test_bind_order1.jq"
+
+[[imports]]
+upstream = "tests/modules/test_bind_order2.jq"
+local = "tests/modules/test_bind_order2.jq"
+
+[[imports]]
+upstream = "tests/no-main-program.jq"
+local = "tests/no-main-program.jq"
+
+[[imports]]
+upstream = "tests/onig.test"
+local = "tests/onig.test"
+
+[[imports]]
+upstream = "tests/onigtest"
+local = "tests/onigtest"
+
+[[imports]]
+upstream = "tests/optional.test"
+local = "tests/optional.test"
+
+[[imports]]
+upstream = "tests/optionaltest"
+local = "tests/optionaltest"
+
+[[imports]]
+upstream = "tests/setup"
+local = "tests/setup"
+
+[[imports]]
+upstream = "tests/shtest"
+local = "tests/shtest"
+
+[[imports]]
+upstream = "tests/torture/input0.json"
+local = "tests/torture/input0.json"
+
+[[imports]]
+upstream = "tests/uri.test"
+local = "tests/uri.test"
+
+[[imports]]
+upstream = "tests/uritest"
+local = "tests/uritest"
+
+[[imports]]
+upstream = "tests/utf8test"
+local = "tests/utf8test"
+
+[[imports]]
+upstream = "tests/yes-main-program.jq"
+local = "tests/yes-main-program.jq"

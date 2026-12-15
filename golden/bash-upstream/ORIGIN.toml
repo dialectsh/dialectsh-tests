@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "bash-upstream"
+generator = "python3 -I harness/run.py --record --suite bash-upstream"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "c225ccc26df651d313e2fe2b49508ec080a2812eaeb1c9f013fe6bb83c3a6caf"
+cases_sha256 = "543a0ee96b43294a6569e94d9555238436f767fdd36802cc918014d01db02f53"
+input_projects = ["bash"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "bash"
+origin = "bash/ORIGIN.toml"
+license = "GPL-3.0-or-later"
+manifest_sha256 = "5247b4ec7769d64162b1f0c4668e80ed1a9739a47e33817d1d9f0d8fe2eedce5"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "c225ccc26df651d313e2fe2b49508ec080a2812eaeb1c9f013fe6bb83c3a6caf"

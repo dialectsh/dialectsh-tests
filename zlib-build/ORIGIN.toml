@@ -1,0 +1,191 @@
+# SPDX-License-Identifier: MIT
+name = "zlib-build"
+upstream_git = "https://github.com/madler/zlib"
+url = "https://codeload.github.com/madler/zlib/tar.gz/51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf"
+sha256 = "d9e270d46252734aa49770fbc544125391617956266f220bd63216c834f3a522"
+ref = "v1.3.1"
+commit = "51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf"
+commit_date = "2024-01-22T18:32:37Z"
+license = "Zlib"
+imported = "2026-12-11"
+license_files = ["LICENSE"]
+excluded = ["Only build inputs, test helper C files needed by CMake, and licence documents are selected; unrelated contrib, CI, docs and tests are omitted."]
+patches = []
+harnesses = ["harness/make/real.sh", "harness/ninja/real.sh", "harness/adapters.py"]
+notes = "Imported for formerly untracked suite or real-build dependency."
+
+[[imports]]
+upstream = "CMakeLists.txt"
+local = "CMakeLists.txt"
+
+[[imports]]
+upstream = "FAQ"
+local = "FAQ"
+
+[[imports]]
+upstream = "INDEX"
+local = "INDEX"
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "Makefile.in"
+local = "Makefile.in"
+
+[[imports]]
+upstream = "README"
+local = "README"
+
+[[imports]]
+upstream = "adler32.c"
+local = "adler32.c"
+
+[[imports]]
+upstream = "compress.c"
+local = "compress.c"
+
+[[imports]]
+upstream = "configure"
+local = "configure"
+
+[[imports]]
+upstream = "crc32.c"
+local = "crc32.c"
+
+[[imports]]
+upstream = "crc32.h"
+local = "crc32.h"
+
+[[imports]]
+upstream = "deflate.c"
+local = "deflate.c"
+
+[[imports]]
+upstream = "deflate.h"
+local = "deflate.h"
+
+[[imports]]
+upstream = "gzclose.c"
+local = "gzclose.c"
+
+[[imports]]
+upstream = "gzguts.h"
+local = "gzguts.h"
+
+[[imports]]
+upstream = "gzlib.c"
+local = "gzlib.c"
+
+[[imports]]
+upstream = "gzread.c"
+local = "gzread.c"
+
+[[imports]]
+upstream = "gzwrite.c"
+local = "gzwrite.c"
+
+[[imports]]
+upstream = "infback.c"
+local = "infback.c"
+
+[[imports]]
+upstream = "inffast.c"
+local = "inffast.c"
+
+[[imports]]
+upstream = "inffast.h"
+local = "inffast.h"
+
+[[imports]]
+upstream = "inffixed.h"
+local = "inffixed.h"
+
+[[imports]]
+upstream = "inflate.c"
+local = "inflate.c"
+
+[[imports]]
+upstream = "inflate.h"
+local = "inflate.h"
+
+[[imports]]
+upstream = "inftrees.c"
+local = "inftrees.c"
+
+[[imports]]
+upstream = "inftrees.h"
+local = "inftrees.h"
+
+[[imports]]
+upstream = "test/example.c"
+local = "test/example.c"
+
+[[imports]]
+upstream = "test/infcover.c"
+local = "test/infcover.c"
+
+[[imports]]
+upstream = "test/minigzip.c"
+local = "test/minigzip.c"
+
+[[imports]]
+upstream = "trees.c"
+local = "trees.c"
+
+[[imports]]
+upstream = "trees.h"
+local = "trees.h"
+
+[[imports]]
+upstream = "uncompr.c"
+local = "uncompr.c"
+
+[[imports]]
+upstream = "win32/zlib.def"
+local = "win32/zlib.def"
+
+[[imports]]
+upstream = "win32/zlib1.rc"
+local = "win32/zlib1.rc"
+
+[[imports]]
+upstream = "zconf.h"
+local = "zconf.h"
+
+[[imports]]
+upstream = "zconf.h.cmakein"
+local = "zconf.h.cmakein"
+
+[[imports]]
+upstream = "zconf.h.in"
+local = "zconf.h.in"
+
+[[imports]]
+upstream = "zlib.3"
+local = "zlib.3"
+
+[[imports]]
+upstream = "zlib.h"
+local = "zlib.h"
+
+[[imports]]
+upstream = "zlib.map"
+local = "zlib.map"
+
+[[imports]]
+upstream = "zlib.pc.in"
+local = "zlib.pc.in"
+
+[[imports]]
+upstream = "zutil.c"
+local = "zutil.c"
+
+[[imports]]
+upstream = "zutil.h"
+local = "zutil.h"
+
+[[imports]]
+upstream = "zlib.pc.cmakein"
+local = "zlib.pc.cmakein"

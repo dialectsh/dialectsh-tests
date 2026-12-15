@@ -1,0 +1,11 @@
+version: '3'
+vars:
+  X: fromsub
+tasks:
+  default:
+    cmds: [{task: build}]
+  dep:
+    deps: [build]
+  root:
+    cmds: [{task: ':build'}]
+  showx: echo {{.X}} {{.R}}

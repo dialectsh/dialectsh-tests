@@ -1,0 +1,11 @@
+--evaluate a
+--evaluate b
+--evaluate c
+--evaluate d
+--evaluate e
+--evaluate f
+--evaluate g
+--evaluate h
+--evaluate i
+--evaluate j
+@cwd=sub/deep --evaluate e

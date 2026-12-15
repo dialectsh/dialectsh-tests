@@ -1,0 +1,29 @@
+--- /dev/null
++++ b/dialectsh-probes.json
+@@ -0,0 +1,26 @@
++[
++  {
++    "id": "hush-pipeline",
++    "src": "val animals = \"\"\"\n    large white cat\n    medium black cat\n    big yellow dog\n    small yellow cat\n    small white dog\n    medium green turtle\n\"\"\"\nprintln(run { cat | grep dog | cut -d ' ' -f 2 | tr a-z A-Z }.input(animals).text())",
++    "expected_flat": "YELLOW WHITE",
++    "rc": 0
++  },
++  {
++    "id": "hush-redir",
++    "src": "val r = run { sh -c 'echo out; echo err >&2' }.result()\nprint(r.stdout + r.stderr)\nprint(run { sh -c 'echo out; echo err >&2' 2>&1 > /dev/null }.result().stdout)\nprint(run { sh -c 'echo out; echo err >&2' 1>&2 2> /dev/null }.result().stderr)",
++    "expected_flat": "out err err out",
++    "rc": 0
++  },
++  {
++    "id": "hush-bail",
++    "src": "try {\n  run {\n    echo foo | cat | false | cat | cat > /dev/null\n    echo baz\n  }\n} catch (e) { println(e.name, e.stage) }",
++    "expected_flat": "false 3",
++    "rc": 0
++  },
++  {
++    "id": "hush-large",
++    "src": "println(run { head -c 1000000 /dev/zero | tr '\\0' a }.text().length)",
++    "expected_flat": "1000000",
++    "rc": 0
++  }
++]

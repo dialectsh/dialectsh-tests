@@ -1,0 +1,10 @@
+a
+nul-line
+nul-env
+nul-script
+deps-ok
+-n a
+NULVAR=x a
+NULVAR=x nul-line
+NULVAR=x nul-script
+NULVAR=x deps-ok

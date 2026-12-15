@@ -1,0 +1,199 @@
+# SPDX-License-Identifier: MIT
+name = "tar-go"
+upstream_git = "https://github.com/golang/go"
+url = "https://go.dev/dl/go1.23.0.src.tar.gz"
+sha256 = "42b7a8e80d805daa03022ed3fde4321d4c3bf2c990a144165d01eeecd6f699c6"
+ref = "go1.23.0"
+commit = "6885bad7dd86880be6929c02085e5c7a67ff2887"
+commit_date = "2024-08-13T16:16:34Z"
+license = "BSD-3-Clause"
+license_files = ["LICENSE"]
+notes = "Every mapped byte matches the hash-pinned upstream release and the owner vendor tree; no local changes. Release archive is authoritative; tag commit verified separately."
+imported = "2026-12-11"
+excluded = ["All upstream files outside the explicit mappings."]
+patches = []
+harnesses = ["harness/more_suites.py"]
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/file-and-dir.tar"
+local = "src/archive/tar/testdata/file-and-dir.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/gnu-incremental.tar"
+local = "src/archive/tar/testdata/gnu-incremental.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/gnu-long-nul.tar"
+local = "src/archive/tar/testdata/gnu-long-nul.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/gnu-multi-hdrs.tar"
+local = "src/archive/tar/testdata/gnu-multi-hdrs.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/gnu-nil-sparse-data.tar"
+local = "src/archive/tar/testdata/gnu-nil-sparse-data.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/gnu-nil-sparse-hole.tar"
+local = "src/archive/tar/testdata/gnu-nil-sparse-hole.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/gnu-not-utf8.tar"
+local = "src/archive/tar/testdata/gnu-not-utf8.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/gnu-sparse-big.tar"
+local = "src/archive/tar/testdata/gnu-sparse-big.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/gnu-utf8.tar"
+local = "src/archive/tar/testdata/gnu-utf8.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/gnu.tar"
+local = "src/archive/tar/testdata/gnu.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/hardlink.tar"
+local = "src/archive/tar/testdata/hardlink.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/hdr-only.tar"
+local = "src/archive/tar/testdata/hdr-only.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/invalid-go17.tar"
+local = "src/archive/tar/testdata/invalid-go17.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/issue10968.tar"
+local = "src/archive/tar/testdata/issue10968.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/issue11169.tar"
+local = "src/archive/tar/testdata/issue11169.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/issue12435.tar"
+local = "src/archive/tar/testdata/issue12435.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/neg-size.tar"
+local = "src/archive/tar/testdata/neg-size.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/nil-uid.tar"
+local = "src/archive/tar/testdata/nil-uid.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax-bad-hdr-file.tar"
+local = "src/archive/tar/testdata/pax-bad-hdr-file.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax-bad-hdr-large.tar.bz2"
+local = "src/archive/tar/testdata/pax-bad-hdr-large.tar.bz2"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax-bad-mtime-file.tar"
+local = "src/archive/tar/testdata/pax-bad-mtime-file.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax-global-records.tar"
+local = "src/archive/tar/testdata/pax-global-records.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax-multi-hdrs.tar"
+local = "src/archive/tar/testdata/pax-multi-hdrs.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax-nil-sparse-data.tar"
+local = "src/archive/tar/testdata/pax-nil-sparse-data.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax-nil-sparse-hole.tar"
+local = "src/archive/tar/testdata/pax-nil-sparse-hole.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax-nul-path.tar"
+local = "src/archive/tar/testdata/pax-nul-path.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax-nul-xattrs.tar"
+local = "src/archive/tar/testdata/pax-nul-xattrs.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax-path-hdr.tar"
+local = "src/archive/tar/testdata/pax-path-hdr.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax-pos-size-file.tar"
+local = "src/archive/tar/testdata/pax-pos-size-file.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax-records.tar"
+local = "src/archive/tar/testdata/pax-records.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax-sparse-big.tar"
+local = "src/archive/tar/testdata/pax-sparse-big.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/pax.tar"
+local = "src/archive/tar/testdata/pax.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/small.txt"
+local = "src/archive/tar/testdata/small.txt"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/small2.txt"
+local = "src/archive/tar/testdata/small2.txt"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/sparse-formats.tar"
+local = "src/archive/tar/testdata/sparse-formats.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/star.tar"
+local = "src/archive/tar/testdata/star.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/trailing-slash.tar"
+local = "src/archive/tar/testdata/trailing-slash.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/ustar-file-devs.tar"
+local = "src/archive/tar/testdata/ustar-file-devs.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/ustar-file-reg.tar"
+local = "src/archive/tar/testdata/ustar-file-reg.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/ustar.tar"
+local = "src/archive/tar/testdata/ustar.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/v7.tar"
+local = "src/archive/tar/testdata/v7.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/writer-big-long.tar"
+local = "src/archive/tar/testdata/writer-big-long.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/writer-big.tar"
+local = "src/archive/tar/testdata/writer-big.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/writer.tar"
+local = "src/archive/tar/testdata/writer.tar"
+
+[[imports]]
+upstream = "src/archive/tar/testdata/xattrs.tar"
+local = "src/archive/tar/testdata/xattrs.tar"

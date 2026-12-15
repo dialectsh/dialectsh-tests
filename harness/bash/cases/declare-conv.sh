@@ -1,0 +1,4 @@
+# -a on an associative array: a compound value is an assignment error that ends the script; otherwise refused;
+# BASH_ALIASES and BASH_CMDS are associative before they are made
+for t in 'declare -A m=([k]=o); { declare -a m=(new) n=ok; echo nr; }; echo "st=$?"; declare -p m n' 'declare -A m=([k]=o); export -a m=(x); echo "st=$?"' 'declare -A m=([k]=o); (export -a m=(x); echo nr); echo "st=$?"' 'declare -A m=([k]=o); declare -a m=new; echo "st=$?"; declare -p m' 'declare -A m=([k]=o); f() { declare -a m=(x); echo in; }; f; echo "st=$?"' 'alias s=v; declare -a BASH_ALIASES=new; echo "st=$?"; declare -p BASH_ALIASES' 'hash -p /bin/ls ls; declare -a BASH_CMDS; echo "st=$?"; declare -p BASH_CMDS' 'alias s=v; declare -a BASH_ALIASES=(x); echo nr'; do
+  "$BASH" -c "$t" 2>&1 | sed 's/^[^:]*: line 1: //'; echo "rc=${PIPESTATUS[0]}"; done

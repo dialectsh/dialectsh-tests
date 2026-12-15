@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "jq"
+generator = "python3 -I harness/run.py --record --suite jq"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "793c31636aa01aa20039b7e240035c78c4b335b2bbbeb77750a0041aac1af9a0"
+cases_sha256 = "e543fba00cca1390bd868f3c2d97a4c145dbcd3c8e0599afe1de4dc4a8afcff3"
+input_projects = ["jq-1.8.2"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "jq-1.8.2"
+origin = "jq-1.8.2/ORIGIN.toml"
+license = "MIT"
+manifest_sha256 = "b5c6f19ad4c675f2e018c789a676747c078032233aa49248646ea6394bce7215"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "793c31636aa01aa20039b7e240035c78c4b335b2bbbeb77750a0041aac1af9a0"

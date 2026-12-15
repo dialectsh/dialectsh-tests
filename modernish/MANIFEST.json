@@ -1,0 +1,137 @@
+{
+  "LICENSE": {
+    "sha256": "c938ca70db04c89c7397b99f36c31b2e4bfb65b86ddcd8b5c7e78774628d3ab6",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/@sanitychecks.t": {
+    "sha256": "73d311bee4a60dacd070d283e01bfdb0de5a5f66dd5cecc4bf08f02bea3bc275",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/arith.t": {
+    "sha256": "6c3fccd1dad0c292df621e35538543aedd141721ebbb4066f1de9840581c7932",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/builtin.t": {
+    "sha256": "6eff7f2ecf5068a50503df862f0d076cd77c765a3019d3ee40698a2fbea6aa66",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/io.t": {
+    "sha256": "937f54e0a3ca4132ab52d55eaf30320c612f69e5b919238a4ed499ab7bb008bb",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/is.t": {
+    "sha256": "9e84efc76d9203fb8d85b5497d16a4c96c1accd4d62e0ccb9c153f6c89eb500b",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/isset.t": {
+    "sha256": "c47c83bb6b8e3d123c68ceac2d588b55a3155c2f0c8710e899aac5818e6c2161",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/local.t": {
+    "sha256": "8c43fd5ec77eaa8e3705b172a3c5b4912342341eb4d0bf2c9d33d939da55bb94",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/loop_cond.t": {
+    "sha256": "c3a6cf3ba7fac0a91929f2a579ae01f82268379b411960136731fdb2fbd28569",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/match.t": {
+    "sha256": "56ba3e13741682b760eb381f2d6e5bf0905e498226299aa8131331351a56b737",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/posparam.t": {
+    "sha256": "765dc123ebda1e34e6d4ef6b2dc91fc7aaff4144ee8c9372eae3bcdbc7aa090c",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/posparam_spc.t": {
+    "sha256": "11de92cb9c9b54db566d191a2c81cb7cf985e49d2dbf95a0685eff33aadafbdb",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/process.t": {
+    "sha256": "dce2c254b0119c6df2f1ac857e639da55dce3c4f0572d6b47b8234afbe4334e7",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/run.sh": {
+    "sha256": "68e29e9abdc6a16ef177426f488f97ec540ad4efda440a77923651f9110d576e",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/shellquote.t": {
+    "sha256": "29f266fc0d88693c7ede74f3903f36a0aa7165f489b155b80b15c346dd4a8bf4",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/stack.t": {
+    "sha256": "20d5cfdc6cf9f99e2fe49afe547af6ecaa487029bb3a1a5911e4ee54e027286e",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/string.t": {
+    "sha256": "b98178bac10ab836d5e49674094ba9344f44c053a2c637700ac45b6c95ccd3a5",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/sys.t": {
+    "sha256": "1e5214836046722178406c15ddd28b78d35c226de990715244a8d553d2b74251",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/trap.t": {
+    "sha256": "dcd89c570957af6f7730de3c9225efe6714bbf068d045715d21a5a477e0292d9",
+    "target": "",
+    "type": "file"
+  },
+  "lib/modernish/tst/var.t": {
+    "sha256": "f98a7436aeccc1f2a8eb38945b65c6b2e79e8195106c0d01ffde739b11eeced3",
+    "target": "",
+    "type": "file"
+  },
+  "share/doc/modernish/tests/README": {
+    "sha256": "d70a5d29b4e5492d60c1c9d2d6dbc0c3d148ddd5e817ab899b2d60c994b8861f",
+    "target": "",
+    "type": "file"
+  },
+  "share/doc/modernish/tests/die-bg-test.sh": {
+    "sha256": "e4a1564f48e6cbe11a19233210ac1380561e29a6a97cb3d50a1825489014e2f4",
+    "target": "",
+    "type": "file"
+  },
+  "share/doc/modernish/tests/harden-test.sh": {
+    "sha256": "c12f4e143ab87e21fff08fb55359b1b074c8e93796b430d991569484581fde26",
+    "target": "",
+    "type": "file"
+  },
+  "share/doc/modernish/tests/local-test.sh": {
+    "sha256": "3c99732c3c56837d09c417fd53fe5b83b082cb76a3e3d8849a07bc8ec2f558ec",
+    "target": "",
+    "type": "file"
+  },
+  "share/doc/modernish/tests/mktemp-stresstest.sh": {
+    "sha256": "5c9188d2e865add2cdcfe7c359a37780e28525b0d764aaa272c7db9145ef1efe",
+    "target": "",
+    "type": "file"
+  },
+  "share/doc/modernish/tests/shellquote-test.sh": {
+    "sha256": "19844e76d25861155359ab7d2f2feb9bd3043a7c544e11099857ef77676f7f00",
+    "target": "",
+    "type": "file"
+  },
+  "share/doc/modernish/utils/testshells.sh": {
+    "sha256": "9e8884e3503437a020e1a6a3528b360076bdbca68688b2e817719177d0bd8f34",
+    "target": "",
+    "type": "file"
+  }
+}

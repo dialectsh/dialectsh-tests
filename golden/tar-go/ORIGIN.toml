@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "tar-go"
+generator = "python3 -I harness/run.py --record --suite tar-go"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "04bbcee5bd1978bc48e54f955848e9f5ad837a0a7562c78be86ed77a6ec1d486"
+cases_sha256 = "c2962f7b455ed31cf92c480c1c4047c0aa17f1481a6cc3e762fcb9f9da00e5a4"
+input_projects = ["tar-go"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "tar-go"
+origin = "tar-go/ORIGIN.toml"
+license = "BSD-3-Clause"
+manifest_sha256 = "0dabbbdab23fc20a1e608ab4ac9b3684fb6e4467f97b4a79a7ffda77f37f1b12"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "04bbcee5bd1978bc48e54f955848e9f5ad837a0a7562c78be86ed77a6ec1d486"

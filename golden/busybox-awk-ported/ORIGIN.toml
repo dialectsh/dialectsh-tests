@@ -1,0 +1,29 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "busybox-awk-ported"
+generator = "python3 -I harness/run.py --record --suite busybox-awk-ported"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "7550a66f1e8db53e22cff11b79b51b921e362b5f7411c702a6ac76a284e267fb"
+cases_sha256 = "08a03b8e5de768e651185e9934498b6227869d648ef4e491911aafb970ecaae4"
+input_projects = ["busybox-fixes", "bats-core"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "busybox-fixes"
+origin = "busybox-fixes/ORIGIN.toml"
+license = "GPL-2.0-only"
+manifest_sha256 = "1e8f9cb87357af2882e1931b55b051b32f15f914b56d9a8337693d4c563876f8"
+
+[[inputs]]
+project = "bats-core"
+origin = "bats-core/ORIGIN.toml"
+license = "MIT"
+manifest_sha256 = "7a3fe311947f3a3706e0427ad9de523541f7eba89c4da34a606b0ffcdb683c7f"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "7550a66f1e8db53e22cff11b79b51b921e362b5f7411c702a6ac76a284e267fb"

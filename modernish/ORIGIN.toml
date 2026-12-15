@@ -1,0 +1,123 @@
+# SPDX-License-Identifier: MIT
+name = "modernish"
+upstream_git = "https://github.com/modernish/modernish"
+url = "https://codeload.github.com/modernish/modernish/tar.gz/4888713169a7269b5d85f330133a4a9a8373544e"
+sha256 = "d0ded4d524868c8e0bee2f7563a4119192116c77954917f28ec7981c5b405030"
+ref = "4888713169a7269b5d85f330133a4a9a8373544e"
+commit = "4888713169a7269b5d85f330133a4a9a8373544e"
+commit_date = "2026-11-18T23:31:58Z"
+license = "ISC"
+imported = "2026-12-11"
+license_files = ["LICENSE"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = []
+harnesses = []
+notes = "Selected using snapshot filenames; fetched independently from upstream. Archived test material: no active dialectsh harness found in the snapshot; not presented as an executed suite."
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "lib/modernish/tst/@sanitychecks.t"
+local = "lib/modernish/tst/@sanitychecks.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/arith.t"
+local = "lib/modernish/tst/arith.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/builtin.t"
+local = "lib/modernish/tst/builtin.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/io.t"
+local = "lib/modernish/tst/io.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/is.t"
+local = "lib/modernish/tst/is.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/isset.t"
+local = "lib/modernish/tst/isset.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/local.t"
+local = "lib/modernish/tst/local.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/loop_cond.t"
+local = "lib/modernish/tst/loop_cond.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/match.t"
+local = "lib/modernish/tst/match.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/posparam.t"
+local = "lib/modernish/tst/posparam.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/posparam_spc.t"
+local = "lib/modernish/tst/posparam_spc.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/process.t"
+local = "lib/modernish/tst/process.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/run.sh"
+local = "lib/modernish/tst/run.sh"
+
+[[imports]]
+upstream = "lib/modernish/tst/shellquote.t"
+local = "lib/modernish/tst/shellquote.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/stack.t"
+local = "lib/modernish/tst/stack.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/string.t"
+local = "lib/modernish/tst/string.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/sys.t"
+local = "lib/modernish/tst/sys.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/trap.t"
+local = "lib/modernish/tst/trap.t"
+
+[[imports]]
+upstream = "lib/modernish/tst/var.t"
+local = "lib/modernish/tst/var.t"
+
+[[imports]]
+upstream = "share/doc/modernish/tests/README"
+local = "share/doc/modernish/tests/README"
+
+[[imports]]
+upstream = "share/doc/modernish/tests/die-bg-test.sh"
+local = "share/doc/modernish/tests/die-bg-test.sh"
+
+[[imports]]
+upstream = "share/doc/modernish/tests/harden-test.sh"
+local = "share/doc/modernish/tests/harden-test.sh"
+
+[[imports]]
+upstream = "share/doc/modernish/tests/local-test.sh"
+local = "share/doc/modernish/tests/local-test.sh"
+
+[[imports]]
+upstream = "share/doc/modernish/tests/mktemp-stresstest.sh"
+local = "share/doc/modernish/tests/mktemp-stresstest.sh"
+
+[[imports]]
+upstream = "share/doc/modernish/tests/shellquote-test.sh"
+local = "share/doc/modernish/tests/shellquote-test.sh"
+
+[[imports]]
+upstream = "share/doc/modernish/utils/testshells.sh"
+local = "share/doc/modernish/utils/testshells.sh"

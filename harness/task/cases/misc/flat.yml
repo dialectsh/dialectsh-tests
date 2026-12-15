@@ -1,0 +1,5 @@
+version: '3'
+tasks:
+  flattened:
+    desc: a flattened task
+    cmds: ['echo flattened {{.TASK}}']

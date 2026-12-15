@@ -1,0 +1,4219 @@
+# SPDX-License-Identifier: MIT
+name = "busybox"
+upstream_git = "https://git.busybox.net/busybox"
+url = "https://busybox.net/downloads/busybox-1.37.0.tar.bz2"
+sha256 = "3311dff32e746499f4df0d5df04d7eb396382d7e108bb9250e7b519b837043a4"
+ref = "1_37_0"
+commit = "be7d1b7b1701d225379bc1665487ed0871b592a5"
+commit_date = "2024-09-26T23:31:15+02:00"
+license = "GPL-2.0-only"
+imported = "2026-12-11"
+license_files = ["LICENSE"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = []
+harnesses = ["harness/adapters.py"]
+notes = "Imported for formerly untracked suite or real-build dependency. Associated release Git commit resolved from upstream tag; the SHA256-pinned release archive remains authoritative for generated release files."
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "shell/ash_test/ash-alias/alias.right"
+local = "shell/ash_test/ash-alias/alias.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-alias/alias.tests"
+local = "shell/ash_test/ash-alias/alias.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-alias/alias_brace.right"
+local = "shell/ash_test/ash-alias/alias_brace.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-alias/alias_brace.tests"
+local = "shell/ash_test/ash-alias/alias_brace.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-alias/alias_case.right"
+local = "shell/ash_test/ash-alias/alias_case.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-alias/alias_case.tests"
+local = "shell/ash_test/ash-alias/alias_case.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/README.ash"
+local = "shell/ash_test/ash-arith/README.ash"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-assign-in-varexp.right"
+local = "shell/ash_test/ash-arith/arith-assign-in-varexp.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-assign-in-varexp.tests"
+local = "shell/ash_test/ash-arith/arith-assign-in-varexp.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-assign-in-varexp1.right"
+local = "shell/ash_test/ash-arith/arith-assign-in-varexp1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-assign-in-varexp1.tests"
+local = "shell/ash_test/ash-arith/arith-assign-in-varexp1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-bash1.right"
+local = "shell/ash_test/ash-arith/arith-bash1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-bash1.tests"
+local = "shell/ash_test/ash-arith/arith-bash1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-bignum1.right"
+local = "shell/ash_test/ash-arith/arith-bignum1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-bignum1.tests"
+local = "shell/ash_test/ash-arith/arith-bignum1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-comma1.right"
+local = "shell/ash_test/ash-arith/arith-comma1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-comma1.tests"
+local = "shell/ash_test/ash-arith/arith-comma1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-for.right"
+local = "shell/ash_test/ash-arith/arith-for.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-for.testsx"
+local = "shell/ash_test/ash-arith/arith-for.testsx"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-postinc.right"
+local = "shell/ash_test/ash-arith/arith-postinc.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-postinc.tests"
+local = "shell/ash_test/ash-arith/arith-postinc.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-precedence1.right"
+local = "shell/ash_test/ash-arith/arith-precedence1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-precedence1.tests"
+local = "shell/ash_test/ash-arith/arith-precedence1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary-assign.right"
+local = "shell/ash_test/ash-arith/arith-ternary-assign.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary-assign.tests"
+local = "shell/ash_test/ash-arith/arith-ternary-assign.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary-comma.right"
+local = "shell/ash_test/ash-arith/arith-ternary-comma.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary-comma.tests"
+local = "shell/ash_test/ash-arith/arith-ternary-comma.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary-preincr.right"
+local = "shell/ash_test/ash-arith/arith-ternary-preincr.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary-preincr.tests"
+local = "shell/ash_test/ash-arith/arith-ternary-preincr.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary1.right"
+local = "shell/ash_test/ash-arith/arith-ternary1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary1.tests"
+local = "shell/ash_test/ash-arith/arith-ternary1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary2.right"
+local = "shell/ash_test/ash-arith/arith-ternary2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary2.tests"
+local = "shell/ash_test/ash-arith/arith-ternary2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary3.right"
+local = "shell/ash_test/ash-arith/arith-ternary3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary3.tests"
+local = "shell/ash_test/ash-arith/arith-ternary3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary_nested.right"
+local = "shell/ash_test/ash-arith/arith-ternary_nested.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary_nested.tests"
+local = "shell/ash_test/ash-arith/arith-ternary_nested.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary_nested1.right"
+local = "shell/ash_test/ash-arith/arith-ternary_nested1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary_nested1.tests"
+local = "shell/ash_test/ash-arith/arith-ternary_nested1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary_nested2.right"
+local = "shell/ash_test/ash-arith/arith-ternary_nested2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary_nested2.tests"
+local = "shell/ash_test/ash-arith/arith-ternary_nested2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary_nested3.right"
+local = "shell/ash_test/ash-arith/arith-ternary_nested3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith-ternary_nested3.tests"
+local = "shell/ash_test/ash-arith/arith-ternary_nested3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith.right"
+local = "shell/ash_test/ash-arith/arith.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith.tests"
+local = "shell/ash_test/ash-arith/arith.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith1.sub"
+local = "shell/ash_test/ash-arith/arith1.sub"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith2.sub"
+local = "shell/ash_test/ash-arith/arith2.sub"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith_nested1.right"
+local = "shell/ash_test/ash-arith/arith_nested1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-arith/arith_nested1.tests"
+local = "shell/ash_test/ash-arith/arith_nested1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-comm/comm.right"
+local = "shell/ash_test/ash-comm/comm.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-comm/comm.tests"
+local = "shell/ash_test/ash-comm/comm.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-getopts/getopt_nested.right"
+local = "shell/ash_test/ash-getopts/getopt_nested.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-getopts/getopt_nested.tests"
+local = "shell/ash_test/ash-getopts/getopt_nested.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-getopts/getopt_optarg.right"
+local = "shell/ash_test/ash-getopts/getopt_optarg.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-getopts/getopt_optarg.tests"
+local = "shell/ash_test/ash-getopts/getopt_optarg.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-getopts/getopt_positional.right"
+local = "shell/ash_test/ash-getopts/getopt_positional.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-getopts/getopt_positional.tests"
+local = "shell/ash_test/ash-getopts/getopt_positional.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-getopts/getopt_silent.right"
+local = "shell/ash_test/ash-getopts/getopt_silent.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-getopts/getopt_silent.tests"
+local = "shell/ash_test/ash-getopts/getopt_silent.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-getopts/getopt_simple.right"
+local = "shell/ash_test/ash-getopts/getopt_simple.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-getopts/getopt_simple.tests"
+local = "shell/ash_test/ash-getopts/getopt_simple.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-getopts/getopt_test_libc_bug.right"
+local = "shell/ash_test/ash-getopts/getopt_test_libc_bug.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-getopts/getopt_test_libc_bug.tests"
+local = "shell/ash_test/ash-getopts/getopt_test_libc_bug.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob1.right"
+local = "shell/ash_test/ash-glob/glob1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob1.tests"
+local = "shell/ash_test/ash-glob/glob1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob2.right"
+local = "shell/ash_test/ash-glob/glob2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob2.tests"
+local = "shell/ash_test/ash-glob/glob2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob3.right"
+local = "shell/ash_test/ash-glob/glob3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob3.tests"
+local = "shell/ash_test/ash-glob/glob3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob_altvalue1.right"
+local = "shell/ash_test/ash-glob/glob_altvalue1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob_altvalue1.tests"
+local = "shell/ash_test/ash-glob/glob_altvalue1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob_and_assign.right"
+local = "shell/ash_test/ash-glob/glob_and_assign.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob_and_assign.tests"
+local = "shell/ash_test/ash-glob/glob_and_assign.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob_bkslash_in_var.right"
+local = "shell/ash_test/ash-glob/glob_bkslash_in_var.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob_bkslash_in_var.tests"
+local = "shell/ash_test/ash-glob/glob_bkslash_in_var.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob_dir.right"
+local = "shell/ash_test/ash-glob/glob_dir.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob_dir.tests"
+local = "shell/ash_test/ash-glob/glob_dir.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob_redir.right"
+local = "shell/ash_test/ash-glob/glob_redir.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-glob/glob_redir.tests"
+local = "shell/ash_test/ash-glob/glob_redir.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc.right"
+local = "shell/ash_test/ash-heredoc/heredoc.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc.tests"
+local = "shell/ash_test/ash-heredoc/heredoc.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc1.right"
+local = "shell/ash_test/ash-heredoc/heredoc1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc1.tests"
+local = "shell/ash_test/ash-heredoc/heredoc1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc2.right"
+local = "shell/ash_test/ash-heredoc/heredoc2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc2.tests"
+local = "shell/ash_test/ash-heredoc/heredoc2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc3.right"
+local = "shell/ash_test/ash-heredoc/heredoc3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc3.tests"
+local = "shell/ash_test/ash-heredoc/heredoc3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc4.right"
+local = "shell/ash_test/ash-heredoc/heredoc4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc4.tests"
+local = "shell/ash_test/ash-heredoc/heredoc4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc5.right"
+local = "shell/ash_test/ash-heredoc/heredoc5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc5.tests"
+local = "shell/ash_test/ash-heredoc/heredoc5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc6.right"
+local = "shell/ash_test/ash-heredoc/heredoc6.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc6.tests"
+local = "shell/ash_test/ash-heredoc/heredoc6.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc7.right"
+local = "shell/ash_test/ash-heredoc/heredoc7.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc7.tests"
+local = "shell/ash_test/ash-heredoc/heredoc7.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc8.right"
+local = "shell/ash_test/ash-heredoc/heredoc8.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc8.tests"
+local = "shell/ash_test/ash-heredoc/heredoc8.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc9.right"
+local = "shell/ash_test/ash-heredoc/heredoc9.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc9.tests"
+local = "shell/ash_test/ash-heredoc/heredoc9.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredocA.right"
+local = "shell/ash_test/ash-heredoc/heredocA.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredocA.tests"
+local = "shell/ash_test/ash-heredoc/heredocA.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredocB.right"
+local = "shell/ash_test/ash-heredoc/heredocB.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredocB.tests"
+local = "shell/ash_test/ash-heredoc/heredocB.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_after_compound1.right"
+local = "shell/ash_test/ash-heredoc/heredoc_after_compound1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_after_compound1.tests"
+local = "shell/ash_test/ash-heredoc/heredoc_after_compound1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_and_cmd.right"
+local = "shell/ash_test/ash-heredoc/heredoc_and_cmd.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_and_cmd.tests"
+local = "shell/ash_test/ash-heredoc/heredoc_and_cmd.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_backquote1.right"
+local = "shell/ash_test/ash-heredoc/heredoc_backquote1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_backquote1.tests"
+local = "shell/ash_test/ash-heredoc/heredoc_backquote1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_backslash1.right"
+local = "shell/ash_test/ash-heredoc/heredoc_backslash1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_backslash1.tests"
+local = "shell/ash_test/ash-heredoc/heredoc_backslash1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_bkslash_newline1.right"
+local = "shell/ash_test/ash-heredoc/heredoc_bkslash_newline1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_bkslash_newline1.tests"
+local = "shell/ash_test/ash-heredoc/heredoc_bkslash_newline1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_bkslash_newline2.right"
+local = "shell/ash_test/ash-heredoc/heredoc_bkslash_newline2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_bkslash_newline2.tests"
+local = "shell/ash_test/ash-heredoc/heredoc_bkslash_newline2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_empty.right"
+local = "shell/ash_test/ash-heredoc/heredoc_empty.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_empty.tests"
+local = "shell/ash_test/ash-heredoc/heredoc_empty.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_empty2.right"
+local = "shell/ash_test/ash-heredoc/heredoc_empty2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_empty2.tests"
+local = "shell/ash_test/ash-heredoc/heredoc_empty2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_empty3.right"
+local = "shell/ash_test/ash-heredoc/heredoc_empty3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_empty3.tests"
+local = "shell/ash_test/ash-heredoc/heredoc_empty3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_huge.right"
+local = "shell/ash_test/ash-heredoc/heredoc_huge.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_huge.tests"
+local = "shell/ash_test/ash-heredoc/heredoc_huge.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_side_effects.right"
+local = "shell/ash_test/ash-heredoc/heredoc_side_effects.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_side_effects.tests"
+local = "shell/ash_test/ash-heredoc/heredoc_side_effects.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_var_expand1.right"
+local = "shell/ash_test/ash-heredoc/heredoc_var_expand1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-heredoc/heredoc_var_expand1.tests"
+local = "shell/ash_test/ash-heredoc/heredoc_var_expand1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-invert/invert.right"
+local = "shell/ash_test/ash-invert/invert.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-invert/invert.tests"
+local = "shell/ash_test/ash-invert/invert.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/and-or.right"
+local = "shell/ash_test/ash-misc/and-or.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/and-or.tests"
+local = "shell/ash_test/ash-misc/and-or.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/assignment1.right"
+local = "shell/ash_test/ash-misc/assignment1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/assignment1.tests"
+local = "shell/ash_test/ash-misc/assignment1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/assignment2.right"
+local = "shell/ash_test/ash-misc/assignment2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/assignment2.tests"
+local = "shell/ash_test/ash-misc/assignment2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/assignment3.right"
+local = "shell/ash_test/ash-misc/assignment3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/assignment3.tests"
+local = "shell/ash_test/ash-misc/assignment3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/assignment4.right"
+local = "shell/ash_test/ash-misc/assignment4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/assignment4.tests"
+local = "shell/ash_test/ash-misc/assignment4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/assignment5.right"
+local = "shell/ash_test/ash-misc/assignment5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/assignment5.tests"
+local = "shell/ash_test/ash-misc/assignment5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/break1.right"
+local = "shell/ash_test/ash-misc/break1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/break1.tests"
+local = "shell/ash_test/ash-misc/break1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/break2.right"
+local = "shell/ash_test/ash-misc/break2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/break2.tests"
+local = "shell/ash_test/ash-misc/break2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/break3.right"
+local = "shell/ash_test/ash-misc/break3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/break3.tests"
+local = "shell/ash_test/ash-misc/break3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/break4.right"
+local = "shell/ash_test/ash-misc/break4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/break4.tests"
+local = "shell/ash_test/ash-misc/break4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/break5.right"
+local = "shell/ash_test/ash-misc/break5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/break5.tests"
+local = "shell/ash_test/ash-misc/break5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/builtin1.right"
+local = "shell/ash_test/ash-misc/builtin1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/builtin1.tests"
+local = "shell/ash_test/ash-misc/builtin1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/case1.right"
+local = "shell/ash_test/ash-misc/case1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/case1.tests"
+local = "shell/ash_test/ash-misc/case1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/colon.right"
+local = "shell/ash_test/ash-misc/colon.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/colon.tests"
+local = "shell/ash_test/ash-misc/colon.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/command.right"
+local = "shell/ash_test/ash-misc/command.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/command.tests"
+local = "shell/ash_test/ash-misc/command.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/command2.right"
+local = "shell/ash_test/ash-misc/command2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/command2.tests"
+local = "shell/ash_test/ash-misc/command2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/compound.right"
+local = "shell/ash_test/ash-misc/compound.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/compound.tests"
+local = "shell/ash_test/ash-misc/compound.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/continue1.right"
+local = "shell/ash_test/ash-misc/continue1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/continue1.tests"
+local = "shell/ash_test/ash-misc/continue1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/continue2.right"
+local = "shell/ash_test/ash-misc/continue2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/continue2.tests"
+local = "shell/ash_test/ash-misc/continue2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/continue3.right"
+local = "shell/ash_test/ash-misc/continue3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/continue3.tests"
+local = "shell/ash_test/ash-misc/continue3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/control_char1.right"
+local = "shell/ash_test/ash-misc/control_char1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/control_char1.tests"
+local = "shell/ash_test/ash-misc/control_char1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/control_char2.right"
+local = "shell/ash_test/ash-misc/control_char2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/control_char2.tests"
+local = "shell/ash_test/ash-misc/control_char2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/control_char3.right"
+local = "shell/ash_test/ash-misc/control_char3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/control_char3.tests"
+local = "shell/ash_test/ash-misc/control_char3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/control_char4.right"
+local = "shell/ash_test/ash-misc/control_char4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/control_char4.tests"
+local = "shell/ash_test/ash-misc/control_char4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/echo_write_error.right"
+local = "shell/ash_test/ash-misc/echo_write_error.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/echo_write_error.tests"
+local = "shell/ash_test/ash-misc/echo_write_error.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/elif1.right"
+local = "shell/ash_test/ash-misc/elif1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/elif1.tests"
+local = "shell/ash_test/ash-misc/elif1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/elif2.right"
+local = "shell/ash_test/ash-misc/elif2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/elif2.tests"
+local = "shell/ash_test/ash-misc/elif2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/empty_args.right"
+local = "shell/ash_test/ash-misc/empty_args.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/empty_args.tests"
+local = "shell/ash_test/ash-misc/empty_args.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/empty_for.right"
+local = "shell/ash_test/ash-misc/empty_for.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/empty_for.tests"
+local = "shell/ash_test/ash-misc/empty_for.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/empty_for1.right"
+local = "shell/ash_test/ash-misc/empty_for1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/empty_for1.tests"
+local = "shell/ash_test/ash-misc/empty_for1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/empty_for2.right"
+local = "shell/ash_test/ash-misc/empty_for2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/empty_for2.tests"
+local = "shell/ash_test/ash-misc/empty_for2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/env_and_func.right"
+local = "shell/ash_test/ash-misc/env_and_func.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/env_and_func.tests"
+local = "shell/ash_test/ash-misc/env_and_func.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/errexit1.right"
+local = "shell/ash_test/ash-misc/errexit1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/errexit1.tests"
+local = "shell/ash_test/ash-misc/errexit1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/eval1.right"
+local = "shell/ash_test/ash-misc/eval1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/eval1.tests"
+local = "shell/ash_test/ash-misc/eval1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/eval2.right"
+local = "shell/ash_test/ash-misc/eval2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/eval2.tests"
+local = "shell/ash_test/ash-misc/eval2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exec.right"
+local = "shell/ash_test/ash-misc/exec.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exec.tests"
+local = "shell/ash_test/ash-misc/exec.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exit1.right"
+local = "shell/ash_test/ash-misc/exit1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exit1.tests"
+local = "shell/ash_test/ash-misc/exit1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode1.right"
+local = "shell/ash_test/ash-misc/exitcode1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode1.tests"
+local = "shell/ash_test/ash-misc/exitcode1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode2.right"
+local = "shell/ash_test/ash-misc/exitcode2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode2.tests"
+local = "shell/ash_test/ash-misc/exitcode2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_EACCES.right"
+local = "shell/ash_test/ash-misc/exitcode_EACCES.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_EACCES.tests"
+local = "shell/ash_test/ash-misc/exitcode_EACCES.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_ENOENT.right"
+local = "shell/ash_test/ash-misc/exitcode_ENOENT.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_ENOENT.tests"
+local = "shell/ash_test/ash-misc/exitcode_ENOENT.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap1.right"
+local = "shell/ash_test/ash-misc/exitcode_trap1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap1.tests"
+local = "shell/ash_test/ash-misc/exitcode_trap1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap2.right"
+local = "shell/ash_test/ash-misc/exitcode_trap2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap2.tests"
+local = "shell/ash_test/ash-misc/exitcode_trap2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap3.right"
+local = "shell/ash_test/ash-misc/exitcode_trap3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap3.tests"
+local = "shell/ash_test/ash-misc/exitcode_trap3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap4.right"
+local = "shell/ash_test/ash-misc/exitcode_trap4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap4.tests"
+local = "shell/ash_test/ash-misc/exitcode_trap4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap5.right"
+local = "shell/ash_test/ash-misc/exitcode_trap5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap5.tests"
+local = "shell/ash_test/ash-misc/exitcode_trap5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap6.right"
+local = "shell/ash_test/ash-misc/exitcode_trap6.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap6.tests"
+local = "shell/ash_test/ash-misc/exitcode_trap6.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap7.right"
+local = "shell/ash_test/ash-misc/exitcode_trap7.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/exitcode_trap7.tests"
+local = "shell/ash_test/ash-misc/exitcode_trap7.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/export1.right"
+local = "shell/ash_test/ash-misc/export1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/export1.tests"
+local = "shell/ash_test/ash-misc/export1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/for.right"
+local = "shell/ash_test/ash-misc/for.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/for.tests"
+local = "shell/ash_test/ash-misc/for.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/for_with_bslashes.right"
+local = "shell/ash_test/ash-misc/for_with_bslashes.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/for_with_bslashes.tests"
+local = "shell/ash_test/ash-misc/for_with_bslashes.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/for_with_keywords.right"
+local = "shell/ash_test/ash-misc/for_with_keywords.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/for_with_keywords.tests"
+local = "shell/ash_test/ash-misc/for_with_keywords.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func1.right"
+local = "shell/ash_test/ash-misc/func1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func1.tests"
+local = "shell/ash_test/ash-misc/func1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func2.right"
+local = "shell/ash_test/ash-misc/func2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func2.tests"
+local = "shell/ash_test/ash-misc/func2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func3.right"
+local = "shell/ash_test/ash-misc/func3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func3.tests"
+local = "shell/ash_test/ash-misc/func3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func4.right"
+local = "shell/ash_test/ash-misc/func4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func4.tests"
+local = "shell/ash_test/ash-misc/func4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func5.right"
+local = "shell/ash_test/ash-misc/func5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func5.tests"
+local = "shell/ash_test/ash-misc/func5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_args1.right"
+local = "shell/ash_test/ash-misc/func_args1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_args1.tests"
+local = "shell/ash_test/ash-misc/func_args1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_bash1.right"
+local = "shell/ash_test/ash-misc/func_bash1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_bash1.tests"
+local = "shell/ash_test/ash-misc/func_bash1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_compound1.right"
+local = "shell/ash_test/ash-misc/func_compound1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_compound1.tests"
+local = "shell/ash_test/ash-misc/func_compound1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_local1.right"
+local = "shell/ash_test/ash-misc/func_local1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_local1.tests"
+local = "shell/ash_test/ash-misc/func_local1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_local2.right"
+local = "shell/ash_test/ash-misc/func_local2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_local2.tests"
+local = "shell/ash_test/ash-misc/func_local2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_prio_over_builtins.right"
+local = "shell/ash_test/ash-misc/func_prio_over_builtins.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_prio_over_builtins.tests"
+local = "shell/ash_test/ash-misc/func_prio_over_builtins.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_return1.right"
+local = "shell/ash_test/ash-misc/func_return1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_return1.tests"
+local = "shell/ash_test/ash-misc/func_return1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_return2.right"
+local = "shell/ash_test/ash-misc/func_return2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/func_return2.tests"
+local = "shell/ash_test/ash-misc/func_return2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/group_in_braces.right"
+local = "shell/ash_test/ash-misc/group_in_braces.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/group_in_braces.tests"
+local = "shell/ash_test/ash-misc/group_in_braces.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/if_false_exitcode.right"
+local = "shell/ash_test/ash-misc/if_false_exitcode.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/if_false_exitcode.tests"
+local = "shell/ash_test/ash-misc/if_false_exitcode.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/last_amp.right"
+local = "shell/ash_test/ash-misc/last_amp.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/last_amp.tests"
+local = "shell/ash_test/ash-misc/last_amp.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/local1.right"
+local = "shell/ash_test/ash-misc/local1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/local1.tests"
+local = "shell/ash_test/ash-misc/local1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/local2.right"
+local = "shell/ash_test/ash-misc/local2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/local2.tests"
+local = "shell/ash_test/ash-misc/local2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/nommu1.right"
+local = "shell/ash_test/ash-misc/nommu1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/nommu1.tests"
+local = "shell/ash_test/ash-misc/nommu1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/nommu2.right"
+local = "shell/ash_test/ash-misc/nommu2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/nommu2.tests"
+local = "shell/ash_test/ash-misc/nommu2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/nommu3.right"
+local = "shell/ash_test/ash-misc/nommu3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/nommu3.tests"
+local = "shell/ash_test/ash-misc/nommu3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/nulltick1.right"
+local = "shell/ash_test/ash-misc/nulltick1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/nulltick1.tests"
+local = "shell/ash_test/ash-misc/nulltick1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/opts1.right"
+local = "shell/ash_test/ash-misc/opts1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/opts1.tests"
+local = "shell/ash_test/ash-misc/opts1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/pid.right"
+local = "shell/ash_test/ash-misc/pid.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/pid.tests"
+local = "shell/ash_test/ash-misc/pid.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/piped_input.right"
+local = "shell/ash_test/ash-misc/piped_input.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/piped_input.tests"
+local = "shell/ash_test/ash-misc/piped_input.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/pipefail.right"
+local = "shell/ash_test/ash-misc/pipefail.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/pipefail.tests"
+local = "shell/ash_test/ash-misc/pipefail.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/read.right"
+local = "shell/ash_test/ash-misc/read.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/read.tests"
+local = "shell/ash_test/ash-misc/read.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/return1.right"
+local = "shell/ash_test/ash-misc/return1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/return1.tests"
+local = "shell/ash_test/ash-misc/return1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/set-n1.right"
+local = "shell/ash_test/ash-misc/set-n1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/set-n1.tests"
+local = "shell/ash_test/ash-misc/set-n1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/shift.right"
+local = "shell/ash_test/ash-misc/shift.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/shift.tests"
+local = "shell/ash_test/ash-misc/shift.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/shift1.right"
+local = "shell/ash_test/ash-misc/shift1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/shift1.tests"
+local = "shell/ash_test/ash-misc/shift1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/source1.right"
+local = "shell/ash_test/ash-misc/source1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/source1.tests"
+local = "shell/ash_test/ash-misc/source1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/source2.right"
+local = "shell/ash_test/ash-misc/source2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/source2.tests"
+local = "shell/ash_test/ash-misc/source2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/source3.right"
+local = "shell/ash_test/ash-misc/source3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/source3.tests"
+local = "shell/ash_test/ash-misc/source3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/source5.right"
+local = "shell/ash_test/ash-misc/source5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/source5.tests"
+local = "shell/ash_test/ash-misc/source5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/source_argv_and_shift.right"
+local = "shell/ash_test/ash-misc/source_argv_and_shift.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/source_argv_and_shift.tests"
+local = "shell/ash_test/ash-misc/source_argv_and_shift.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/tickquote1.right"
+local = "shell/ash_test/ash-misc/tickquote1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/tickquote1.tests"
+local = "shell/ash_test/ash-misc/tickquote1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/unicode1.right"
+local = "shell/ash_test/ash-misc/unicode1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/unicode1.tests"
+local = "shell/ash_test/ash-misc/unicode1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/until1.right"
+local = "shell/ash_test/ash-misc/until1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/until1.tests"
+local = "shell/ash_test/ash-misc/until1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/wait4.right"
+local = "shell/ash_test/ash-misc/wait4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/wait4.tests"
+local = "shell/ash_test/ash-misc/wait4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/wait5.right"
+local = "shell/ash_test/ash-misc/wait5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/wait5.tests"
+local = "shell/ash_test/ash-misc/wait5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/wait6.right"
+local = "shell/ash_test/ash-misc/wait6.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/wait6.tests"
+local = "shell/ash_test/ash-misc/wait6.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/wait7.right"
+local = "shell/ash_test/ash-misc/wait7.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/wait7.tests"
+local = "shell/ash_test/ash-misc/wait7.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/while1.right"
+local = "shell/ash_test/ash-misc/while1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/while1.tests"
+local = "shell/ash_test/ash-misc/while1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/while2.right"
+local = "shell/ash_test/ash-misc/while2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/while2.tests"
+local = "shell/ash_test/ash-misc/while2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/while4.right"
+local = "shell/ash_test/ash-misc/while4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/while4.tests"
+local = "shell/ash_test/ash-misc/while4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/while_in_subshell.right"
+local = "shell/ash_test/ash-misc/while_in_subshell.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-misc/while_in_subshell.tests"
+local = "shell/ash_test/ash-misc/while_in_subshell.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/and_or_and_backgrounding.right"
+local = "shell/ash_test/ash-parsing/and_or_and_backgrounding.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/and_or_and_backgrounding.tests"
+local = "shell/ash_test/ash-parsing/and_or_and_backgrounding.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/argv0.right"
+local = "shell/ash_test/ash-parsing/argv0.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/argv0.tests"
+local = "shell/ash_test/ash-parsing/argv0.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/bkslash_eof1.right"
+local = "shell/ash_test/ash-parsing/bkslash_eof1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/bkslash_eof1.tests"
+local = "shell/ash_test/ash-parsing/bkslash_eof1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/bkslash_newline1.right"
+local = "shell/ash_test/ash-parsing/bkslash_newline1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/bkslash_newline1.tests"
+local = "shell/ash_test/ash-parsing/bkslash_newline1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/bkslash_newline2.right"
+local = "shell/ash_test/ash-parsing/bkslash_newline2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/bkslash_newline2.tests"
+local = "shell/ash_test/ash-parsing/bkslash_newline2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/bkslash_newline3.right"
+local = "shell/ash_test/ash-parsing/bkslash_newline3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/bkslash_newline3.tests"
+local = "shell/ash_test/ash-parsing/bkslash_newline3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/bkslash_newline4.right"
+local = "shell/ash_test/ash-parsing/bkslash_newline4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/bkslash_newline4.tests"
+local = "shell/ash_test/ash-parsing/bkslash_newline4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/brace1.right"
+local = "shell/ash_test/ash-parsing/brace1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/brace1.tests"
+local = "shell/ash_test/ash-parsing/brace1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/brace2.right"
+local = "shell/ash_test/ash-parsing/brace2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/brace2.tests"
+local = "shell/ash_test/ash-parsing/brace2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/comment1.right"
+local = "shell/ash_test/ash-parsing/comment1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/comment1.tests"
+local = "shell/ash_test/ash-parsing/comment1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/comment2.right"
+local = "shell/ash_test/ash-parsing/comment2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/comment2.tests"
+local = "shell/ash_test/ash-parsing/comment2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/eol1.right"
+local = "shell/ash_test/ash-parsing/eol1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/eol1.tests"
+local = "shell/ash_test/ash-parsing/eol1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/escape1.right"
+local = "shell/ash_test/ash-parsing/escape1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/escape1.tests"
+local = "shell/ash_test/ash-parsing/escape1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/escape2.right"
+local = "shell/ash_test/ash-parsing/escape2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/escape2.tests"
+local = "shell/ash_test/ash-parsing/escape2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/escape3.right"
+local = "shell/ash_test/ash-parsing/escape3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/escape3.tests"
+local = "shell/ash_test/ash-parsing/escape3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/escape4.right"
+local = "shell/ash_test/ash-parsing/escape4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/escape4.tests"
+local = "shell/ash_test/ash-parsing/escape4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/escape5.right"
+local = "shell/ash_test/ash-parsing/escape5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/escape5.tests"
+local = "shell/ash_test/ash-parsing/escape5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/group1.right"
+local = "shell/ash_test/ash-parsing/group1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/group1.tests"
+local = "shell/ash_test/ash-parsing/group1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/group2.right"
+local = "shell/ash_test/ash-parsing/group2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/group2.tests"
+local = "shell/ash_test/ash-parsing/group2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/groups_and_keywords1.right"
+local = "shell/ash_test/ash-parsing/groups_and_keywords1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/groups_and_keywords1.tests"
+local = "shell/ash_test/ash-parsing/groups_and_keywords1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/groups_and_keywords2.right"
+local = "shell/ash_test/ash-parsing/groups_and_keywords2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/groups_and_keywords2.tests"
+local = "shell/ash_test/ash-parsing/groups_and_keywords2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/negate.right"
+local = "shell/ash_test/ash-parsing/negate.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/negate.tests"
+local = "shell/ash_test/ash-parsing/negate.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/nodone1.right"
+local = "shell/ash_test/ash-parsing/nodone1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/nodone1.tests"
+local = "shell/ash_test/ash-parsing/nodone1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/nodone2.right"
+local = "shell/ash_test/ash-parsing/nodone2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/nodone2.tests"
+local = "shell/ash_test/ash-parsing/nodone2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/noeol.right"
+local = "shell/ash_test/ash-parsing/noeol.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/noeol.tests"
+local = "shell/ash_test/ash-parsing/noeol.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/noeol2.right"
+local = "shell/ash_test/ash-parsing/noeol2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/noeol2.tests"
+local = "shell/ash_test/ash-parsing/noeol2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/noeol3.right"
+local = "shell/ash_test/ash-parsing/noeol3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/noeol3.tests"
+local = "shell/ash_test/ash-parsing/noeol3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/process_subst.right"
+local = "shell/ash_test/ash-parsing/process_subst.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/process_subst.tests"
+local = "shell/ash_test/ash-parsing/process_subst.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/quote1.right"
+local = "shell/ash_test/ash-parsing/quote1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/quote1.tests"
+local = "shell/ash_test/ash-parsing/quote1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/quote2.right"
+local = "shell/ash_test/ash-parsing/quote2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/quote2.tests"
+local = "shell/ash_test/ash-parsing/quote2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/quote3.right"
+local = "shell/ash_test/ash-parsing/quote3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/quote3.tests"
+local = "shell/ash_test/ash-parsing/quote3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/quote4.right"
+local = "shell/ash_test/ash-parsing/quote4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/quote4.tests"
+local = "shell/ash_test/ash-parsing/quote4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/starquoted.right"
+local = "shell/ash_test/ash-parsing/starquoted.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/starquoted.tests"
+local = "shell/ash_test/ash-parsing/starquoted.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/starquoted2.right"
+local = "shell/ash_test/ash-parsing/starquoted2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/starquoted2.tests"
+local = "shell/ash_test/ash-parsing/starquoted2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/starquoted3.right"
+local = "shell/ash_test/ash-parsing/starquoted3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-parsing/starquoted3.tests"
+local = "shell/ash_test/ash-parsing/starquoted3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/bash_procsub.right"
+local = "shell/ash_test/ash-psubst/bash_procsub.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/bash_procsub.tests"
+local = "shell/ash_test/ash-psubst/bash_procsub.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/emptytick.right"
+local = "shell/ash_test/ash-psubst/emptytick.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/emptytick.tests"
+local = "shell/ash_test/ash-psubst/emptytick.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/falsetick.right"
+local = "shell/ash_test/ash-psubst/falsetick.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/falsetick.tests"
+local = "shell/ash_test/ash-psubst/falsetick.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/falsetick2.right"
+local = "shell/ash_test/ash-psubst/falsetick2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/falsetick2.tests"
+local = "shell/ash_test/ash-psubst/falsetick2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/tick.right"
+local = "shell/ash_test/ash-psubst/tick.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/tick.tests"
+local = "shell/ash_test/ash-psubst/tick.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/tick2.right"
+local = "shell/ash_test/ash-psubst/tick2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/tick2.tests"
+local = "shell/ash_test/ash-psubst/tick2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/tick3.right"
+local = "shell/ash_test/ash-psubst/tick3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/tick3.tests"
+local = "shell/ash_test/ash-psubst/tick3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/tick4.right"
+local = "shell/ash_test/ash-psubst/tick4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/tick4.tests"
+local = "shell/ash_test/ash-psubst/tick4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/tick_huge.right"
+local = "shell/ash_test/ash-psubst/tick_huge.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/tick_huge.tests"
+local = "shell/ash_test/ash-psubst/tick_huge.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/tick_in_heredoc.right"
+local = "shell/ash_test/ash-psubst/tick_in_heredoc.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-psubst/tick_in_heredoc.tests"
+local = "shell/ash_test/ash-psubst/tick_in_heredoc.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/bkslash_case1.right"
+local = "shell/ash_test/ash-quoting/bkslash_case1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/bkslash_case1.tests"
+local = "shell/ash_test/ash-quoting/bkslash_case1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/bkslash_case2.right"
+local = "shell/ash_test/ash-quoting/bkslash_case2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/bkslash_case2.tests"
+local = "shell/ash_test/ash-quoting/bkslash_case2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/bkslash_in_varexp.right"
+local = "shell/ash_test/ash-quoting/bkslash_in_varexp.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/bkslash_in_varexp.tests"
+local = "shell/ash_test/ash-quoting/bkslash_in_varexp.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/bkslash_in_varexp1.right"
+local = "shell/ash_test/ash-quoting/bkslash_in_varexp1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/bkslash_in_varexp1.tests"
+local = "shell/ash_test/ash-quoting/bkslash_in_varexp1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/case_glob1.right"
+local = "shell/ash_test/ash-quoting/case_glob1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/case_glob1.tests"
+local = "shell/ash_test/ash-quoting/case_glob1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_altvalue1.right"
+local = "shell/ash_test/ash-quoting/dollar_altvalue1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_altvalue1.tests"
+local = "shell/ash_test/ash-quoting/dollar_altvalue1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_altvalue2.right"
+local = "shell/ash_test/ash-quoting/dollar_altvalue2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_altvalue2.tests"
+local = "shell/ash_test/ash-quoting/dollar_altvalue2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_altvalue9.right"
+local = "shell/ash_test/ash-quoting/dollar_altvalue9.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_altvalue9.tests"
+local = "shell/ash_test/ash-quoting/dollar_altvalue9.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_repl_bash1.right"
+local = "shell/ash_test/ash-quoting/dollar_repl_bash1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_repl_bash1.tests"
+local = "shell/ash_test/ash-quoting/dollar_repl_bash1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_repl_bash2.right"
+local = "shell/ash_test/ash-quoting/dollar_repl_bash2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_repl_bash2.tests"
+local = "shell/ash_test/ash-quoting/dollar_repl_bash2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_repl_slash_bash1.right"
+local = "shell/ash_test/ash-quoting/dollar_repl_slash_bash1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_repl_slash_bash1.tests"
+local = "shell/ash_test/ash-quoting/dollar_repl_slash_bash1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_repl_slash_bash2.right"
+local = "shell/ash_test/ash-quoting/dollar_repl_slash_bash2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_repl_slash_bash2.tests"
+local = "shell/ash_test/ash-quoting/dollar_repl_slash_bash2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_squote_bash1.right"
+local = "shell/ash_test/ash-quoting/dollar_squote_bash1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_squote_bash1.tests"
+local = "shell/ash_test/ash-quoting/dollar_squote_bash1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_squote_bash2.right"
+local = "shell/ash_test/ash-quoting/dollar_squote_bash2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/dollar_squote_bash2.tests"
+local = "shell/ash_test/ash-quoting/dollar_squote_bash2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/mode_x.right"
+local = "shell/ash_test/ash-quoting/mode_x.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/mode_x.tests"
+local = "shell/ash_test/ash-quoting/mode_x.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/negative_arith.right"
+local = "shell/ash_test/ash-quoting/negative_arith.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/negative_arith.tests"
+local = "shell/ash_test/ash-quoting/negative_arith.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/quote_in_varexp1.right"
+local = "shell/ash_test/ash-quoting/quote_in_varexp1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/quote_in_varexp1.tests"
+local = "shell/ash_test/ash-quoting/quote_in_varexp1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/quoted_punct.right"
+local = "shell/ash_test/ash-quoting/quoted_punct.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/quoted_punct.tests"
+local = "shell/ash_test/ash-quoting/quoted_punct.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/space_in_varexp1.right"
+local = "shell/ash_test/ash-quoting/space_in_varexp1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/space_in_varexp1.tests"
+local = "shell/ash_test/ash-quoting/space_in_varexp1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/squote_in_varexp.right"
+local = "shell/ash_test/ash-quoting/squote_in_varexp.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/squote_in_varexp.tests"
+local = "shell/ash_test/ash-quoting/squote_in_varexp.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/squote_in_varexp1.right"
+local = "shell/ash_test/ash-quoting/squote_in_varexp1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/squote_in_varexp1.tests"
+local = "shell/ash_test/ash-quoting/squote_in_varexp1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/squote_in_varexp2.right"
+local = "shell/ash_test/ash-quoting/squote_in_varexp2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/squote_in_varexp2.tests"
+local = "shell/ash_test/ash-quoting/squote_in_varexp2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/squote_in_varexp3.right"
+local = "shell/ash_test/ash-quoting/squote_in_varexp3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/squote_in_varexp3.tests"
+local = "shell/ash_test/ash-quoting/squote_in_varexp3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/unicode_8x_chars.right"
+local = "shell/ash_test/ash-quoting/unicode_8x_chars.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-quoting/unicode_8x_chars.tests"
+local = "shell/ash_test/ash-quoting/unicode_8x_chars.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_REPLY.right"
+local = "shell/ash_test/ash-read/read_REPLY.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_REPLY.tests"
+local = "shell/ash_test/ash-read/read_REPLY.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_SIGCHLD.right"
+local = "shell/ash_test/ash-read/read_SIGCHLD.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_SIGCHLD.tests"
+local = "shell/ash_test/ash-read/read_SIGCHLD.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_d0.right"
+local = "shell/ash_test/ash-read/read_d0.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_d0.tests"
+local = "shell/ash_test/ash-read/read_d0.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_ifs.right"
+local = "shell/ash_test/ash-read/read_ifs.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_ifs.tests"
+local = "shell/ash_test/ash-read/read_ifs.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_n.right"
+local = "shell/ash_test/ash-read/read_n.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_n.tests"
+local = "shell/ash_test/ash-read/read_n.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_r.right"
+local = "shell/ash_test/ash-read/read_r.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_r.tests"
+local = "shell/ash_test/ash-read/read_r.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_t.right"
+local = "shell/ash_test/ash-read/read_t.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_t.tests"
+local = "shell/ash_test/ash-read/read_t.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_t0.right"
+local = "shell/ash_test/ash-read/read_t0.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-read/read_t0.tests"
+local = "shell/ash_test/ash-read/read_t0.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir.right"
+local = "shell/ash_test/ash-redir/redir.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir.tests"
+local = "shell/ash_test/ash-redir/redir.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir1.right"
+local = "shell/ash_test/ash-redir/redir1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir1.tests"
+local = "shell/ash_test/ash-redir/redir1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir2.right"
+local = "shell/ash_test/ash-redir/redir2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir2.tests"
+local = "shell/ash_test/ash-redir/redir2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir3.right"
+local = "shell/ash_test/ash-redir/redir3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir3.tests"
+local = "shell/ash_test/ash-redir/redir3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir4.right"
+local = "shell/ash_test/ash-redir/redir4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir4.tests"
+local = "shell/ash_test/ash-redir/redir4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir5.right"
+local = "shell/ash_test/ash-redir/redir5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir5.tests"
+local = "shell/ash_test/ash-redir/redir5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir6.right"
+local = "shell/ash_test/ash-redir/redir6.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir6.tests"
+local = "shell/ash_test/ash-redir/redir6.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir7.right"
+local = "shell/ash_test/ash-redir/redir7.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir7.tests"
+local = "shell/ash_test/ash-redir/redir7.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir8.right"
+local = "shell/ash_test/ash-redir/redir8.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir8.tests"
+local = "shell/ash_test/ash-redir/redir8.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir9.right"
+local = "shell/ash_test/ash-redir/redir9.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir9.tests"
+local = "shell/ash_test/ash-redir/redir9.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redirA.right"
+local = "shell/ash_test/ash-redir/redirA.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redirA.tests"
+local = "shell/ash_test/ash-redir/redirA.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_children_should_not_see_saved_fd_1.right"
+local = "shell/ash_test/ash-redir/redir_children_should_not_see_saved_fd_1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_children_should_not_see_saved_fd_1.tests"
+local = "shell/ash_test/ash-redir/redir_children_should_not_see_saved_fd_1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_children_should_not_see_saved_fd_2.right"
+local = "shell/ash_test/ash-redir/redir_children_should_not_see_saved_fd_2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_children_should_not_see_saved_fd_2.tests"
+local = "shell/ash_test/ash-redir/redir_children_should_not_see_saved_fd_2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_children_should_not_see_saved_fd_3.right"
+local = "shell/ash_test/ash-redir/redir_children_should_not_see_saved_fd_3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_children_should_not_see_saved_fd_3.tests"
+local = "shell/ash_test/ash-redir/redir_children_should_not_see_saved_fd_3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_escapednum.right"
+local = "shell/ash_test/ash-redir/redir_escapednum.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_escapednum.tests"
+local = "shell/ash_test/ash-redir/redir_escapednum.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_exec1.right"
+local = "shell/ash_test/ash-redir/redir_exec1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_exec1.tests"
+local = "shell/ash_test/ash-redir/redir_exec1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_exec2.right"
+local = "shell/ash_test/ash-redir/redir_exec2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_exec2.tests"
+local = "shell/ash_test/ash-redir/redir_exec2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_expand.right"
+local = "shell/ash_test/ash-redir/redir_expand.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_expand.tests"
+local = "shell/ash_test/ash-redir/redir_expand.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_leak.right"
+local = "shell/ash_test/ash-redir/redir_leak.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_leak.tests"
+local = "shell/ash_test/ash-redir/redir_leak.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_multi.right"
+local = "shell/ash_test/ash-redir/redir_multi.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_multi.tests"
+local = "shell/ash_test/ash-redir/redir_multi.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_script.right"
+local = "shell/ash_test/ash-redir/redir_script.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_script.tests"
+local = "shell/ash_test/ash-redir/redir_script.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_space.right"
+local = "shell/ash_test/ash-redir/redir_space.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_space.tests"
+local = "shell/ash_test/ash-redir/redir_space.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_stdin1.right"
+local = "shell/ash_test/ash-redir/redir_stdin1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_stdin1.tests"
+local = "shell/ash_test/ash-redir/redir_stdin1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_to_bad_fd.right"
+local = "shell/ash_test/ash-redir/redir_to_bad_fd.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_to_bad_fd.tests"
+local = "shell/ash_test/ash-redir/redir_to_bad_fd.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_to_bad_fd255.right"
+local = "shell/ash_test/ash-redir/redir_to_bad_fd255.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_to_bad_fd255.tests"
+local = "shell/ash_test/ash-redir/redir_to_bad_fd255.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_to_bad_fd3.right"
+local = "shell/ash_test/ash-redir/redir_to_bad_fd3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-redir/redir_to_bad_fd3.tests"
+local = "shell/ash_test/ash-redir/redir_to_bad_fd3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/catch.right"
+local = "shell/ash_test/ash-signals/catch.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/catch.tests"
+local = "shell/ash_test/ash-signals/catch.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/continue_and_trap1.right"
+local = "shell/ash_test/ash-signals/continue_and_trap1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/continue_and_trap1.tests"
+local = "shell/ash_test/ash-signals/continue_and_trap1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/reap1.right"
+local = "shell/ash_test/ash-signals/reap1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/reap1.tests"
+local = "shell/ash_test/ash-signals/reap1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/return_in_trap1.right"
+local = "shell/ash_test/ash-signals/return_in_trap1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/return_in_trap1.tests"
+local = "shell/ash_test/ash-signals/return_in_trap1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/save-ret.right"
+local = "shell/ash_test/ash-signals/save-ret.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/save-ret.tests"
+local = "shell/ash_test/ash-signals/save-ret.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/savetrap.right"
+local = "shell/ash_test/ash-signals/savetrap.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/savetrap.tests"
+local = "shell/ash_test/ash-signals/savetrap.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/sigint1.right"
+local = "shell/ash_test/ash-signals/sigint1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/sigint1.tests"
+local = "shell/ash_test/ash-signals/sigint1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal1.right"
+local = "shell/ash_test/ash-signals/signal1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal1.tests"
+local = "shell/ash_test/ash-signals/signal1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal2.right"
+local = "shell/ash_test/ash-signals/signal2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal2.tests"
+local = "shell/ash_test/ash-signals/signal2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal3.right"
+local = "shell/ash_test/ash-signals/signal3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal3.tests"
+local = "shell/ash_test/ash-signals/signal3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal4.right"
+local = "shell/ash_test/ash-signals/signal4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal4.tests"
+local = "shell/ash_test/ash-signals/signal4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal5.right"
+local = "shell/ash_test/ash-signals/signal5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal5.tests"
+local = "shell/ash_test/ash-signals/signal5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal6.right"
+local = "shell/ash_test/ash-signals/signal6.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal6.tests"
+local = "shell/ash_test/ash-signals/signal6.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal7.right"
+local = "shell/ash_test/ash-signals/signal7.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal7.tests"
+local = "shell/ash_test/ash-signals/signal7.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal8.right"
+local = "shell/ash_test/ash-signals/signal8.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal8.tests"
+local = "shell/ash_test/ash-signals/signal8.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal9.right"
+local = "shell/ash_test/ash-signals/signal9.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal9.tests"
+local = "shell/ash_test/ash-signals/signal9.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal_read2.right"
+local = "shell/ash_test/ash-signals/signal_read2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/signal_read2.tests"
+local = "shell/ash_test/ash-signals/signal_read2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/sigquit_exec.right"
+local = "shell/ash_test/ash-signals/sigquit_exec.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/sigquit_exec.tests"
+local = "shell/ash_test/ash-signals/sigquit_exec.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/subshell.right"
+local = "shell/ash_test/ash-signals/subshell.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/subshell.tests"
+local = "shell/ash_test/ash-signals/subshell.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/usage.right"
+local = "shell/ash_test/ash-signals/usage.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-signals/usage.tests"
+local = "shell/ash_test/ash-signals/usage.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-standalone/noexec_gets_no_env.right"
+local = "shell/ash_test/ash-standalone/noexec_gets_no_env.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-standalone/noexec_gets_no_env.tests"
+local = "shell/ash_test/ash-standalone/noexec_gets_no_env.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-standalone/nofork_env.right"
+local = "shell/ash_test/ash-standalone/nofork_env.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-standalone/nofork_env.tests"
+local = "shell/ash_test/ash-standalone/nofork_env.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-standalone/nofork_trashes_getopt.right"
+local = "shell/ash_test/ash-standalone/nofork_trashes_getopt.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-standalone/nofork_trashes_getopt.tests"
+local = "shell/ash_test/ash-standalone/nofork_trashes_getopt.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-standalone/var_standalone1.right"
+local = "shell/ash_test/ash-standalone/var_standalone1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-standalone/var_standalone1.tests"
+local = "shell/ash_test/ash-standalone/var_standalone1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/empty.right"
+local = "shell/ash_test/ash-vars/empty.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/empty.tests"
+local = "shell/ash_test/ash-vars/empty.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/glob_and_vars.right"
+local = "shell/ash_test/ash-vars/glob_and_vars.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/glob_and_vars.tests"
+local = "shell/ash_test/ash-vars/glob_and_vars.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_alt.right"
+local = "shell/ash_test/ash-vars/param_expand_alt.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_alt.tests"
+local = "shell/ash_test/ash-vars/param_expand_alt.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_alt2.right"
+local = "shell/ash_test/ash-vars/param_expand_alt2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_alt2.tests"
+local = "shell/ash_test/ash-vars/param_expand_alt2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_assign.right"
+local = "shell/ash_test/ash-vars/param_expand_assign.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_assign.tests"
+local = "shell/ash_test/ash-vars/param_expand_assign.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_bash_substring.right"
+local = "shell/ash_test/ash-vars/param_expand_bash_substring.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_bash_substring.tests"
+local = "shell/ash_test/ash-vars/param_expand_bash_substring.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_default.right"
+local = "shell/ash_test/ash-vars/param_expand_default.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_default.tests"
+local = "shell/ash_test/ash-vars/param_expand_default.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_indicate_error.right"
+local = "shell/ash_test/ash-vars/param_expand_indicate_error.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_indicate_error.tests"
+local = "shell/ash_test/ash-vars/param_expand_indicate_error.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_len.right"
+local = "shell/ash_test/ash-vars/param_expand_len.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_len.tests"
+local = "shell/ash_test/ash-vars/param_expand_len.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_len1.right"
+local = "shell/ash_test/ash-vars/param_expand_len1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_expand_len1.tests"
+local = "shell/ash_test/ash-vars/param_expand_len1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_glob.right"
+local = "shell/ash_test/ash-vars/param_glob.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_glob.tests"
+local = "shell/ash_test/ash-vars/param_glob.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_subshell.right"
+local = "shell/ash_test/ash-vars/param_subshell.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/param_subshell.tests"
+local = "shell/ash_test/ash-vars/param_subshell.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/readonly0.right"
+local = "shell/ash_test/ash-vars/readonly0.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/readonly0.tests"
+local = "shell/ash_test/ash-vars/readonly0.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/readonly1.right"
+local = "shell/ash_test/ash-vars/readonly1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/readonly1.tests"
+local = "shell/ash_test/ash-vars/readonly1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/star.right"
+local = "shell/ash_test/ash-vars/star.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/star.tests"
+local = "shell/ash_test/ash-vars/star.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/unset.right"
+local = "shell/ash_test/ash-vars/unset.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/unset.tests"
+local = "shell/ash_test/ash-vars/unset.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-do-not-collapse-arithmetic-expansion-at-parse-time.right"
+local = "shell/ash_test/ash-vars/var-do-not-collapse-arithmetic-expansion-at-parse-time.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-do-not-collapse-arithmetic-expansion-at-parse-time.tests"
+local = "shell/ash_test/ash-vars/var-do-not-collapse-arithmetic-expansion-at-parse-time.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-do-not-expand-tilde-in-parameter-expansion-in-quotes.right"
+local = "shell/ash_test/ash-vars/var-do-not-expand-tilde-in-parameter-expansion-in-quotes.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-do-not-expand-tilde-in-parameter-expansion-in-quotes.tests"
+local = "shell/ash_test/ash-vars/var-do-not-expand-tilde-in-parameter-expansion-in-quotes.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-do-not-quote-backslashes-in-parameter-expansions-outside-quotes.right"
+local = "shell/ash_test/ash-vars/var-do-not-quote-backslashes-in-parameter-expansions-outside-quotes.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-do-not-quote-backslashes-in-parameter-expansions-outside-quotes.tests"
+local = "shell/ash_test/ash-vars/var-do-not-quote-backslashes-in-parameter-expansions-outside-quotes.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-expand-tilde-in-parameter-expansion.right"
+local = "shell/ash_test/ash-vars/var-expand-tilde-in-parameter-expansion.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-expand-tilde-in-parameter-expansion.tests"
+local = "shell/ash_test/ash-vars/var-expand-tilde-in-parameter-expansion.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-1.right"
+local = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-1.tests"
+local = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-2.right"
+local = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-2.tests"
+local = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-3.right"
+local = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-3.tests"
+local = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-4.right"
+local = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-4.tests"
+local = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-5.right"
+local = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-5.tests"
+local = "shell/ash_test/ash-vars/var-pattern-replacement-in-parameter-expansion-5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-runtime-quote-detection.right"
+local = "shell/ash_test/ash-vars/var-runtime-quote-detection.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-runtime-quote-detection.tests"
+local = "shell/ash_test/ash-vars/var-runtime-quote-detection.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-utf8-length.right"
+local = "shell/ash_test/ash-vars/var-utf8-length.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var-utf8-length.tests"
+local = "shell/ash_test/ash-vars/var-utf8-length.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var1.right"
+local = "shell/ash_test/ash-vars/var1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var1.tests"
+local = "shell/ash_test/ash-vars/var1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var2.right"
+local = "shell/ash_test/ash-vars/var2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var2.tests"
+local = "shell/ash_test/ash-vars/var2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var3.right"
+local = "shell/ash_test/ash-vars/var3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var3.tests"
+local = "shell/ash_test/ash-vars/var3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var4.right"
+local = "shell/ash_test/ash-vars/var4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var4.tests"
+local = "shell/ash_test/ash-vars/var4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var5.right"
+local = "shell/ash_test/ash-vars/var5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var5.tests"
+local = "shell/ash_test/ash-vars/var5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var6.right"
+local = "shell/ash_test/ash-vars/var6.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var6.tests"
+local = "shell/ash_test/ash-vars/var6.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_10.right"
+local = "shell/ash_test/ash-vars/var_10.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_10.tests"
+local = "shell/ash_test/ash-vars/var_10.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_LINENO1.right"
+local = "shell/ash_test/ash-vars/var_LINENO1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_LINENO1.tests"
+local = "shell/ash_test/ash-vars/var_LINENO1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_LINENO2.right"
+local = "shell/ash_test/ash-vars/var_LINENO2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_LINENO2.tests"
+local = "shell/ash_test/ash-vars/var_LINENO2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_LINENO3.right"
+local = "shell/ash_test/ash-vars/var_LINENO3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_LINENO3.tests"
+local = "shell/ash_test/ash-vars/var_LINENO3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash1.right"
+local = "shell/ash_test/ash-vars/var_bash1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash1.tests"
+local = "shell/ash_test/ash-vars/var_bash1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash1a.right"
+local = "shell/ash_test/ash-vars/var_bash1a.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash1a.tests"
+local = "shell/ash_test/ash-vars/var_bash1a.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash1b.right"
+local = "shell/ash_test/ash-vars/var_bash1b.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash1b.tests"
+local = "shell/ash_test/ash-vars/var_bash1b.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash2.right"
+local = "shell/ash_test/ash-vars/var_bash2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash2.tests"
+local = "shell/ash_test/ash-vars/var_bash2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash3.right"
+local = "shell/ash_test/ash-vars/var_bash3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash3.tests"
+local = "shell/ash_test/ash-vars/var_bash3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash4.right"
+local = "shell/ash_test/ash-vars/var_bash4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash4.tests"
+local = "shell/ash_test/ash-vars/var_bash4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash5.right"
+local = "shell/ash_test/ash-vars/var_bash5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash5.tests"
+local = "shell/ash_test/ash-vars/var_bash5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash6.right"
+local = "shell/ash_test/ash-vars/var_bash6.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash6.tests"
+local = "shell/ash_test/ash-vars/var_bash6.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash7.right"
+local = "shell/ash_test/ash-vars/var_bash7.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash7.tests"
+local = "shell/ash_test/ash-vars/var_bash7.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash_pattern_starting_with_slash.right"
+local = "shell/ash_test/ash-vars/var_bash_pattern_starting_with_slash.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash_pattern_starting_with_slash.tests"
+local = "shell/ash_test/ash-vars/var_bash_pattern_starting_with_slash.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash_repl_empty_pattern.right"
+local = "shell/ash_test/ash-vars/var_bash_repl_empty_pattern.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash_repl_empty_pattern.tests"
+local = "shell/ash_test/ash-vars/var_bash_repl_empty_pattern.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash_repl_empty_var.right"
+local = "shell/ash_test/ash-vars/var_bash_repl_empty_var.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash_repl_empty_var.tests"
+local = "shell/ash_test/ash-vars/var_bash_repl_empty_var.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash_repl_unterminated.right"
+local = "shell/ash_test/ash-vars/var_bash_repl_unterminated.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_bash_repl_unterminated.tests"
+local = "shell/ash_test/ash-vars/var_bash_repl_unterminated.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_expand_in_assign.right"
+local = "shell/ash_test/ash-vars/var_expand_in_assign.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_expand_in_assign.tests"
+local = "shell/ash_test/ash-vars/var_expand_in_assign.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_expand_in_redir.right"
+local = "shell/ash_test/ash-vars/var_expand_in_redir.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_expand_in_redir.tests"
+local = "shell/ash_test/ash-vars/var_expand_in_redir.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_expand_on_ifs.right"
+local = "shell/ash_test/ash-vars/var_expand_on_ifs.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_expand_on_ifs.tests"
+local = "shell/ash_test/ash-vars/var_expand_on_ifs.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_in_pipes.right"
+local = "shell/ash_test/ash-vars/var_in_pipes.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_in_pipes.tests"
+local = "shell/ash_test/ash-vars/var_in_pipes.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_leak.right"
+local = "shell/ash_test/ash-vars/var_leak.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_leak.tests"
+local = "shell/ash_test/ash-vars/var_leak.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_leaks.right"
+local = "shell/ash_test/ash-vars/var_leaks.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_leaks.tests"
+local = "shell/ash_test/ash-vars/var_leaks.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_nested1.right"
+local = "shell/ash_test/ash-vars/var_nested1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_nested1.tests"
+local = "shell/ash_test/ash-vars/var_nested1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_nested2.right"
+local = "shell/ash_test/ash-vars/var_nested2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_nested2.tests"
+local = "shell/ash_test/ash-vars/var_nested2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_posix1.right"
+local = "shell/ash_test/ash-vars/var_posix1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_posix1.tests"
+local = "shell/ash_test/ash-vars/var_posix1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_serial.right"
+local = "shell/ash_test/ash-vars/var_serial.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_serial.tests"
+local = "shell/ash_test/ash-vars/var_serial.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_subst_in_for.right"
+local = "shell/ash_test/ash-vars/var_subst_in_for.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_subst_in_for.tests"
+local = "shell/ash_test/ash-vars/var_subst_in_for.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_unbackslash.right"
+local = "shell/ash_test/ash-vars/var_unbackslash.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_unbackslash.tests"
+local = "shell/ash_test/ash-vars/var_unbackslash.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_unbackslash1.right"
+local = "shell/ash_test/ash-vars/var_unbackslash1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_unbackslash1.tests"
+local = "shell/ash_test/ash-vars/var_unbackslash1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_wordsplit_ifs1.right"
+local = "shell/ash_test/ash-vars/var_wordsplit_ifs1.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_wordsplit_ifs1.tests"
+local = "shell/ash_test/ash-vars/var_wordsplit_ifs1.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_wordsplit_ifs2.right"
+local = "shell/ash_test/ash-vars/var_wordsplit_ifs2.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_wordsplit_ifs2.tests"
+local = "shell/ash_test/ash-vars/var_wordsplit_ifs2.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_wordsplit_ifs3.right"
+local = "shell/ash_test/ash-vars/var_wordsplit_ifs3.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_wordsplit_ifs3.tests"
+local = "shell/ash_test/ash-vars/var_wordsplit_ifs3.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_wordsplit_ifs4.right"
+local = "shell/ash_test/ash-vars/var_wordsplit_ifs4.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_wordsplit_ifs4.tests"
+local = "shell/ash_test/ash-vars/var_wordsplit_ifs4.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_wordsplit_ifs5.right"
+local = "shell/ash_test/ash-vars/var_wordsplit_ifs5.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-vars/var_wordsplit_ifs5.tests"
+local = "shell/ash_test/ash-vars/var_wordsplit_ifs5.tests"
+
+[[imports]]
+upstream = "shell/ash_test/ash-z_slow/many_ifs.right"
+local = "shell/ash_test/ash-z_slow/many_ifs.right"
+
+[[imports]]
+upstream = "shell/ash_test/ash-z_slow/many_ifs.tests"
+local = "shell/ash_test/ash-z_slow/many_ifs.tests"
+
+[[imports]]
+upstream = "shell/ash_test/printenv.c"
+local = "shell/ash_test/printenv.c"
+
+[[imports]]
+upstream = "shell/ash_test/recho.c"
+local = "shell/ash_test/recho.c"
+
+[[imports]]
+upstream = "shell/ash_test/run-all"
+local = "shell/ash_test/run-all"
+
+[[imports]]
+upstream = "shell/ash_test/zecho.c"
+local = "shell/ash_test/zecho.c"
+
+[[imports]]
+upstream = "testsuite/README"
+local = "testsuite/README"
+
+[[imports]]
+upstream = "testsuite/TODO"
+local = "testsuite/TODO"
+
+[[imports]]
+upstream = "testsuite/all_sourcecode.tests"
+local = "testsuite/all_sourcecode.tests"
+
+[[imports]]
+upstream = "testsuite/ar.tests"
+local = "testsuite/ar.tests"
+
+[[imports]]
+upstream = "testsuite/ash.tests"
+local = "testsuite/ash.tests"
+
+[[imports]]
+upstream = "testsuite/awk.tests"
+local = "testsuite/awk.tests"
+
+[[imports]]
+upstream = "testsuite/awk_t1.tar.bz2"
+local = "testsuite/awk_t1.tar.bz2"
+
+[[imports]]
+upstream = "testsuite/basename/basename-does-not-remove-identical-extension"
+local = "testsuite/basename/basename-does-not-remove-identical-extension"
+
+[[imports]]
+upstream = "testsuite/basename/basename-works"
+local = "testsuite/basename/basename-works"
+
+[[imports]]
+upstream = "testsuite/bc.tests"
+local = "testsuite/bc.tests"
+
+[[imports]]
+upstream = "testsuite/bc_add.bc"
+local = "testsuite/bc_add.bc"
+
+[[imports]]
+upstream = "testsuite/bc_add_results.txt"
+local = "testsuite/bc_add_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_arctangent.bc"
+local = "testsuite/bc_arctangent.bc"
+
+[[imports]]
+upstream = "testsuite/bc_arctangent_results.txt"
+local = "testsuite/bc_arctangent_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_array.bc"
+local = "testsuite/bc_array.bc"
+
+[[imports]]
+upstream = "testsuite/bc_array_results.txt"
+local = "testsuite/bc_array_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_arrays.bc"
+local = "testsuite/bc_arrays.bc"
+
+[[imports]]
+upstream = "testsuite/bc_arrays_results.txt"
+local = "testsuite/bc_arrays_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_bessel.bc"
+local = "testsuite/bc_bessel.bc"
+
+[[imports]]
+upstream = "testsuite/bc_bessel_results.txt"
+local = "testsuite/bc_bessel_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_boolean.bc"
+local = "testsuite/bc_boolean.bc"
+
+[[imports]]
+upstream = "testsuite/bc_boolean_results.txt"
+local = "testsuite/bc_boolean_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_cosine.bc"
+local = "testsuite/bc_cosine.bc"
+
+[[imports]]
+upstream = "testsuite/bc_cosine_results.txt"
+local = "testsuite/bc_cosine_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_decimal.bc"
+local = "testsuite/bc_decimal.bc"
+
+[[imports]]
+upstream = "testsuite/bc_decimal_results.txt"
+local = "testsuite/bc_decimal_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_divide.bc"
+local = "testsuite/bc_divide.bc"
+
+[[imports]]
+upstream = "testsuite/bc_divide_results.txt"
+local = "testsuite/bc_divide_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_exponent.bc"
+local = "testsuite/bc_exponent.bc"
+
+[[imports]]
+upstream = "testsuite/bc_exponent_results.txt"
+local = "testsuite/bc_exponent_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_log.bc"
+local = "testsuite/bc_log.bc"
+
+[[imports]]
+upstream = "testsuite/bc_log_results.txt"
+local = "testsuite/bc_log_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_misc.bc"
+local = "testsuite/bc_misc.bc"
+
+[[imports]]
+upstream = "testsuite/bc_misc1.bc"
+local = "testsuite/bc_misc1.bc"
+
+[[imports]]
+upstream = "testsuite/bc_misc1_results.txt"
+local = "testsuite/bc_misc1_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_misc2.bc"
+local = "testsuite/bc_misc2.bc"
+
+[[imports]]
+upstream = "testsuite/bc_misc2_results.txt"
+local = "testsuite/bc_misc2_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_misc_results.txt"
+local = "testsuite/bc_misc_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_modulus.bc"
+local = "testsuite/bc_modulus.bc"
+
+[[imports]]
+upstream = "testsuite/bc_modulus_results.txt"
+local = "testsuite/bc_modulus_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_multiply.bc"
+local = "testsuite/bc_multiply.bc"
+
+[[imports]]
+upstream = "testsuite/bc_multiply_results.txt"
+local = "testsuite/bc_multiply_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_numbers1.bc"
+local = "testsuite/bc_numbers1.bc"
+
+[[imports]]
+upstream = "testsuite/bc_numbers1_results.txt"
+local = "testsuite/bc_numbers1_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_numbers2.bc"
+local = "testsuite/bc_numbers2.bc"
+
+[[imports]]
+upstream = "testsuite/bc_numbers2_results.txt"
+local = "testsuite/bc_numbers2_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_pi.bc"
+local = "testsuite/bc_pi.bc"
+
+[[imports]]
+upstream = "testsuite/bc_pi_results.txt"
+local = "testsuite/bc_pi_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_power.bc"
+local = "testsuite/bc_power.bc"
+
+[[imports]]
+upstream = "testsuite/bc_power_results.txt"
+local = "testsuite/bc_power_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_references.bc"
+local = "testsuite/bc_references.bc"
+
+[[imports]]
+upstream = "testsuite/bc_references_results.txt"
+local = "testsuite/bc_references_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_sine.bc"
+local = "testsuite/bc_sine.bc"
+
+[[imports]]
+upstream = "testsuite/bc_sine_results.txt"
+local = "testsuite/bc_sine_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_sqrt.bc"
+local = "testsuite/bc_sqrt.bc"
+
+[[imports]]
+upstream = "testsuite/bc_sqrt_results.txt"
+local = "testsuite/bc_sqrt_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_strings.bc"
+local = "testsuite/bc_strings.bc"
+
+[[imports]]
+upstream = "testsuite/bc_strings_results.txt"
+local = "testsuite/bc_strings_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_subtract.bc"
+local = "testsuite/bc_subtract.bc"
+
+[[imports]]
+upstream = "testsuite/bc_subtract_results.txt"
+local = "testsuite/bc_subtract_results.txt"
+
+[[imports]]
+upstream = "testsuite/bc_vars.bc"
+local = "testsuite/bc_vars.bc"
+
+[[imports]]
+upstream = "testsuite/bc_vars_results.txt"
+local = "testsuite/bc_vars_results.txt"
+
+[[imports]]
+upstream = "testsuite/bunzip2.tests"
+local = "testsuite/bunzip2.tests"
+
+[[imports]]
+upstream = "testsuite/bunzip2/bunzip2-reads-from-standard-input"
+local = "testsuite/bunzip2/bunzip2-reads-from-standard-input"
+
+[[imports]]
+upstream = "testsuite/bunzip2/bunzip2-removes-compressed-file"
+local = "testsuite/bunzip2/bunzip2-removes-compressed-file"
+
+[[imports]]
+upstream = "testsuite/busybox.tests"
+local = "testsuite/busybox.tests"
+
+[[imports]]
+upstream = "testsuite/bz2_issue_11.bz2"
+local = "testsuite/bz2_issue_11.bz2"
+
+[[imports]]
+upstream = "testsuite/bz2_issue_12.bz2"
+local = "testsuite/bz2_issue_12.bz2"
+
+[[imports]]
+upstream = "testsuite/bzcat.tests"
+local = "testsuite/bzcat.tests"
+
+[[imports]]
+upstream = "testsuite/bzcat/bzcat-does-not-remove-compressed-file"
+local = "testsuite/bzcat/bzcat-does-not-remove-compressed-file"
+
+[[imports]]
+upstream = "testsuite/cal.tests"
+local = "testsuite/cal.tests"
+
+[[imports]]
+upstream = "testsuite/cat.tests"
+local = "testsuite/cat.tests"
+
+[[imports]]
+upstream = "testsuite/cat/cat-prints-a-file"
+local = "testsuite/cat/cat-prints-a-file"
+
+[[imports]]
+upstream = "testsuite/cat/cat-prints-a-file-and-standard-input"
+local = "testsuite/cat/cat-prints-a-file-and-standard-input"
+
+[[imports]]
+upstream = "testsuite/cmp/cmp-detects-difference"
+local = "testsuite/cmp/cmp-detects-difference"
+
+[[imports]]
+upstream = "testsuite/comm.tests"
+local = "testsuite/comm.tests"
+
+[[imports]]
+upstream = "testsuite/cp.tests"
+local = "testsuite/cp.tests"
+
+[[imports]]
+upstream = "testsuite/cp/cp-RHL-does_not_preserve-links"
+local = "testsuite/cp/cp-RHL-does_not_preserve-links"
+
+[[imports]]
+upstream = "testsuite/cp/cp-a-files-to-dir"
+local = "testsuite/cp/cp-a-files-to-dir"
+
+[[imports]]
+upstream = "testsuite/cp/cp-a-preserves-links"
+local = "testsuite/cp/cp-a-preserves-links"
+
+[[imports]]
+upstream = "testsuite/cp/cp-copies-empty-file"
+local = "testsuite/cp/cp-copies-empty-file"
+
+[[imports]]
+upstream = "testsuite/cp/cp-copies-large-file"
+local = "testsuite/cp/cp-copies-large-file"
+
+[[imports]]
+upstream = "testsuite/cp/cp-copies-small-file"
+local = "testsuite/cp/cp-copies-small-file"
+
+[[imports]]
+upstream = "testsuite/cp/cp-d-files-to-dir"
+local = "testsuite/cp/cp-d-files-to-dir"
+
+[[imports]]
+upstream = "testsuite/cp/cp-dev-file"
+local = "testsuite/cp/cp-dev-file"
+
+[[imports]]
+upstream = "testsuite/cp/cp-dir-create-dir"
+local = "testsuite/cp/cp-dir-create-dir"
+
+[[imports]]
+upstream = "testsuite/cp/cp-dir-existing-dir"
+local = "testsuite/cp/cp-dir-existing-dir"
+
+[[imports]]
+upstream = "testsuite/cp/cp-does-not-copy-unreadable-file"
+local = "testsuite/cp/cp-does-not-copy-unreadable-file"
+
+[[imports]]
+upstream = "testsuite/cp/cp-files-to-dir"
+local = "testsuite/cp/cp-files-to-dir"
+
+[[imports]]
+upstream = "testsuite/cp/cp-follows-links"
+local = "testsuite/cp/cp-follows-links"
+
+[[imports]]
+upstream = "testsuite/cp/cp-parents"
+local = "testsuite/cp/cp-parents"
+
+[[imports]]
+upstream = "testsuite/cp/cp-preserves-hard-links"
+local = "testsuite/cp/cp-preserves-hard-links"
+
+[[imports]]
+upstream = "testsuite/cp/cp-preserves-links"
+local = "testsuite/cp/cp-preserves-links"
+
+[[imports]]
+upstream = "testsuite/cp/cp-preserves-source-file"
+local = "testsuite/cp/cp-preserves-source-file"
+
+[[imports]]
+upstream = "testsuite/cpio.tests"
+local = "testsuite/cpio.tests"
+
+[[imports]]
+upstream = "testsuite/cryptpw.tests"
+local = "testsuite/cryptpw.tests"
+
+[[imports]]
+upstream = "testsuite/cut.tests"
+local = "testsuite/cut.tests"
+
+[[imports]]
+upstream = "testsuite/cut/cut-cuts-a-character"
+local = "testsuite/cut/cut-cuts-a-character"
+
+[[imports]]
+upstream = "testsuite/cut/cut-cuts-a-closed-range"
+local = "testsuite/cut/cut-cuts-a-closed-range"
+
+[[imports]]
+upstream = "testsuite/cut/cut-cuts-a-field"
+local = "testsuite/cut/cut-cuts-a-field"
+
+[[imports]]
+upstream = "testsuite/cut/cut-cuts-an-open-range"
+local = "testsuite/cut/cut-cuts-an-open-range"
+
+[[imports]]
+upstream = "testsuite/cut/cut-cuts-an-unclosed-range"
+local = "testsuite/cut/cut-cuts-an-unclosed-range"
+
+[[imports]]
+upstream = "testsuite/date/date-@-works"
+local = "testsuite/date/date-@-works"
+
+[[imports]]
+upstream = "testsuite/date/date-R-works"
+local = "testsuite/date/date-R-works"
+
+[[imports]]
+upstream = "testsuite/date/date-format-works"
+local = "testsuite/date/date-format-works"
+
+[[imports]]
+upstream = "testsuite/date/date-timezone"
+local = "testsuite/date/date-timezone"
+
+[[imports]]
+upstream = "testsuite/date/date-u-works"
+local = "testsuite/date/date-u-works"
+
+[[imports]]
+upstream = "testsuite/date/date-works"
+local = "testsuite/date/date-works"
+
+[[imports]]
+upstream = "testsuite/date/date-works-1"
+local = "testsuite/date/date-works-1"
+
+[[imports]]
+upstream = "testsuite/dc.tests"
+local = "testsuite/dc.tests"
+
+[[imports]]
+upstream = "testsuite/dc_add.dc"
+local = "testsuite/dc_add.dc"
+
+[[imports]]
+upstream = "testsuite/dc_add_results.txt"
+local = "testsuite/dc_add_results.txt"
+
+[[imports]]
+upstream = "testsuite/dc_boolean.dc"
+local = "testsuite/dc_boolean.dc"
+
+[[imports]]
+upstream = "testsuite/dc_boolean_results.txt"
+local = "testsuite/dc_boolean_results.txt"
+
+[[imports]]
+upstream = "testsuite/dc_decimal.dc"
+local = "testsuite/dc_decimal.dc"
+
+[[imports]]
+upstream = "testsuite/dc_decimal_results.txt"
+local = "testsuite/dc_decimal_results.txt"
+
+[[imports]]
+upstream = "testsuite/dc_divide.dc"
+local = "testsuite/dc_divide.dc"
+
+[[imports]]
+upstream = "testsuite/dc_divide_results.txt"
+local = "testsuite/dc_divide_results.txt"
+
+[[imports]]
+upstream = "testsuite/dc_divmod.dc"
+local = "testsuite/dc_divmod.dc"
+
+[[imports]]
+upstream = "testsuite/dc_divmod_results.txt"
+local = "testsuite/dc_divmod_results.txt"
+
+[[imports]]
+upstream = "testsuite/dc_misc.dc"
+local = "testsuite/dc_misc.dc"
+
+[[imports]]
+upstream = "testsuite/dc_misc_results.txt"
+local = "testsuite/dc_misc_results.txt"
+
+[[imports]]
+upstream = "testsuite/dc_modexp.dc"
+local = "testsuite/dc_modexp.dc"
+
+[[imports]]
+upstream = "testsuite/dc_modexp_results.txt"
+local = "testsuite/dc_modexp_results.txt"
+
+[[imports]]
+upstream = "testsuite/dc_modulus.dc"
+local = "testsuite/dc_modulus.dc"
+
+[[imports]]
+upstream = "testsuite/dc_modulus_results.txt"
+local = "testsuite/dc_modulus_results.txt"
+
+[[imports]]
+upstream = "testsuite/dc_multiply.dc"
+local = "testsuite/dc_multiply.dc"
+
+[[imports]]
+upstream = "testsuite/dc_multiply_results.txt"
+local = "testsuite/dc_multiply_results.txt"
+
+[[imports]]
+upstream = "testsuite/dc_power.dc"
+local = "testsuite/dc_power.dc"
+
+[[imports]]
+upstream = "testsuite/dc_power_results.txt"
+local = "testsuite/dc_power_results.txt"
+
+[[imports]]
+upstream = "testsuite/dc_sqrt.dc"
+local = "testsuite/dc_sqrt.dc"
+
+[[imports]]
+upstream = "testsuite/dc_sqrt_results.txt"
+local = "testsuite/dc_sqrt_results.txt"
+
+[[imports]]
+upstream = "testsuite/dc_strings.dc"
+local = "testsuite/dc_strings.dc"
+
+[[imports]]
+upstream = "testsuite/dc_strings_results.txt"
+local = "testsuite/dc_strings_results.txt"
+
+[[imports]]
+upstream = "testsuite/dc_subtract.dc"
+local = "testsuite/dc_subtract.dc"
+
+[[imports]]
+upstream = "testsuite/dc_subtract_results.txt"
+local = "testsuite/dc_subtract_results.txt"
+
+[[imports]]
+upstream = "testsuite/dcx_vars.dc"
+local = "testsuite/dcx_vars.dc"
+
+[[imports]]
+upstream = "testsuite/dcx_vars_results.txt"
+local = "testsuite/dcx_vars_results.txt"
+
+[[imports]]
+upstream = "testsuite/dd/dd-accepts-if"
+local = "testsuite/dd/dd-accepts-if"
+
+[[imports]]
+upstream = "testsuite/dd/dd-accepts-of"
+local = "testsuite/dd/dd-accepts-of"
+
+[[imports]]
+upstream = "testsuite/dd/dd-copies-from-standard-input-to-standard-output"
+local = "testsuite/dd/dd-copies-from-standard-input-to-standard-output"
+
+[[imports]]
+upstream = "testsuite/dd/dd-count-bytes"
+local = "testsuite/dd/dd-count-bytes"
+
+[[imports]]
+upstream = "testsuite/dd/dd-prints-count-to-standard-error"
+local = "testsuite/dd/dd-prints-count-to-standard-error"
+
+[[imports]]
+upstream = "testsuite/dd/dd-reports-write-errors"
+local = "testsuite/dd/dd-reports-write-errors"
+
+[[imports]]
+upstream = "testsuite/diff.tests"
+local = "testsuite/diff.tests"
+
+[[imports]]
+upstream = "testsuite/dirname/dirname-handles-absolute-path"
+local = "testsuite/dirname/dirname-handles-absolute-path"
+
+[[imports]]
+upstream = "testsuite/dirname/dirname-handles-empty-path"
+local = "testsuite/dirname/dirname-handles-empty-path"
+
+[[imports]]
+upstream = "testsuite/dirname/dirname-handles-multiple-slashes"
+local = "testsuite/dirname/dirname-handles-multiple-slashes"
+
+[[imports]]
+upstream = "testsuite/dirname/dirname-handles-relative-path"
+local = "testsuite/dirname/dirname-handles-relative-path"
+
+[[imports]]
+upstream = "testsuite/dirname/dirname-handles-root"
+local = "testsuite/dirname/dirname-handles-root"
+
+[[imports]]
+upstream = "testsuite/dirname/dirname-handles-single-component"
+local = "testsuite/dirname/dirname-handles-single-component"
+
+[[imports]]
+upstream = "testsuite/dirname/dirname-works"
+local = "testsuite/dirname/dirname-works"
+
+[[imports]]
+upstream = "testsuite/du/du-h-works"
+local = "testsuite/du/du-h-works"
+
+[[imports]]
+upstream = "testsuite/du/du-k-works"
+local = "testsuite/du/du-k-works"
+
+[[imports]]
+upstream = "testsuite/du/du-l-works"
+local = "testsuite/du/du-l-works"
+
+[[imports]]
+upstream = "testsuite/du/du-m-works"
+local = "testsuite/du/du-m-works"
+
+[[imports]]
+upstream = "testsuite/du/du-s-works"
+local = "testsuite/du/du-s-works"
+
+[[imports]]
+upstream = "testsuite/du/du-works"
+local = "testsuite/du/du-works"
+
+[[imports]]
+upstream = "testsuite/echo/echo-does-not-print-newline"
+local = "testsuite/echo/echo-does-not-print-newline"
+
+[[imports]]
+upstream = "testsuite/echo/echo-prints-argument"
+local = "testsuite/echo/echo-prints-argument"
+
+[[imports]]
+upstream = "testsuite/echo/echo-prints-arguments"
+local = "testsuite/echo/echo-prints-arguments"
+
+[[imports]]
+upstream = "testsuite/echo/echo-prints-dash"
+local = "testsuite/echo/echo-prints-dash"
+
+[[imports]]
+upstream = "testsuite/echo/echo-prints-newline"
+local = "testsuite/echo/echo-prints-newline"
+
+[[imports]]
+upstream = "testsuite/echo/echo-prints-non-opts"
+local = "testsuite/echo/echo-prints-non-opts"
+
+[[imports]]
+upstream = "testsuite/echo/echo-prints-slash-zero"
+local = "testsuite/echo/echo-prints-slash-zero"
+
+[[imports]]
+upstream = "testsuite/echo/echo-prints-slash_00041"
+local = "testsuite/echo/echo-prints-slash_00041"
+
+[[imports]]
+upstream = "testsuite/echo/echo-prints-slash_0041"
+local = "testsuite/echo/echo-prints-slash_0041"
+
+[[imports]]
+upstream = "testsuite/echo/echo-prints-slash_041"
+local = "testsuite/echo/echo-prints-slash_041"
+
+[[imports]]
+upstream = "testsuite/echo/echo-prints-slash_41"
+local = "testsuite/echo/echo-prints-slash_41"
+
+[[imports]]
+upstream = "testsuite/expand.tests"
+local = "testsuite/expand.tests"
+
+[[imports]]
+upstream = "testsuite/expr/expr-big"
+local = "testsuite/expr/expr-big"
+
+[[imports]]
+upstream = "testsuite/expr/expr-works"
+local = "testsuite/expr/expr-works"
+
+[[imports]]
+upstream = "testsuite/factor.tests"
+local = "testsuite/factor.tests"
+
+[[imports]]
+upstream = "testsuite/false/false-is-silent"
+local = "testsuite/false/false-is-silent"
+
+[[imports]]
+upstream = "testsuite/false/false-returns-failure"
+local = "testsuite/false/false-returns-failure"
+
+[[imports]]
+upstream = "testsuite/find.tests"
+local = "testsuite/find.tests"
+
+[[imports]]
+upstream = "testsuite/find/find-supports-minus-xdev"
+local = "testsuite/find/find-supports-minus-xdev"
+
+[[imports]]
+upstream = "testsuite/fold.tests"
+local = "testsuite/fold.tests"
+
+[[imports]]
+upstream = "testsuite/grep.tests"
+local = "testsuite/grep.tests"
+
+[[imports]]
+upstream = "testsuite/gunzip.tests"
+local = "testsuite/gunzip.tests"
+
+[[imports]]
+upstream = "testsuite/gunzip/gunzip-reads-from-standard-input"
+local = "testsuite/gunzip/gunzip-reads-from-standard-input"
+
+[[imports]]
+upstream = "testsuite/gzip/gzip-accepts-multiple-files"
+local = "testsuite/gzip/gzip-accepts-multiple-files"
+
+[[imports]]
+upstream = "testsuite/gzip/gzip-accepts-single-minus"
+local = "testsuite/gzip/gzip-accepts-single-minus"
+
+[[imports]]
+upstream = "testsuite/gzip/gzip-compression-levels"
+local = "testsuite/gzip/gzip-compression-levels"
+
+[[imports]]
+upstream = "testsuite/gzip/gzip-removes-original-file"
+local = "testsuite/gzip/gzip-removes-original-file"
+
+[[imports]]
+upstream = "testsuite/head.tests"
+local = "testsuite/head.tests"
+
+[[imports]]
+upstream = "testsuite/hexdump.tests"
+local = "testsuite/hexdump.tests"
+
+[[imports]]
+upstream = "testsuite/hostid/hostid-works"
+local = "testsuite/hostid/hostid-works"
+
+[[imports]]
+upstream = "testsuite/hostname/hostname-d-works"
+local = "testsuite/hostname/hostname-d-works"
+
+[[imports]]
+upstream = "testsuite/hostname/hostname-i-works"
+local = "testsuite/hostname/hostname-i-works"
+
+[[imports]]
+upstream = "testsuite/hostname/hostname-s-works"
+local = "testsuite/hostname/hostname-s-works"
+
+[[imports]]
+upstream = "testsuite/hostname/hostname-works"
+local = "testsuite/hostname/hostname-works"
+
+[[imports]]
+upstream = "testsuite/id/id-g-works"
+local = "testsuite/id/id-g-works"
+
+[[imports]]
+upstream = "testsuite/id/id-u-works"
+local = "testsuite/id/id-u-works"
+
+[[imports]]
+upstream = "testsuite/id/id-un-works"
+local = "testsuite/id/id-un-works"
+
+[[imports]]
+upstream = "testsuite/id/id-ur-works"
+local = "testsuite/id/id-ur-works"
+
+[[imports]]
+upstream = "testsuite/ln/ln-creates-hard-links"
+local = "testsuite/ln/ln-creates-hard-links"
+
+[[imports]]
+upstream = "testsuite/ln/ln-creates-soft-links"
+local = "testsuite/ln/ln-creates-soft-links"
+
+[[imports]]
+upstream = "testsuite/ln/ln-force-creates-hard-links"
+local = "testsuite/ln/ln-force-creates-hard-links"
+
+[[imports]]
+upstream = "testsuite/ln/ln-force-creates-soft-links"
+local = "testsuite/ln/ln-force-creates-soft-links"
+
+[[imports]]
+upstream = "testsuite/ln/ln-preserves-hard-links"
+local = "testsuite/ln/ln-preserves-hard-links"
+
+[[imports]]
+upstream = "testsuite/ln/ln-preserves-soft-links"
+local = "testsuite/ln/ln-preserves-soft-links"
+
+[[imports]]
+upstream = "testsuite/ls.mk_uni_tests"
+local = "testsuite/ls.mk_uni_tests"
+
+[[imports]]
+upstream = "testsuite/ls.tests"
+local = "testsuite/ls.tests"
+
+[[imports]]
+upstream = "testsuite/ls/ls-1-works"
+local = "testsuite/ls/ls-1-works"
+
+[[imports]]
+upstream = "testsuite/ls/ls-h-works"
+local = "testsuite/ls/ls-h-works"
+
+[[imports]]
+upstream = "testsuite/ls/ls-l-works"
+local = "testsuite/ls/ls-l-works"
+
+[[imports]]
+upstream = "testsuite/ls/ls-s-works"
+local = "testsuite/ls/ls-s-works"
+
+[[imports]]
+upstream = "testsuite/makedevs.device_table.txt"
+local = "testsuite/makedevs.device_table.txt"
+
+[[imports]]
+upstream = "testsuite/makedevs.tests"
+local = "testsuite/makedevs.tests"
+
+[[imports]]
+upstream = "testsuite/md5sum.tests"
+local = "testsuite/md5sum.tests"
+
+[[imports]]
+upstream = "testsuite/md5sum/md5sum-verifies-non-binary-file"
+local = "testsuite/md5sum/md5sum-verifies-non-binary-file"
+
+[[imports]]
+upstream = "testsuite/mdev.tests"
+local = "testsuite/mdev.tests"
+
+[[imports]]
+upstream = "testsuite/mkdir/mkdir-makes-a-directory"
+local = "testsuite/mkdir/mkdir-makes-a-directory"
+
+[[imports]]
+upstream = "testsuite/mkdir/mkdir-makes-parent-directories"
+local = "testsuite/mkdir/mkdir-makes-parent-directories"
+
+[[imports]]
+upstream = "testsuite/mkfs.minix.tests"
+local = "testsuite/mkfs.minix.tests"
+
+[[imports]]
+upstream = "testsuite/mount.testroot"
+local = "testsuite/mount.testroot"
+
+[[imports]]
+upstream = "testsuite/mount.tests"
+local = "testsuite/mount.tests"
+
+[[imports]]
+upstream = "testsuite/mv/mv-files-to-dir"
+local = "testsuite/mv/mv-files-to-dir"
+
+[[imports]]
+upstream = "testsuite/mv/mv-files-to-dir-2"
+local = "testsuite/mv/mv-files-to-dir-2"
+
+[[imports]]
+upstream = "testsuite/mv/mv-follows-links"
+local = "testsuite/mv/mv-follows-links"
+
+[[imports]]
+upstream = "testsuite/mv/mv-moves-empty-file"
+local = "testsuite/mv/mv-moves-empty-file"
+
+[[imports]]
+upstream = "testsuite/mv/mv-moves-file"
+local = "testsuite/mv/mv-moves-file"
+
+[[imports]]
+upstream = "testsuite/mv/mv-moves-hardlinks"
+local = "testsuite/mv/mv-moves-hardlinks"
+
+[[imports]]
+upstream = "testsuite/mv/mv-moves-large-file"
+local = "testsuite/mv/mv-moves-large-file"
+
+[[imports]]
+upstream = "testsuite/mv/mv-moves-small-file"
+local = "testsuite/mv/mv-moves-small-file"
+
+[[imports]]
+upstream = "testsuite/mv/mv-moves-symlinks"
+local = "testsuite/mv/mv-moves-symlinks"
+
+[[imports]]
+upstream = "testsuite/mv/mv-moves-unreadable-files"
+local = "testsuite/mv/mv-moves-unreadable-files"
+
+[[imports]]
+upstream = "testsuite/mv/mv-preserves-hard-links"
+local = "testsuite/mv/mv-preserves-hard-links"
+
+[[imports]]
+upstream = "testsuite/mv/mv-preserves-links"
+local = "testsuite/mv/mv-preserves-links"
+
+[[imports]]
+upstream = "testsuite/mv/mv-refuses-mv-dir-to-subdir"
+local = "testsuite/mv/mv-refuses-mv-dir-to-subdir"
+
+[[imports]]
+upstream = "testsuite/mv/mv-removes-source-file"
+local = "testsuite/mv/mv-removes-source-file"
+
+[[imports]]
+upstream = "testsuite/nl.tests"
+local = "testsuite/nl.tests"
+
+[[imports]]
+upstream = "testsuite/od.tests"
+local = "testsuite/od.tests"
+
+[[imports]]
+upstream = "testsuite/parse.tests"
+local = "testsuite/parse.tests"
+
+[[imports]]
+upstream = "testsuite/paste/paste"
+local = "testsuite/paste/paste"
+
+[[imports]]
+upstream = "testsuite/paste/paste-back-cuted-lines"
+local = "testsuite/paste/paste-back-cuted-lines"
+
+[[imports]]
+upstream = "testsuite/paste/paste-multi-stdin"
+local = "testsuite/paste/paste-multi-stdin"
+
+[[imports]]
+upstream = "testsuite/paste/paste-pairs"
+local = "testsuite/paste/paste-pairs"
+
+[[imports]]
+upstream = "testsuite/paste/paste-separate"
+local = "testsuite/paste/paste-separate"
+
+[[imports]]
+upstream = "testsuite/patch.tests"
+local = "testsuite/patch.tests"
+
+[[imports]]
+upstream = "testsuite/pidof.tests"
+local = "testsuite/pidof.tests"
+
+[[imports]]
+upstream = "testsuite/printf.tests"
+local = "testsuite/printf.tests"
+
+[[imports]]
+upstream = "testsuite/pwd/pwd-prints-working-directory"
+local = "testsuite/pwd/pwd-prints-working-directory"
+
+[[imports]]
+upstream = "testsuite/readlink.tests"
+local = "testsuite/readlink.tests"
+
+[[imports]]
+upstream = "testsuite/realpath.tests"
+local = "testsuite/realpath.tests"
+
+[[imports]]
+upstream = "testsuite/rev.tests"
+local = "testsuite/rev.tests"
+
+[[imports]]
+upstream = "testsuite/rm/rm-removes-file"
+local = "testsuite/rm/rm-removes-file"
+
+[[imports]]
+upstream = "testsuite/rmdir/rmdir-removes-parent-directories"
+local = "testsuite/rmdir/rmdir-removes-parent-directories"
+
+[[imports]]
+upstream = "testsuite/runtest"
+local = "testsuite/runtest"
+
+[[imports]]
+upstream = "testsuite/rx.tests"
+local = "testsuite/rx.tests"
+
+[[imports]]
+upstream = "testsuite/sed.tests"
+local = "testsuite/sed.tests"
+
+[[imports]]
+upstream = "testsuite/seq.tests"
+local = "testsuite/seq.tests"
+
+[[imports]]
+upstream = "testsuite/sha1sum.tests"
+local = "testsuite/sha1sum.tests"
+
+[[imports]]
+upstream = "testsuite/sha256sum.tests"
+local = "testsuite/sha256sum.tests"
+
+[[imports]]
+upstream = "testsuite/sha3sum.tests"
+local = "testsuite/sha3sum.tests"
+
+[[imports]]
+upstream = "testsuite/sha512sum.tests"
+local = "testsuite/sha512sum.tests"
+
+[[imports]]
+upstream = "testsuite/sort.tests"
+local = "testsuite/sort.tests"
+
+[[imports]]
+upstream = "testsuite/start-stop-daemon.tests"
+local = "testsuite/start-stop-daemon.tests"
+
+[[imports]]
+upstream = "testsuite/strings/strings-works-like-GNU"
+local = "testsuite/strings/strings-works-like-GNU"
+
+[[imports]]
+upstream = "testsuite/sum.tests"
+local = "testsuite/sum.tests"
+
+[[imports]]
+upstream = "testsuite/tail.tests"
+local = "testsuite/tail.tests"
+
+[[imports]]
+upstream = "testsuite/tail/tail-n-works"
+local = "testsuite/tail/tail-n-works"
+
+[[imports]]
+upstream = "testsuite/tail/tail-works"
+local = "testsuite/tail/tail-works"
+
+[[imports]]
+upstream = "testsuite/tar.tests"
+local = "testsuite/tar.tests"
+
+[[imports]]
+upstream = "testsuite/tar.utf8.tar.bz2"
+local = "testsuite/tar.utf8.tar.bz2"
+
+[[imports]]
+upstream = "testsuite/tar/tar-archives-multiple-files"
+local = "testsuite/tar/tar-archives-multiple-files"
+
+[[imports]]
+upstream = "testsuite/tar/tar-complains-about-missing-file"
+local = "testsuite/tar/tar-complains-about-missing-file"
+
+[[imports]]
+upstream = "testsuite/tar/tar-demands-at-least-one-ctx"
+local = "testsuite/tar/tar-demands-at-least-one-ctx"
+
+[[imports]]
+upstream = "testsuite/tar/tar-demands-at-most-one-ctx"
+local = "testsuite/tar/tar-demands-at-most-one-ctx"
+
+[[imports]]
+upstream = "testsuite/tar/tar-extracts-all-subdirs"
+local = "testsuite/tar/tar-extracts-all-subdirs"
+
+[[imports]]
+upstream = "testsuite/tar/tar-extracts-file"
+local = "testsuite/tar/tar-extracts-file"
+
+[[imports]]
+upstream = "testsuite/tar/tar-extracts-from-standard-input"
+local = "testsuite/tar/tar-extracts-from-standard-input"
+
+[[imports]]
+upstream = "testsuite/tar/tar-extracts-multiple-files"
+local = "testsuite/tar/tar-extracts-multiple-files"
+
+[[imports]]
+upstream = "testsuite/tar/tar-extracts-to-standard-output"
+local = "testsuite/tar/tar-extracts-to-standard-output"
+
+[[imports]]
+upstream = "testsuite/tar/tar-handles-cz-options"
+local = "testsuite/tar/tar-handles-cz-options"
+
+[[imports]]
+upstream = "testsuite/tar/tar-handles-empty-include-and-non-empty-exclude-list"
+local = "testsuite/tar/tar-handles-empty-include-and-non-empty-exclude-list"
+
+[[imports]]
+upstream = "testsuite/tar/tar-handles-exclude-and-extract-lists"
+local = "testsuite/tar/tar-handles-exclude-and-extract-lists"
+
+[[imports]]
+upstream = "testsuite/tar/tar-handles-multiple-X-options"
+local = "testsuite/tar/tar-handles-multiple-X-options"
+
+[[imports]]
+upstream = "testsuite/tar/tar-handles-nested-exclude"
+local = "testsuite/tar/tar-handles-nested-exclude"
+
+[[imports]]
+upstream = "testsuite/tar/tar_with_link_with_size"
+local = "testsuite/tar/tar_with_link_with_size"
+
+[[imports]]
+upstream = "testsuite/tar/tar_with_prefix_fields"
+local = "testsuite/tar/tar_with_prefix_fields"
+
+[[imports]]
+upstream = "testsuite/taskset.tests"
+local = "testsuite/taskset.tests"
+
+[[imports]]
+upstream = "testsuite/tee/tee-appends-input"
+local = "testsuite/tee/tee-appends-input"
+
+[[imports]]
+upstream = "testsuite/tee/tee-tees-input"
+local = "testsuite/tee/tee-tees-input"
+
+[[imports]]
+upstream = "testsuite/test.tests"
+local = "testsuite/test.tests"
+
+[[imports]]
+upstream = "testsuite/testing.sh"
+local = "testsuite/testing.sh"
+
+[[imports]]
+upstream = "testsuite/time.tests"
+local = "testsuite/time.tests"
+
+[[imports]]
+upstream = "testsuite/touch/touch-creates-file"
+local = "testsuite/touch/touch-creates-file"
+
+[[imports]]
+upstream = "testsuite/touch/touch-does-not-create-file"
+local = "testsuite/touch/touch-does-not-create-file"
+
+[[imports]]
+upstream = "testsuite/touch/touch-touches-files-after-non-existent-file"
+local = "testsuite/touch/touch-touches-files-after-non-existent-file"
+
+[[imports]]
+upstream = "testsuite/tr.tests"
+local = "testsuite/tr.tests"
+
+[[imports]]
+upstream = "testsuite/tr/tr-d-alnum-works"
+local = "testsuite/tr/tr-d-alnum-works"
+
+[[imports]]
+upstream = "testsuite/tr/tr-d-works"
+local = "testsuite/tr/tr-d-works"
+
+[[imports]]
+upstream = "testsuite/tr/tr-non-gnu"
+local = "testsuite/tr/tr-non-gnu"
+
+[[imports]]
+upstream = "testsuite/tr/tr-rejects-wrong-class"
+local = "testsuite/tr/tr-rejects-wrong-class"
+
+[[imports]]
+upstream = "testsuite/tr/tr-works"
+local = "testsuite/tr/tr-works"
+
+[[imports]]
+upstream = "testsuite/tree.tests"
+local = "testsuite/tree.tests"
+
+[[imports]]
+upstream = "testsuite/true/true-is-silent"
+local = "testsuite/true/true-is-silent"
+
+[[imports]]
+upstream = "testsuite/true/true-returns-success"
+local = "testsuite/true/true-returns-success"
+
+[[imports]]
+upstream = "testsuite/tsort.tests"
+local = "testsuite/tsort.tests"
+
+[[imports]]
+upstream = "testsuite/umlwrapper.sh"
+local = "testsuite/umlwrapper.sh"
+
+[[imports]]
+upstream = "testsuite/uncompress.tests"
+local = "testsuite/uncompress.tests"
+
+[[imports]]
+upstream = "testsuite/unexpand.tests"
+local = "testsuite/unexpand.tests"
+
+[[imports]]
+upstream = "testsuite/uniq.tests"
+local = "testsuite/uniq.tests"
+
+[[imports]]
+upstream = "testsuite/unlzma.tests"
+local = "testsuite/unlzma.tests"
+
+[[imports]]
+upstream = "testsuite/unlzma_issue_1.lzma"
+local = "testsuite/unlzma_issue_1.lzma"
+
+[[imports]]
+upstream = "testsuite/unlzma_issue_2.lzma"
+local = "testsuite/unlzma_issue_2.lzma"
+
+[[imports]]
+upstream = "testsuite/unlzma_issue_3.lzma"
+local = "testsuite/unlzma_issue_3.lzma"
+
+[[imports]]
+upstream = "testsuite/unzip.tests"
+local = "testsuite/unzip.tests"
+
+[[imports]]
+upstream = "testsuite/unzip_bad_lzma_1.zip"
+local = "testsuite/unzip_bad_lzma_1.zip"
+
+[[imports]]
+upstream = "testsuite/unzip_bad_lzma_2.zip"
+local = "testsuite/unzip_bad_lzma_2.zip"
+
+[[imports]]
+upstream = "testsuite/uptime/uptime-works"
+local = "testsuite/uptime/uptime-works"
+
+[[imports]]
+upstream = "testsuite/uuencode.tests"
+local = "testsuite/uuencode.tests"
+
+[[imports]]
+upstream = "testsuite/wc/wc-counts-all"
+local = "testsuite/wc/wc-counts-all"
+
+[[imports]]
+upstream = "testsuite/wc/wc-counts-characters"
+local = "testsuite/wc/wc-counts-characters"
+
+[[imports]]
+upstream = "testsuite/wc/wc-counts-lines"
+local = "testsuite/wc/wc-counts-lines"
+
+[[imports]]
+upstream = "testsuite/wc/wc-counts-words"
+local = "testsuite/wc/wc-counts-words"
+
+[[imports]]
+upstream = "testsuite/wc/wc-prints-longest-line-length"
+local = "testsuite/wc/wc-prints-longest-line-length"
+
+[[imports]]
+upstream = "testsuite/wget/wget--O-overrides--P"
+local = "testsuite/wget/wget--O-overrides--P"
+
+[[imports]]
+upstream = "testsuite/wget/wget-handles-empty-path"
+local = "testsuite/wget/wget-handles-empty-path"
+
+[[imports]]
+upstream = "testsuite/wget/wget-retrieves-google-index"
+local = "testsuite/wget/wget-retrieves-google-index"
+
+[[imports]]
+upstream = "testsuite/wget/wget-supports--P"
+local = "testsuite/wget/wget-supports--P"
+
+[[imports]]
+upstream = "testsuite/which/which-uses-default-path"
+local = "testsuite/which/which-uses-default-path"
+
+[[imports]]
+upstream = "testsuite/xargs.tests"
+local = "testsuite/xargs.tests"
+
+[[imports]]
+upstream = "testsuite/xargs/xargs-works"
+local = "testsuite/xargs/xargs-works"
+
+[[imports]]
+upstream = "testsuite/xxd.tests"
+local = "testsuite/xxd.tests"

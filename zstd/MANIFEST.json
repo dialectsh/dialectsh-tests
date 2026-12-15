@@ -1,0 +1,732 @@
+{
+  "LICENSE": {
+    "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/.gitignore": {
+    "sha256": "f42bcefeff01e9353596fef6620223c100ada91eba44abd59319efbc79736d45",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/README.md": {
+    "sha256": "0ca32c118270c05bea678101010555f42fccd20d2f2d38f45aa52d1dedeb11dc",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/args.sh": {
+    "sha256": "7b1798969ef1c54bfaaeca2f0a0687a83bf04dd9b5c1bfd36cfb0be7bd42084d",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/args.sh.exit": {
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/args.sh.stderr.glob": {
+    "sha256": "b200e84ece37d3dddc2c298c8da26bbc8c8328d06573507fa3a7f1d2f52b30d2",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/bench-decompress-multiple.sh": {
+    "sha256": "939efaa19e295813785ca5197978476f701473a0fac663de1590b25541c22b97",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/end-of-options.sh": {
+    "sha256": "b0f1912b921dba52c0ca69b8189d4a1f0588f81a2b9a18926373df610588782e",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/help.sh": {
+    "sha256": "350047e5420c5cfda8003c10640123177b000a7947b1db2ffc1a4b2356420dae",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/help.sh.stdout.glob": {
+    "sha256": "8bbea094f3a7bf6bc40e40accbc292a906b4123ec1ef01923560608ceb56ba07",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/list-short-skippable.sh": {
+    "sha256": "b5a36f401ed5799972c515ba58d4783ee39b38a65b75b60d4b7243d150bb88c9",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/memlimit.sh": {
+    "sha256": "1dae1170d7873bdcf21977aec51bf722700d16698a258684599a15997003420c",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/memlimit.sh.stderr.exact": {
+    "sha256": "5e55b6716aa19eae5d242b93aaed86f44f0e1999cf9ad274c0aa37c640c73f97",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/memlimit.sh.stdout.exact": {
+    "sha256": "38e4813e5f25036c0269d0982f5f94b0ee3f976f02e659e496e71a6072d34054",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/memlimit_alias.sh": {
+    "sha256": "8562cdb56eaa0f32d5565137a888e5fd1877a7eda9d3106cb05b242fc4e2a096",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/memlimit_alias.sh.stderr.exact": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/memlimit_alias.sh.stdout.exact": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/output_dir.sh": {
+    "sha256": "10b5cff906994f7e65ef1f5336677bebccf0ff92a25dfa51e6d0518f2b281c18",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/output_dir.sh.stderr.exact": {
+    "sha256": "d60edc041e9b922b2f319f106c7a83ba4af08052fcaa15ef90540212deb607b5",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/output_dir.sh.stdout.exact": {
+    "sha256": "59306a98e0852690abf9e06a57c839c85eae9105a3eb381f2285335b12818a50",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/output_dir_collision.sh": {
+    "sha256": "c2b561683f1f29a22a81de898e328aadd33cb7e39b9668ca1d241e5b1b9e9167",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/output_dir_collision.sh.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/output_dir_collision.sh.stderr.glob": {
+    "sha256": "15af99943d1843a3bd89f4d374b4e0fb76303fc52c0a7068ff5045c461bd42ed",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/version.sh": {
+    "sha256": "4fb4f09077853e433d0a2fb615f634f8f572f2c230d4e8769d542d5e30c07be8",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/basic/version.sh.stdout.glob": {
+    "sha256": "36b3f89d01794fb0963147bfce7051522bd683c8973a1f909a543737848a0e66",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/bin/cmp_size": {
+    "sha256": "268085ccb917a9a8eddb396313af7ce840d56bcbeeaff09deb417d48101e3bf2",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/bin/datagen": {
+    "sha256": "627d36e327fb58a5c61591c6c280254140d627e14ee69d519e51e6d956f8f242",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/bin/die": {
+    "sha256": "9a708a9687a82a076469a8332ec5af55810201102b8f27b9b79ad8b48849fff8",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/bin/println": {
+    "sha256": "71de438cd1dbf49ac5f6e3f1294ce54e3d20240a8353afaf1a42e6fe10c7d963",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/bin/unzstd": {
+    "sha256": "242daddb4ed79680ac790d9f9c01ca43c8fc3a16f1af137f7cb090c086988782",
+    "target": "zstd",
+    "type": "symlink"
+  },
+  "cli-tests/bin/zstd": {
+    "sha256": "808cc561268e42dd3ca2dcb1f39874661e19a568cc05374a1bff3d9d440e5022",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/bin/zstdcat": {
+    "sha256": "242daddb4ed79680ac790d9f9c01ca43c8fc3a16f1af137f7cb090c086988782",
+    "target": "zstd",
+    "type": "symlink"
+  },
+  "cli-tests/bin/zstdgrep": {
+    "sha256": "09b99f30d50191f71968eed60313adc6a9cdadf68f1a0aa46914f77e01ae045a",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/bin/zstdless": {
+    "sha256": "226120f3a420f6e8fed7bb0db62cb94227e8dde2f7fdcd9a2a2fa65ab4c2864c",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/cltools/setup": {
+    "sha256": "cd1805847d68e6b20f4a173eaad3fb46ae2d074d7145a0405e60720364f1c1a7",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/cltools/zstdgrep-multiple-files.sh": {
+    "sha256": "1d7fc6e87af65e3d4946f7ff293af8cee55d1505061d7ac30232c0561e0e7aad",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/cltools/zstdgrep-multiple-files.sh.stderr.exact": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/cltools/zstdgrep-multiple-files.sh.stdout.exact": {
+    "sha256": "e6bcf19d907ce901872b4d398affc715dabbbaaef82f62d3b0f4c76eb2689f09",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/cltools/zstdgrep.sh": {
+    "sha256": "53030829d5d1f68642846651a05f096d07f8c6903136d906cc30bac88ce6803f",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/cltools/zstdgrep.sh.exit": {
+    "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/cltools/zstdgrep.sh.stderr.exact": {
+    "sha256": "f720b29b8bef2d7a84b3a78d797a331cd2752480b8097b34c555fe577ec47339",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/cltools/zstdgrep.sh.stdout.glob": {
+    "sha256": "00ffef682497e792520e28f90ddcd2e01d9f2b2329099febc6bdf4e5f20feb45",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/cltools/zstdless.sh": {
+    "sha256": "5861da963c6e180747f7d8212a022572e46b388694a5e26747d39432202a5f70",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/cltools/zstdless.sh.stderr.exact": {
+    "sha256": "4d5a2857f64646c9035647650268d51596d994dd0aba8947088b6fe03357c5c1",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/cltools/zstdless.sh.stdout.glob": {
+    "sha256": "38bb4fe52c3d90d63a21438e86ce6b3c377ff3e1b96285674f0f3adf00769cb4",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/common/format.sh": {
+    "sha256": "12ab3ede5a24459e944eb76a3878ae916b200f4be05aea7a631bab2e0517c19f",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/common/mtime.sh": {
+    "sha256": "965c9dce94c55a57cf7de028f5d19fb0de0c1ba6118cb1f4dbd43d7c57e62dcf",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/common/parent-race.c": {
+    "sha256": "3440b56ab9c1dd9413039b778c15efeffca3f6ecd78981b6244e7fe29d3151c5",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/common/permissions.sh": {
+    "sha256": "271cf278133329411669842b43b0873c829806eb292ad291da48ba8df0aba273",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/common/platform.sh": {
+    "sha256": "a5b07304115fc9fbb9acce8534c46095b4b3fabdaea1df48a18a46063a5d9436",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/common/source-identity.c": {
+    "sha256": "ec060a0fe758fd58702ad28e343257913ed7f56d79cf93361107633265fac17d",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/adapt.sh": {
+    "sha256": "1128759b9cabce83608309636a33f1300abd5e86737a3585d319548f964c0786",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/basic.sh": {
+    "sha256": "a7860bb84104604256eceae1a50b567c0574d24b2609f559711330db9db7849b",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/compress-literals.sh": {
+    "sha256": "57d314c5ae156b89c3476c91ac15d33458ae387030ed2e1b4daa76b6c0981c2f",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/format.sh": {
+    "sha256": "02d094da794aee3d94e19b63d662a35c44fd2c50a4d5de7a114f661b62c6b78d",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/golden.sh": {
+    "sha256": "e47f55225ce6412a80adb623722207337905dc7751061f74601d53dc1ca0ef85",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/gzip-compat.sh": {
+    "sha256": "7cd384bb46512db25f68cbf2562a9851e0833ef3b92935aac4a2c4261e3d7af1",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/levels.sh": {
+    "sha256": "b3529c7ddb77a1ed5663d9b85c242912ae1325c67ccf97bcf486ef151e220297",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/levels.sh.stderr.exact": {
+    "sha256": "bc790403419e64c8b9f7627ebd18f0ae4e0d6e84c1745389b23e152c21dc5dfe",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/long-distance-matcher.sh": {
+    "sha256": "810e7389f8f366e75e5d70112887adeed78b3bf502f8810d3c354fc606dd6c2f",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/mt-stream-size.sh": {
+    "sha256": "dfff678dcdf48049bf4d9804adb08e12cfdad855108c42af1543e812483f99de",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/mt-stream-size.sh.stdout.exact": {
+    "sha256": "9397f0027ad56e251a8bc2ab3b3291e8d7b89b70aefa9f8a000a80d21a383828",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/multi-threaded.sh": {
+    "sha256": "c1e8663aae114ce9ccdaeac4edaae099efc1c3f80d55423e3fce44d22d89ec92",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/multi-threaded.sh.stderr.exact": {
+    "sha256": "cf5da49668832e874adb2bf76d223a135b60dd0ba4e6f2e7abc926f6d0cd2189",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/multiple-files.sh": {
+    "sha256": "770f21bf61416f8ed50dcb39838d2f4d43e11156121fa669c963879f89ef4a0d",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/multiple-files.sh.stdout.exact": {
+    "sha256": "270d7eb5a1ed6828fad0add0089cc3ec5b0d17ad9bb6ec8c715d565f7dadc082",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/patch-from.sh": {
+    "sha256": "08bc697221526325e42815bb4918d7fd6d6d5eedd38873cd25e54cf25a89c7b4",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/row-match-finder.sh": {
+    "sha256": "cbedbb90d50ca5a15bd307f9c27eb4cf08439fca939f1f0b650495b4dfc91649",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/setup": {
+    "sha256": "e76ef9e918d0c388f64cbb041c53e39daf516fb5387036d2f9e4c3cdfee5036c",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/stream-size.sh": {
+    "sha256": "42f287cec6ec63dc45e6ab7b103789efeb37f2670e69acbdc745d2367f36bf4a",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/verbose-wlog.sh": {
+    "sha256": "a5ae963f8d495866a5e2762386950fcec51f93e6d2278d204161cf0321dd033f",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/verbose-wlog.sh.stderr.glob": {
+    "sha256": "a1f6fe5e79fa63f7854306396dfdf36d78302988a670132b5da16459d32c5a42",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/verbose-wlog.sh.stdout.glob": {
+    "sha256": "a839f17f5e21ca6b32f98711a5eaedad9ce4bbdf72296ab8aed97c6b0b07c374",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/window-resize.sh": {
+    "sha256": "3d22c5c9fab64ea60e3b70fc596000bcf600fa0779a502779c867d980b5ee1c6",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/window-resize.sh.stderr.ignore": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/compression/window-resize.sh.stdout.glob": {
+    "sha256": "eff71becbde28294f7b8643e91c2b4c420ab609264193ae9447e5659610c9708",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/decompression/detectErrors.sh": {
+    "sha256": "c383c50ac6212946f43c83cd191482059ae5a68988e4df8d59cdb6e248f9e7af",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/decompression/golden.sh": {
+    "sha256": "005f48c9b6ca92ff71f732feea8da99396c100f29cfc24a9f5538ee3dd9f4074",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/decompression/pass-through.sh": {
+    "sha256": "02f2dcf364d2d37ecc21487ea7370a12053c08dfa77032457a84f315ee9b1967",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/decompression/pass-through.sh.stderr.exact": {
+    "sha256": "f94ad09d7717bea6bfda5e9cae4c560b6c5b23a08a577a2704d068e791b010f7",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/decompression/pass-through.sh.stdout.exact": {
+    "sha256": "b4de28182de7593dcf2be3dc0a9ed880e9c8e5c9db28b280fd31bb3a6c32b201",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/decompression/skippable-overlap.sh": {
+    "sha256": "988f5f202d261e8bd928aa7d8a419b9242c860710cde3cd5a1ef47cccf475986",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/decompression/skippable-overlap.sh.stderr.exact": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/decompression/skippable-overlap.sh.stdout.exact": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/determinism/basic.sh": {
+    "sha256": "962a87143ed673eb26c916a870e1d3d9eb860163b663323d43cb71f1c4f5453b",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/determinism/basic.sh.stderr.exact": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/determinism/basic.sh.stdout.exact": {
+    "sha256": "c70173b8ae4fa1d40f76bd2d3725e58be8922bce4f8dff7e08d765a556c81c7e",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/determinism/multithread.sh": {
+    "sha256": "0090823f23e0f79e9103fb6d5cd17af00a6f703e572d2c650903f968fd6b7d97",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/determinism/multithread.sh.stderr.exact": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/determinism/multithread.sh.stdout.exact": {
+    "sha256": "5bb4e80e428c5d9fa36cd24ddb86f3738b49c97243642790536c939fa8549575",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/determinism/reuse.sh": {
+    "sha256": "42a8753ba79ffdff0554dd2e6ae3834603d2b7c938a00a0f693e307d0178dea6",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/determinism/reuse.sh.stderr.exact": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/determinism/reuse.sh.stdout.exact": {
+    "sha256": "7b2f6e3907ede44ab3842763251172da28d1be44d8b393b40d88f5c298412fb1",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/determinism/setup": {
+    "sha256": "b70aea069af7fc34bb5432eb386f6666a1eeabefb472014f1667146e60aab8b2",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/determinism/setup_once": {
+    "sha256": "04431301020101622ef284c27c7223d134f659d82b8d8de807fb49da5a473de3",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/dict-builder/empty-input.sh": {
+    "sha256": "76ce8fbf10f89ab035de0b73d396394e10ea200c002ec818ee7a3e86e6e0ca78",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/dict-builder/empty-input.sh.stderr.exact": {
+    "sha256": "b9998971ffc9b94191b2d33acf39aeb9a20d65fde6d66ad508ebe496567de930",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/dict-builder/no-inputs.sh": {
+    "sha256": "ff69faa0ff1ea3ccaebe4afbd74c3a19bac634a97d9de40f21b45067bcc006aa",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/dict-builder/no-inputs.sh.exit": {
+    "sha256": "9a92adbc0cee38ef658c71ce1b1bf8c65668f166bfb213644c895ccb1ad07a25",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/dict-builder/no-inputs.sh.stderr.exact": {
+    "sha256": "73272d6c75e6b86ec699ab41b5df5c7894acd8653cb5f8201c9cda0e53389d0b",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/dict-builder/sample-count-overflow.sh": {
+    "sha256": "40503639fa98fea991a4429b1ed95dc698a716c1ad0e752cd66dcf2d8118dab6",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/dictionaries/dictionary-mismatch.sh": {
+    "sha256": "d04b24296045fb3f292ee641b2dfb8f83d6b4cedfa124a152f9652f9528bbeb7",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/dictionaries/dictionary-mismatch.sh.stderr.exact": {
+    "sha256": "64caf09d5b9b432708e1f57ab627af6eea5ef764185a5c630460a72a8b7c9910",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/dictionaries/golden.sh": {
+    "sha256": "aedcba193dbfe953fa0623af988bddfe6a07966a3c5f6b8f8d65beedcb1a6295",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/dictionaries/setup": {
+    "sha256": "0fe12888d0677bb895020e09e3b73e0d9b50456a4259e17df89ffb6b9ee9d2ab",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/dictionaries/setup_once": {
+    "sha256": "a993188a54c7d6c5d15ba65ae9e5cac269a956cd1b132e4edfe4836e7af4a393",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/concat-parent-race.sh": {
+    "sha256": "559d674bfc149a93506295696081e7488b609eff2b001f6636043826042d1f10",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/create-parent-race.sh": {
+    "sha256": "5960500ba7d4434af9112d43e88a34523f79867437c8654f5c0d29e6e5b7a350",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/directory-fd-lifetime.sh": {
+    "sha256": "a566bc25dcc14d9ce7997a9bbf85039260ae3e469f1df90fbc46c5a15fa68c32",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/directory-mirror.sh": {
+    "sha256": "b0113f84e7174d12e153819e4e11ff3b2f98629ca2907c71822776e7823d3566",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/directory-mirror.sh.stderr.exact": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/directory-mirror.sh.stdout.exact": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/dst-rm-parent-race.sh": {
+    "sha256": "fd40cfedff8e54a4ecad83b49d7607dec59dfbd04eb17107e98827d9dd8e0e03",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/mtime-parent-race.sh": {
+    "sha256": "0785761e3da32fdd788a2e326d5e11a1b4a0d514aa3dd04255f7dbb4dab60b08",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/same-file-parent-race.sh": {
+    "sha256": "d9c7838917013e5c7d43ef3a7f75320a6ffabf463a2d516d6914e338f13b9e14",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/search-only-parent-race.sh": {
+    "sha256": "a95e317c6d1abe1ec774883b5698ad34235c5984ef8207eb853ac54199b9c5c1",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/sigint-parent-race.sh": {
+    "sha256": "7114a960f5cd6be7c062a70498f79788f6fb5f31d9051ded6ab11d7373a94f1a",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/source-identity.sh": {
+    "sha256": "158bc8fccf3f033cc4a82a42f2cf0dd2ceb211ededc97d34c20a5a96c25ee125",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/source-rm-parent-race.sh": {
+    "sha256": "400c23d83f4603ff6c2e1a3fb415cc79aed458d3298df00154aea5fa75d37f08",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-handling/source-size-parent-race.sh": {
+    "sha256": "e98d8ee2838c4458408267e64e291ae82567dc4e7a6152f4d2fd3c2689fccda9",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/compress-file-to-dir-without-write-perm.sh": {
+    "sha256": "fe0b436ed1a3b6f855eadd505cbd5f16c864485ec1da394104f94194aff5359b",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/compress-file-to-dir-without-write-perm.sh.stderr.glob": {
+    "sha256": "4d097b65b32b19b5ff516f1ccd8b474604d9b0cdbc10989c6d65315f06139ae0",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/compress-file-to-file.sh": {
+    "sha256": "c6af5bda4a1c243f7c7a1c3037b5cd82f6af26d0eddf4e9a3567f949030bbde5",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/compress-file-to-file.sh.stderr.glob": {
+    "sha256": "786120d0aa2cf737e886f7bd554c35591fbc8dbf5210f0fef21eb8c2e9e35c76",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/compress-file-to-stdout.sh": {
+    "sha256": "2e074b5662d2437d1fb1474258bb5508d89e403c1aef0030a9e4c0b36a04a6fd",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/compress-file-to-stdout.sh.stderr.glob": {
+    "sha256": "b77ac5c4bdf9214112ce209bff499acf646de9118fdbdce31e0a8cd7be4a2cf5",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/compress-stdin-to-file.sh": {
+    "sha256": "2802b83b36bc7b120b130aad5a379d77d85c31bcfa726fbc2caf9d1e86c44d30",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/compress-stdin-to-file.sh.stderr.glob": {
+    "sha256": "50101ae474d3a4ec965b4a5538312c0886396a2673179d508f5587758d75ee6c",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/compress-stdin-to-stdout.sh": {
+    "sha256": "99f1714b60d84519ae9c4e76dc07de9d1fcd311c1ae7e31660c93f5b30bb69bf",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/compress-stdin-to-stdout.sh.stderr.exact": {
+    "sha256": "23359a4ae5bf3baf70deb2b08e94b0fbc8d5d9d271ce9508937693ee9fdd5b63",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/decompress-file-to-file.sh": {
+    "sha256": "9334198dc3c723ae0cc74727234b9ae8b6393d8ee511226327bbc26d406aba28",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/decompress-file-to-file.sh.stderr.glob": {
+    "sha256": "18056e7a0bb4529b54ae418a58465e656d33d68336e43817dc301bee0f5a4ef9",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/decompress-file-to-stdout.sh": {
+    "sha256": "604b49d3a4bc5b398bdfa99def145dab4f6679a3298203195135fe1b82436d74",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/decompress-file-to-stdout.sh.stderr.glob": {
+    "sha256": "dc9ce51093606d62e8be0734367443e261562b55ae2b8d169a35455b3ee4047a",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/decompress-stdin-to-file.sh": {
+    "sha256": "b4669283eaa61a1d53b6b986ea51d7ffef286800268beaa54a1e6b5684c7f509",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/decompress-stdin-to-file.sh.stderr.glob": {
+    "sha256": "b319c8ac9ee4041bca1625d0213fbd0e50b230c08120d0cc63fd4dbec52b9388",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/decompress-stdin-to-stdout.sh": {
+    "sha256": "845b4e54b82afed06b286e73c7a245cda4a9a4b12f0e7fb66aaaee0a5893e030",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/file-stat/decompress-stdin-to-stdout.sh.stderr.exact": {
+    "sha256": "12c31b869259aa8e2a60299a5a22d51474c70eb4aee077883e4dc8e85cdb2db4",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/progress/no-progress.sh": {
+    "sha256": "7f39fea1368298a7e76f7428cdc32026d46216001d88c27efee227fc9fd8a28d",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/progress/no-progress.sh.stderr.glob": {
+    "sha256": "90356248bfaaaa30f469a7f84b7a60180b18a77742260998785adade059ed81d",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/progress/progress.sh": {
+    "sha256": "24536be7a65b9f32c3d1d420b6412ec194c59b75a9b09848ed1252a29cfd2dac",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/progress/progress.sh.stderr.glob": {
+    "sha256": "3eaa41132abe3d7b0e0fea4bd55ca849cf10c5038edfb072b9eddb00a5fc3eea",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/run.py": {
+    "sha256": "cf1c997ae214246cf3539c735ff5df61dcdca5cb31fe470c37cfde6ea25eef3b",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/zstd-symlinks/setup": {
+    "sha256": "7e36e85b48a98384db28a1b786381e288a444b55f811ab958fd10fb18810cbb3",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/zstd-symlinks/zstdcat.sh": {
+    "sha256": "641c039061f4bd02e6ae68b4954359043af2265e11e1e1965e781ad1ebfcbe5c",
+    "target": "",
+    "type": "file"
+  },
+  "cli-tests/zstd-symlinks/zstdcat.sh.stdout.exact": {
+    "sha256": "93ba32740ec5b73cd3ebc287f2102d31a86dabe291f4d5f80be19f523156c113",
+    "target": "",
+    "type": "file"
+  }
+}

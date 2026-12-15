@@ -1,0 +1,671 @@
+# SPDX-License-Identifier: MIT
+name = "zstd-build"
+upstream_git = "https://github.com/facebook/zstd"
+url = "https://codeload.github.com/facebook/zstd/tar.gz/f8745da6ff1ad1e7bab384bd1f9d742439278e99"
+sha256 = "4b0bd1f0cfb25e61b9103c35f27395530ff5b4c0d2513a00fd745849e85ea52c"
+ref = "v1.5.7"
+commit = "f8745da6ff1ad1e7bab384bd1f9d742439278e99"
+commit_date = "2025-02-19T00:04:24Z"
+license = "BSD-3-Clause AND BSD-2-Clause"
+imported = "2026-12-11"
+license_files = ["LICENSE", "COPYING"]
+excluded = ["Only build inputs, test helper C files needed by CMake, and licence documents are selected; unrelated contrib, CI, docs and tests are omitted."]
+patches = []
+harnesses = ["harness/make/real.sh", "harness/ninja/real.sh", "harness/adapters.py"]
+notes = "Imported for formerly untracked suite or real-build dependency."
+
+[[imports]]
+upstream = "COPYING"
+local = "COPYING"
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "Makefile"
+local = "Makefile"
+
+[[imports]]
+upstream = "README.md"
+local = "README.md"
+
+[[imports]]
+upstream = "build/cmake/.gitignore"
+local = "build/cmake/.gitignore"
+
+[[imports]]
+upstream = "build/cmake/CMakeLists.txt"
+local = "build/cmake/CMakeLists.txt"
+
+[[imports]]
+upstream = "build/cmake/CMakeModules/AddZstdCompilationFlags.cmake"
+local = "build/cmake/CMakeModules/AddZstdCompilationFlags.cmake"
+
+[[imports]]
+upstream = "build/cmake/CMakeModules/FindLibLZ4.cmake"
+local = "build/cmake/CMakeModules/FindLibLZ4.cmake"
+
+[[imports]]
+upstream = "build/cmake/CMakeModules/GetZstdLibraryVersion.cmake"
+local = "build/cmake/CMakeModules/GetZstdLibraryVersion.cmake"
+
+[[imports]]
+upstream = "build/cmake/CMakeModules/JoinPaths.cmake"
+local = "build/cmake/CMakeModules/JoinPaths.cmake"
+
+[[imports]]
+upstream = "build/cmake/README.md"
+local = "build/cmake/README.md"
+
+[[imports]]
+upstream = "build/cmake/contrib/CMakeLists.txt"
+local = "build/cmake/contrib/CMakeLists.txt"
+
+[[imports]]
+upstream = "build/cmake/contrib/gen_html/CMakeLists.txt"
+local = "build/cmake/contrib/gen_html/CMakeLists.txt"
+
+[[imports]]
+upstream = "build/cmake/contrib/pzstd/CMakeLists.txt"
+local = "build/cmake/contrib/pzstd/CMakeLists.txt"
+
+[[imports]]
+upstream = "build/cmake/lib/.gitignore"
+local = "build/cmake/lib/.gitignore"
+
+[[imports]]
+upstream = "build/cmake/lib/CMakeLists.txt"
+local = "build/cmake/lib/CMakeLists.txt"
+
+[[imports]]
+upstream = "build/cmake/lib/cmake_uninstall.cmake.in"
+local = "build/cmake/lib/cmake_uninstall.cmake.in"
+
+[[imports]]
+upstream = "build/cmake/programs/.gitignore"
+local = "build/cmake/programs/.gitignore"
+
+[[imports]]
+upstream = "build/cmake/programs/CMakeLists.txt"
+local = "build/cmake/programs/CMakeLists.txt"
+
+[[imports]]
+upstream = "build/cmake/tests/.gitignore"
+local = "build/cmake/tests/.gitignore"
+
+[[imports]]
+upstream = "build/cmake/tests/CMakeLists.txt"
+local = "build/cmake/tests/CMakeLists.txt"
+
+[[imports]]
+upstream = "build/cmake/zstdConfig.cmake.in"
+local = "build/cmake/zstdConfig.cmake.in"
+
+[[imports]]
+upstream = "lib/.gitignore"
+local = "lib/.gitignore"
+
+[[imports]]
+upstream = "lib/BUCK"
+local = "lib/BUCK"
+
+[[imports]]
+upstream = "lib/Makefile"
+local = "lib/Makefile"
+
+[[imports]]
+upstream = "lib/README.md"
+local = "lib/README.md"
+
+[[imports]]
+upstream = "lib/common/allocations.h"
+local = "lib/common/allocations.h"
+
+[[imports]]
+upstream = "lib/common/bits.h"
+local = "lib/common/bits.h"
+
+[[imports]]
+upstream = "lib/common/bitstream.h"
+local = "lib/common/bitstream.h"
+
+[[imports]]
+upstream = "lib/common/compiler.h"
+local = "lib/common/compiler.h"
+
+[[imports]]
+upstream = "lib/common/cpu.h"
+local = "lib/common/cpu.h"
+
+[[imports]]
+upstream = "lib/common/debug.c"
+local = "lib/common/debug.c"
+
+[[imports]]
+upstream = "lib/common/debug.h"
+local = "lib/common/debug.h"
+
+[[imports]]
+upstream = "lib/common/entropy_common.c"
+local = "lib/common/entropy_common.c"
+
+[[imports]]
+upstream = "lib/common/error_private.c"
+local = "lib/common/error_private.c"
+
+[[imports]]
+upstream = "lib/common/error_private.h"
+local = "lib/common/error_private.h"
+
+[[imports]]
+upstream = "lib/common/fse.h"
+local = "lib/common/fse.h"
+
+[[imports]]
+upstream = "lib/common/fse_decompress.c"
+local = "lib/common/fse_decompress.c"
+
+[[imports]]
+upstream = "lib/common/huf.h"
+local = "lib/common/huf.h"
+
+[[imports]]
+upstream = "lib/common/mem.h"
+local = "lib/common/mem.h"
+
+[[imports]]
+upstream = "lib/common/pool.c"
+local = "lib/common/pool.c"
+
+[[imports]]
+upstream = "lib/common/pool.h"
+local = "lib/common/pool.h"
+
+[[imports]]
+upstream = "lib/common/portability_macros.h"
+local = "lib/common/portability_macros.h"
+
+[[imports]]
+upstream = "lib/common/threading.c"
+local = "lib/common/threading.c"
+
+[[imports]]
+upstream = "lib/common/threading.h"
+local = "lib/common/threading.h"
+
+[[imports]]
+upstream = "lib/common/xxhash.c"
+local = "lib/common/xxhash.c"
+
+[[imports]]
+upstream = "lib/common/xxhash.h"
+local = "lib/common/xxhash.h"
+
+[[imports]]
+upstream = "lib/common/zstd_common.c"
+local = "lib/common/zstd_common.c"
+
+[[imports]]
+upstream = "lib/common/zstd_deps.h"
+local = "lib/common/zstd_deps.h"
+
+[[imports]]
+upstream = "lib/common/zstd_internal.h"
+local = "lib/common/zstd_internal.h"
+
+[[imports]]
+upstream = "lib/common/zstd_trace.h"
+local = "lib/common/zstd_trace.h"
+
+[[imports]]
+upstream = "lib/compress/clevels.h"
+local = "lib/compress/clevels.h"
+
+[[imports]]
+upstream = "lib/compress/fse_compress.c"
+local = "lib/compress/fse_compress.c"
+
+[[imports]]
+upstream = "lib/compress/hist.c"
+local = "lib/compress/hist.c"
+
+[[imports]]
+upstream = "lib/compress/hist.h"
+local = "lib/compress/hist.h"
+
+[[imports]]
+upstream = "lib/compress/huf_compress.c"
+local = "lib/compress/huf_compress.c"
+
+[[imports]]
+upstream = "lib/compress/zstd_compress.c"
+local = "lib/compress/zstd_compress.c"
+
+[[imports]]
+upstream = "lib/compress/zstd_compress_internal.h"
+local = "lib/compress/zstd_compress_internal.h"
+
+[[imports]]
+upstream = "lib/compress/zstd_compress_literals.c"
+local = "lib/compress/zstd_compress_literals.c"
+
+[[imports]]
+upstream = "lib/compress/zstd_compress_literals.h"
+local = "lib/compress/zstd_compress_literals.h"
+
+[[imports]]
+upstream = "lib/compress/zstd_compress_sequences.c"
+local = "lib/compress/zstd_compress_sequences.c"
+
+[[imports]]
+upstream = "lib/compress/zstd_compress_sequences.h"
+local = "lib/compress/zstd_compress_sequences.h"
+
+[[imports]]
+upstream = "lib/compress/zstd_compress_superblock.c"
+local = "lib/compress/zstd_compress_superblock.c"
+
+[[imports]]
+upstream = "lib/compress/zstd_compress_superblock.h"
+local = "lib/compress/zstd_compress_superblock.h"
+
+[[imports]]
+upstream = "lib/compress/zstd_cwksp.h"
+local = "lib/compress/zstd_cwksp.h"
+
+[[imports]]
+upstream = "lib/compress/zstd_double_fast.c"
+local = "lib/compress/zstd_double_fast.c"
+
+[[imports]]
+upstream = "lib/compress/zstd_double_fast.h"
+local = "lib/compress/zstd_double_fast.h"
+
+[[imports]]
+upstream = "lib/compress/zstd_fast.c"
+local = "lib/compress/zstd_fast.c"
+
+[[imports]]
+upstream = "lib/compress/zstd_fast.h"
+local = "lib/compress/zstd_fast.h"
+
+[[imports]]
+upstream = "lib/compress/zstd_lazy.c"
+local = "lib/compress/zstd_lazy.c"
+
+[[imports]]
+upstream = "lib/compress/zstd_lazy.h"
+local = "lib/compress/zstd_lazy.h"
+
+[[imports]]
+upstream = "lib/compress/zstd_ldm.c"
+local = "lib/compress/zstd_ldm.c"
+
+[[imports]]
+upstream = "lib/compress/zstd_ldm.h"
+local = "lib/compress/zstd_ldm.h"
+
+[[imports]]
+upstream = "lib/compress/zstd_ldm_geartab.h"
+local = "lib/compress/zstd_ldm_geartab.h"
+
+[[imports]]
+upstream = "lib/compress/zstd_opt.c"
+local = "lib/compress/zstd_opt.c"
+
+[[imports]]
+upstream = "lib/compress/zstd_opt.h"
+local = "lib/compress/zstd_opt.h"
+
+[[imports]]
+upstream = "lib/compress/zstd_preSplit.c"
+local = "lib/compress/zstd_preSplit.c"
+
+[[imports]]
+upstream = "lib/compress/zstd_preSplit.h"
+local = "lib/compress/zstd_preSplit.h"
+
+[[imports]]
+upstream = "lib/compress/zstdmt_compress.c"
+local = "lib/compress/zstdmt_compress.c"
+
+[[imports]]
+upstream = "lib/compress/zstdmt_compress.h"
+local = "lib/compress/zstdmt_compress.h"
+
+[[imports]]
+upstream = "lib/decompress/huf_decompress.c"
+local = "lib/decompress/huf_decompress.c"
+
+[[imports]]
+upstream = "lib/decompress/huf_decompress_amd64.S"
+local = "lib/decompress/huf_decompress_amd64.S"
+
+[[imports]]
+upstream = "lib/decompress/zstd_ddict.c"
+local = "lib/decompress/zstd_ddict.c"
+
+[[imports]]
+upstream = "lib/decompress/zstd_ddict.h"
+local = "lib/decompress/zstd_ddict.h"
+
+[[imports]]
+upstream = "lib/decompress/zstd_decompress.c"
+local = "lib/decompress/zstd_decompress.c"
+
+[[imports]]
+upstream = "lib/decompress/zstd_decompress_block.c"
+local = "lib/decompress/zstd_decompress_block.c"
+
+[[imports]]
+upstream = "lib/decompress/zstd_decompress_block.h"
+local = "lib/decompress/zstd_decompress_block.h"
+
+[[imports]]
+upstream = "lib/decompress/zstd_decompress_internal.h"
+local = "lib/decompress/zstd_decompress_internal.h"
+
+[[imports]]
+upstream = "lib/deprecated/zbuff.h"
+local = "lib/deprecated/zbuff.h"
+
+[[imports]]
+upstream = "lib/deprecated/zbuff_common.c"
+local = "lib/deprecated/zbuff_common.c"
+
+[[imports]]
+upstream = "lib/deprecated/zbuff_compress.c"
+local = "lib/deprecated/zbuff_compress.c"
+
+[[imports]]
+upstream = "lib/deprecated/zbuff_decompress.c"
+local = "lib/deprecated/zbuff_decompress.c"
+
+[[imports]]
+upstream = "lib/dictBuilder/cover.c"
+local = "lib/dictBuilder/cover.c"
+
+[[imports]]
+upstream = "lib/dictBuilder/cover.h"
+local = "lib/dictBuilder/cover.h"
+
+[[imports]]
+upstream = "lib/dictBuilder/divsufsort.c"
+local = "lib/dictBuilder/divsufsort.c"
+
+[[imports]]
+upstream = "lib/dictBuilder/divsufsort.h"
+local = "lib/dictBuilder/divsufsort.h"
+
+[[imports]]
+upstream = "lib/dictBuilder/fastcover.c"
+local = "lib/dictBuilder/fastcover.c"
+
+[[imports]]
+upstream = "lib/dictBuilder/zdict.c"
+local = "lib/dictBuilder/zdict.c"
+
+[[imports]]
+upstream = "lib/dll/example/Makefile"
+local = "lib/dll/example/Makefile"
+
+[[imports]]
+upstream = "lib/dll/example/README.md"
+local = "lib/dll/example/README.md"
+
+[[imports]]
+upstream = "lib/dll/example/build_package.bat"
+local = "lib/dll/example/build_package.bat"
+
+[[imports]]
+upstream = "lib/dll/example/fullbench-dll.sln"
+local = "lib/dll/example/fullbench-dll.sln"
+
+[[imports]]
+upstream = "lib/dll/example/fullbench-dll.vcxproj"
+local = "lib/dll/example/fullbench-dll.vcxproj"
+
+[[imports]]
+upstream = "lib/legacy/zstd_legacy.h"
+local = "lib/legacy/zstd_legacy.h"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v01.c"
+local = "lib/legacy/zstd_v01.c"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v01.h"
+local = "lib/legacy/zstd_v01.h"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v02.c"
+local = "lib/legacy/zstd_v02.c"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v02.h"
+local = "lib/legacy/zstd_v02.h"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v03.c"
+local = "lib/legacy/zstd_v03.c"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v03.h"
+local = "lib/legacy/zstd_v03.h"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v04.c"
+local = "lib/legacy/zstd_v04.c"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v04.h"
+local = "lib/legacy/zstd_v04.h"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v05.c"
+local = "lib/legacy/zstd_v05.c"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v05.h"
+local = "lib/legacy/zstd_v05.h"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v06.c"
+local = "lib/legacy/zstd_v06.c"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v06.h"
+local = "lib/legacy/zstd_v06.h"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v07.c"
+local = "lib/legacy/zstd_v07.c"
+
+[[imports]]
+upstream = "lib/legacy/zstd_v07.h"
+local = "lib/legacy/zstd_v07.h"
+
+[[imports]]
+upstream = "lib/libzstd.mk"
+local = "lib/libzstd.mk"
+
+[[imports]]
+upstream = "lib/libzstd.pc.in"
+local = "lib/libzstd.pc.in"
+
+[[imports]]
+upstream = "lib/module.modulemap"
+local = "lib/module.modulemap"
+
+[[imports]]
+upstream = "lib/zdict.h"
+local = "lib/zdict.h"
+
+[[imports]]
+upstream = "lib/zstd.h"
+local = "lib/zstd.h"
+
+[[imports]]
+upstream = "lib/zstd_errors.h"
+local = "lib/zstd_errors.h"
+
+[[imports]]
+upstream = "programs/.gitignore"
+local = "programs/.gitignore"
+
+[[imports]]
+upstream = "programs/BUCK"
+local = "programs/BUCK"
+
+[[imports]]
+upstream = "programs/Makefile"
+local = "programs/Makefile"
+
+[[imports]]
+upstream = "programs/README.md"
+local = "programs/README.md"
+
+[[imports]]
+upstream = "programs/benchfn.c"
+local = "programs/benchfn.c"
+
+[[imports]]
+upstream = "programs/benchfn.h"
+local = "programs/benchfn.h"
+
+[[imports]]
+upstream = "programs/benchzstd.c"
+local = "programs/benchzstd.c"
+
+[[imports]]
+upstream = "programs/benchzstd.h"
+local = "programs/benchzstd.h"
+
+[[imports]]
+upstream = "programs/datagen.c"
+local = "programs/datagen.c"
+
+[[imports]]
+upstream = "programs/datagen.h"
+local = "programs/datagen.h"
+
+[[imports]]
+upstream = "programs/dibio.c"
+local = "programs/dibio.c"
+
+[[imports]]
+upstream = "programs/dibio.h"
+local = "programs/dibio.h"
+
+[[imports]]
+upstream = "programs/fileio.c"
+local = "programs/fileio.c"
+
+[[imports]]
+upstream = "programs/fileio.h"
+local = "programs/fileio.h"
+
+[[imports]]
+upstream = "programs/fileio_asyncio.c"
+local = "programs/fileio_asyncio.c"
+
+[[imports]]
+upstream = "programs/fileio_asyncio.h"
+local = "programs/fileio_asyncio.h"
+
+[[imports]]
+upstream = "programs/fileio_common.h"
+local = "programs/fileio_common.h"
+
+[[imports]]
+upstream = "programs/fileio_types.h"
+local = "programs/fileio_types.h"
+
+[[imports]]
+upstream = "programs/lorem.c"
+local = "programs/lorem.c"
+
+[[imports]]
+upstream = "programs/lorem.h"
+local = "programs/lorem.h"
+
+[[imports]]
+upstream = "programs/platform.h"
+local = "programs/platform.h"
+
+[[imports]]
+upstream = "programs/timefn.c"
+local = "programs/timefn.c"
+
+[[imports]]
+upstream = "programs/timefn.h"
+local = "programs/timefn.h"
+
+[[imports]]
+upstream = "programs/util.c"
+local = "programs/util.c"
+
+[[imports]]
+upstream = "programs/util.h"
+local = "programs/util.h"
+
+[[imports]]
+upstream = "programs/windres/verrsrc.h"
+local = "programs/windres/verrsrc.h"
+
+[[imports]]
+upstream = "programs/windres/zstd.rc"
+local = "programs/windres/zstd.rc"
+
+[[imports]]
+upstream = "programs/windres/zstd32.res"
+local = "programs/windres/zstd32.res"
+
+[[imports]]
+upstream = "programs/windres/zstd64.res"
+local = "programs/windres/zstd64.res"
+
+[[imports]]
+upstream = "programs/zstd.1"
+local = "programs/zstd.1"
+
+[[imports]]
+upstream = "programs/zstd.1.md"
+local = "programs/zstd.1.md"
+
+[[imports]]
+upstream = "programs/zstdcli.c"
+local = "programs/zstdcli.c"
+
+[[imports]]
+upstream = "programs/zstdcli_trace.c"
+local = "programs/zstdcli_trace.c"
+
+[[imports]]
+upstream = "programs/zstdcli_trace.h"
+local = "programs/zstdcli_trace.h"
+
+[[imports]]
+upstream = "programs/zstdgrep"
+local = "programs/zstdgrep"
+
+[[imports]]
+upstream = "programs/zstdgrep.1"
+local = "programs/zstdgrep.1"
+
+[[imports]]
+upstream = "programs/zstdgrep.1.md"
+local = "programs/zstdgrep.1.md"
+
+[[imports]]
+upstream = "programs/zstdless"
+local = "programs/zstdless"
+
+[[imports]]
+upstream = "programs/zstdless.1"
+local = "programs/zstdless.1"
+
+[[imports]]
+upstream = "programs/zstdless.1.md"
+local = "programs/zstdless.1.md"

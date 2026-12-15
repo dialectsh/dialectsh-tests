@@ -1,0 +1,112 @@
+{
+  "LICENSE": {
+    "sha256": "bbfc9843646d483c334664f651c208b9839626891d8f17604db2146962f43548",
+    "target": "",
+    "type": "file"
+  },
+  "scripts/echo.c": {
+    "sha256": "398624fe39005d35791a0fb5747dff05bbb36c2f263c72c6ef049494bd890e0c",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/runtest": {
+    "sha256": "d407477934782622edfc5e9440a2143db076736169d0b54c5755cd940b75502e",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar.tests": {
+    "sha256": "636bb5ec341ea99904821d3e38157c3a64e6d3f110baedcedc661a30b11f9a14",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar.utf8.tar.bz2": {
+    "sha256": "ee87767de57b973d084c9f0bcda3266bf443b8d18803ed4588064f31f9c48069",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-archives-multiple-files": {
+    "sha256": "06edb1b72fde0dbc043b1c7e7fa9158a5764a1810e9fffd9310d2dd05d794166",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-complains-about-missing-file": {
+    "sha256": "150f1204a4901c48569df0fc92be44ad719fd8a1e4a8ee89cf2c31cc36f9d70e",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-demands-at-least-one-ctx": {
+    "sha256": "fc4d759055e2d6defd70b7477afd08fc1682a98da9708506c20fd5788c8a267d",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-demands-at-most-one-ctx": {
+    "sha256": "4c7c127c1ea4a0b44ab102a53ca3b8c7352fe351a42831c95138b36aa6a16220",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-extracts-all-subdirs": {
+    "sha256": "97ae0f0c529d389342740493c487a7c103dd430c78979590824fa7296905f2bd",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-extracts-file": {
+    "sha256": "0961bc785f82bc6bf44d5c84726bfe20292e60db99d47e18b074dfdb557c5f49",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-extracts-from-standard-input": {
+    "sha256": "43bd526326208d6d5de48ea63170ded6b0fc3c5be4225f9fb21bb707389bd128",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-extracts-multiple-files": {
+    "sha256": "06a6dd4286ea9120e75a2be7bfd9d9effe3e8639b1a8737ccb3b1ea73ac04b52",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-extracts-to-standard-output": {
+    "sha256": "4868190ec5f81e664babbdaa0256e64aedbc621920c20c7f8d3f1bd4e8632785",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-handles-cz-options": {
+    "sha256": "dcb8332d20f508a39ceb44f8f8ddaaaad10aedc9ff1343aefe0a05d48458d9e1",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-handles-empty-include-and-non-empty-exclude-list": {
+    "sha256": "4d3987b449cb1523634102aa0d0fb84beea2b790738161cb39ae3ff1b74a2e72",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-handles-exclude-and-extract-lists": {
+    "sha256": "ea526fe3133f9d14f71f230711d190c700f944574823a348babbcb0c40164440",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-handles-multiple-X-options": {
+    "sha256": "3d58a805907265f55cb30cf7c96b1627df2cb4c5600c866ed509c5e783bae7ee",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar-handles-nested-exclude": {
+    "sha256": "525e9cea339620bf583b5bf1078045a29e1ff7e89fecaf7713ca91335a6dbbad",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar_with_link_with_size": {
+    "sha256": "4f5669dc992f49ff8ef863fc90ed45cc410b27ecc4d8316ea31c307425ed8e10",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar/tar_with_prefix_fields": {
+    "sha256": "686b7a7b14b90da83a359b666f1fff2c1f8d73c49e7a71efabf398d7da9364e6",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/testing.sh": {
+    "sha256": "2b3f8bb7344cd0777108920d52330d9e305472ee87263a00dbca2e3ebf55a1da",
+    "target": "",
+    "type": "file"
+  }
+}

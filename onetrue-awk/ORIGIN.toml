@@ -1,0 +1,1599 @@
+# SPDX-License-Identifier: MIT
+name = "onetrue-awk"
+upstream_git = "https://github.com/onetrueawk/awk"
+url = "https://codeload.github.com/onetrueawk/awk/tar.gz/72e9b56caddb4a6f8d1405315a5183c26b8650a4"
+sha256 = "b59f2ec3f40e7446d2ca3793c829800834faf95d929eafb623c5331238eb8c9e"
+ref = "72e9b56c"
+commit = "72e9b56caddb4a6f8d1405315a5183c26b8650a4"
+commit_date = "2026-11-06T18:14:09Z"
+license = "HPND"
+imported = "2026-12-11"
+license_files = ["LICENSE"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection.", "testdir/beebe.tar, arnold-fixes.tar, T.beebe, T.arnold, T.gawk, funstack.awk/in/ok: excluded by snapshot because of gawk/GPL provenance.", "testdir/bib: large data file not used by these imported selections.", "testdir/T.misc: it labels small defref/arrayparm cases as gawk-derived and their gawk origin is not established, so it is left out."]
+patches = ["patches/snapshot.patch"]
+harnesses = ["harness/more_suites.py"]
+notes = "Selected file by file and fetched from upstream. patches/snapshot.patch holds the local edits to testdir/T.main made for dialectsh (awk -F t is the letter t, as in gawk, mawk and BusyBox awk). bugs-fixed/ runs as the onetrue-awk-bugs-fixed suite, judged by the upstream .ok/.ok2 expectations as in bugs-fixed/REGRESS; testdir/ is kept for reference and is not executed."
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "REGRESS"
+local = "REGRESS"
+
+[[imports]]
+upstream = "bugs-fixed/README"
+local = "bugs-fixed/README"
+
+[[imports]]
+upstream = "bugs-fixed/REGRESS"
+local = "bugs-fixed/REGRESS"
+
+[[imports]]
+upstream = "bugs-fixed/a-format.awk"
+local = "bugs-fixed/a-format.awk"
+
+[[imports]]
+upstream = "bugs-fixed/a-format.bad"
+local = "bugs-fixed/a-format.bad"
+
+[[imports]]
+upstream = "bugs-fixed/a-format.ok"
+local = "bugs-fixed/a-format.ok"
+
+[[imports]]
+upstream = "bugs-fixed/concat-assign-same.awk"
+local = "bugs-fixed/concat-assign-same.awk"
+
+[[imports]]
+upstream = "bugs-fixed/concat-assign-same.bad"
+local = "bugs-fixed/concat-assign-same.bad"
+
+[[imports]]
+upstream = "bugs-fixed/concat-assign-same.ok"
+local = "bugs-fixed/concat-assign-same.ok"
+
+[[imports]]
+upstream = "bugs-fixed/decr-NF.awk"
+local = "bugs-fixed/decr-NF.awk"
+
+[[imports]]
+upstream = "bugs-fixed/decr-NF.bad"
+local = "bugs-fixed/decr-NF.bad"
+
+[[imports]]
+upstream = "bugs-fixed/decr-NF.ok"
+local = "bugs-fixed/decr-NF.ok"
+
+[[imports]]
+upstream = "bugs-fixed/fmt-overflow.awk"
+local = "bugs-fixed/fmt-overflow.awk"
+
+[[imports]]
+upstream = "bugs-fixed/fmt-overflow.ok"
+local = "bugs-fixed/fmt-overflow.ok"
+
+[[imports]]
+upstream = "bugs-fixed/fs-overflow.awk"
+local = "bugs-fixed/fs-overflow.awk"
+
+[[imports]]
+upstream = "bugs-fixed/fs-overflow.ok"
+local = "bugs-fixed/fs-overflow.ok"
+
+[[imports]]
+upstream = "bugs-fixed/getline-corruption.awk"
+local = "bugs-fixed/getline-corruption.awk"
+
+[[imports]]
+upstream = "bugs-fixed/getline-corruption.in"
+local = "bugs-fixed/getline-corruption.in"
+
+[[imports]]
+upstream = "bugs-fixed/getline-corruption.ok"
+local = "bugs-fixed/getline-corruption.ok"
+
+[[imports]]
+upstream = "bugs-fixed/getline-numeric.awk"
+local = "bugs-fixed/getline-numeric.awk"
+
+[[imports]]
+upstream = "bugs-fixed/getline-numeric.bad"
+local = "bugs-fixed/getline-numeric.bad"
+
+[[imports]]
+upstream = "bugs-fixed/getline-numeric.in"
+local = "bugs-fixed/getline-numeric.in"
+
+[[imports]]
+upstream = "bugs-fixed/getline-numeric.ok"
+local = "bugs-fixed/getline-numeric.ok"
+
+[[imports]]
+upstream = "bugs-fixed/inf-nan-torture.awk"
+local = "bugs-fixed/inf-nan-torture.awk"
+
+[[imports]]
+upstream = "bugs-fixed/inf-nan-torture.in"
+local = "bugs-fixed/inf-nan-torture.in"
+
+[[imports]]
+upstream = "bugs-fixed/inf-nan-torture.ok"
+local = "bugs-fixed/inf-nan-torture.ok"
+
+[[imports]]
+upstream = "bugs-fixed/matchop-deref.awk"
+local = "bugs-fixed/matchop-deref.awk"
+
+[[imports]]
+upstream = "bugs-fixed/matchop-deref.bad"
+local = "bugs-fixed/matchop-deref.bad"
+
+[[imports]]
+upstream = "bugs-fixed/matchop-deref.in"
+local = "bugs-fixed/matchop-deref.in"
+
+[[imports]]
+upstream = "bugs-fixed/matchop-deref.ok"
+local = "bugs-fixed/matchop-deref.ok"
+
+[[imports]]
+upstream = "bugs-fixed/missing-precision.awk"
+local = "bugs-fixed/missing-precision.awk"
+
+[[imports]]
+upstream = "bugs-fixed/missing-precision.ok"
+local = "bugs-fixed/missing-precision.ok"
+
+[[imports]]
+upstream = "bugs-fixed/negative-nf.awk"
+local = "bugs-fixed/negative-nf.awk"
+
+[[imports]]
+upstream = "bugs-fixed/negative-nf.ok"
+local = "bugs-fixed/negative-nf.ok"
+
+[[imports]]
+upstream = "bugs-fixed/nf-self-assign.awk"
+local = "bugs-fixed/nf-self-assign.awk"
+
+[[imports]]
+upstream = "bugs-fixed/nf-self-assign.bad"
+local = "bugs-fixed/nf-self-assign.bad"
+
+[[imports]]
+upstream = "bugs-fixed/nf-self-assign.ok"
+local = "bugs-fixed/nf-self-assign.ok"
+
+[[imports]]
+upstream = "bugs-fixed/numeric-fs.awk"
+local = "bugs-fixed/numeric-fs.awk"
+
+[[imports]]
+upstream = "bugs-fixed/numeric-fs.ok"
+local = "bugs-fixed/numeric-fs.ok"
+
+[[imports]]
+upstream = "bugs-fixed/numeric-output-seps.awk"
+local = "bugs-fixed/numeric-output-seps.awk"
+
+[[imports]]
+upstream = "bugs-fixed/numeric-output-seps.bad"
+local = "bugs-fixed/numeric-output-seps.bad"
+
+[[imports]]
+upstream = "bugs-fixed/numeric-output-seps.ok"
+local = "bugs-fixed/numeric-output-seps.ok"
+
+[[imports]]
+upstream = "bugs-fixed/numeric-rs.awk"
+local = "bugs-fixed/numeric-rs.awk"
+
+[[imports]]
+upstream = "bugs-fixed/numeric-rs.bad"
+local = "bugs-fixed/numeric-rs.bad"
+
+[[imports]]
+upstream = "bugs-fixed/numeric-rs.ok"
+local = "bugs-fixed/numeric-rs.ok"
+
+[[imports]]
+upstream = "bugs-fixed/numeric-subsep.awk"
+local = "bugs-fixed/numeric-subsep.awk"
+
+[[imports]]
+upstream = "bugs-fixed/numeric-subsep.bad"
+local = "bugs-fixed/numeric-subsep.bad"
+
+[[imports]]
+upstream = "bugs-fixed/numeric-subsep.ok"
+local = "bugs-fixed/numeric-subsep.ok"
+
+[[imports]]
+upstream = "bugs-fixed/ofs-rebuild.awk"
+local = "bugs-fixed/ofs-rebuild.awk"
+
+[[imports]]
+upstream = "bugs-fixed/ofs-rebuild.bad"
+local = "bugs-fixed/ofs-rebuild.bad"
+
+[[imports]]
+upstream = "bugs-fixed/ofs-rebuild.ok"
+local = "bugs-fixed/ofs-rebuild.ok"
+
+[[imports]]
+upstream = "bugs-fixed/pfile-overflow.awk"
+local = "bugs-fixed/pfile-overflow.awk"
+
+[[imports]]
+upstream = "bugs-fixed/pfile-overflow.ok"
+local = "bugs-fixed/pfile-overflow.ok"
+
+[[imports]]
+upstream = "bugs-fixed/repetition-no-atom.awk"
+local = "bugs-fixed/repetition-no-atom.awk"
+
+[[imports]]
+upstream = "bugs-fixed/repetition-no-atom.ok"
+local = "bugs-fixed/repetition-no-atom.ok"
+
+[[imports]]
+upstream = "bugs-fixed/repetition-overflow.awk"
+local = "bugs-fixed/repetition-overflow.awk"
+
+[[imports]]
+upstream = "bugs-fixed/repetition-overflow.ok"
+local = "bugs-fixed/repetition-overflow.ok"
+
+[[imports]]
+upstream = "bugs-fixed/rs_underflow.awk"
+local = "bugs-fixed/rs_underflow.awk"
+
+[[imports]]
+upstream = "bugs-fixed/rs_underflow.in"
+local = "bugs-fixed/rs_underflow.in"
+
+[[imports]]
+upstream = "bugs-fixed/rs_underflow.ok"
+local = "bugs-fixed/rs_underflow.ok"
+
+[[imports]]
+upstream = "bugs-fixed/rstart-rlength.awk"
+local = "bugs-fixed/rstart-rlength.awk"
+
+[[imports]]
+upstream = "bugs-fixed/rstart-rlength.ok"
+local = "bugs-fixed/rstart-rlength.ok"
+
+[[imports]]
+upstream = "bugs-fixed/space.awk"
+local = "bugs-fixed/space.awk"
+
+[[imports]]
+upstream = "bugs-fixed/space.bad"
+local = "bugs-fixed/space.bad"
+
+[[imports]]
+upstream = "bugs-fixed/space.ok"
+local = "bugs-fixed/space.ok"
+
+[[imports]]
+upstream = "bugs-fixed/split-fs-from-array.awk"
+local = "bugs-fixed/split-fs-from-array.awk"
+
+[[imports]]
+upstream = "bugs-fixed/split-fs-from-array.ok"
+local = "bugs-fixed/split-fs-from-array.ok"
+
+[[imports]]
+upstream = "bugs-fixed/string-conv.awk"
+local = "bugs-fixed/string-conv.awk"
+
+[[imports]]
+upstream = "bugs-fixed/string-conv.bad"
+local = "bugs-fixed/string-conv.bad"
+
+[[imports]]
+upstream = "bugs-fixed/string-conv.ok"
+local = "bugs-fixed/string-conv.ok"
+
+[[imports]]
+upstream = "bugs-fixed/subsep-overflow.awk"
+local = "bugs-fixed/subsep-overflow.awk"
+
+[[imports]]
+upstream = "bugs-fixed/subsep-overflow.ok"
+local = "bugs-fixed/subsep-overflow.ok"
+
+[[imports]]
+upstream = "bugs-fixed/system-status.awk"
+local = "bugs-fixed/system-status.awk"
+
+[[imports]]
+upstream = "bugs-fixed/system-status.bad"
+local = "bugs-fixed/system-status.bad"
+
+[[imports]]
+upstream = "bugs-fixed/system-status.ok"
+local = "bugs-fixed/system-status.ok"
+
+[[imports]]
+upstream = "bugs-fixed/system-status.ok2"
+local = "bugs-fixed/system-status.ok2"
+
+[[imports]]
+upstream = "bugs-fixed/unary-plus.awk"
+local = "bugs-fixed/unary-plus.awk"
+
+[[imports]]
+upstream = "bugs-fixed/unary-plus.bad"
+local = "bugs-fixed/unary-plus.bad"
+
+[[imports]]
+upstream = "bugs-fixed/unary-plus.ok"
+local = "bugs-fixed/unary-plus.ok"
+
+[[imports]]
+upstream = "bugs-fixed/unicode-fs-rs-1.awk"
+local = "bugs-fixed/unicode-fs-rs-1.awk"
+
+[[imports]]
+upstream = "bugs-fixed/unicode-fs-rs-1.in"
+local = "bugs-fixed/unicode-fs-rs-1.in"
+
+[[imports]]
+upstream = "bugs-fixed/unicode-fs-rs-1.ok"
+local = "bugs-fixed/unicode-fs-rs-1.ok"
+
+[[imports]]
+upstream = "bugs-fixed/unicode-fs-rs-2.awk"
+local = "bugs-fixed/unicode-fs-rs-2.awk"
+
+[[imports]]
+upstream = "bugs-fixed/unicode-fs-rs-2.in"
+local = "bugs-fixed/unicode-fs-rs-2.in"
+
+[[imports]]
+upstream = "bugs-fixed/unicode-fs-rs-2.ok"
+local = "bugs-fixed/unicode-fs-rs-2.ok"
+
+[[imports]]
+upstream = "bugs-fixed/unicode-null-match.awk"
+local = "bugs-fixed/unicode-null-match.awk"
+
+[[imports]]
+upstream = "bugs-fixed/unicode-null-match.bad"
+local = "bugs-fixed/unicode-null-match.bad"
+
+[[imports]]
+upstream = "bugs-fixed/unicode-null-match.ok"
+local = "bugs-fixed/unicode-null-match.ok"
+
+[[imports]]
+upstream = "testdir/Compare.T1"
+local = "testdir/Compare.T1"
+
+[[imports]]
+upstream = "testdir/Compare.drek"
+local = "testdir/Compare.drek"
+
+[[imports]]
+upstream = "testdir/Compare.p"
+local = "testdir/Compare.p"
+
+[[imports]]
+upstream = "testdir/Compare.t"
+local = "testdir/Compare.t"
+
+[[imports]]
+upstream = "testdir/Compare.tt"
+local = "testdir/Compare.tt"
+
+[[imports]]
+upstream = "testdir/NOTES"
+local = "testdir/NOTES"
+
+[[imports]]
+upstream = "testdir/README.TESTS"
+local = "testdir/README.TESTS"
+
+[[imports]]
+upstream = "testdir/REGRESS"
+local = "testdir/REGRESS"
+
+[[imports]]
+upstream = "testdir/T.-f-f"
+local = "testdir/T.-f-f"
+
+[[imports]]
+upstream = "testdir/T.argv"
+local = "testdir/T.argv"
+
+[[imports]]
+upstream = "testdir/T.builtin"
+local = "testdir/T.builtin"
+
+[[imports]]
+upstream = "testdir/T.chem"
+local = "testdir/T.chem"
+
+[[imports]]
+upstream = "testdir/T.close"
+local = "testdir/T.close"
+
+[[imports]]
+upstream = "testdir/T.clv"
+local = "testdir/T.clv"
+
+[[imports]]
+upstream = "testdir/T.csconcat"
+local = "testdir/T.csconcat"
+
+[[imports]]
+upstream = "testdir/T.csv"
+local = "testdir/T.csv"
+
+[[imports]]
+upstream = "testdir/T.delete"
+local = "testdir/T.delete"
+
+[[imports]]
+upstream = "testdir/T.errmsg"
+local = "testdir/T.errmsg"
+
+[[imports]]
+upstream = "testdir/T.expr"
+local = "testdir/T.expr"
+
+[[imports]]
+upstream = "testdir/T.exprconv"
+local = "testdir/T.exprconv"
+
+[[imports]]
+upstream = "testdir/T.flags"
+local = "testdir/T.flags"
+
+[[imports]]
+upstream = "testdir/T.func"
+local = "testdir/T.func"
+
+[[imports]]
+upstream = "testdir/T.getline"
+local = "testdir/T.getline"
+
+[[imports]]
+upstream = "testdir/T.int-expr"
+local = "testdir/T.int-expr"
+
+[[imports]]
+upstream = "testdir/T.latin1"
+local = "testdir/T.latin1"
+
+[[imports]]
+upstream = "testdir/T.lilly"
+local = "testdir/T.lilly"
+
+[[imports]]
+upstream = "testdir/T.main"
+local = "testdir/T.main"
+
+[[imports]]
+upstream = "testdir/T.nextfile"
+local = "testdir/T.nextfile"
+
+[[imports]]
+upstream = "testdir/T.overflow"
+local = "testdir/T.overflow"
+
+[[imports]]
+upstream = "testdir/T.re"
+local = "testdir/T.re"
+
+[[imports]]
+upstream = "testdir/T.recache"
+local = "testdir/T.recache"
+
+[[imports]]
+upstream = "testdir/T.redir"
+local = "testdir/T.redir"
+
+[[imports]]
+upstream = "testdir/T.split"
+local = "testdir/T.split"
+
+[[imports]]
+upstream = "testdir/T.sub"
+local = "testdir/T.sub"
+
+[[imports]]
+upstream = "testdir/T.system"
+local = "testdir/T.system"
+
+[[imports]]
+upstream = "testdir/T.utf"
+local = "testdir/T.utf"
+
+[[imports]]
+upstream = "testdir/T.utf8bad"
+local = "testdir/T.utf8bad"
+
+[[imports]]
+upstream = "testdir/T.utfre"
+local = "testdir/T.utfre"
+
+[[imports]]
+upstream = "testdir/bundle.awk"
+local = "testdir/bundle.awk"
+
+[[imports]]
+upstream = "testdir/chem.awk"
+local = "testdir/chem.awk"
+
+[[imports]]
+upstream = "testdir/cleanup"
+local = "testdir/cleanup"
+
+[[imports]]
+upstream = "testdir/countries"
+local = "testdir/countries"
+
+[[imports]]
+upstream = "testdir/ctimes"
+local = "testdir/ctimes"
+
+[[imports]]
+upstream = "testdir/echo.c"
+local = "testdir/echo.c"
+
+[[imports]]
+upstream = "testdir/ind"
+local = "testdir/ind"
+
+[[imports]]
+upstream = "testdir/latin1"
+local = "testdir/latin1"
+
+[[imports]]
+upstream = "testdir/lilly.ifile"
+local = "testdir/lilly.ifile"
+
+[[imports]]
+upstream = "testdir/lilly.out"
+local = "testdir/lilly.out"
+
+[[imports]]
+upstream = "testdir/lilly.progs"
+local = "testdir/lilly.progs"
+
+[[imports]]
+upstream = "testdir/lsd1.p"
+local = "testdir/lsd1.p"
+
+[[imports]]
+upstream = "testdir/p.1"
+local = "testdir/p.1"
+
+[[imports]]
+upstream = "testdir/p.10"
+local = "testdir/p.10"
+
+[[imports]]
+upstream = "testdir/p.11"
+local = "testdir/p.11"
+
+[[imports]]
+upstream = "testdir/p.12"
+local = "testdir/p.12"
+
+[[imports]]
+upstream = "testdir/p.13"
+local = "testdir/p.13"
+
+[[imports]]
+upstream = "testdir/p.14"
+local = "testdir/p.14"
+
+[[imports]]
+upstream = "testdir/p.15"
+local = "testdir/p.15"
+
+[[imports]]
+upstream = "testdir/p.16"
+local = "testdir/p.16"
+
+[[imports]]
+upstream = "testdir/p.17"
+local = "testdir/p.17"
+
+[[imports]]
+upstream = "testdir/p.18"
+local = "testdir/p.18"
+
+[[imports]]
+upstream = "testdir/p.19"
+local = "testdir/p.19"
+
+[[imports]]
+upstream = "testdir/p.2"
+local = "testdir/p.2"
+
+[[imports]]
+upstream = "testdir/p.20"
+local = "testdir/p.20"
+
+[[imports]]
+upstream = "testdir/p.21"
+local = "testdir/p.21"
+
+[[imports]]
+upstream = "testdir/p.21a"
+local = "testdir/p.21a"
+
+[[imports]]
+upstream = "testdir/p.22"
+local = "testdir/p.22"
+
+[[imports]]
+upstream = "testdir/p.23"
+local = "testdir/p.23"
+
+[[imports]]
+upstream = "testdir/p.24"
+local = "testdir/p.24"
+
+[[imports]]
+upstream = "testdir/p.25"
+local = "testdir/p.25"
+
+[[imports]]
+upstream = "testdir/p.26"
+local = "testdir/p.26"
+
+[[imports]]
+upstream = "testdir/p.26a"
+local = "testdir/p.26a"
+
+[[imports]]
+upstream = "testdir/p.27"
+local = "testdir/p.27"
+
+[[imports]]
+upstream = "testdir/p.28"
+local = "testdir/p.28"
+
+[[imports]]
+upstream = "testdir/p.29"
+local = "testdir/p.29"
+
+[[imports]]
+upstream = "testdir/p.3"
+local = "testdir/p.3"
+
+[[imports]]
+upstream = "testdir/p.30"
+local = "testdir/p.30"
+
+[[imports]]
+upstream = "testdir/p.31"
+local = "testdir/p.31"
+
+[[imports]]
+upstream = "testdir/p.32"
+local = "testdir/p.32"
+
+[[imports]]
+upstream = "testdir/p.33"
+local = "testdir/p.33"
+
+[[imports]]
+upstream = "testdir/p.34"
+local = "testdir/p.34"
+
+[[imports]]
+upstream = "testdir/p.35"
+local = "testdir/p.35"
+
+[[imports]]
+upstream = "testdir/p.36"
+local = "testdir/p.36"
+
+[[imports]]
+upstream = "testdir/p.37"
+local = "testdir/p.37"
+
+[[imports]]
+upstream = "testdir/p.38"
+local = "testdir/p.38"
+
+[[imports]]
+upstream = "testdir/p.39"
+local = "testdir/p.39"
+
+[[imports]]
+upstream = "testdir/p.4"
+local = "testdir/p.4"
+
+[[imports]]
+upstream = "testdir/p.40"
+local = "testdir/p.40"
+
+[[imports]]
+upstream = "testdir/p.41"
+local = "testdir/p.41"
+
+[[imports]]
+upstream = "testdir/p.42"
+local = "testdir/p.42"
+
+[[imports]]
+upstream = "testdir/p.43"
+local = "testdir/p.43"
+
+[[imports]]
+upstream = "testdir/p.44"
+local = "testdir/p.44"
+
+[[imports]]
+upstream = "testdir/p.45"
+local = "testdir/p.45"
+
+[[imports]]
+upstream = "testdir/p.46"
+local = "testdir/p.46"
+
+[[imports]]
+upstream = "testdir/p.47"
+local = "testdir/p.47"
+
+[[imports]]
+upstream = "testdir/p.48"
+local = "testdir/p.48"
+
+[[imports]]
+upstream = "testdir/p.48a"
+local = "testdir/p.48a"
+
+[[imports]]
+upstream = "testdir/p.48b"
+local = "testdir/p.48b"
+
+[[imports]]
+upstream = "testdir/p.49"
+local = "testdir/p.49"
+
+[[imports]]
+upstream = "testdir/p.5"
+local = "testdir/p.5"
+
+[[imports]]
+upstream = "testdir/p.50"
+local = "testdir/p.50"
+
+[[imports]]
+upstream = "testdir/p.51"
+local = "testdir/p.51"
+
+[[imports]]
+upstream = "testdir/p.52"
+local = "testdir/p.52"
+
+[[imports]]
+upstream = "testdir/p.5a"
+local = "testdir/p.5a"
+
+[[imports]]
+upstream = "testdir/p.6"
+local = "testdir/p.6"
+
+[[imports]]
+upstream = "testdir/p.7"
+local = "testdir/p.7"
+
+[[imports]]
+upstream = "testdir/p.8"
+local = "testdir/p.8"
+
+[[imports]]
+upstream = "testdir/p.9"
+local = "testdir/p.9"
+
+[[imports]]
+upstream = "testdir/p.table"
+local = "testdir/p.table"
+
+[[imports]]
+upstream = "testdir/penicil.p"
+local = "testdir/penicil.p"
+
+[[imports]]
+upstream = "testdir/res.p"
+local = "testdir/res.p"
+
+[[imports]]
+upstream = "testdir/sgi.ctimes"
+local = "testdir/sgi.ctimes"
+
+[[imports]]
+upstream = "testdir/t.0"
+local = "testdir/t.0"
+
+[[imports]]
+upstream = "testdir/t.0a"
+local = "testdir/t.0a"
+
+[[imports]]
+upstream = "testdir/t.1"
+local = "testdir/t.1"
+
+[[imports]]
+upstream = "testdir/t.1.x"
+local = "testdir/t.1.x"
+
+[[imports]]
+upstream = "testdir/t.2"
+local = "testdir/t.2"
+
+[[imports]]
+upstream = "testdir/t.2.x"
+local = "testdir/t.2.x"
+
+[[imports]]
+upstream = "testdir/t.3"
+local = "testdir/t.3"
+
+[[imports]]
+upstream = "testdir/t.3.x"
+local = "testdir/t.3.x"
+
+[[imports]]
+upstream = "testdir/t.4"
+local = "testdir/t.4"
+
+[[imports]]
+upstream = "testdir/t.4.x"
+local = "testdir/t.4.x"
+
+[[imports]]
+upstream = "testdir/t.5.x"
+local = "testdir/t.5.x"
+
+[[imports]]
+upstream = "testdir/t.6"
+local = "testdir/t.6"
+
+[[imports]]
+upstream = "testdir/t.6.x"
+local = "testdir/t.6.x"
+
+[[imports]]
+upstream = "testdir/t.6a"
+local = "testdir/t.6a"
+
+[[imports]]
+upstream = "testdir/t.6b"
+local = "testdir/t.6b"
+
+[[imports]]
+upstream = "testdir/t.8.x"
+local = "testdir/t.8.x"
+
+[[imports]]
+upstream = "testdir/t.8.y"
+local = "testdir/t.8.y"
+
+[[imports]]
+upstream = "testdir/t.NF"
+local = "testdir/t.NF"
+
+[[imports]]
+upstream = "testdir/t.a"
+local = "testdir/t.a"
+
+[[imports]]
+upstream = "testdir/t.addops"
+local = "testdir/t.addops"
+
+[[imports]]
+upstream = "testdir/t.aeiou"
+local = "testdir/t.aeiou"
+
+[[imports]]
+upstream = "testdir/t.aeiouy"
+local = "testdir/t.aeiouy"
+
+[[imports]]
+upstream = "testdir/t.arith"
+local = "testdir/t.arith"
+
+[[imports]]
+upstream = "testdir/t.array"
+local = "testdir/t.array"
+
+[[imports]]
+upstream = "testdir/t.array1"
+local = "testdir/t.array1"
+
+[[imports]]
+upstream = "testdir/t.array2"
+local = "testdir/t.array2"
+
+[[imports]]
+upstream = "testdir/t.assert"
+local = "testdir/t.assert"
+
+[[imports]]
+upstream = "testdir/t.avg"
+local = "testdir/t.avg"
+
+[[imports]]
+upstream = "testdir/t.b.x"
+local = "testdir/t.b.x"
+
+[[imports]]
+upstream = "testdir/t.be"
+local = "testdir/t.be"
+
+[[imports]]
+upstream = "testdir/t.beginexit"
+local = "testdir/t.beginexit"
+
+[[imports]]
+upstream = "testdir/t.beginnext"
+local = "testdir/t.beginnext"
+
+[[imports]]
+upstream = "testdir/t.break"
+local = "testdir/t.break"
+
+[[imports]]
+upstream = "testdir/t.break1"
+local = "testdir/t.break1"
+
+[[imports]]
+upstream = "testdir/t.break2"
+local = "testdir/t.break2"
+
+[[imports]]
+upstream = "testdir/t.break3"
+local = "testdir/t.break3"
+
+[[imports]]
+upstream = "testdir/t.bug1"
+local = "testdir/t.bug1"
+
+[[imports]]
+upstream = "testdir/t.builtins"
+local = "testdir/t.builtins"
+
+[[imports]]
+upstream = "testdir/t.cat"
+local = "testdir/t.cat"
+
+[[imports]]
+upstream = "testdir/t.cat1"
+local = "testdir/t.cat1"
+
+[[imports]]
+upstream = "testdir/t.cat2"
+local = "testdir/t.cat2"
+
+[[imports]]
+upstream = "testdir/t.cmp"
+local = "testdir/t.cmp"
+
+[[imports]]
+upstream = "testdir/t.coerce"
+local = "testdir/t.coerce"
+
+[[imports]]
+upstream = "testdir/t.coerce2"
+local = "testdir/t.coerce2"
+
+[[imports]]
+upstream = "testdir/t.comment"
+local = "testdir/t.comment"
+
+[[imports]]
+upstream = "testdir/t.comment1"
+local = "testdir/t.comment1"
+
+[[imports]]
+upstream = "testdir/t.concat"
+local = "testdir/t.concat"
+
+[[imports]]
+upstream = "testdir/t.cond"
+local = "testdir/t.cond"
+
+[[imports]]
+upstream = "testdir/t.contin"
+local = "testdir/t.contin"
+
+[[imports]]
+upstream = "testdir/t.count"
+local = "testdir/t.count"
+
+[[imports]]
+upstream = "testdir/t.crlf"
+local = "testdir/t.crlf"
+
+[[imports]]
+upstream = "testdir/t.cum"
+local = "testdir/t.cum"
+
+[[imports]]
+upstream = "testdir/t.d.x"
+local = "testdir/t.d.x"
+
+[[imports]]
+upstream = "testdir/t.delete0"
+local = "testdir/t.delete0"
+
+[[imports]]
+upstream = "testdir/t.delete1"
+local = "testdir/t.delete1"
+
+[[imports]]
+upstream = "testdir/t.delete2"
+local = "testdir/t.delete2"
+
+[[imports]]
+upstream = "testdir/t.delete3"
+local = "testdir/t.delete3"
+
+[[imports]]
+upstream = "testdir/t.do"
+local = "testdir/t.do"
+
+[[imports]]
+upstream = "testdir/t.e"
+local = "testdir/t.e"
+
+[[imports]]
+upstream = "testdir/t.else"
+local = "testdir/t.else"
+
+[[imports]]
+upstream = "testdir/t.exit"
+local = "testdir/t.exit"
+
+[[imports]]
+upstream = "testdir/t.exit1"
+local = "testdir/t.exit1"
+
+[[imports]]
+upstream = "testdir/t.f"
+local = "testdir/t.f"
+
+[[imports]]
+upstream = "testdir/t.f.x"
+local = "testdir/t.f.x"
+
+[[imports]]
+upstream = "testdir/t.f0"
+local = "testdir/t.f0"
+
+[[imports]]
+upstream = "testdir/t.f1"
+local = "testdir/t.f1"
+
+[[imports]]
+upstream = "testdir/t.f2"
+local = "testdir/t.f2"
+
+[[imports]]
+upstream = "testdir/t.f3"
+local = "testdir/t.f3"
+
+[[imports]]
+upstream = "testdir/t.f4"
+local = "testdir/t.f4"
+
+[[imports]]
+upstream = "testdir/t.for"
+local = "testdir/t.for"
+
+[[imports]]
+upstream = "testdir/t.for1"
+local = "testdir/t.for1"
+
+[[imports]]
+upstream = "testdir/t.for2"
+local = "testdir/t.for2"
+
+[[imports]]
+upstream = "testdir/t.for3"
+local = "testdir/t.for3"
+
+[[imports]]
+upstream = "testdir/t.format4"
+local = "testdir/t.format4"
+
+[[imports]]
+upstream = "testdir/t.fun"
+local = "testdir/t.fun"
+
+[[imports]]
+upstream = "testdir/t.fun0"
+local = "testdir/t.fun0"
+
+[[imports]]
+upstream = "testdir/t.fun1"
+local = "testdir/t.fun1"
+
+[[imports]]
+upstream = "testdir/t.fun2"
+local = "testdir/t.fun2"
+
+[[imports]]
+upstream = "testdir/t.fun3"
+local = "testdir/t.fun3"
+
+[[imports]]
+upstream = "testdir/t.fun4"
+local = "testdir/t.fun4"
+
+[[imports]]
+upstream = "testdir/t.fun5"
+local = "testdir/t.fun5"
+
+[[imports]]
+upstream = "testdir/t.getline1"
+local = "testdir/t.getline1"
+
+[[imports]]
+upstream = "testdir/t.getval"
+local = "testdir/t.getval"
+
+[[imports]]
+upstream = "testdir/t.gsub"
+local = "testdir/t.gsub"
+
+[[imports]]
+upstream = "testdir/t.gsub1"
+local = "testdir/t.gsub1"
+
+[[imports]]
+upstream = "testdir/t.gsub3"
+local = "testdir/t.gsub3"
+
+[[imports]]
+upstream = "testdir/t.gsub4"
+local = "testdir/t.gsub4"
+
+[[imports]]
+upstream = "testdir/t.i.x"
+local = "testdir/t.i.x"
+
+[[imports]]
+upstream = "testdir/t.if"
+local = "testdir/t.if"
+
+[[imports]]
+upstream = "testdir/t.in"
+local = "testdir/t.in"
+
+[[imports]]
+upstream = "testdir/t.in1"
+local = "testdir/t.in1"
+
+[[imports]]
+upstream = "testdir/t.in2"
+local = "testdir/t.in2"
+
+[[imports]]
+upstream = "testdir/t.in3"
+local = "testdir/t.in3"
+
+[[imports]]
+upstream = "testdir/t.incr"
+local = "testdir/t.incr"
+
+[[imports]]
+upstream = "testdir/t.incr2"
+local = "testdir/t.incr2"
+
+[[imports]]
+upstream = "testdir/t.incr3"
+local = "testdir/t.incr3"
+
+[[imports]]
+upstream = "testdir/t.index"
+local = "testdir/t.index"
+
+[[imports]]
+upstream = "testdir/t.intest"
+local = "testdir/t.intest"
+
+[[imports]]
+upstream = "testdir/t.intest2"
+local = "testdir/t.intest2"
+
+[[imports]]
+upstream = "testdir/t.j.x"
+local = "testdir/t.j.x"
+
+[[imports]]
+upstream = "testdir/t.longstr"
+local = "testdir/t.longstr"
+
+[[imports]]
+upstream = "testdir/t.makef"
+local = "testdir/t.makef"
+
+[[imports]]
+upstream = "testdir/t.match"
+local = "testdir/t.match"
+
+[[imports]]
+upstream = "testdir/t.match1"
+local = "testdir/t.match1"
+
+[[imports]]
+upstream = "testdir/t.max"
+local = "testdir/t.max"
+
+[[imports]]
+upstream = "testdir/t.mod"
+local = "testdir/t.mod"
+
+[[imports]]
+upstream = "testdir/t.monotone"
+local = "testdir/t.monotone"
+
+[[imports]]
+upstream = "testdir/t.nameval"
+local = "testdir/t.nameval"
+
+[[imports]]
+upstream = "testdir/t.next"
+local = "testdir/t.next"
+
+[[imports]]
+upstream = "testdir/t.not"
+local = "testdir/t.not"
+
+[[imports]]
+upstream = "testdir/t.null0"
+local = "testdir/t.null0"
+
+[[imports]]
+upstream = "testdir/t.ofmt"
+local = "testdir/t.ofmt"
+
+[[imports]]
+upstream = "testdir/t.ofs"
+local = "testdir/t.ofs"
+
+[[imports]]
+upstream = "testdir/t.ors"
+local = "testdir/t.ors"
+
+[[imports]]
+upstream = "testdir/t.pat"
+local = "testdir/t.pat"
+
+[[imports]]
+upstream = "testdir/t.pipe"
+local = "testdir/t.pipe"
+
+[[imports]]
+upstream = "testdir/t.pp"
+local = "testdir/t.pp"
+
+[[imports]]
+upstream = "testdir/t.pp1"
+local = "testdir/t.pp1"
+
+[[imports]]
+upstream = "testdir/t.pp2"
+local = "testdir/t.pp2"
+
+[[imports]]
+upstream = "testdir/t.printf"
+local = "testdir/t.printf"
+
+[[imports]]
+upstream = "testdir/t.printf2"
+local = "testdir/t.printf2"
+
+[[imports]]
+upstream = "testdir/t.quote"
+local = "testdir/t.quote"
+
+[[imports]]
+upstream = "testdir/t.randk"
+local = "testdir/t.randk"
+
+[[imports]]
+upstream = "testdir/t.re1"
+local = "testdir/t.re1"
+
+[[imports]]
+upstream = "testdir/t.re1a"
+local = "testdir/t.re1a"
+
+[[imports]]
+upstream = "testdir/t.re2"
+local = "testdir/t.re2"
+
+[[imports]]
+upstream = "testdir/t.re3"
+local = "testdir/t.re3"
+
+[[imports]]
+upstream = "testdir/t.re4"
+local = "testdir/t.re4"
+
+[[imports]]
+upstream = "testdir/t.re5"
+local = "testdir/t.re5"
+
+[[imports]]
+upstream = "testdir/t.re7"
+local = "testdir/t.re7"
+
+[[imports]]
+upstream = "testdir/t.reFS"
+local = "testdir/t.reFS"
+
+[[imports]]
+upstream = "testdir/t.rec"
+local = "testdir/t.rec"
+
+[[imports]]
+upstream = "testdir/t.redir1"
+local = "testdir/t.redir1"
+
+[[imports]]
+upstream = "testdir/t.reg"
+local = "testdir/t.reg"
+
+[[imports]]
+upstream = "testdir/t.roff"
+local = "testdir/t.roff"
+
+[[imports]]
+upstream = "testdir/t.sep"
+local = "testdir/t.sep"
+
+[[imports]]
+upstream = "testdir/t.seqno"
+local = "testdir/t.seqno"
+
+[[imports]]
+upstream = "testdir/t.set0"
+local = "testdir/t.set0"
+
+[[imports]]
+upstream = "testdir/t.set0a"
+local = "testdir/t.set0a"
+
+[[imports]]
+upstream = "testdir/t.set0b"
+local = "testdir/t.set0b"
+
+[[imports]]
+upstream = "testdir/t.set1"
+local = "testdir/t.set1"
+
+[[imports]]
+upstream = "testdir/t.set2"
+local = "testdir/t.set2"
+
+[[imports]]
+upstream = "testdir/t.set3"
+local = "testdir/t.set3"
+
+[[imports]]
+upstream = "testdir/t.split1"
+local = "testdir/t.split1"
+
+[[imports]]
+upstream = "testdir/t.split2"
+local = "testdir/t.split2"
+
+[[imports]]
+upstream = "testdir/t.split2a"
+local = "testdir/t.split2a"
+
+[[imports]]
+upstream = "testdir/t.split3"
+local = "testdir/t.split3"
+
+[[imports]]
+upstream = "testdir/t.split4"
+local = "testdir/t.split4"
+
+[[imports]]
+upstream = "testdir/t.split8"
+local = "testdir/t.split8"
+
+[[imports]]
+upstream = "testdir/t.split9"
+local = "testdir/t.split9"
+
+[[imports]]
+upstream = "testdir/t.split9a"
+local = "testdir/t.split9a"
+
+[[imports]]
+upstream = "testdir/t.stately"
+local = "testdir/t.stately"
+
+[[imports]]
+upstream = "testdir/t.strcmp"
+local = "testdir/t.strcmp"
+
+[[imports]]
+upstream = "testdir/t.strcmp1"
+local = "testdir/t.strcmp1"
+
+[[imports]]
+upstream = "testdir/t.strnum"
+local = "testdir/t.strnum"
+
+[[imports]]
+upstream = "testdir/t.sub0"
+local = "testdir/t.sub0"
+
+[[imports]]
+upstream = "testdir/t.sub1"
+local = "testdir/t.sub1"
+
+[[imports]]
+upstream = "testdir/t.sub2"
+local = "testdir/t.sub2"
+
+[[imports]]
+upstream = "testdir/t.sub3"
+local = "testdir/t.sub3"
+
+[[imports]]
+upstream = "testdir/t.substr"
+local = "testdir/t.substr"
+
+[[imports]]
+upstream = "testdir/t.substr1"
+local = "testdir/t.substr1"
+
+[[imports]]
+upstream = "testdir/t.time"
+local = "testdir/t.time"
+
+[[imports]]
+upstream = "testdir/t.vf"
+local = "testdir/t.vf"
+
+[[imports]]
+upstream = "testdir/t.vf1"
+local = "testdir/t.vf1"
+
+[[imports]]
+upstream = "testdir/t.vf2"
+local = "testdir/t.vf2"
+
+[[imports]]
+upstream = "testdir/t.vf3"
+local = "testdir/t.vf3"
+
+[[imports]]
+upstream = "testdir/t.x"
+local = "testdir/t.x"
+
+[[imports]]
+upstream = "testdir/td.1"
+local = "testdir/td.1"
+
+[[imports]]
+upstream = "testdir/test.countries"
+local = "testdir/test.countries"
+
+[[imports]]
+upstream = "testdir/test.data"
+local = "testdir/test.data"
+
+[[imports]]
+upstream = "testdir/time.c"
+local = "testdir/time.c"
+
+[[imports]]
+upstream = "testdir/try"
+local = "testdir/try"
+
+[[imports]]
+upstream = "testdir/tt.01"
+local = "testdir/tt.01"
+
+[[imports]]
+upstream = "testdir/tt.02"
+local = "testdir/tt.02"
+
+[[imports]]
+upstream = "testdir/tt.02a"
+local = "testdir/tt.02a"
+
+[[imports]]
+upstream = "testdir/tt.03"
+local = "testdir/tt.03"
+
+[[imports]]
+upstream = "testdir/tt.03a"
+local = "testdir/tt.03a"
+
+[[imports]]
+upstream = "testdir/tt.04"
+local = "testdir/tt.04"
+
+[[imports]]
+upstream = "testdir/tt.05"
+local = "testdir/tt.05"
+
+[[imports]]
+upstream = "testdir/tt.06"
+local = "testdir/tt.06"
+
+[[imports]]
+upstream = "testdir/tt.07"
+local = "testdir/tt.07"
+
+[[imports]]
+upstream = "testdir/tt.08"
+local = "testdir/tt.08"
+
+[[imports]]
+upstream = "testdir/tt.09"
+local = "testdir/tt.09"
+
+[[imports]]
+upstream = "testdir/tt.10"
+local = "testdir/tt.10"
+
+[[imports]]
+upstream = "testdir/tt.10a"
+local = "testdir/tt.10a"
+
+[[imports]]
+upstream = "testdir/tt.11"
+local = "testdir/tt.11"
+
+[[imports]]
+upstream = "testdir/tt.12"
+local = "testdir/tt.12"
+
+[[imports]]
+upstream = "testdir/tt.13"
+local = "testdir/tt.13"
+
+[[imports]]
+upstream = "testdir/tt.13a"
+local = "testdir/tt.13a"
+
+[[imports]]
+upstream = "testdir/tt.14"
+local = "testdir/tt.14"
+
+[[imports]]
+upstream = "testdir/tt.15"
+local = "testdir/tt.15"
+
+[[imports]]
+upstream = "testdir/tt.16"
+local = "testdir/tt.16"
+
+[[imports]]
+upstream = "testdir/tt.big"
+local = "testdir/tt.big"
+
+[[imports]]
+upstream = "testdir/u.main"
+local = "testdir/u.main"
+
+[[imports]]
+upstream = "testdir/unbundle.awk"
+local = "testdir/unbundle.awk"
+
+[[imports]]
+upstream = "testdir/yc"
+local = "testdir/yc"

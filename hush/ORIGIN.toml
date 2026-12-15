@@ -1,0 +1,339 @@
+# SPDX-License-Identifier: MIT
+name = "hush"
+upstream_git = "https://github.com/hush-shell/hush"
+url = "https://codeload.github.com/hush-shell/hush/tar.gz/560c33a2dc8bf967b4fb0c80e3f18ca8934615ff"
+sha256 = "66b2907ffb2aeecd0a99d3dbf274f601900690b44fd710cbba0d4025c4a2bc69"
+ref = "560c33a2dc8bf967b4fb0c80e3f18ca8934615ff"
+commit = "560c33a2dc8bf967b4fb0c80e3f18ca8934615ff"
+commit_date = "2024-05-18T18:25:00Z"
+license = "MIT"
+imported = "2026-12-11"
+license_files = ["LICENSE"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = ["patches/dialectsh-probes.patch"]
+harnesses = ["harness/upstream_fixtures.py"]
+notes = "Selected using snapshot filenames; fetched independently from upstream. Archived test material: no active dialectsh harness found in the snapshot; not presented as an executed suite. Four owner-translated dialectsh cases in proto/t/dsh/cmd.sh are preserved as a local patch, with their original flattened-output contract; source pipeline/command-bail runtime cases are mapped upstream imports."
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "examples/hush/heap.hsh"
+local = "examples/hush/heap.hsh"
+
+[[imports]]
+upstream = "examples/hush/iterator.hsh"
+local = "examples/hush/iterator.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/negative/asserts/assert.hsh"
+local = "src/runtime/tests/data/negative/asserts/assert.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/negative/asserts/closures.hsh"
+local = "src/runtime/tests/data/negative/asserts/closures.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/negative/asserts/iter-fun.hsh"
+local = "src/runtime/tests/data/negative/asserts/iter-fun.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/negative/asserts/self.hsh"
+local = "src/runtime/tests/data/negative/asserts/self.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/negative/asserts/type.hsh"
+local = "src/runtime/tests/data/negative/asserts/type.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/negative/assign-error-field.hsh"
+local = "src/runtime/tests/data/negative/assign-error-field.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/negative/compare-int-float.hsh"
+local = "src/runtime/tests/data/negative/compare-int-float.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/assert.hsh"
+local = "src/runtime/tests/data/positive/assert.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/bind.hsh"
+local = "src/runtime/tests/data/positive/bind.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/capture-large.hsh"
+local = "src/runtime/tests/data/positive/capture-large.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/capture.hsh"
+local = "src/runtime/tests/data/positive/capture.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/catch.hsh"
+local = "src/runtime/tests/data/positive/catch.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/closures.hsh"
+local = "src/runtime/tests/data/positive/closures.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/command-bail.hsh"
+local = "src/runtime/tests/data/positive/command-bail.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/contains.hsh"
+local = "src/runtime/tests/data/positive/contains.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/dict-iter.hsh"
+local = "src/runtime/tests/data/positive/dict-iter.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/env.hsh"
+local = "src/runtime/tests/data/positive/env.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/factorial.hsh"
+local = "src/runtime/tests/data/positive/factorial.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/float.hsh"
+local = "src/runtime/tests/data/positive/float.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/int-float-hash.hsh"
+local = "src/runtime/tests/data/positive/int-float-hash.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/int.hsh"
+local = "src/runtime/tests/data/positive/int.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/iter-fun.hsh"
+local = "src/runtime/tests/data/positive/iter-fun.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/iter-lib.hsh"
+local = "src/runtime/tests/data/positive/iter-lib.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/pipeline.hsh"
+local = "src/runtime/tests/data/positive/pipeline.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/print.hsh"
+local = "src/runtime/tests/data/positive/print.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/redirections.hsh"
+local = "src/runtime/tests/data/positive/redirections.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/self.hsh"
+local = "src/runtime/tests/data/positive/self.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/sort.hsh"
+local = "src/runtime/tests/data/positive/sort.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/split.hsh"
+local = "src/runtime/tests/data/positive/split.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/try.hsh"
+local = "src/runtime/tests/data/positive/try.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/type.hsh"
+local = "src/runtime/tests/data/positive/type.hsh"
+
+[[imports]]
+upstream = "src/runtime/tests/data/positive/typecheck.hsh"
+local = "src/runtime/tests/data/positive/typecheck.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/negative/async-builtin-1.hsh"
+local = "src/semantic/tests/data/negative/async-builtin-1.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/negative/async-builtin-2.hsh"
+local = "src/semantic/tests/data/negative/async-builtin-2.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/negative/async-builtin-3.hsh"
+local = "src/semantic/tests/data/negative/async-builtin-3.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/negative/break-outside-loop-1.hsh"
+local = "src/semantic/tests/data/negative/break-outside-loop-1.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/negative/break-outside-loop-2.hsh"
+local = "src/semantic/tests/data/negative/break-outside-loop-2.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/negative/duplicate-dict-keys-1.hsh"
+local = "src/semantic/tests/data/negative/duplicate-dict-keys-1.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/negative/invalid-assignment-1.hsh"
+local = "src/semantic/tests/data/negative/invalid-assignment-1.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/negative/invalid-assignment-2.hsh"
+local = "src/semantic/tests/data/negative/invalid-assignment-2.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/negative/return-outside-function-1.hsh"
+local = "src/semantic/tests/data/negative/return-outside-function-1.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/negative/try-outside-function.hsh"
+local = "src/semantic/tests/data/negative/try-outside-function.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/negative/undeclared-variable-1.hsh"
+local = "src/semantic/tests/data/negative/undeclared-variable-1.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/negative/undeclared-variable-2.hsh"
+local = "src/semantic/tests/data/negative/undeclared-variable-2.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/negative/undeclared-variable-3.hsh"
+local = "src/semantic/tests/data/negative/undeclared-variable-3.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/positive/closures.hsh"
+local = "src/semantic/tests/data/positive/closures.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/positive/scope.hsh"
+local = "src/semantic/tests/data/positive/scope.hsh"
+
+[[imports]]
+upstream = "src/semantic/tests/data/positive/try.hsh"
+local = "src/semantic/tests/data/positive/try.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/command-block-1.hsh"
+local = "src/syntax/tests/data/negative/command-block-1.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/command-block-2.hsh"
+local = "src/syntax/tests/data/negative/command-block-2.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/command-block-3.hsh"
+local = "src/syntax/tests/data/negative/command-block-3.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/conditionals-1.hsh"
+local = "src/syntax/tests/data/negative/conditionals-1.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/conditionals-2.hsh"
+local = "src/syntax/tests/data/negative/conditionals-2.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/dollar-1.hsh"
+local = "src/syntax/tests/data/negative/dollar-1.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/dollar-2.hsh"
+local = "src/syntax/tests/data/negative/dollar-2.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/dollar-3.hsh"
+local = "src/syntax/tests/data/negative/dollar-3.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/expr-1.hsh"
+local = "src/syntax/tests/data/negative/expr-1.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/expr-2.hsh"
+local = "src/syntax/tests/data/negative/expr-2.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/expr-3.hsh"
+local = "src/syntax/tests/data/negative/expr-3.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/for-loop-1.hsh"
+local = "src/syntax/tests/data/negative/for-loop-1.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/for-loop-is-not-an-expression.hsh"
+local = "src/syntax/tests/data/negative/for-loop-is-not-an-expression.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/funcall-1.hsh"
+local = "src/syntax/tests/data/negative/funcall-1.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/funcall-2.hsh"
+local = "src/syntax/tests/data/negative/funcall-2.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/statement-1.hsh"
+local = "src/syntax/tests/data/negative/statement-1.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/while-loop-1.hsh"
+local = "src/syntax/tests/data/negative/while-loop-1.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/negative/while-loop-is-not-an-expression.hsh"
+local = "src/syntax/tests/data/negative/while-loop-is-not-an-expression.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/positive/command-block.hsh"
+local = "src/syntax/tests/data/positive/command-block.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/positive/conditionals.hsh"
+local = "src/syntax/tests/data/positive/conditionals.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/positive/funcall.hsh"
+local = "src/syntax/tests/data/positive/funcall.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/positive/keywords.hsh"
+local = "src/syntax/tests/data/positive/keywords.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/positive/literals/arrays.hsh"
+local = "src/syntax/tests/data/positive/literals/arrays.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/positive/literals/basic.hsh"
+local = "src/syntax/tests/data/positive/literals/basic.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/positive/literals/chars.hsh"
+local = "src/syntax/tests/data/positive/literals/chars.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/positive/literals/dicts.hsh"
+local = "src/syntax/tests/data/positive/literals/dicts.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/positive/literals/functions.hsh"
+local = "src/syntax/tests/data/positive/literals/functions.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/positive/literals/strings.hsh"
+local = "src/syntax/tests/data/positive/literals/strings.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/positive/operators.hsh"
+local = "src/syntax/tests/data/positive/operators.hsh"
+
+[[imports]]
+upstream = "src/syntax/tests/data/positive/variables.hsh"
+local = "src/syntax/tests/data/positive/variables.hsh"

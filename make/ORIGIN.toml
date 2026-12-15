@@ -1,0 +1,619 @@
+# SPDX-License-Identifier: MIT
+name = "make"
+upstream_git = "https://git.savannah.gnu.org/git/make.git"
+url = "https://mirrors.kernel.org/gnu/make/make-4.4.1.tar.gz"
+sha256 = "dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3"
+ref = "4.4.1"
+commit = "d66a65ad5a0e31b287f53930b0f09e31801f1613"
+commit_date = "2023-02-26T13:46:22-05:00"
+license = "GPL-3.0-or-later"
+imported = "2026-12-11"
+license_files = ["COPYING"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = ["patches/accept-dialectsh-version.patch"]
+harnesses = ["harness/adapters.py"]
+notes = "Imported for formerly untracked suite or real-build dependency. Associated release Git commit resolved from upstream tag; the SHA256-pinned release archive remains authoritative for generated release files."
+
+[[imports]]
+upstream = "COPYING"
+local = "COPYING"
+
+[[imports]]
+upstream = "src/config.h.W32"
+local = "src/config.h.W32"
+
+[[imports]]
+upstream = "tests/README"
+local = "tests/README"
+
+[[imports]]
+upstream = "tests/config-flags.pm.W32"
+local = "tests/config-flags.pm.W32"
+
+[[imports]]
+upstream = "tests/config-flags.pm.in"
+local = "tests/config-flags.pm.in"
+
+[[imports]]
+upstream = "tests/config_flags_pm.com"
+local = "tests/config_flags_pm.com"
+
+[[imports]]
+upstream = "tests/guile.supp"
+local = "tests/guile.supp"
+
+[[imports]]
+upstream = "tests/mkshadow"
+local = "tests/mkshadow"
+
+[[imports]]
+upstream = "tests/run_make_tests"
+local = "tests/run_make_tests"
+
+[[imports]]
+upstream = "tests/run_make_tests.bat"
+local = "tests/run_make_tests.bat"
+
+[[imports]]
+upstream = "tests/run_make_tests.pl"
+local = "tests/run_make_tests.pl"
+
+[[imports]]
+upstream = "tests/scripts/features/archives"
+local = "tests/scripts/features/archives"
+
+[[imports]]
+upstream = "tests/scripts/features/comments"
+local = "tests/scripts/features/comments"
+
+[[imports]]
+upstream = "tests/scripts/features/conditionals"
+local = "tests/scripts/features/conditionals"
+
+[[imports]]
+upstream = "tests/scripts/features/default_names"
+local = "tests/scripts/features/default_names"
+
+[[imports]]
+upstream = "tests/scripts/features/dircache"
+local = "tests/scripts/features/dircache"
+
+[[imports]]
+upstream = "tests/scripts/features/double_colon"
+local = "tests/scripts/features/double_colon"
+
+[[imports]]
+upstream = "tests/scripts/features/echoing"
+local = "tests/scripts/features/echoing"
+
+[[imports]]
+upstream = "tests/scripts/features/errors"
+local = "tests/scripts/features/errors"
+
+[[imports]]
+upstream = "tests/scripts/features/escape"
+local = "tests/scripts/features/escape"
+
+[[imports]]
+upstream = "tests/scripts/features/exec"
+local = "tests/scripts/features/exec"
+
+[[imports]]
+upstream = "tests/scripts/features/export"
+local = "tests/scripts/features/export"
+
+[[imports]]
+upstream = "tests/scripts/features/grouped_targets"
+local = "tests/scripts/features/grouped_targets"
+
+[[imports]]
+upstream = "tests/scripts/features/implicit_search"
+local = "tests/scripts/features/implicit_search"
+
+[[imports]]
+upstream = "tests/scripts/features/include"
+local = "tests/scripts/features/include"
+
+[[imports]]
+upstream = "tests/scripts/features/jobserver"
+local = "tests/scripts/features/jobserver"
+
+[[imports]]
+upstream = "tests/scripts/features/load"
+local = "tests/scripts/features/load"
+
+[[imports]]
+upstream = "tests/scripts/features/loadapi"
+local = "tests/scripts/features/loadapi"
+
+[[imports]]
+upstream = "tests/scripts/features/mult_rules"
+local = "tests/scripts/features/mult_rules"
+
+[[imports]]
+upstream = "tests/scripts/features/mult_targets"
+local = "tests/scripts/features/mult_targets"
+
+[[imports]]
+upstream = "tests/scripts/features/order_only"
+local = "tests/scripts/features/order_only"
+
+[[imports]]
+upstream = "tests/scripts/features/output-sync"
+local = "tests/scripts/features/output-sync"
+
+[[imports]]
+upstream = "tests/scripts/features/override"
+local = "tests/scripts/features/override"
+
+[[imports]]
+upstream = "tests/scripts/features/parallelism"
+local = "tests/scripts/features/parallelism"
+
+[[imports]]
+upstream = "tests/scripts/features/patspecific_vars"
+local = "tests/scripts/features/patspecific_vars"
+
+[[imports]]
+upstream = "tests/scripts/features/patternrules"
+local = "tests/scripts/features/patternrules"
+
+[[imports]]
+upstream = "tests/scripts/features/quoting"
+local = "tests/scripts/features/quoting"
+
+[[imports]]
+upstream = "tests/scripts/features/recursion"
+local = "tests/scripts/features/recursion"
+
+[[imports]]
+upstream = "tests/scripts/features/reinvoke"
+local = "tests/scripts/features/reinvoke"
+
+[[imports]]
+upstream = "tests/scripts/features/rule_glob"
+local = "tests/scripts/features/rule_glob"
+
+[[imports]]
+upstream = "tests/scripts/features/se_explicit"
+local = "tests/scripts/features/se_explicit"
+
+[[imports]]
+upstream = "tests/scripts/features/se_implicit"
+local = "tests/scripts/features/se_implicit"
+
+[[imports]]
+upstream = "tests/scripts/features/se_statpat"
+local = "tests/scripts/features/se_statpat"
+
+[[imports]]
+upstream = "tests/scripts/features/shell_assignment"
+local = "tests/scripts/features/shell_assignment"
+
+[[imports]]
+upstream = "tests/scripts/features/statipattrules"
+local = "tests/scripts/features/statipattrules"
+
+[[imports]]
+upstream = "tests/scripts/features/suffixrules"
+local = "tests/scripts/features/suffixrules"
+
+[[imports]]
+upstream = "tests/scripts/features/targetvars"
+local = "tests/scripts/features/targetvars"
+
+[[imports]]
+upstream = "tests/scripts/features/temp_stdin"
+local = "tests/scripts/features/temp_stdin"
+
+[[imports]]
+upstream = "tests/scripts/features/utf8"
+local = "tests/scripts/features/utf8"
+
+[[imports]]
+upstream = "tests/scripts/features/varnesting"
+local = "tests/scripts/features/varnesting"
+
+[[imports]]
+upstream = "tests/scripts/features/vpath"
+local = "tests/scripts/features/vpath"
+
+[[imports]]
+upstream = "tests/scripts/features/vpathgpath"
+local = "tests/scripts/features/vpathgpath"
+
+[[imports]]
+upstream = "tests/scripts/features/vpathplus"
+local = "tests/scripts/features/vpathplus"
+
+[[imports]]
+upstream = "tests/scripts/functions/abspath"
+local = "tests/scripts/functions/abspath"
+
+[[imports]]
+upstream = "tests/scripts/functions/addprefix"
+local = "tests/scripts/functions/addprefix"
+
+[[imports]]
+upstream = "tests/scripts/functions/addsuffix"
+local = "tests/scripts/functions/addsuffix"
+
+[[imports]]
+upstream = "tests/scripts/functions/andor"
+local = "tests/scripts/functions/andor"
+
+[[imports]]
+upstream = "tests/scripts/functions/basename"
+local = "tests/scripts/functions/basename"
+
+[[imports]]
+upstream = "tests/scripts/functions/call"
+local = "tests/scripts/functions/call"
+
+[[imports]]
+upstream = "tests/scripts/functions/dir"
+local = "tests/scripts/functions/dir"
+
+[[imports]]
+upstream = "tests/scripts/functions/error"
+local = "tests/scripts/functions/error"
+
+[[imports]]
+upstream = "tests/scripts/functions/eval"
+local = "tests/scripts/functions/eval"
+
+[[imports]]
+upstream = "tests/scripts/functions/file"
+local = "tests/scripts/functions/file"
+
+[[imports]]
+upstream = "tests/scripts/functions/filter-out"
+local = "tests/scripts/functions/filter-out"
+
+[[imports]]
+upstream = "tests/scripts/functions/findstring"
+local = "tests/scripts/functions/findstring"
+
+[[imports]]
+upstream = "tests/scripts/functions/flavor"
+local = "tests/scripts/functions/flavor"
+
+[[imports]]
+upstream = "tests/scripts/functions/foreach"
+local = "tests/scripts/functions/foreach"
+
+[[imports]]
+upstream = "tests/scripts/functions/guile"
+local = "tests/scripts/functions/guile"
+
+[[imports]]
+upstream = "tests/scripts/functions/if"
+local = "tests/scripts/functions/if"
+
+[[imports]]
+upstream = "tests/scripts/functions/intcmp"
+local = "tests/scripts/functions/intcmp"
+
+[[imports]]
+upstream = "tests/scripts/functions/join"
+local = "tests/scripts/functions/join"
+
+[[imports]]
+upstream = "tests/scripts/functions/let"
+local = "tests/scripts/functions/let"
+
+[[imports]]
+upstream = "tests/scripts/functions/notdir"
+local = "tests/scripts/functions/notdir"
+
+[[imports]]
+upstream = "tests/scripts/functions/origin"
+local = "tests/scripts/functions/origin"
+
+[[imports]]
+upstream = "tests/scripts/functions/realpath"
+local = "tests/scripts/functions/realpath"
+
+[[imports]]
+upstream = "tests/scripts/functions/shell"
+local = "tests/scripts/functions/shell"
+
+[[imports]]
+upstream = "tests/scripts/functions/sort"
+local = "tests/scripts/functions/sort"
+
+[[imports]]
+upstream = "tests/scripts/functions/strip"
+local = "tests/scripts/functions/strip"
+
+[[imports]]
+upstream = "tests/scripts/functions/substitution"
+local = "tests/scripts/functions/substitution"
+
+[[imports]]
+upstream = "tests/scripts/functions/suffix"
+local = "tests/scripts/functions/suffix"
+
+[[imports]]
+upstream = "tests/scripts/functions/value"
+local = "tests/scripts/functions/value"
+
+[[imports]]
+upstream = "tests/scripts/functions/warning"
+local = "tests/scripts/functions/warning"
+
+[[imports]]
+upstream = "tests/scripts/functions/wildcard"
+local = "tests/scripts/functions/wildcard"
+
+[[imports]]
+upstream = "tests/scripts/functions/word"
+local = "tests/scripts/functions/word"
+
+[[imports]]
+upstream = "tests/scripts/misc/bs-nl"
+local = "tests/scripts/misc/bs-nl"
+
+[[imports]]
+upstream = "tests/scripts/misc/close_stdout"
+local = "tests/scripts/misc/close_stdout"
+
+[[imports]]
+upstream = "tests/scripts/misc/failure"
+local = "tests/scripts/misc/failure"
+
+[[imports]]
+upstream = "tests/scripts/misc/fopen-fail"
+local = "tests/scripts/misc/fopen-fail"
+
+[[imports]]
+upstream = "tests/scripts/misc/general1"
+local = "tests/scripts/misc/general1"
+
+[[imports]]
+upstream = "tests/scripts/misc/general2"
+local = "tests/scripts/misc/general2"
+
+[[imports]]
+upstream = "tests/scripts/misc/general3"
+local = "tests/scripts/misc/general3"
+
+[[imports]]
+upstream = "tests/scripts/misc/general4"
+local = "tests/scripts/misc/general4"
+
+[[imports]]
+upstream = "tests/scripts/misc/utf8"
+local = "tests/scripts/misc/utf8"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-B"
+local = "tests/scripts/options/dash-B"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-C"
+local = "tests/scripts/options/dash-C"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-I"
+local = "tests/scripts/options/dash-I"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-W"
+local = "tests/scripts/options/dash-W"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-d"
+local = "tests/scripts/options/dash-d"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-e"
+local = "tests/scripts/options/dash-e"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-f"
+local = "tests/scripts/options/dash-f"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-k"
+local = "tests/scripts/options/dash-k"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-l"
+local = "tests/scripts/options/dash-l"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-n"
+local = "tests/scripts/options/dash-n"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-q"
+local = "tests/scripts/options/dash-q"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-r"
+local = "tests/scripts/options/dash-r"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-s"
+local = "tests/scripts/options/dash-s"
+
+[[imports]]
+upstream = "tests/scripts/options/dash-t"
+local = "tests/scripts/options/dash-t"
+
+[[imports]]
+upstream = "tests/scripts/options/eval"
+local = "tests/scripts/options/eval"
+
+[[imports]]
+upstream = "tests/scripts/options/general"
+local = "tests/scripts/options/general"
+
+[[imports]]
+upstream = "tests/scripts/options/print-directory"
+local = "tests/scripts/options/print-directory"
+
+[[imports]]
+upstream = "tests/scripts/options/shuffle"
+local = "tests/scripts/options/shuffle"
+
+[[imports]]
+upstream = "tests/scripts/options/symlinks"
+local = "tests/scripts/options/symlinks"
+
+[[imports]]
+upstream = "tests/scripts/options/warn-undefined-variables"
+local = "tests/scripts/options/warn-undefined-variables"
+
+[[imports]]
+upstream = "tests/scripts/targets/DEFAULT"
+local = "tests/scripts/targets/DEFAULT"
+
+[[imports]]
+upstream = "tests/scripts/targets/DELETE_ON_ERROR"
+local = "tests/scripts/targets/DELETE_ON_ERROR"
+
+[[imports]]
+upstream = "tests/scripts/targets/FORCE"
+local = "tests/scripts/targets/FORCE"
+
+[[imports]]
+upstream = "tests/scripts/targets/INTERMEDIATE"
+local = "tests/scripts/targets/INTERMEDIATE"
+
+[[imports]]
+upstream = "tests/scripts/targets/NOTINTERMEDIATE"
+local = "tests/scripts/targets/NOTINTERMEDIATE"
+
+[[imports]]
+upstream = "tests/scripts/targets/ONESHELL"
+local = "tests/scripts/targets/ONESHELL"
+
+[[imports]]
+upstream = "tests/scripts/targets/PHONY"
+local = "tests/scripts/targets/PHONY"
+
+[[imports]]
+upstream = "tests/scripts/targets/POSIX"
+local = "tests/scripts/targets/POSIX"
+
+[[imports]]
+upstream = "tests/scripts/targets/SECONDARY"
+local = "tests/scripts/targets/SECONDARY"
+
+[[imports]]
+upstream = "tests/scripts/targets/SILENT"
+local = "tests/scripts/targets/SILENT"
+
+[[imports]]
+upstream = "tests/scripts/targets/WAIT"
+local = "tests/scripts/targets/WAIT"
+
+[[imports]]
+upstream = "tests/scripts/targets/clean"
+local = "tests/scripts/targets/clean"
+
+[[imports]]
+upstream = "tests/scripts/test_template"
+local = "tests/scripts/test_template"
+
+[[imports]]
+upstream = "tests/scripts/variables/CURDIR"
+local = "tests/scripts/variables/CURDIR"
+
+[[imports]]
+upstream = "tests/scripts/variables/DEFAULT_GOAL"
+local = "tests/scripts/variables/DEFAULT_GOAL"
+
+[[imports]]
+upstream = "tests/scripts/variables/EXTRA_PREREQS"
+local = "tests/scripts/variables/EXTRA_PREREQS"
+
+[[imports]]
+upstream = "tests/scripts/variables/GNUMAKEFLAGS"
+local = "tests/scripts/variables/GNUMAKEFLAGS"
+
+[[imports]]
+upstream = "tests/scripts/variables/INCLUDE_DIRS"
+local = "tests/scripts/variables/INCLUDE_DIRS"
+
+[[imports]]
+upstream = "tests/scripts/variables/LIBPATTERNS"
+local = "tests/scripts/variables/LIBPATTERNS"
+
+[[imports]]
+upstream = "tests/scripts/variables/MAKE"
+local = "tests/scripts/variables/MAKE"
+
+[[imports]]
+upstream = "tests/scripts/variables/MAKECMDGOALS"
+local = "tests/scripts/variables/MAKECMDGOALS"
+
+[[imports]]
+upstream = "tests/scripts/variables/MAKEFILES"
+local = "tests/scripts/variables/MAKEFILES"
+
+[[imports]]
+upstream = "tests/scripts/variables/MAKEFLAGS"
+local = "tests/scripts/variables/MAKEFLAGS"
+
+[[imports]]
+upstream = "tests/scripts/variables/MAKELEVEL"
+local = "tests/scripts/variables/MAKELEVEL"
+
+[[imports]]
+upstream = "tests/scripts/variables/MAKE_RESTARTS"
+local = "tests/scripts/variables/MAKE_RESTARTS"
+
+[[imports]]
+upstream = "tests/scripts/variables/MFILE_LIST"
+local = "tests/scripts/variables/MFILE_LIST"
+
+[[imports]]
+upstream = "tests/scripts/variables/SHELL"
+local = "tests/scripts/variables/SHELL"
+
+[[imports]]
+upstream = "tests/scripts/variables/automatic"
+local = "tests/scripts/variables/automatic"
+
+[[imports]]
+upstream = "tests/scripts/variables/define"
+local = "tests/scripts/variables/define"
+
+[[imports]]
+upstream = "tests/scripts/variables/flavors"
+local = "tests/scripts/variables/flavors"
+
+[[imports]]
+upstream = "tests/scripts/variables/negative"
+local = "tests/scripts/variables/negative"
+
+[[imports]]
+upstream = "tests/scripts/variables/private"
+local = "tests/scripts/variables/private"
+
+[[imports]]
+upstream = "tests/scripts/variables/special"
+local = "tests/scripts/variables/special"
+
+[[imports]]
+upstream = "tests/scripts/variables/undefine"
+local = "tests/scripts/variables/undefine"
+
+[[imports]]
+upstream = "tests/scripts/vms/library"
+local = "tests/scripts/vms/library"
+
+[[imports]]
+upstream = "tests/test_driver.pl"
+local = "tests/test_driver.pl"
+
+[[imports]]
+upstream = "tests/thelp.pl"
+local = "tests/thelp.pl"
+
+[[imports]]
+upstream = "src/gnumake.h"
+local = "src/gnumake.h"

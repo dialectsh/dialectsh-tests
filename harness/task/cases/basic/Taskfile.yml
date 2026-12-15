@@ -1,0 +1,32 @@
+version: '3'
+vars:
+  GREETING: hello
+  N: 3
+  B: true
+  F: 1.50
+  L: [a, b]
+  DYN:
+    sh: echo dynamic
+env:
+  FOO: bar
+tasks:
+  default:
+    deps: [a, b]
+    cmds:
+      - echo {{.GREETING}} {{.N}} {{.B}} {{.F}} {{.L}} {{.DYN}} $FOO
+      - task: c
+        vars: {X: fromdefault}
+  a:
+    cmds: [echo a]
+  b:
+    desc: the b task
+    silent: true
+    cmds: [echo b]
+  c:
+    cmds:
+      - echo c {{.X}} {{.TASK}} {{.ALIAS}} {{.TASK_VERSION}} {{.TASKFILE}}
+  fail:
+    cmds:
+      - echo before
+      - exit 3
+      - echo after

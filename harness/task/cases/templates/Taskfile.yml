@@ -1,0 +1,31 @@
+version: '3'
+vars:
+  LIST: a,b,c
+  EMPTY: ""
+  NAME: World
+  ARR: [x, y]
+  MAP: {map: {k1: v1, k2: v2}}
+  JS: '{"a": 1, "b": [1,2]}'
+tasks:
+  t:
+    cmds:
+      - echo '{{.NAME | upper}} {{lower .NAME}} {{.NAME | trim}} {{trimSuffix "ld" .NAME}} {{replace "o" "0" .NAME}}'
+      - echo '{{range splitList "," .LIST}}[{{.}}]{{end}}'
+      - echo '{{range $i, $e := .ARR}}{{$i}}={{$e}};{{end}}'
+      - echo '{{if .EMPTY}}yes{{else}}no{{end}} {{if not .EMPTY}}N{{end}} {{if eq .NAME "World"}}eq{{end}}'
+      - echo '{{default "dflt" .EMPTY}} {{.MISSING | default "m"}} {{.MISSING}}|'
+      - echo '{{join "-" .ARR}} {{.ARR | join "+"}} {{splitList "," .LIST | join ":"}}'
+      - echo '{{OS}} {{ARCH}} [{{exeExt}}] {{toJson .MAP}} {{toJson .ARR}} {{(fromJson .JS).a}}'
+      - echo '{{.MAP.k1}} {{index .MAP "k2"}} {{len .ARR}} {{printf "%s-%d" .NAME 5}} {{quote .NAME}} {{squote .NAME}}'
+      - echo '{{catLines "a\nb\nc"}}|{{range splitLines "x\ny"}}<{{.}}>{{end}}'
+      - echo '{{"abc" | contains "b"}} {{hasPrefix "W" .NAME}} {{hasSuffix "d" .NAME}} {{list 1 2 3}} {{add 1 2}}'
+      - echo '{{- " trimmed " -}}|{{ .NAME -}} !'
+      - echo '{{with .NAME}}w:{{.}}{{end}} {{and 1 0}} {{or "" "b"}} {{ne 1 2}} {{lt 1 2}}'
+      - echo '{{$x := "v"}}{{$x}} {{$x = "w"}}{{$x}} {{/* comment */}}c'
+      - echo '{{toPrettyJson .MAP}}'
+      - echo '{{env "NOPE_X" | len}} {{.CLI_ARGS}}|'
+      - echo '{{shellQuote "a b"}} {{q "a b"}} {{splitArgs "a \"b c\""}}'
+      - echo '{{range .MAP}}{{.}};{{end}} {{keys .MAP | sortAlpha}} {{dict "a" 1}}'
+      - echo '{{ternary "y" "n" true}} {{first .ARR}} {{last .ARR}} {{uniq (list 1 1 2)}} {{has "x" .ARR}}'
+      - echo '{{base "/a/b.c"}} {{dir "/a/b.c"}} {{ext "/a/b.c"}} {{clean "a//b"}} {{fromSlash "a/b"}} {{toSlash "a/b"}} {{joinPath "a" "b"}} {{relPath "/a" "/a/b"}}'
+      - echo '{{regexMatch "^W" .NAME}} {{regexReplaceAll "o" .NAME "0"}} {{indent 2 "x"}}|{{nindent 2 "x"}}|{{repeat 3 "ab"}} {{substr 0 2 "hello"}} {{trunc 2 "hello"}} {{title "ab cd"}}'

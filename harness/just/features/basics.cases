@@ -1,0 +1,53 @@
+--list
+--summary
+--evaluate
+--evaluate esc
+--evaluate _private
+--evaluate nope
+--evaluate gretting
+--show greet
+--show dep-args
+--show after
+--show shebang
+--show quiet-recipe
+--show empty-lines
+--show nope
+-n
+-n greet
+-n greet bob
+greet
+greet bob
+args x
+args x y z w
+args
+star
+star 1 2 3
+dep-args X
+-n dep-args X
+after
+fail
+fail-shebang
+shebang
+shebang 9
+-n shebang
+py
+paths
+funcs
+colors
+empty-lines
+quiet-recipe
+-n quiet-recipe
+comments
+greet bob greet bob
+greet greet
+args x args y
+nope
+gret
+greeting=howdy greet
+name=bob
+greeting=hi --evaluate greeting
+--set greeting yo greet
+nosuch=1 greet
+a=1 b=2 greet
+greet --flag-like
+args -x

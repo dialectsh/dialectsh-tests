@@ -1,0 +1,6 @@
+version: '3'
+tasks:
+  hello:
+    desc: lib hello
+    cmds:
+      - echo lib hello from $(pwd | sed 's|.*/||') {{.TASK}} {{.TASKFILE_DIR}}

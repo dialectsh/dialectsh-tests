@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "toybox-0.8.15"
+generator = "python3 -I harness/run.py --record --suite toybox-0.8.15"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "25e353a5c57dbeb514d30fe6cc6d996edce89804848b009be0fa22d25bc25934"
+cases_sha256 = "1d2af10077959489521933ba3faa178f423ad6406705cfc8440853672600ead2"
+input_projects = ["toybox-0.8.15"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "toybox-0.8.15"
+origin = "toybox-0.8.15/ORIGIN.toml"
+license = "0BSD"
+manifest_sha256 = "7df594d2b90ae730f765a37d942f364084dfbf7ff5e5cb9f9ae0d6c663ed31d5"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "25e353a5c57dbeb514d30fe6cc6d996edce89804848b009be0fa22d25bc25934"

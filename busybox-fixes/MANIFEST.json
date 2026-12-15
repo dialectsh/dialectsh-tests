@@ -1,0 +1,67 @@
+{
+  "LICENSE": {
+    "sha256": "bbfc9843646d483c334664f651c208b9839626891d8f17604db2146962f43548",
+    "target": "",
+    "type": "file"
+  },
+  "networking/nc_bloaty.c": {
+    "sha256": "995c5f0c03b1126f24070c4056470d2fa10a0e2ca5c9a389bc8ae5fdfb098c89",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/awk.tests": {
+    "sha256": "068e49c6eb9ec0a30efdf3eb268117e52e49f75d29eb412d13fb63406cb539f1",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/bunzip2.tests": {
+    "sha256": "08d43b14c778ba10920a5f857d966188616d2fa473ab9e8f5a1282c54d0ff6aa",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/bz2_runcnt_overflow.bz2": {
+    "sha256": "0699534e14f0002bffbf2fb9c304f6dd6ed910774df327b376f42b01e487b234",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/cp.tests": {
+    "sha256": "7ab30c25fa9d5645d957f27bc712980007e5d4a40a359195d35be9af41629429",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/hexdump.tests": {
+    "sha256": "eba8aa6d61354c781d11ce0b2767551537e1c5010193eb67a2d917e204017903",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/printf.tests": {
+    "sha256": "41a709921c721cec44687739bfaba43c5ef1c87f41f6b8d4613879448cd445e9",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/sort.tests": {
+    "sha256": "0e675ee36405265642ca41051c3155ed775e27f99d3d57b0674ae6cb96de64ae",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tar.tests": {
+    "sha256": "0ba591a0636474a86fa67aa6086633e6e691a00744d907e054ac4510302a2d2e",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/test.tests": {
+    "sha256": "6f16eb97be475d52c20eef2801d46db2ce76d0282e78abab21ffda171e76eac3",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/tr.tests": {
+    "sha256": "040e1f7f068d0c39cf2de60f132872eb181f1717288e250eb0708bc98f8dbafb",
+    "target": "",
+    "type": "file"
+  },
+  "testsuite/xxd.tests": {
+    "sha256": "a4bca3849b037926f5a59fd8342729bbc8090c4cba09c2c4835791d1faa433c0",
+    "target": "",
+    "type": "file"
+  }
+}

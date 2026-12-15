@@ -1,0 +1,21 @@
+print -r -- **/*(/^F)
+print -r -- **/*(/F)
+print -r -- *(F:t)
+print -r -- *(^F)
+print -r -- *(.^F)
+print -r -- *(^F.)
+print -r -- *(.,/)
+print -r -- *(/,@)
+print -r -- *(^/.)
+print -r -- *(^/^.)
+print -r -- *(^/,.)
+print -r -- *(^.D)
+print -r -- *(.U)
+print -r -- *(.R)
+print -r -- *(X)
+f=(*(.Y1)); print -r -- $#f
+f=(*(oN)); print -r -- $#f
+print -r -- x *(sN)
+print -r -- *.nope(.N)
+print -r -- *(^UN)
+print -r -- after

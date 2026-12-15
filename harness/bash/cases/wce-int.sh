@@ -1,0 +1,3 @@
+# SIGINT while the shell waits for a command: held; the shell ends only when the command died of it too
+for c in "/bin/sh -c 'trap \"\" INT; sleep 0.1; kill -INT \$PPID; echo child-done'; echo after=\$?" "/bin/sh -c 'sleep 0.1; kill -INT \$PPID; kill -INT \$\$; echo no'; echo after=\$?" "/bin/sh -c 'sleep 0.1; kill -INT \$\$'; echo after=\$?" "sh -c 'trap \"\" INT; sleep 0.1; kill -INT \$PPID; echo child-done'; echo after=\$?" "command sh -c 'trap \"\" INT; sleep 0.1; kill -INT \$PPID; echo child-done'; echo after=\$?" "trap 'echo T' INT; /bin/sh -c 'kill -INT \$PPID; sleep 0.1'; echo after" "trap 'echo X' EXIT; /bin/sh -c 'trap \"\" INT; kill -INT \$PPID; sleep 0.1'; echo after; kill -INT \$\$; echo no"; do
+  "$BASH" -c "$c"; echo "rc=$?"; done

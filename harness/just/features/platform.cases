@@ -1,0 +1,10 @@
+--list
+w
+d
+--show d
+p 9
+
+nq
+em
+--show w
+--summary

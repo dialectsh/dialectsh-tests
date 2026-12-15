@@ -1,0 +1,15 @@
+--evaluate x=ok x
+x=ok --evaluate x
+--evaluate --set y flag y=positional y
+--set y flag y=positional --evaluate y
+absent=1 absent=2 c
+all
+c
+-q isfifo
+-q -v v
+--eval y=1 y
+--no-dependencies -n all
+x=ok all
+x=ok c
+x=ok -q isfifo
+x=ok -q -v v

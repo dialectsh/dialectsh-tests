@@ -1,0 +1,115 @@
+# SPDX-License-Identifier: MIT
+name = "jq-1.8.2"
+upstream_git = "https://github.com/jqlang/jq"
+url = "https://codeload.github.com/jqlang/jq/tar.gz/34f7186b86743a083a589741b6cea95293524108"
+sha256 = "860f5609e96149f21371dd3317764a2b792dee9b6eddb0e5c8efce8fa0f9a9fd"
+ref = "jq-1.8.2"
+commit = "34f7186b86743a083a589741b6cea95293524108"
+commit_date = "2026-06-20T11:58:06Z"
+license = "MIT"
+imported = "2026-12-11"
+license_files = ["COPYING"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection.", "Other tests and manual-generated test files: only jq.test, onig.test, base64.test, uri.test, optional.test plus their module fixtures are exercised."]
+patches = []
+harnesses = ["harness/adapters.py", "harness/jq/jqtest.lua"]
+notes = "Imported for formerly untracked suite or real-build dependency."
+
+[[imports]]
+upstream = "COPYING"
+local = "COPYING"
+
+[[imports]]
+upstream = "tests/base64.test"
+local = "tests/base64.test"
+
+[[imports]]
+upstream = "tests/jq.test"
+local = "tests/jq.test"
+
+[[imports]]
+upstream = "tests/onig.test"
+local = "tests/onig.test"
+
+[[imports]]
+upstream = "tests/optional.test"
+local = "tests/optional.test"
+
+[[imports]]
+upstream = "tests/uri.test"
+local = "tests/uri.test"
+
+[[imports]]
+upstream = "tests/modules/a.jq"
+local = "tests/modules/a.jq"
+
+[[imports]]
+upstream = "tests/modules/cycle_a.jq"
+local = "tests/modules/cycle_a.jq"
+
+[[imports]]
+upstream = "tests/modules/cycle_b.jq"
+local = "tests/modules/cycle_b.jq"
+
+[[imports]]
+upstream = "tests/modules/cycle_self.jq"
+local = "tests/modules/cycle_self.jq"
+
+[[imports]]
+upstream = "tests/modules/data.json"
+local = "tests/modules/data.json"
+
+[[imports]]
+upstream = "tests/modules/shadow1.jq"
+local = "tests/modules/shadow1.jq"
+
+[[imports]]
+upstream = "tests/modules/shadow2.jq"
+local = "tests/modules/shadow2.jq"
+
+[[imports]]
+upstream = "tests/modules/test_bind_order.jq"
+local = "tests/modules/test_bind_order.jq"
+
+[[imports]]
+upstream = "tests/modules/test_bind_order0.jq"
+local = "tests/modules/test_bind_order0.jq"
+
+[[imports]]
+upstream = "tests/modules/test_bind_order1.jq"
+local = "tests/modules/test_bind_order1.jq"
+
+[[imports]]
+upstream = "tests/modules/test_bind_order2.jq"
+local = "tests/modules/test_bind_order2.jq"
+
+[[imports]]
+upstream = "tests/modules/b/b.jq"
+local = "tests/modules/b/b.jq"
+
+[[imports]]
+upstream = "tests/modules/c/c.jq"
+local = "tests/modules/c/c.jq"
+
+[[imports]]
+upstream = "tests/modules/c/d.jq"
+local = "tests/modules/c/d.jq"
+
+[[imports]]
+upstream = "tests/modules/home1/.jq"
+local = "tests/modules/home1/.jq"
+
+[[imports]]
+upstream = "tests/modules/syntaxerror/syntaxerror.jq"
+local = "tests/modules/syntaxerror/syntaxerror.jq"
+
+[[imports]]
+upstream = "tests/modules/lib/jq/f.jq"
+local = "tests/modules/lib/jq/f.jq"
+
+[[imports]]
+upstream = "tests/modules/lib/jq/e/e.jq"
+local = "tests/modules/lib/jq/e/e.jq"
+
+[[imports]]
+upstream = "tests/modules/home2/.jq/g.jq"
+local = "tests/modules/home2/.jq/g.jq"

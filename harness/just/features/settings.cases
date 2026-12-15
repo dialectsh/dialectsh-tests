@@ -1,0 +1,7 @@
+show-env
+show-env a b
+-n show-env a b
+script
+script 7 8
+--evaluate
+--list

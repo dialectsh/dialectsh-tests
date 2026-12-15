@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: MIT
+name = "mksh"
+upstream_git = "https://github.com/MirBSD/mksh"
+url = "https://codeload.github.com/MirBSD/mksh/tar.gz/341752823184238dc9b2b0a22b48da984f25442d"
+sha256 = "0399abee7508f490ef7df212d704976362199220034d1d41af54119394dc4fa3"
+ref = "341752823184238dc9b2b0a22b48da984f25442d"
+commit = "341752823184238dc9b2b0a22b48da984f25442d"
+commit_date = "2026-02-15T18:17:22Z"
+license = "MirOS AND ISC"
+imported = "2026-12-11"
+license_files = ["LICENSE-SOURCE"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = []
+harnesses = ["harness/posix/convert.py", "harness/posix/run.py", "harness/adapters.py"]
+notes = "Selected using snapshot filenames; fetched independently from upstream."
+
+[[imports]]
+upstream = "check.pl"
+local = "check.pl"
+
+[[imports]]
+upstream = "check.t"
+local = "LICENSE-SOURCE"
+
+[[imports]]
+upstream = "check.t"
+local = "check.t"

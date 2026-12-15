@@ -1,0 +1,9 @@
+--list
+--list -u
+--show d
+--show a
+d
+c
+--yes c
+--groups
+--groups -u

@@ -1,0 +1,69 @@
+version: '3'
+
+vars:
+  X: root
+  R: root
+includes:
+  sub: ./sub
+  adv: {taskfile: ./adv}
+tasks:
+  # unquoted false: a command like any other
+  pre:
+    preconditions: [false]
+    cmds: [echo ran]
+  st:
+    status: [false]
+    cmds: [echo ran]
+  cm:
+    cmds: [false, echo after]
+  # a template error comes before deps and commands
+  tmplerr:
+    deps: [slow]
+    cmds: [echo ran, 'echo {{noSuchFunction}}']
+  slow:
+    cmds: ['sleep 0.3; echo completed']
+  mid:
+    deps: [slow]
+  dto:
+    deps: [{task: mid, timeout: 50ms}]
+  cto:
+    cmds: [{cmd: 'sleep 0.3; echo c', timeout: 100ms}]
+  # platforms before sh: vars
+  plat:
+    platforms: [windows]
+    vars: {Z: {sh: 'exit 7'}}
+    cmds: [echo hi]
+  fpre:
+    preconditions: ["false"]
+    cmds: [echo ran]
+  fst:
+    status: ["echo checked >> trace"]
+    cmds: [echo ran]
+  dyn:
+    vars:
+      MSG: hello
+      N: 5
+      L: [a]
+      SEEN: {sh: 'printf "%s|%s|%s|%s" "$MSG" "$N" "$L" "$TASK"'}
+    cmds: ['echo "{{.SEEN}}"']
+  pf:
+    cmds:
+      - 'echo "{{printf "%v/%s" .MISSING "end"}}"'
+      - 'echo "{{printf "%s|%d" .M .M}}"'
+      - 'echo "{{print .M "x"}}|{{list .M}}"'
+  build:
+    sources: [src.txt]
+    generates: [out.txt]
+    cmds:
+      - ': > out.txt'
+      - test -z "$FAIL"
+      - cat src.txt > out.txt
+  showroot: echo {{.X}} {{.R}}
+  rec:
+    deps: [rec]
+  rec2:
+    cmds: [{task: rec2, for: [a]}]
+  ca:
+    deps: [cb]
+  cb:
+    deps: [ca]

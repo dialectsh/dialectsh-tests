@@ -1,0 +1,239 @@
+# SPDX-License-Identifier: MIT
+name = "mvdan-sh"
+upstream_git = "https://github.com/mvdan/sh"
+url = "https://codeload.github.com/mvdan/sh/tar.gz/95154f9b81222b548ea892df33e7eaa16d9ee1a1"
+sha256 = "971ec55e839c9f7df96bca39e934900cbce748bd2da4cf5c17f46367695b1383"
+ref = "95154f9b81222b548ea892df33e7eaa16d9ee1a1"
+commit = "95154f9b81222b548ea892df33e7eaa16d9ee1a1"
+commit_date = "2026-11-18T12:12:11Z"
+license = "BSD-3-Clause"
+imported = "2026-12-11"
+license_files = ["LICENSE"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = []
+harnesses = []
+notes = "Selected using snapshot filenames; fetched independently from upstream. Archived test material: no active dialectsh harness found in the snapshot; not presented as an executed suite."
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "cmd/gosh/main_test.go"
+local = "cmd/gosh/main_test.go"
+
+[[imports]]
+upstream = "cmd/gosh/testdata/script/flags.txtar"
+local = "cmd/gosh/testdata/script/flags.txtar"
+
+[[imports]]
+upstream = "cmd/shfmt/main_test.go"
+local = "cmd/shfmt/main_test.go"
+
+[[imports]]
+upstream = "cmd/shfmt/testdata/script/atomic.txtar"
+local = "cmd/shfmt/testdata/script/atomic.txtar"
+
+[[imports]]
+upstream = "cmd/shfmt/testdata/script/basic.txtar"
+local = "cmd/shfmt/testdata/script/basic.txtar"
+
+[[imports]]
+upstream = "cmd/shfmt/testdata/script/detect.txtar"
+local = "cmd/shfmt/testdata/script/detect.txtar"
+
+[[imports]]
+upstream = "cmd/shfmt/testdata/script/diff.txtar"
+local = "cmd/shfmt/testdata/script/diff.txtar"
+
+[[imports]]
+upstream = "cmd/shfmt/testdata/script/editorconfig.txtar"
+local = "cmd/shfmt/testdata/script/editorconfig.txtar"
+
+[[imports]]
+upstream = "cmd/shfmt/testdata/script/editorconfig_fallback.txtar"
+local = "cmd/shfmt/testdata/script/editorconfig_fallback.txtar"
+
+[[imports]]
+upstream = "cmd/shfmt/testdata/script/flags.txtar"
+local = "cmd/shfmt/testdata/script/flags.txtar"
+
+[[imports]]
+upstream = "cmd/shfmt/testdata/script/simplify.txtar"
+local = "cmd/shfmt/testdata/script/simplify.txtar"
+
+[[imports]]
+upstream = "cmd/shfmt/testdata/script/tojson.txtar"
+local = "cmd/shfmt/testdata/script/tojson.txtar"
+
+[[imports]]
+upstream = "cmd/shfmt/testdata/script/walk.txtar"
+local = "cmd/shfmt/testdata/script/walk.txtar"
+
+[[imports]]
+upstream = "expand/braces_test.go"
+local = "expand/braces_test.go"
+
+[[imports]]
+upstream = "expand/environ_test.go"
+local = "expand/environ_test.go"
+
+[[imports]]
+upstream = "expand/expand_test.go"
+local = "expand/expand_test.go"
+
+[[imports]]
+upstream = "interp/example_test.go"
+local = "interp/example_test.go"
+
+[[imports]]
+upstream = "interp/handler_test.go"
+local = "interp/handler_test.go"
+
+[[imports]]
+upstream = "interp/interp_test.go"
+local = "interp/interp_test.go"
+
+[[imports]]
+upstream = "interp/norace_test.go"
+local = "interp/norace_test.go"
+
+[[imports]]
+upstream = "interp/notwindows_test.go"
+local = "interp/notwindows_test.go"
+
+[[imports]]
+upstream = "interp/race_test.go"
+local = "interp/race_test.go"
+
+[[imports]]
+upstream = "interp/unexported_test.go"
+local = "interp/unexported_test.go"
+
+[[imports]]
+upstream = "interp/unix_test.go"
+local = "interp/unix_test.go"
+
+[[imports]]
+upstream = "interp/windows_test.go"
+local = "interp/windows_test.go"
+
+[[imports]]
+upstream = "pattern/example_test.go"
+local = "pattern/example_test.go"
+
+[[imports]]
+upstream = "pattern/pattern_test.go"
+local = "pattern/pattern_test.go"
+
+[[imports]]
+upstream = "syntax/bench_test.go"
+local = "syntax/bench_test.go"
+
+[[imports]]
+upstream = "syntax/braces_test.go"
+local = "syntax/braces_test.go"
+
+[[imports]]
+upstream = "syntax/example_test.go"
+local = "syntax/example_test.go"
+
+[[imports]]
+upstream = "syntax/filetests_test.go"
+local = "syntax/filetests_test.go"
+
+[[imports]]
+upstream = "syntax/fuzz_test.go"
+local = "syntax/fuzz_test.go"
+
+[[imports]]
+upstream = "syntax/parser_linux_test.go"
+local = "syntax/parser_linux_test.go"
+
+[[imports]]
+upstream = "syntax/parser_other_test.go"
+local = "syntax/parser_other_test.go"
+
+[[imports]]
+upstream = "syntax/parser_test.go"
+local = "syntax/parser_test.go"
+
+[[imports]]
+upstream = "syntax/printer_test.go"
+local = "syntax/printer_test.go"
+
+[[imports]]
+upstream = "syntax/quote_test.go"
+local = "syntax/quote_test.go"
+
+[[imports]]
+upstream = "syntax/simplify_test.go"
+local = "syntax/simplify_test.go"
+
+[[imports]]
+upstream = "syntax/testdata/fuzz/FuzzParsePrint/293db3718a4ab7a5"
+local = "syntax/testdata/fuzz/FuzzParsePrint/293db3718a4ab7a5"
+
+[[imports]]
+upstream = "syntax/testdata/fuzz/FuzzParsePrint/6d0dc226922dc40c"
+local = "syntax/testdata/fuzz/FuzzParsePrint/6d0dc226922dc40c"
+
+[[imports]]
+upstream = "syntax/testdata/fuzz/FuzzParsePrint/6d5c7bdd9168a18c"
+local = "syntax/testdata/fuzz/FuzzParsePrint/6d5c7bdd9168a18c"
+
+[[imports]]
+upstream = "syntax/testdata/fuzz/FuzzParsePrint/cb6d714b0a2d2315"
+local = "syntax/testdata/fuzz/FuzzParsePrint/cb6d714b0a2d2315"
+
+[[imports]]
+upstream = "syntax/testdata/fuzz/FuzzQuote/23cf0175e40438e8033b11cdd1441a2d2893a99144c4ac0f2b5f4caa113c9edd"
+local = "syntax/testdata/fuzz/FuzzQuote/23cf0175e40438e8033b11cdd1441a2d2893a99144c4ac0f2b5f4caa113c9edd"
+
+[[imports]]
+upstream = "syntax/testdata/fuzz/FuzzQuote/25f36feab4af00bc4dfc3cf56da02b842b62ba8c5ac44862b5b3b776a0d519b4"
+local = "syntax/testdata/fuzz/FuzzQuote/25f36feab4af00bc4dfc3cf56da02b842b62ba8c5ac44862b5b3b776a0d519b4"
+
+[[imports]]
+upstream = "syntax/testdata/fuzz/FuzzQuote/2788bd30d386289e06a1024a030ad5ab7f363c703bea8a5d035de174491029bf"
+local = "syntax/testdata/fuzz/FuzzQuote/2788bd30d386289e06a1024a030ad5ab7f363c703bea8a5d035de174491029bf"
+
+[[imports]]
+upstream = "syntax/testdata/fuzz/FuzzQuote/39d5fdf93d52b2cd50fb9582b27c82d159de0575623865538ced2a7780499fa6"
+local = "syntax/testdata/fuzz/FuzzQuote/39d5fdf93d52b2cd50fb9582b27c82d159de0575623865538ced2a7780499fa6"
+
+[[imports]]
+upstream = "syntax/testdata/fuzz/FuzzQuote/6fcce067200fb8ae6d4c2b1b7c1f55d3f7e4b38f4ee4f05e50e496a7c399f2d8"
+local = "syntax/testdata/fuzz/FuzzQuote/6fcce067200fb8ae6d4c2b1b7c1f55d3f7e4b38f4ee4f05e50e496a7c399f2d8"
+
+[[imports]]
+upstream = "syntax/testdata/fuzz/FuzzQuote/b26cd471412059c6ab6aa27b6153d42d2d00cbb00ad11d3cd88a192a7dfd2cdf"
+local = "syntax/testdata/fuzz/FuzzQuote/b26cd471412059c6ab6aa27b6153d42d2d00cbb00ad11d3cd88a192a7dfd2cdf"
+
+[[imports]]
+upstream = "syntax/testdata/fuzz/FuzzQuote/df6b5d69da50c7d58ca13f6dde15e2a7224a53ce7bd72a02d49893e580b6775b"
+local = "syntax/testdata/fuzz/FuzzQuote/df6b5d69da50c7d58ca13f6dde15e2a7224a53ce7bd72a02d49893e580b6775b"
+
+[[imports]]
+upstream = "syntax/testdata/fuzz/FuzzQuote/ea14da9b0299f4463c20659e2a51808fef8d5fb0de6324f0de64153511d4b1f8"
+local = "syntax/testdata/fuzz/FuzzQuote/ea14da9b0299f4463c20659e2a51808fef8d5fb0de6324f0de64153511d4b1f8"
+
+[[imports]]
+upstream = "syntax/typedjson/json_test.go"
+local = "syntax/typedjson/json_test.go"
+
+[[imports]]
+upstream = "syntax/typedjson/schema_test.go"
+local = "syntax/typedjson/schema_test.go"
+
+[[imports]]
+upstream = "syntax/typedjson/testdata/roundtrip/file.json"
+local = "syntax/typedjson/testdata/roundtrip/file.json"
+
+[[imports]]
+upstream = "syntax/typedjson/testdata/roundtrip/file.sh"
+local = "syntax/typedjson/testdata/roundtrip/file.sh"
+
+[[imports]]
+upstream = "syntax/walk_test.go"
+local = "syntax/walk_test.go"

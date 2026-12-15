@@ -1,0 +1,822 @@
+{
+  "COPYING": {
+    "sha256": "f9c375a1be4a41f7b70301dd83c91cb89e41567478859b77eef375a52d782505",
+    "target": "",
+    "type": "file"
+  },
+  "LICENSE": {
+    "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8",
+    "target": "",
+    "type": "file"
+  },
+  "Makefile": {
+    "sha256": "2804f91b48243346c7cfc2b85ce1b06ca29b23b0c73d8ed1bc48aefe1fdde41d",
+    "target": "",
+    "type": "file"
+  },
+  "README.md": {
+    "sha256": "c97c5752f0cf8e235e5834726968708ff1f4b3bf6bfbfcf59db0229b5889ac35",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/.gitignore": {
+    "sha256": "83b50603c5ff91c7e2bb93757cb00d7f448619e9e8a4e85abec90e1e3d79a234",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/CMakeLists.txt": {
+    "sha256": "d48e97f730e3aff782a37d1c85e22ecfda68dbfcd58596e7588e3cd2627f3650",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/CMakeModules/AddZstdCompilationFlags.cmake": {
+    "sha256": "0a937cc18b1881fabf6add1c36869e7f993b05b30d3b5fa1e2c0264cfd9e9ccf",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/CMakeModules/FindLibLZ4.cmake": {
+    "sha256": "4d50bed0ccbd391e8e1115ee2f26782583e111530bdc4a0292bdc006136f1c5b",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/CMakeModules/GetZstdLibraryVersion.cmake": {
+    "sha256": "f4fb42fc824549b8533d6f4c8c8a09667f97da59219cd1ed3f75959b818c15d7",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/CMakeModules/JoinPaths.cmake": {
+    "sha256": "794b0d8fa62a3b798c7df12d50114580d1a47a234bfb6b4d83092eb646a6ecc4",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/README.md": {
+    "sha256": "ce7f84da56ce8a9f74e56fae7127066c6ca42cbcf0feb9bb70b5ba2727219b47",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/contrib/CMakeLists.txt": {
+    "sha256": "ed21440aba993577a07bd7d282f36478dbfd12cd71d4081047cc436dfc236faa",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/contrib/gen_html/CMakeLists.txt": {
+    "sha256": "9976591a42202c74aeaeec978310c917726b177e64b28675614b10e696c35d65",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/contrib/pzstd/CMakeLists.txt": {
+    "sha256": "a94865088e6e8e1d5b86c77d66dbe1c3005bd06032002a09c79e3632adf6fc8f",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/lib/.gitignore": {
+    "sha256": "933c979e5e9fae13c73b7420d5cf4abf94789db3609a6c2cb36aa8dc077df105",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/lib/CMakeLists.txt": {
+    "sha256": "f8263b092b1c02b2cfd4f7028f62bbcf3ee73b4b97ccf9929f0be500e43fb110",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/lib/cmake_uninstall.cmake.in": {
+    "sha256": "17a754e4e5e079b630f54bbdeff98acd7fb54b78b7f4ba12121f12fcb5db8c6e",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/programs/.gitignore": {
+    "sha256": "cdff44d520cec7f84b39a8f48eb404de1269cff1e35d401401a34c1ee0f49c42",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/programs/CMakeLists.txt": {
+    "sha256": "7311f91181b12cfbc699101044125c4e63e276663380f8e44b3d1c49ff08beb3",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/tests/.gitignore": {
+    "sha256": "c06dcd3e05f32fca8b2613766f5f6353e6651d916f85b1a2c751e97649dfc693",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/tests/CMakeLists.txt": {
+    "sha256": "d9da18ade8cca627604604d6fcf0b0d40ab94b464db66349cb014c17ee33e5da",
+    "target": "",
+    "type": "file"
+  },
+  "build/cmake/zstdConfig.cmake.in": {
+    "sha256": "d5ff43ecbdfbeb35a82719f7e0baed410b9c80f9d99ffca180e29f916599b608",
+    "target": "",
+    "type": "file"
+  },
+  "lib/.gitignore": {
+    "sha256": "d87b60fa535d8a097547b917bce231ee9cb1fa389bf05759b6fca4a61e7b2a3e",
+    "target": "",
+    "type": "file"
+  },
+  "lib/BUCK": {
+    "sha256": "6629e51f4a8ea262df547b179b967068523bb13f75b6415458517328f5c1cbb9",
+    "target": "",
+    "type": "file"
+  },
+  "lib/Makefile": {
+    "sha256": "ce4a4c445f3a4a11d5f509567d0ebbd3dec393dc272adf36c7892e7cbd3ccdf6",
+    "target": "",
+    "type": "file"
+  },
+  "lib/README.md": {
+    "sha256": "070e59959b0e108c52c6596990f3544edec0fee007d020ae9a1a3c58b9d09cec",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/allocations.h": {
+    "sha256": "6a718e8edaca112abdc0bdfa7de67edefaa44c8d9e514b79672ab58ab3a9118a",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/bits.h": {
+    "sha256": "5bb7693a35d7ce03f8715c0b1e237062285e052250fdd34f72f38e7e92365090",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/bitstream.h": {
+    "sha256": "a9461685c9add6f609078acc950a08db4c02e6e6a849d550f45182ba2ae38556",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/compiler.h": {
+    "sha256": "d19829705d8039437ffba873df2b58d20d7b876d58da479121d2e515df55cbf7",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/cpu.h": {
+    "sha256": "23d520b536a6f23114e66549d03a967b1f24b15560c5b1ebd47ee392ccee4a1c",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/debug.c": {
+    "sha256": "7ab1ea104acf3243fc1cd4e6d2514046f1dfc1101c7c676145c8da080e8c24ca",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/debug.h": {
+    "sha256": "8260cd5087b8309679c61b772b535688993c61a675a30481b8ae55b45740ba15",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/entropy_common.c": {
+    "sha256": "7dfce29c6bc807645b1f0c373dad94bbb49603b175a84e72d1739bf9df65feb8",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/error_private.c": {
+    "sha256": "3f5873b2626ca1cdf554b7ec7b04ea0ef296fd0f6882d7fad42448b7e2dbb41c",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/error_private.h": {
+    "sha256": "ae077bb433eb150ee247410a0357f910b9c07be839c6a9abe0b2e6b18ceb716d",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/fse.h": {
+    "sha256": "5235ce1e512bf80204d013b1f4cecd776fdaa9effddb48308bce08f6d0b84499",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/fse_decompress.c": {
+    "sha256": "84eba7030a036b36363a5108e760428ce549f1a833bec6464dc755f6ed51a6fb",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/huf.h": {
+    "sha256": "9a83d899c8c9bf03389d482562090ec2443bc0f87f27864a2b891b180333f2d4",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/mem.h": {
+    "sha256": "4dd5fe76fa30a020cd4b3af3134ae143920300a1fe54baac1a5da73297e66783",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/pool.c": {
+    "sha256": "9431e26cf7ca46ffb878f17df31198046664d592ae208dfbe3715e82b87af79d",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/pool.h": {
+    "sha256": "bca19a2408e85f31bad3a13f205de92ac26ecda0c5af96fdd7f213ce03d9fc78",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/portability_macros.h": {
+    "sha256": "75e2b43968b70decc6bd17876833be04894035594ddc1e745cd6b70be8265637",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/threading.c": {
+    "sha256": "50448323b46a8e1bde042ee88ec44fcfc646f3d4aeba8a06be54d26a710ed78d",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/threading.h": {
+    "sha256": "9ca63027ea64046acacccbe056a414d37ea7ea428ce299fe08abe53c204c5c65",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/xxhash.c": {
+    "sha256": "8444d064922f434b67b708a987981aa21dfeece735b48c82d31f7027d0ccef03",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/xxhash.h": {
+    "sha256": "8cb837b21a8fe9a6b9dbcd0961ab16e733bfcbfa9e003f3a496ce07ae80aa8ee",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/zstd_common.c": {
+    "sha256": "f49eb8023a90d3de925373bd9ee0d36ed46b26c529840b64220397446cd73795",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/zstd_deps.h": {
+    "sha256": "9c77ea7d0afa8d5c868a7839e178a446a82d88eb75fd56f2fd7d9d96c5ab7c11",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/zstd_internal.h": {
+    "sha256": "ad3d95ce2b81a8c5c6b00cfe6323d8e80cacb690d3b5883725cd0d939f4f576f",
+    "target": "",
+    "type": "file"
+  },
+  "lib/common/zstd_trace.h": {
+    "sha256": "17f6daa4c7e97055cd1ed7bcf4d9241a4e79b465f083c5d732fda1df2f0be11e",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/clevels.h": {
+    "sha256": "d764daa89b7a636d26fe96ff3536c5075e9867fb5dddbf8c9d57023a8ff4a155",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/fse_compress.c": {
+    "sha256": "5070807a489757b87c1e1f50332b099e8ffe22971228218111eef64d3321ae82",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/hist.c": {
+    "sha256": "1a613082642b9cabdeecd3b5929f7230cbb2f8344a28f5010f3aec12cb647ab8",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/hist.h": {
+    "sha256": "9e3363e69d5fa35c1f6e8d2970c6c2453c06fd8a8ab3cc516a14c77d07cdea35",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/huf_compress.c": {
+    "sha256": "0be78471f5175e49bbacb898d8b107bb8f7e13adc84780e0625be5861f016086",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_compress.c": {
+    "sha256": "10c315ae609d49b2fc431521aa95908086e69fd917991c5ed9a875af3d1208e8",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_compress_internal.h": {
+    "sha256": "ab7754413cef565da559bda7eb738bc2b3708c48877cb9ec37aff767d32c57d1",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_compress_literals.c": {
+    "sha256": "a8f25f1bd4c0d2d9dda3355d2103c9dfbd0b7056bfd373e29e923662bfea5596",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_compress_literals.h": {
+    "sha256": "02270cd6bc060279217861776a53adb67f8d7e54f47f59d2a4ddcef2e705fe2d",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_compress_sequences.c": {
+    "sha256": "3f4334c19ed770c4007bc12df4098026d4eb1a6fbebfbf36df58054e7babc3e9",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_compress_sequences.h": {
+    "sha256": "361d108d7d452ed26f0ae4b39964f8e62166ed91d03347a5229e5d228734efc8",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_compress_superblock.c": {
+    "sha256": "dd62ed79ee1feec78b2e5bfc63417ccbdcda426f4220d112b0fcd8a9d0c7e667",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_compress_superblock.h": {
+    "sha256": "6b097999ea1d91776ca5a12e5ee02c1ed15edfcd31ba07b9ada94b0955195677",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_cwksp.h": {
+    "sha256": "ed77c2739b18b9800b97785262526a1dd4f385311ca5c2caa20b6f2a35f3735d",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_double_fast.c": {
+    "sha256": "9f6d003c2fe1208737bec685910324220424ba47d0323fa30d9d5f53c50e91da",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_double_fast.h": {
+    "sha256": "d9c29c9c004f572532265e12af78d5949c0908f4ef0bb0158977bcf80e1cf92b",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_fast.c": {
+    "sha256": "8037320f321836652e73ab6cbf7b8f1f4c97cef38835ac6b4aaf0af716aa398d",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_fast.h": {
+    "sha256": "dffdf43fae7ee10a2acc04e6a5eaaf03f7d3572898117a06c330d647eed5591d",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_lazy.c": {
+    "sha256": "dd6ccf357165dc8cb574ea56a34ff1db57b7b31728b32103d0c6b72319fd45b1",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_lazy.h": {
+    "sha256": "6f13007fbd6824058a73b097960446defe265e33b22c7c6dc2304dcf53998bbf",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_ldm.c": {
+    "sha256": "4a2bef3612ae4a9e15a78a55541a152091fa8ba160410db24d495bd6dd57249e",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_ldm.h": {
+    "sha256": "bd0cb86041d3a72fd7846e141a41aadae229c8e331a2117df7f6b70a1b4cb08c",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_ldm_geartab.h": {
+    "sha256": "7285ac8ba1f0fa57a8cd8158bd427ded4e70e32a58e73b57c420b83a76e5e6e3",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_opt.c": {
+    "sha256": "625936ee3fb02d789abb894c1fbc2918ee47582434094c963b630da13532c876",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_opt.h": {
+    "sha256": "9b677efbae28909034d3c24f37dc5c4295d267cf477bf04e14653579f90d8b6e",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_preSplit.c": {
+    "sha256": "8d7da15de31318ebb7dfe2f2e2c79f05b0d0563dcb92d4525814d05a279d0d64",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstd_preSplit.h": {
+    "sha256": "910facb2e3442e42a6952c514223c4502d95ed957bf7dc73982b3b03785b361b",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstdmt_compress.c": {
+    "sha256": "c83db699b4041bf4db89c5558db490dd295635f1eeefd60b643fbc862bbac7b5",
+    "target": "",
+    "type": "file"
+  },
+  "lib/compress/zstdmt_compress.h": {
+    "sha256": "033fb25d96b4295c3d0158edf4d1bd4067f42aac39427706754e6c034b20f80f",
+    "target": "",
+    "type": "file"
+  },
+  "lib/decompress/huf_decompress.c": {
+    "sha256": "710a88d877d5dc5c83a4f839392996f337ec81cf38006c4a5be6042de5b54828",
+    "target": "",
+    "type": "file"
+  },
+  "lib/decompress/huf_decompress_amd64.S": {
+    "sha256": "7fe53316261517a8f877b793f3bfba8305a3f9ff05c5947f1d709aaff346f1dc",
+    "target": "",
+    "type": "file"
+  },
+  "lib/decompress/zstd_ddict.c": {
+    "sha256": "38bf812283d61f4cd1f6aea30f84b43317418257c4e6fc198b09b436bd484397",
+    "target": "",
+    "type": "file"
+  },
+  "lib/decompress/zstd_ddict.h": {
+    "sha256": "a97a250fd2f956e3ae419ddde68ae1f9fe4025bc0373254058d31bbd352fa71c",
+    "target": "",
+    "type": "file"
+  },
+  "lib/decompress/zstd_decompress.c": {
+    "sha256": "029580818b7e9cd38d9d07c63516b00ceaa943ffcfbd099fc5ccbe3628fa362f",
+    "target": "",
+    "type": "file"
+  },
+  "lib/decompress/zstd_decompress_block.c": {
+    "sha256": "9cb8bcb07aeb87e4717a9c8a86d20832dc525dde2c1b72efdaaab7c937f43b87",
+    "target": "",
+    "type": "file"
+  },
+  "lib/decompress/zstd_decompress_block.h": {
+    "sha256": "62ee0c6ae3f7353020538397f436b59743da8acb922068841b346f480f7078ac",
+    "target": "",
+    "type": "file"
+  },
+  "lib/decompress/zstd_decompress_internal.h": {
+    "sha256": "73217b49a644c0fcf567b70677cae31449ba9f50a235ef3b681001c3f36dc56d",
+    "target": "",
+    "type": "file"
+  },
+  "lib/deprecated/zbuff.h": {
+    "sha256": "fcd83d7f05dc7bc6e52da6200878e05d7dc4906cf2ccfa70ce4c753e1fdc2422",
+    "target": "",
+    "type": "file"
+  },
+  "lib/deprecated/zbuff_common.c": {
+    "sha256": "9c2f0f5debd0632ea52d8776eff332227a90396bfec079159b3c29340e018215",
+    "target": "",
+    "type": "file"
+  },
+  "lib/deprecated/zbuff_compress.c": {
+    "sha256": "b31a0a39d6546639b1d3e68c28632d0dd2651c2a7dba34a5a522cc6def43a842",
+    "target": "",
+    "type": "file"
+  },
+  "lib/deprecated/zbuff_decompress.c": {
+    "sha256": "d567f0df10c98c6751accc2d71338437e77682b1492aab6e8e4ed09d75df572c",
+    "target": "",
+    "type": "file"
+  },
+  "lib/dictBuilder/cover.c": {
+    "sha256": "2419631b20b0f4867d0f3c178fc4a3006d05f58e8ce3ce6657133f85ed40d683",
+    "target": "",
+    "type": "file"
+  },
+  "lib/dictBuilder/cover.h": {
+    "sha256": "6e2906e7e5c486a5b7f479f60210ff67d068b2c58744ad6a936ba5a9f4a23755",
+    "target": "",
+    "type": "file"
+  },
+  "lib/dictBuilder/divsufsort.c": {
+    "sha256": "2081acb08865f623857d2c0dcb0e79fce9489f01416528c30cfee7097915c616",
+    "target": "",
+    "type": "file"
+  },
+  "lib/dictBuilder/divsufsort.h": {
+    "sha256": "14c16c2f67019875a2ea6cd07a4e803adfadce448e0b80351c51e5f910230d38",
+    "target": "",
+    "type": "file"
+  },
+  "lib/dictBuilder/fastcover.c": {
+    "sha256": "0b8b511e6370e89cb257d1a4b4d8e77add5537ffb999cfe5e7e59e454c93f38f",
+    "target": "",
+    "type": "file"
+  },
+  "lib/dictBuilder/zdict.c": {
+    "sha256": "dbe57910c9d446bbf2195f31bdba5cffef2c80b93c0325e9df8c9ffa744b0aa3",
+    "target": "",
+    "type": "file"
+  },
+  "lib/dll/example/Makefile": {
+    "sha256": "e148160ca8dc220f5c6037f042380ef2eebee516497e23673289c87e2c96e264",
+    "target": "",
+    "type": "file"
+  },
+  "lib/dll/example/README.md": {
+    "sha256": "48a9e1287c1c0921909b6306e96abd1a5d733b4a53fc1c3e346d05701cedff33",
+    "target": "",
+    "type": "file"
+  },
+  "lib/dll/example/build_package.bat": {
+    "sha256": "34509ff536dd9303475f8a1de32bab856f67d0ab9c48eefc939bc8b672c88221",
+    "target": "",
+    "type": "file"
+  },
+  "lib/dll/example/fullbench-dll.sln": {
+    "sha256": "af0c9152e1109cea3e7a997e59dc435f032526c238e95681741e2a2f12ad0a74",
+    "target": "",
+    "type": "file"
+  },
+  "lib/dll/example/fullbench-dll.vcxproj": {
+    "sha256": "4f932405a188a42bf7d8d525d72f62c24e0145092fab1f313331e1c637572d6f",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_legacy.h": {
+    "sha256": "90ecc3816d28da0e0537c610fe99209fb9603b1ecdb764bd1228a5226f5c7484",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v01.c": {
+    "sha256": "8f439ec4d83f13caaa4ee86d8de74660a38cade89b48bedf3943a9315b98e167",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v01.h": {
+    "sha256": "51e06e92b87abe35f617d9e65c6f26b4b1b50485cda6bf34f5b23bb6e1727b13",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v02.c": {
+    "sha256": "ffedd2b0e4dae744b8592656050f2c56eb4c8ccad1795fb3efeceb7924808712",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v02.h": {
+    "sha256": "341dd36148b7080eae742bb21196740482c4d94a97024f47ad1e7c0f2bb20e6b",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v03.c": {
+    "sha256": "1d69626197b9c76d28012b78fc66bcc3077bf8d796ff6f82457666d3271e7f3d",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v03.h": {
+    "sha256": "e9d7ccc971055129a14e3b81f0e9494a638e3d9c0b4b36413252d6b3adc90cf2",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v04.c": {
+    "sha256": "a80d9591ff3fc387a05e8e075713af9ad34596dc5c8681666346a716013a6e14",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v04.h": {
+    "sha256": "c8c31b9db45c1b559688738f280331a5f3bce5b275cf4c71e8a41282f406134e",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v05.c": {
+    "sha256": "62170472e18505b3347e563cdb1eba439312bb53385663730ac58cd92f3c4678",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v05.h": {
+    "sha256": "6fb3be7f31544cee69cfb421d5bc6e34e72f4e2612b38cb38d47032a8531acdf",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v06.c": {
+    "sha256": "d2cadc9e2906fe50e9c9564bdcb291582532060fdcec9c4bc5f0ee4370182b75",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v06.h": {
+    "sha256": "138728fdc9de7ebd5c7ffdf471b8b324cafa8e0ab638c6f4d9c048296cfe23ab",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v07.c": {
+    "sha256": "ae9f3c0a440b0f61d0ce44b06ee7ed3d256e10f3cb7dbbd9834d6c13625ac944",
+    "target": "",
+    "type": "file"
+  },
+  "lib/legacy/zstd_v07.h": {
+    "sha256": "b682d3dffc64564fdf6f19d67baece362a1b7075c0140a80ce54e17f79961b49",
+    "target": "",
+    "type": "file"
+  },
+  "lib/libzstd.mk": {
+    "sha256": "d4dd36a428b41793f565c4f4754bc31c9085506d95f50ea3e93ef9688b7b5868",
+    "target": "",
+    "type": "file"
+  },
+  "lib/libzstd.pc.in": {
+    "sha256": "fda15eeb137a13714a64cfc517fc50e6e0dea9e5c965cfcde993055b2611c95e",
+    "target": "",
+    "type": "file"
+  },
+  "lib/module.modulemap": {
+    "sha256": "9057c3276d68fbbef0c140ec3f5431222fb5f450b0608c09fb2756c7e99f59f4",
+    "target": "",
+    "type": "file"
+  },
+  "lib/zdict.h": {
+    "sha256": "abacadb94e3f79e591f4b1648e839b0160fbf4291211fd01bdba1380269b245c",
+    "target": "",
+    "type": "file"
+  },
+  "lib/zstd.h": {
+    "sha256": "9b4bc8245565c98ccfc61c07749928b57e7c0f6fddb0530c4f6aa1971893d88b",
+    "target": "",
+    "type": "file"
+  },
+  "lib/zstd_errors.h": {
+    "sha256": "66a8c3f71d12ea6e797e4f622f31f3f8f81c41b36f48cad4f5de7d8bfb6aac0a",
+    "target": "",
+    "type": "file"
+  },
+  "programs/.gitignore": {
+    "sha256": "2cee7243c9d29f5e7ca4e856669309e761abcb86fd1f76409011b4d61fb620d0",
+    "target": "",
+    "type": "file"
+  },
+  "programs/BUCK": {
+    "sha256": "2c5d02ea149c4e170c66ae38691cf8e0c7a82a8893a1be627be702985d710ef7",
+    "target": "",
+    "type": "file"
+  },
+  "programs/Makefile": {
+    "sha256": "73ca5f6c8e5023a38127689c9d235897edb161ce0fbc11df1b920cd5ef06f991",
+    "target": "",
+    "type": "file"
+  },
+  "programs/README.md": {
+    "sha256": "530daf5c81f5c5ad32dcf0f3b7da0a7dde4ab86fe5f18f2c3e941d8eacd19a19",
+    "target": "",
+    "type": "file"
+  },
+  "programs/benchfn.c": {
+    "sha256": "42ef48caa46a0e696d9ff8ddf000fc3f29f738590ae7bc7d806ffed1ee8aef75",
+    "target": "",
+    "type": "file"
+  },
+  "programs/benchfn.h": {
+    "sha256": "0a427ae84e49f9c7b75caecfa28dd426230757e0545656834843ea009843645b",
+    "target": "",
+    "type": "file"
+  },
+  "programs/benchzstd.c": {
+    "sha256": "02ab0e6dcfaddb77fff9906c84c4b21e3bd6a30608c4b9bae7cf8e33720fe2e6",
+    "target": "",
+    "type": "file"
+  },
+  "programs/benchzstd.h": {
+    "sha256": "e9aeea0ebf17db11687a62623d2117f68f21756657c5792df0d9c87f8d5ab6a2",
+    "target": "",
+    "type": "file"
+  },
+  "programs/datagen.c": {
+    "sha256": "fdc1e21f374f7ce3d45f26702583ed2c606f9b5b7124c673bb3a4cbb09a62397",
+    "target": "",
+    "type": "file"
+  },
+  "programs/datagen.h": {
+    "sha256": "fce55139b80280516108ca2a0377b43239389c2e7a927a1c804f9e01d10a715c",
+    "target": "",
+    "type": "file"
+  },
+  "programs/dibio.c": {
+    "sha256": "dd1285b9ec8efaf55b233cb3c1e000f9032041aee6d4f5255af5d28ba8f809e2",
+    "target": "",
+    "type": "file"
+  },
+  "programs/dibio.h": {
+    "sha256": "22d3ecdae128f6468f87645809761f8355f5351fd0dc206598c25c0c0c37cb2a",
+    "target": "",
+    "type": "file"
+  },
+  "programs/fileio.c": {
+    "sha256": "612ab03945989514c8f4285623451902ff2ebc8453b82970b4ab4efca3d8246a",
+    "target": "",
+    "type": "file"
+  },
+  "programs/fileio.h": {
+    "sha256": "ae03c391eae248420c4d7d71e2388836d58902cee7c0c745e07ff7d3da420245",
+    "target": "",
+    "type": "file"
+  },
+  "programs/fileio_asyncio.c": {
+    "sha256": "c3913e85c2221a5c94f0ce8d4a898e75cdc87ca27e77b2d34fff99bd3a953ce8",
+    "target": "",
+    "type": "file"
+  },
+  "programs/fileio_asyncio.h": {
+    "sha256": "a11b98fab53f76c72183ecb770a7fef12d159505b17fb73c123f107e7dc76f37",
+    "target": "",
+    "type": "file"
+  },
+  "programs/fileio_common.h": {
+    "sha256": "ca97d7e0ff1e07f84e899efe3625628e5128cb81684cbba46fa02309574c9e9f",
+    "target": "",
+    "type": "file"
+  },
+  "programs/fileio_types.h": {
+    "sha256": "8c2d9ee12cfa6f7654f5550a0a542219d0ac9a57042c52c25701d8abacf7a7b9",
+    "target": "",
+    "type": "file"
+  },
+  "programs/lorem.c": {
+    "sha256": "d0f7bfbc9dc4f906532e71cbe7500324e02d8947eb8d4d99ae9ad3638e86b5d5",
+    "target": "",
+    "type": "file"
+  },
+  "programs/lorem.h": {
+    "sha256": "d8b192c9974247059a4b69d428ccf559d8f7e333d840c3dbb8ac7d6fbde03b5a",
+    "target": "",
+    "type": "file"
+  },
+  "programs/platform.h": {
+    "sha256": "217865d01abb759c9338de44c23b5b4b3cd2b7381c7ebd8867ed3cbfbe62bcf7",
+    "target": "",
+    "type": "file"
+  },
+  "programs/timefn.c": {
+    "sha256": "74424ffd67f879dd4ec9b6f6777f9730ce812ceae0dee087b98a676ea18aeec5",
+    "target": "",
+    "type": "file"
+  },
+  "programs/timefn.h": {
+    "sha256": "2c2147a5e5f6e78ba9d85e05095d0288d983c40928f695219d3ab462d9a7f1b5",
+    "target": "",
+    "type": "file"
+  },
+  "programs/util.c": {
+    "sha256": "1c8a61fb91c2a9c989382df44a4da0eaf23114a4b5da49b39f48971034f3c319",
+    "target": "",
+    "type": "file"
+  },
+  "programs/util.h": {
+    "sha256": "198dc23f623ccb9936a0d5d3068f45afb8c50d37d4e5623763c3b224999155b6",
+    "target": "",
+    "type": "file"
+  },
+  "programs/windres/verrsrc.h": {
+    "sha256": "0827c5ac312268cd50a4517831cf28df55a681081b7a9459c27ea72aef26e875",
+    "target": "",
+    "type": "file"
+  },
+  "programs/windres/zstd.rc": {
+    "sha256": "00e18d6b05ebccfb6e0eb7649c8e19341193e8fbff73a175c3b0d39354bba6f0",
+    "target": "",
+    "type": "file"
+  },
+  "programs/windres/zstd32.res": {
+    "sha256": "2f41fd8ea13d8549ed168f76759b51b51fc720878938982f9f82944c69a574fd",
+    "target": "",
+    "type": "file"
+  },
+  "programs/windres/zstd64.res": {
+    "sha256": "9a81815b19c9f4fa1972ce8cfc7b04d1ed7904a585bf5216c39e87db6bf39c18",
+    "target": "",
+    "type": "file"
+  },
+  "programs/zstd.1": {
+    "sha256": "f3b554a8686f19266ed0a0de2b08d21f4fe278777e60aa1ab7f5abbe14be9220",
+    "target": "",
+    "type": "file"
+  },
+  "programs/zstd.1.md": {
+    "sha256": "c661300a953f8aaeea048b5ece3bd0b719f13e9a71f6b723707f182e571367bb",
+    "target": "",
+    "type": "file"
+  },
+  "programs/zstdcli.c": {
+    "sha256": "7865c42b7fbe79bc586d603e9dbd90f99a41de5070e59b6798fb36acd07269c7",
+    "target": "",
+    "type": "file"
+  },
+  "programs/zstdcli_trace.c": {
+    "sha256": "d40d43c65f9a21d7e7f4ad56f9077a9c258eaf0d9df64d59e8f9ebda95d1fdbe",
+    "target": "",
+    "type": "file"
+  },
+  "programs/zstdcli_trace.h": {
+    "sha256": "ce8cf46a929cea154baed72369116930e2c823e418bdb28c4c1939311e1a3938",
+    "target": "",
+    "type": "file"
+  },
+  "programs/zstdgrep": {
+    "sha256": "9bc769b26542ef2efa14ae29b3178b7f10639cd95544207691cb258fe06bbe17",
+    "target": "",
+    "type": "file"
+  },
+  "programs/zstdgrep.1": {
+    "sha256": "48f849487660645500f3082c9371984b6248772b6e3af2650be59c7f30bc549d",
+    "target": "",
+    "type": "file"
+  },
+  "programs/zstdgrep.1.md": {
+    "sha256": "34d801ed7f7c6fe21235463fed8e6e0eb70683937c793e7d222fbd55f50ed9c4",
+    "target": "",
+    "type": "file"
+  },
+  "programs/zstdless": {
+    "sha256": "60e767b7d41a7eee6204fe34285b47e2b706797cd6ca35ca25989639f1c13159",
+    "target": "",
+    "type": "file"
+  },
+  "programs/zstdless.1": {
+    "sha256": "38166f9eb8d93b36e29eb795ca6fa514d6ddddec78e3744b3ee6f1e6c413468c",
+    "target": "",
+    "type": "file"
+  },
+  "programs/zstdless.1.md": {
+    "sha256": "d4dad3c4b56ab182251c7c096f176c06b81c7790a6a82e4515d1d45878b0a36a",
+    "target": "",
+    "type": "file"
+  }
+}

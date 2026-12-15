@@ -1,0 +1,5 @@
+a := without_extension("/")
+b := without_extension("..")
+c := extension("..")
+d := file_name("..")
+e := clean("./a/./") + "|" + clean("a//") + "|" + clean(".//..")

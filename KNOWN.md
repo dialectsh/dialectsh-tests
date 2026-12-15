@@ -1,0 +1,80 @@
+# Known gaps
+
+`golden/BASELINE.json` lists every case that fails today, by suite. CI (`ci/compat.sh`) fails only when a case
+outside that list fails, a listed case fails differently, a case count changes, a suite is missing or the harness
+errs. This file explains the parts of that list that are not plain dialectsh gaps.
+
+## Against dialectsh's own harness
+
+dialectsh's source tree runs the same own fixtures with its own drivers (`proto/t/bash/run.sh`,
+`proto/t/zsh/diff.sh`, `proto/t/make/diff.sh`, ...) against live reference programs on the developer's machine.
+Here they run in golden mode inside the sandbox described in README.md. For the 0.1 release binary the two agree
+except for the cases below.
+
+| Suite | dialectsh harness | here | Difference |
+|---|---:|---:|---|
+| bash-cases | 255/255 | 248/255 | the 7 cases below |
+| zsh-cases | 87/93 | 87/93 | none (same six cases fail in both) |
+| make-cases | 94/94 | 94/94 | none |
+| ninja-cases | 70/70 | 70/70 | none |
+| task-cases | 129/129 | 129/129 | none |
+| just-features | 876/880 | 876/880 | none (`features/exportvar/1,2,3,5`) |
+| nu-cases | 1061/1061 | 1046/1046 | the dialectsh harness also runs 15 dialectsh-only expectations, which have no reference |
+| nu-diff | 1885/1898 | 1885/1898 | none |
+| nu-conformance | 1441/1441 | 1441/1441 | none |
+| jq | 595/629 | 595/629 | none |
+
+bash-cases, seen only in the sandbox:
+
+- `sig-report`, `sigreport-line`, `sigreport-more`, `wait-report`, `monitor-stop`, `ulimit`: both shells print a
+  job's process id right-aligned in a five-column field (`    8 Quit`, `[1]+     2 Running` from `jobs -l`), but the
+  ids themselves differ. In this sandbox's private PID namespace they are small and depend on how many processes
+  each shell has started before: bash forks for every subshell and pipeline stage, dialectsh runs those as threads
+  and forks only for external programs and `&` jobs. Where a case prints the id it differs outright; where it
+  replaces the digits with `PID` or `N`, an id with one digit more or less shifts the column. On a host, where
+  both shells see ids of the same width, the cases pass. A sandbox artefact, not a dialectsh gap.
+- `exec-limit-trap-wait`: the case raises `ulimit -u 9000` before `exec timeout ...`. The sandbox caps processes at
+  2000 (`ulimit -u 2000`, a hard limit), so the raise fails in both shells; bash still replaces itself with
+  `timeout`, while dialectsh, with no limit set, runs its `timeout` applet in its own process (`ps` shows `bash`).
+
+## Other notes
+
+- `zsh-ztst/V03mathfunc.ztst/8` fails as a difference, or times out on a loaded machine; its baseline entry is a
+  list of both kinds, which `tools/check-regressions.py` accepts. `tools/capture-baseline.py` writes one kind, so
+  restore the list after a re-capture.
+
+- `onetrue-awk-bugs-fixed/system-status`: upstream onetrue-awk reports a `system()` command killed by a signal as
+  256 + the signal number (265, and 518 or 262 with a core dump); dialectsh's awk reports 128 + the signal number
+  (137, 134), as gawk and the shells do.
+- `posix/oils/sh-options/0024` (listed, passes most runs): `echo baz &>> f` is `echo baz &` then `>> f` in sh, so
+  the case prints the output of two background jobs started a few commands apart, and expects the first one first.
+  bash forks each job and the first nearly always wins; dialectsh starts each `&` job as a new process of its own
+  binary, which takes longer than those few commands, so about one run in five prints them in the other order.
+  The upstream case is already marked flaky for dash.
+- `make-cases/depfiles` (passes, not in the baseline): one step runs `make -j4`, and under heavy load the order of
+  the two compile lines can differ from the recording. A failure there on a loaded runner is noise.
+- The goldens were recorded on one Linux host (`golden/REFERENCE-VERSIONS.toml`, `golden/DEPENDENCIES.toml`) with
+  the tools and locales `ci/deps-debian.sh` installs; run that script on a Debian or Ubuntu host first, or a
+  missing locale, `hexdump`, `ninja`, GNU parallel, BusyBox or the legacy zone names (`tzdata-legacy`: with
+  `TZ=` glibc and dialectsh read the zone file `Universal`) show up as differences.
+- The toybox suite was recorded with Debian's and Ubuntu's `egrep` (`exec grep -E "$@"`, no warning). Upstream
+  GNU grep 3.8 and later warn that egrep is obsolescent, so on a host with an unpatched grep `toybox/ls.test`
+  differs (the warning is in the output of both sides there, not in the recording).
+- `toybox-0.8.15/tar.test` (`tar -P`, `tar without -P`) archives `/` and checks a checksum that includes its
+  mode: 755 on a GitHub runner and on most hosts, 555 in a podman container started from the `ubuntu` image,
+  where dialectsh fails those two upstream assertions.
+- `bash-cases/audit-b54` (passes, not listed): a 65535-byte here-string must be a pipe. When the user's pipe
+  buffers run short (`/proc/sys/fs/pipe-user-pages-soft`, many concurrent sandboxes on one account) new pipes get
+  a single page, and dialectsh, which sizes the pipe it gets, uses a file instead; seen once in a loaded container.
+- `ninja-cases/cross_tool_log` (listed): the case lets the host's `/usr/bin/ninja` write `.ninja_log` and then
+  runs the ninja under test. Where the host ninja is older than 1.13 (Ubuntu 24.04 has 1.11), ninja 1.13 warns
+  `build log version is too old; starting over` and rebuilds; dialectsh-ninja rebuilds the same way without the
+  warning. A real, cosmetic dialectsh gap that shows only with an older host ninja; it passes where the host
+  ninja is 1.13.
+- make-real, ninja-real and ninja-cases run live (`ci/compat.sh`): they build with the host's compiler, CMake and
+  binutils, whose output and object files differ between distributions, so dialectsh is compared with the pinned
+  GNU make and ninja releases on the same host rather than with a recording.
+- Upstream suites (posix, zsh-ztst, bash-upstream, make-upstream, busybox-ash, gawk-programs, toybox, tar-*) count
+  each upstream case or driver file; many of their failures are features dialectsh does not implement, or
+  reference failures shared by both sides (an upstream expectation that also fails for the reference counts as a
+  failure).

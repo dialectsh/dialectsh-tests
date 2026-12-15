@@ -1,0 +1,7 @@
+version: '3'
+tasks:
+  greet:
+    cmds:
+      - echo {{.GREET}} from other
+  default:
+    cmds: [echo other default]

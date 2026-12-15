@@ -1,0 +1,47 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "make-real"
+generator = "python3 -I harness/run.py --record --suite make-real"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "86ef7bf201e64163420a5c41934666c9d96a63fbbf4d749c0474cf54f974a005"
+cases_sha256 = "935f1bbcc23c78785950048b2dbc5c0febaf3a39a83ced618a99e88149f27563"
+input_projects = ["lua", "lpeg", "zlib-build", "zstd-build", "awk-build"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "lua"
+origin = "lua/ORIGIN.toml"
+license = "MIT"
+manifest_sha256 = "0055ac4d655276ea77e34c1455e38315afbce281e79271972f670de8e57f7f22"
+
+[[inputs]]
+project = "lpeg"
+origin = "lpeg/ORIGIN.toml"
+license = "MIT"
+manifest_sha256 = "f5d1f3611dd694e30ba4b078b29d3cac66afd6ed18ab3efd16d9f2794febbc15"
+
+[[inputs]]
+project = "zlib-build"
+origin = "zlib-build/ORIGIN.toml"
+license = "Zlib"
+manifest_sha256 = "ebf737e4d01d6531a5bc2c75f15c9aa966548770ed65e9eb175d71557e8ac7ca"
+
+[[inputs]]
+project = "zstd-build"
+origin = "zstd-build/ORIGIN.toml"
+license = "BSD-3-Clause AND BSD-2-Clause"
+manifest_sha256 = "df06169ab67356482a03df33909e0d6b8e138dc5b2d7790091e5c76305b24c05"
+
+[[inputs]]
+project = "awk-build"
+origin = "awk-build/ORIGIN.toml"
+license = "HPND"
+manifest_sha256 = "59b3681facc69efad48eced7632ecc3661df10766647043908666c9030c0c25b"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "86ef7bf201e64163420a5c41934666c9d96a63fbbf4d749c0474cf54f974a005"

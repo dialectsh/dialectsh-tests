@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "onetrue-awk-bugs-fixed"
+generator = "python3 -I harness/run.py --record --suite onetrue-awk-bugs-fixed"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "2666bce532d42767c93c39cf9a6a79b42b15da23376a81dd8c9662f75258e07b"
+cases_sha256 = "5175279a62be5c9030aef259f921ee52b69be5a6390150d2cf58c4eb6d9b3011"
+input_projects = ["onetrue-awk"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "onetrue-awk"
+origin = "onetrue-awk/ORIGIN.toml"
+license = "HPND"
+manifest_sha256 = "4a2cf620397efa79a49baa7d964f0dddf9de0f6f8946edeed8579d903eb33678"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "2666bce532d42767c93c39cf9a6a79b42b15da23376a81dd8c9662f75258e07b"

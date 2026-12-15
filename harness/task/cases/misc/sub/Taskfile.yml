@@ -1,0 +1,14 @@
+version: '3'
+vars:
+  WHO: '{{.WHO | default "nobody"}}'
+includes:
+  deeper: ./deeper.yml
+tasks:
+  default:
+    desc: sub default
+    aliases: [d]
+    cmds:
+      - echo sub default for {{.WHO}} in $(pwd | sed 's|.*/||')
+  where:
+    cmds:
+      - echo {{.TASK}} {{base .TASKFILE_DIR}} {{base .ROOT_DIR}}

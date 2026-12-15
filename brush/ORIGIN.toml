@@ -1,0 +1,559 @@
+# SPDX-License-Identifier: MIT
+name = "brush"
+upstream_git = "https://github.com/reubeno/brush"
+url = "https://codeload.github.com/reubeno/brush/tar.gz/c7748dddfc0a315857c997e8dba29fd048f6dc4a"
+sha256 = "2643ad8e68c44e3c084d83dad4eb955d8f82fe4fd1b3165b09f8d7444e5e7983"
+ref = "c7748dddfc0a315857c997e8dba29fd048f6dc4a"
+commit = "c7748dddfc0a315857c997e8dba29fd048f6dc4a"
+commit_date = "2026-11-20T07:20:49Z"
+license = "MIT"
+imported = "2026-12-11"
+license_files = ["LICENSE"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = []
+harnesses = []
+notes = "Selected using snapshot filenames; fetched independently from upstream. Archived test material: no active dialectsh harness found in the snapshot; not presented as an executed suite."
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/brush/brushctl.yaml"
+local = "brush-shell/tests/cases/brush/brushctl.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/brush/cli.yaml"
+local = "brush-shell/tests/cases/brush/cli.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/brush/command_substitution.yaml"
+local = "brush-shell/tests/cases/brush/command_substitution.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/brush/completion.yaml"
+local = "brush-shell/tests/cases/brush/completion.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/brush/external_commands.yaml"
+local = "brush-shell/tests/cases/brush/external_commands.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/brush/help.yaml"
+local = "brush-shell/tests/cases/brush/help.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/brush/here_documents.yaml"
+local = "brush-shell/tests/cases/brush/here_documents.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/brush/pipelines.yaml"
+local = "brush-shell/tests/cases/brush/pipelines.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/brush/redirection.yaml"
+local = "brush-shell/tests/cases/brush/redirection.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/brush/scripting.yaml"
+local = "brush-shell/tests/cases/brush/scripting.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/brush/snaps/tracing_xtrace-file_captures_trace_output.snap"
+local = "brush-shell/tests/cases/brush/snaps/tracing_xtrace-file_captures_trace_output.snap"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/brush/tracing.yaml"
+local = "brush-shell/tests/cases/brush/tracing.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/brush/zsh_hooks.yaml"
+local = "brush-shell/tests/cases/brush/zsh_hooks.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/and_or.yaml"
+local = "brush-shell/tests/cases/compat/and_or.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/arguments.yaml"
+local = "brush-shell/tests/cases/compat/arguments.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/arithmetic.yaml"
+local = "brush-shell/tests/cases/compat/arithmetic.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/arrays.yaml"
+local = "brush-shell/tests/cases/compat/arrays.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/assignments.yaml"
+local = "brush-shell/tests/cases/compat/assignments.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/background_jobs.yaml"
+local = "brush-shell/tests/cases/compat/background_jobs.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/basic.yaml"
+local = "brush-shell/tests/cases/compat/basic.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/alias.yaml"
+local = "brush-shell/tests/cases/compat/builtins/alias.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/bind.yaml"
+local = "brush-shell/tests/cases/compat/builtins/bind.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/builtin.yaml"
+local = "brush-shell/tests/cases/compat/builtins/builtin.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/caller.yaml"
+local = "brush-shell/tests/cases/compat/builtins/caller.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/cd.yaml"
+local = "brush-shell/tests/cases/compat/builtins/cd.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/colon.yaml"
+local = "brush-shell/tests/cases/compat/builtins/colon.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/command.yaml"
+local = "brush-shell/tests/cases/compat/builtins/command.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/common.yaml"
+local = "brush-shell/tests/cases/compat/builtins/common.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/compgen.yaml"
+local = "brush-shell/tests/cases/compat/builtins/compgen.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/complete.yaml"
+local = "brush-shell/tests/cases/compat/builtins/complete.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/declare.yaml"
+local = "brush-shell/tests/cases/compat/builtins/declare.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/dot.yaml"
+local = "brush-shell/tests/cases/compat/builtins/dot.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/echo.yaml"
+local = "brush-shell/tests/cases/compat/builtins/echo.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/enable.yaml"
+local = "brush-shell/tests/cases/compat/builtins/enable.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/eval.yaml"
+local = "brush-shell/tests/cases/compat/builtins/eval.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/exec.yaml"
+local = "brush-shell/tests/cases/compat/builtins/exec.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/exit.yaml"
+local = "brush-shell/tests/cases/compat/builtins/exit.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/export.yaml"
+local = "brush-shell/tests/cases/compat/builtins/export.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/fc.yaml"
+local = "brush-shell/tests/cases/compat/builtins/fc.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/getopts.yaml"
+local = "brush-shell/tests/cases/compat/builtins/getopts.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/hash.yaml"
+local = "brush-shell/tests/cases/compat/builtins/hash.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/help.yaml"
+local = "brush-shell/tests/cases/compat/builtins/help.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/history.yaml"
+local = "brush-shell/tests/cases/compat/builtins/history.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/jobs.yaml"
+local = "brush-shell/tests/cases/compat/builtins/jobs.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/kill.yaml"
+local = "brush-shell/tests/cases/compat/builtins/kill.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/let.yaml"
+local = "brush-shell/tests/cases/compat/builtins/let.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/local.yaml"
+local = "brush-shell/tests/cases/compat/builtins/local.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/mapfile.yaml"
+local = "brush-shell/tests/cases/compat/builtins/mapfile.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/printf.yaml"
+local = "brush-shell/tests/cases/compat/builtins/printf.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/ps4.yaml"
+local = "brush-shell/tests/cases/compat/builtins/ps4.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/pushd_popd_dirs.yaml"
+local = "brush-shell/tests/cases/compat/builtins/pushd_popd_dirs.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/pwd.yaml"
+local = "brush-shell/tests/cases/compat/builtins/pwd.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/read.yaml"
+local = "brush-shell/tests/cases/compat/builtins/read.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/readonly.yaml"
+local = "brush-shell/tests/cases/compat/builtins/readonly.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/return.yaml"
+local = "brush-shell/tests/cases/compat/builtins/return.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/set.yaml"
+local = "brush-shell/tests/cases/compat/builtins/set.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/shift.yaml"
+local = "brush-shell/tests/cases/compat/builtins/shift.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/shopt.yaml"
+local = "brush-shell/tests/cases/compat/builtins/shopt.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/suspend.yaml"
+local = "brush-shell/tests/cases/compat/builtins/suspend.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/test.yaml"
+local = "brush-shell/tests/cases/compat/builtins/test.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/times.yaml"
+local = "brush-shell/tests/cases/compat/builtins/times.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/trap.yaml"
+local = "brush-shell/tests/cases/compat/builtins/trap.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/true_false.yaml"
+local = "brush-shell/tests/cases/compat/builtins/true_false.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/type.yaml"
+local = "brush-shell/tests/cases/compat/builtins/type.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/typeset.yaml"
+local = "brush-shell/tests/cases/compat/builtins/typeset.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/ulimit.yaml"
+local = "brush-shell/tests/cases/compat/builtins/ulimit.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/umask.yaml"
+local = "brush-shell/tests/cases/compat/builtins/umask.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/unalias.yaml"
+local = "brush-shell/tests/cases/compat/builtins/unalias.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/unset.yaml"
+local = "brush-shell/tests/cases/compat/builtins/unset.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/builtins/wait.yaml"
+local = "brush-shell/tests/cases/compat/builtins/wait.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/callstack.yaml"
+local = "brush-shell/tests/cases/compat/callstack.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/complete_commands.yaml"
+local = "brush-shell/tests/cases/compat/complete_commands.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/completion.yaml"
+local = "brush-shell/tests/cases/compat/completion.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/compound_cmds/arithmetic.yaml"
+local = "brush-shell/tests/cases/compat/compound_cmds/arithmetic.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/compound_cmds/arithmetic_for.yaml"
+local = "brush-shell/tests/cases/compat/compound_cmds/arithmetic_for.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/compound_cmds/brace.yaml"
+local = "brush-shell/tests/cases/compat/compound_cmds/brace.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/compound_cmds/case.yaml"
+local = "brush-shell/tests/cases/compat/compound_cmds/case.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/compound_cmds/coproc.yaml"
+local = "brush-shell/tests/cases/compat/compound_cmds/coproc.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/compound_cmds/for.yaml"
+local = "brush-shell/tests/cases/compat/compound_cmds/for.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/compound_cmds/if.yaml"
+local = "brush-shell/tests/cases/compat/compound_cmds/if.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/compound_cmds/select.yaml"
+local = "brush-shell/tests/cases/compat/compound_cmds/select.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/compound_cmds/subshell.yaml"
+local = "brush-shell/tests/cases/compat/compound_cmds/subshell.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/compound_cmds/until.yaml"
+local = "brush-shell/tests/cases/compat/compound_cmds/until.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/compound_cmds/while.yaml"
+local = "brush-shell/tests/cases/compat/compound_cmds/while.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/errors.yaml"
+local = "brush-shell/tests/cases/compat/errors.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/extended_tests.yaml"
+local = "brush-shell/tests/cases/compat/extended_tests.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/fd_management.yaml"
+local = "brush-shell/tests/cases/compat/fd_management.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/functions.yaml"
+local = "brush-shell/tests/cases/compat/functions.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/here.yaml"
+local = "brush-shell/tests/cases/compat/here.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/ifs.yaml"
+local = "brush-shell/tests/cases/compat/ifs.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/interactive.yaml"
+local = "brush-shell/tests/cases/compat/interactive.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/line_continuation.yaml"
+local = "brush-shell/tests/cases/compat/line_continuation.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/list.yaml"
+local = "brush-shell/tests/cases/compat/list.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/nameref.yaml"
+local = "brush-shell/tests/cases/compat/nameref.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/bash_xtracefd.yaml"
+local = "brush-shell/tests/cases/compat/options/bash_xtracefd.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/default.yaml"
+local = "brush-shell/tests/cases/compat/options/default.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/errtrace.yaml"
+local = "brush-shell/tests/cases/compat/options/errtrace.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/extdebug.yaml"
+local = "brush-shell/tests/cases/compat/options/extdebug.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/functrace.yaml"
+local = "brush-shell/tests/cases/compat/options/functrace.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/inherit-errexit.yaml"
+local = "brush-shell/tests/cases/compat/options/inherit-errexit.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/set-B.yaml"
+local = "brush-shell/tests/cases/compat/options/set-B.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/set-C.yaml"
+local = "brush-shell/tests/cases/compat/options/set-C.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/set-a.yaml"
+local = "brush-shell/tests/cases/compat/options/set-a.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/set-e.yaml"
+local = "brush-shell/tests/cases/compat/options/set-e.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/set-n.yaml"
+local = "brush-shell/tests/cases/compat/options/set-n.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/set-t.yaml"
+local = "brush-shell/tests/cases/compat/options/set-t.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/set-u.yaml"
+local = "brush-shell/tests/cases/compat/options/set-u.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/set-x.yaml"
+local = "brush-shell/tests/cases/compat/options/set-x.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/shopt-failglob.yaml"
+local = "brush-shell/tests/cases/compat/options/shopt-failglob.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/shopt-lastpipe.yaml"
+local = "brush-shell/tests/cases/compat/options/shopt-lastpipe.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/shopt-login_shell.yaml"
+local = "brush-shell/tests/cases/compat/options/shopt-login_shell.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/options/shopt-nullglob.yaml"
+local = "brush-shell/tests/cases/compat/options/shopt-nullglob.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/path_search.yaml"
+local = "brush-shell/tests/cases/compat/path_search.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/patterns/filename_expansion.yaml"
+local = "brush-shell/tests/cases/compat/patterns/filename_expansion.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/patterns/patterns.yaml"
+local = "brush-shell/tests/cases/compat/patterns/patterns.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/piped_script.yaml"
+local = "brush-shell/tests/cases/compat/piped_script.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/pipeline.yaml"
+local = "brush-shell/tests/cases/compat/pipeline.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/process.yaml"
+local = "brush-shell/tests/cases/compat/process.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/prompt.yaml"
+local = "brush-shell/tests/cases/compat/prompt.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/redirection.yaml"
+local = "brush-shell/tests/cases/compat/redirection.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/signals.yaml"
+local = "brush-shell/tests/cases/compat/signals.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/simple_commands.yaml"
+local = "brush-shell/tests/cases/compat/simple_commands.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/special_parameters.yaml"
+local = "brush-shell/tests/cases/compat/special_parameters.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/status.yaml"
+local = "brush-shell/tests/cases/compat/status.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/variables.yaml"
+local = "brush-shell/tests/cases/compat/variables.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/well_known_vars.yaml"
+local = "brush-shell/tests/cases/compat/well_known_vars.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/word_expansion/arrays.yaml"
+local = "brush-shell/tests/cases/compat/word_expansion/arrays.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/word_expansion/braces.yaml"
+local = "brush-shell/tests/cases/compat/word_expansion/braces.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/word_expansion/command_substitution.yaml"
+local = "brush-shell/tests/cases/compat/word_expansion/command_substitution.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/word_expansion/nested_words.yaml"
+local = "brush-shell/tests/cases/compat/word_expansion/nested_words.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/word_expansion/param_transformation.yaml"
+local = "brush-shell/tests/cases/compat/word_expansion/param_transformation.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/word_expansion/params.yaml"
+local = "brush-shell/tests/cases/compat/word_expansion/params.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/word_expansion/quotes.yaml"
+local = "brush-shell/tests/cases/compat/word_expansion/quotes.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/word_expansion/tilde.yaml"
+local = "brush-shell/tests/cases/compat/word_expansion/tilde.yaml"
+
+[[imports]]
+upstream = "brush-shell/tests/cases/compat/word_expansion/vars.yaml"
+local = "brush-shell/tests/cases/compat/word_expansion/vars.yaml"

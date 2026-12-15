@@ -1,0 +1,6 @@
+version: '3'
+tasks:
+  bottom:
+    desc: the deepest task
+    cmds:
+      - echo bottom {{.TASK}} in $(pwd | sed 's|.*/||')

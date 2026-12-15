@@ -1,0 +1,15 @@
+$T
+$T X=cli Y=cy
+HOME_OVR=osenv GE=osge $T
+$T pre
+$T outer
+$T -x outer
+$T req A=1
+$T req A=1 B=2
+$T build-foo
+$T --dry srcdry
+$T --summary sum
+$T --summary nodesc
+$T --summary
+$T --list
+$T --list-all

@@ -1,0 +1,5 @@
+--evaluate plain
+--evaluate _priv
+--evaluate
+-n --evaluate plain
+r

@@ -1,0 +1,24 @@
+$T anchored merged
+$T def
+$T -x def
+$T ign
+$T ignall
+$T loops
+$T plat
+$T winonly
+$T once
+$T lab
+$T lab NAME=n
+$T indir
+$T pipe
+$T silentcmd
+$T envt
+$T callsil
+$T --list
+$T --list-all
+$T sub sub:d sub:where
+$T sub:deeper:bottom
+$T flattened
+$T hidden:flattened
+$T --summary def
+$T --summary merged

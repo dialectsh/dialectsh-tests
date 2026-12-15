@@ -1,0 +1,599 @@
+# SPDX-License-Identifier: MIT
+name = "zstd"
+upstream_git = "https://github.com/facebook/zstd"
+url = ""
+sha256 = ""
+ref = "439044eeb3394184e36bba7a6b60498c3bc7f9dc"
+commit = "439044eeb3394184e36bba7a6b60498c3bc7f9dc"
+commit_date = "2026-11-24T01:04:26+01:00"
+license = "BSD-3-Clause"
+imported = "2026-12-11"
+license_files = ["LICENSE"]
+excluded = ["Everything except mapped test paths."]
+patches = []
+harnesses = []
+notes = "Snapshot paths relocated; mappings preserve original upstream paths. Archived test material: no active dialectsh harness found in the snapshot; not presented as an executed suite."
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "tests/cli-tests/.gitignore"
+local = "cli-tests/.gitignore"
+
+[[imports]]
+upstream = "tests/cli-tests/README.md"
+local = "cli-tests/README.md"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/args.sh"
+local = "cli-tests/basic/args.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/args.sh.exit"
+local = "cli-tests/basic/args.sh.exit"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/args.sh.stderr.glob"
+local = "cli-tests/basic/args.sh.stderr.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/bench-decompress-multiple.sh"
+local = "cli-tests/basic/bench-decompress-multiple.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/end-of-options.sh"
+local = "cli-tests/basic/end-of-options.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/help.sh"
+local = "cli-tests/basic/help.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/help.sh.stdout.glob"
+local = "cli-tests/basic/help.sh.stdout.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/list-short-skippable.sh"
+local = "cli-tests/basic/list-short-skippable.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/memlimit.sh"
+local = "cli-tests/basic/memlimit.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/memlimit.sh.stderr.exact"
+local = "cli-tests/basic/memlimit.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/memlimit.sh.stdout.exact"
+local = "cli-tests/basic/memlimit.sh.stdout.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/memlimit_alias.sh"
+local = "cli-tests/basic/memlimit_alias.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/memlimit_alias.sh.stderr.exact"
+local = "cli-tests/basic/memlimit_alias.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/memlimit_alias.sh.stdout.exact"
+local = "cli-tests/basic/memlimit_alias.sh.stdout.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/output_dir.sh"
+local = "cli-tests/basic/output_dir.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/output_dir.sh.stderr.exact"
+local = "cli-tests/basic/output_dir.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/output_dir.sh.stdout.exact"
+local = "cli-tests/basic/output_dir.sh.stdout.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/output_dir_collision.sh"
+local = "cli-tests/basic/output_dir_collision.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/output_dir_collision.sh.exit"
+local = "cli-tests/basic/output_dir_collision.sh.exit"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/output_dir_collision.sh.stderr.glob"
+local = "cli-tests/basic/output_dir_collision.sh.stderr.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/version.sh"
+local = "cli-tests/basic/version.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/basic/version.sh.stdout.glob"
+local = "cli-tests/basic/version.sh.stdout.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/bin/cmp_size"
+local = "cli-tests/bin/cmp_size"
+
+[[imports]]
+upstream = "tests/cli-tests/bin/datagen"
+local = "cli-tests/bin/datagen"
+
+[[imports]]
+upstream = "tests/cli-tests/bin/die"
+local = "cli-tests/bin/die"
+
+[[imports]]
+upstream = "tests/cli-tests/bin/println"
+local = "cli-tests/bin/println"
+
+[[imports]]
+upstream = "tests/cli-tests/bin/unzstd"
+local = "cli-tests/bin/unzstd"
+
+[[imports]]
+upstream = "tests/cli-tests/bin/zstd"
+local = "cli-tests/bin/zstd"
+
+[[imports]]
+upstream = "tests/cli-tests/bin/zstdcat"
+local = "cli-tests/bin/zstdcat"
+
+[[imports]]
+upstream = "tests/cli-tests/bin/zstdgrep"
+local = "cli-tests/bin/zstdgrep"
+
+[[imports]]
+upstream = "tests/cli-tests/bin/zstdless"
+local = "cli-tests/bin/zstdless"
+
+[[imports]]
+upstream = "tests/cli-tests/cltools/setup"
+local = "cli-tests/cltools/setup"
+
+[[imports]]
+upstream = "tests/cli-tests/cltools/zstdgrep-multiple-files.sh"
+local = "cli-tests/cltools/zstdgrep-multiple-files.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/cltools/zstdgrep-multiple-files.sh.stderr.exact"
+local = "cli-tests/cltools/zstdgrep-multiple-files.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/cltools/zstdgrep-multiple-files.sh.stdout.exact"
+local = "cli-tests/cltools/zstdgrep-multiple-files.sh.stdout.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/cltools/zstdgrep.sh"
+local = "cli-tests/cltools/zstdgrep.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/cltools/zstdgrep.sh.exit"
+local = "cli-tests/cltools/zstdgrep.sh.exit"
+
+[[imports]]
+upstream = "tests/cli-tests/cltools/zstdgrep.sh.stderr.exact"
+local = "cli-tests/cltools/zstdgrep.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/cltools/zstdgrep.sh.stdout.glob"
+local = "cli-tests/cltools/zstdgrep.sh.stdout.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/cltools/zstdless.sh"
+local = "cli-tests/cltools/zstdless.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/cltools/zstdless.sh.stderr.exact"
+local = "cli-tests/cltools/zstdless.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/cltools/zstdless.sh.stdout.glob"
+local = "cli-tests/cltools/zstdless.sh.stdout.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/common/format.sh"
+local = "cli-tests/common/format.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/common/mtime.sh"
+local = "cli-tests/common/mtime.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/common/parent-race.c"
+local = "cli-tests/common/parent-race.c"
+
+[[imports]]
+upstream = "tests/cli-tests/common/permissions.sh"
+local = "cli-tests/common/permissions.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/common/platform.sh"
+local = "cli-tests/common/platform.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/common/source-identity.c"
+local = "cli-tests/common/source-identity.c"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/adapt.sh"
+local = "cli-tests/compression/adapt.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/basic.sh"
+local = "cli-tests/compression/basic.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/compress-literals.sh"
+local = "cli-tests/compression/compress-literals.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/format.sh"
+local = "cli-tests/compression/format.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/golden.sh"
+local = "cli-tests/compression/golden.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/gzip-compat.sh"
+local = "cli-tests/compression/gzip-compat.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/levels.sh"
+local = "cli-tests/compression/levels.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/levels.sh.stderr.exact"
+local = "cli-tests/compression/levels.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/long-distance-matcher.sh"
+local = "cli-tests/compression/long-distance-matcher.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/mt-stream-size.sh"
+local = "cli-tests/compression/mt-stream-size.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/mt-stream-size.sh.stdout.exact"
+local = "cli-tests/compression/mt-stream-size.sh.stdout.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/multi-threaded.sh"
+local = "cli-tests/compression/multi-threaded.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/multi-threaded.sh.stderr.exact"
+local = "cli-tests/compression/multi-threaded.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/multiple-files.sh"
+local = "cli-tests/compression/multiple-files.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/multiple-files.sh.stdout.exact"
+local = "cli-tests/compression/multiple-files.sh.stdout.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/patch-from.sh"
+local = "cli-tests/compression/patch-from.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/row-match-finder.sh"
+local = "cli-tests/compression/row-match-finder.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/setup"
+local = "cli-tests/compression/setup"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/stream-size.sh"
+local = "cli-tests/compression/stream-size.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/verbose-wlog.sh"
+local = "cli-tests/compression/verbose-wlog.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/verbose-wlog.sh.stderr.glob"
+local = "cli-tests/compression/verbose-wlog.sh.stderr.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/verbose-wlog.sh.stdout.glob"
+local = "cli-tests/compression/verbose-wlog.sh.stdout.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/window-resize.sh"
+local = "cli-tests/compression/window-resize.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/window-resize.sh.stderr.ignore"
+local = "cli-tests/compression/window-resize.sh.stderr.ignore"
+
+[[imports]]
+upstream = "tests/cli-tests/compression/window-resize.sh.stdout.glob"
+local = "cli-tests/compression/window-resize.sh.stdout.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/decompression/detectErrors.sh"
+local = "cli-tests/decompression/detectErrors.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/decompression/golden.sh"
+local = "cli-tests/decompression/golden.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/decompression/pass-through.sh"
+local = "cli-tests/decompression/pass-through.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/decompression/pass-through.sh.stderr.exact"
+local = "cli-tests/decompression/pass-through.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/decompression/pass-through.sh.stdout.exact"
+local = "cli-tests/decompression/pass-through.sh.stdout.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/decompression/skippable-overlap.sh"
+local = "cli-tests/decompression/skippable-overlap.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/decompression/skippable-overlap.sh.stderr.exact"
+local = "cli-tests/decompression/skippable-overlap.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/decompression/skippable-overlap.sh.stdout.exact"
+local = "cli-tests/decompression/skippable-overlap.sh.stdout.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/determinism/basic.sh"
+local = "cli-tests/determinism/basic.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/determinism/basic.sh.stderr.exact"
+local = "cli-tests/determinism/basic.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/determinism/basic.sh.stdout.exact"
+local = "cli-tests/determinism/basic.sh.stdout.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/determinism/multithread.sh"
+local = "cli-tests/determinism/multithread.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/determinism/multithread.sh.stderr.exact"
+local = "cli-tests/determinism/multithread.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/determinism/multithread.sh.stdout.exact"
+local = "cli-tests/determinism/multithread.sh.stdout.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/determinism/reuse.sh"
+local = "cli-tests/determinism/reuse.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/determinism/reuse.sh.stderr.exact"
+local = "cli-tests/determinism/reuse.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/determinism/reuse.sh.stdout.exact"
+local = "cli-tests/determinism/reuse.sh.stdout.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/determinism/setup"
+local = "cli-tests/determinism/setup"
+
+[[imports]]
+upstream = "tests/cli-tests/determinism/setup_once"
+local = "cli-tests/determinism/setup_once"
+
+[[imports]]
+upstream = "tests/cli-tests/dict-builder/empty-input.sh"
+local = "cli-tests/dict-builder/empty-input.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/dict-builder/empty-input.sh.stderr.exact"
+local = "cli-tests/dict-builder/empty-input.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/dict-builder/no-inputs.sh"
+local = "cli-tests/dict-builder/no-inputs.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/dict-builder/no-inputs.sh.exit"
+local = "cli-tests/dict-builder/no-inputs.sh.exit"
+
+[[imports]]
+upstream = "tests/cli-tests/dict-builder/no-inputs.sh.stderr.exact"
+local = "cli-tests/dict-builder/no-inputs.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/dict-builder/sample-count-overflow.sh"
+local = "cli-tests/dict-builder/sample-count-overflow.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/dictionaries/dictionary-mismatch.sh"
+local = "cli-tests/dictionaries/dictionary-mismatch.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/dictionaries/dictionary-mismatch.sh.stderr.exact"
+local = "cli-tests/dictionaries/dictionary-mismatch.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/dictionaries/golden.sh"
+local = "cli-tests/dictionaries/golden.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/dictionaries/setup"
+local = "cli-tests/dictionaries/setup"
+
+[[imports]]
+upstream = "tests/cli-tests/dictionaries/setup_once"
+local = "cli-tests/dictionaries/setup_once"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/concat-parent-race.sh"
+local = "cli-tests/file-handling/concat-parent-race.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/create-parent-race.sh"
+local = "cli-tests/file-handling/create-parent-race.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/directory-fd-lifetime.sh"
+local = "cli-tests/file-handling/directory-fd-lifetime.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/directory-mirror.sh"
+local = "cli-tests/file-handling/directory-mirror.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/directory-mirror.sh.stderr.exact"
+local = "cli-tests/file-handling/directory-mirror.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/directory-mirror.sh.stdout.exact"
+local = "cli-tests/file-handling/directory-mirror.sh.stdout.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/dst-rm-parent-race.sh"
+local = "cli-tests/file-handling/dst-rm-parent-race.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/mtime-parent-race.sh"
+local = "cli-tests/file-handling/mtime-parent-race.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/same-file-parent-race.sh"
+local = "cli-tests/file-handling/same-file-parent-race.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/search-only-parent-race.sh"
+local = "cli-tests/file-handling/search-only-parent-race.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/sigint-parent-race.sh"
+local = "cli-tests/file-handling/sigint-parent-race.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/source-identity.sh"
+local = "cli-tests/file-handling/source-identity.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/source-rm-parent-race.sh"
+local = "cli-tests/file-handling/source-rm-parent-race.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-handling/source-size-parent-race.sh"
+local = "cli-tests/file-handling/source-size-parent-race.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/compress-file-to-dir-without-write-perm.sh"
+local = "cli-tests/file-stat/compress-file-to-dir-without-write-perm.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/compress-file-to-dir-without-write-perm.sh.stderr.glob"
+local = "cli-tests/file-stat/compress-file-to-dir-without-write-perm.sh.stderr.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/compress-file-to-file.sh"
+local = "cli-tests/file-stat/compress-file-to-file.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/compress-file-to-file.sh.stderr.glob"
+local = "cli-tests/file-stat/compress-file-to-file.sh.stderr.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/compress-file-to-stdout.sh"
+local = "cli-tests/file-stat/compress-file-to-stdout.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/compress-file-to-stdout.sh.stderr.glob"
+local = "cli-tests/file-stat/compress-file-to-stdout.sh.stderr.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/compress-stdin-to-file.sh"
+local = "cli-tests/file-stat/compress-stdin-to-file.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/compress-stdin-to-file.sh.stderr.glob"
+local = "cli-tests/file-stat/compress-stdin-to-file.sh.stderr.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/compress-stdin-to-stdout.sh"
+local = "cli-tests/file-stat/compress-stdin-to-stdout.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/compress-stdin-to-stdout.sh.stderr.exact"
+local = "cli-tests/file-stat/compress-stdin-to-stdout.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/decompress-file-to-file.sh"
+local = "cli-tests/file-stat/decompress-file-to-file.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/decompress-file-to-file.sh.stderr.glob"
+local = "cli-tests/file-stat/decompress-file-to-file.sh.stderr.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/decompress-file-to-stdout.sh"
+local = "cli-tests/file-stat/decompress-file-to-stdout.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/decompress-file-to-stdout.sh.stderr.glob"
+local = "cli-tests/file-stat/decompress-file-to-stdout.sh.stderr.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/decompress-stdin-to-file.sh"
+local = "cli-tests/file-stat/decompress-stdin-to-file.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/decompress-stdin-to-file.sh.stderr.glob"
+local = "cli-tests/file-stat/decompress-stdin-to-file.sh.stderr.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/decompress-stdin-to-stdout.sh"
+local = "cli-tests/file-stat/decompress-stdin-to-stdout.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/file-stat/decompress-stdin-to-stdout.sh.stderr.exact"
+local = "cli-tests/file-stat/decompress-stdin-to-stdout.sh.stderr.exact"
+
+[[imports]]
+upstream = "tests/cli-tests/progress/no-progress.sh"
+local = "cli-tests/progress/no-progress.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/progress/no-progress.sh.stderr.glob"
+local = "cli-tests/progress/no-progress.sh.stderr.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/progress/progress.sh"
+local = "cli-tests/progress/progress.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/progress/progress.sh.stderr.glob"
+local = "cli-tests/progress/progress.sh.stderr.glob"
+
+[[imports]]
+upstream = "tests/cli-tests/run.py"
+local = "cli-tests/run.py"
+
+[[imports]]
+upstream = "tests/cli-tests/zstd-symlinks/setup"
+local = "cli-tests/zstd-symlinks/setup"
+
+[[imports]]
+upstream = "tests/cli-tests/zstd-symlinks/zstdcat.sh"
+local = "cli-tests/zstd-symlinks/zstdcat.sh"
+
+[[imports]]
+upstream = "tests/cli-tests/zstd-symlinks/zstdcat.sh.stdout.exact"
+local = "cli-tests/zstd-symlinks/zstdcat.sh.stdout.exact"

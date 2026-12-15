@@ -1,0 +1,757 @@
+{
+  "COPYING": {
+    "sha256": "e79e9c8a0c85d735ff98185918ec94ed7d175efc377012787aebcf3b80f0d90b",
+    "target": "",
+    "type": "file"
+  },
+  "src/config.h.W32": {
+    "sha256": "ea76800177fb355fae34d3b143ee0e85f2fd23d5fb56b5da918462f6d534bf00",
+    "target": "",
+    "type": "file"
+  },
+  "src/gnumake.h": {
+    "sha256": "3e38df96688ba32938ece2070219684616bd157750c8ba5042ccb790a49dcacc",
+    "target": "",
+    "type": "file"
+  },
+  "tests/README": {
+    "sha256": "f1a0afbb5a579cccf1af6a9d961ea36ce7112b2a1192c03b5ffd2fd29cfdfb24",
+    "target": "",
+    "type": "file"
+  },
+  "tests/config-flags.pm.W32": {
+    "sha256": "87b41c4d36be641775e241c4bcd7b6b810d921268a430468eb342e8431192c73",
+    "target": "",
+    "type": "file"
+  },
+  "tests/config-flags.pm.in": {
+    "sha256": "28b28a6309dfec43997c118081be2260f5607af79579429f6b1b15c803f8a094",
+    "target": "",
+    "type": "file"
+  },
+  "tests/config_flags_pm.com": {
+    "sha256": "a72da3d4947e8af66ccd6d69e57746af57978597f0c254377ee09cd25cc4e367",
+    "target": "",
+    "type": "file"
+  },
+  "tests/guile.supp": {
+    "sha256": "8a5f7d45305e6ad6af24e369916edf417c412e99a6e2d57e4df484ebbe43f14c",
+    "target": "",
+    "type": "file"
+  },
+  "tests/mkshadow": {
+    "sha256": "7db93edea868607771261b3fe6dafdd3eba39f39bae31be969aefd9ad3d38de7",
+    "target": "",
+    "type": "file"
+  },
+  "tests/run_make_tests": {
+    "sha256": "1c855067253ec6c54ea5e21f6054ad38a36a3c7f197772ab54d7efba63b1eeee",
+    "target": "",
+    "type": "file"
+  },
+  "tests/run_make_tests.bat": {
+    "sha256": "80478cf2767db815d6c2f342338029f5b4ec5d5fefe9de2f2863116f49577e92",
+    "target": "",
+    "type": "file"
+  },
+  "tests/run_make_tests.pl": {
+    "sha256": "aa8ac4e2606cc448047a717556679b17aa5d9bf641e003910ed55768c6568dc9",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/archives": {
+    "sha256": "cb6d55e3c0660b531febc0938782cfcc1245db121d645b862c0bee5ee7775fc4",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/comments": {
+    "sha256": "31df206bcb211fc14822169fa5e06cb44fa418e9141a6cf066c5083f4319c46a",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/conditionals": {
+    "sha256": "da6497cc2b4afc4181bfc6375241c99691509cf9aaf8dc3c65aaa65c13ed6d68",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/default_names": {
+    "sha256": "b57028c6e04d5dea07f519974c30e511e4cb9d17e744957e6c2b93e4a76d9387",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/dircache": {
+    "sha256": "a954116f1f07182f37b39a71313359a17ecceb568febcbbc9be3aea78286f8e1",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/double_colon": {
+    "sha256": "d2c2c6717747b8a5d2bca0d79d42770fc4661c87d873ea71af078cc4eeb43f08",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/echoing": {
+    "sha256": "220b5508b43bbc43fb0e46897ca45a36a8f5cc9f44c6e17ac7699ba643e3143b",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/errors": {
+    "sha256": "8b571a7dfb4504076c79456b6b4ed4577aae4b475376e5dc89a321b640601232",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/escape": {
+    "sha256": "b0ea8d3ed00f6a835d38eade83e71eeeeb656d7d8f668333db8cdebb5fc371f5",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/exec": {
+    "sha256": "065462db306460f84b4edb16620792f0fd99ec7d18a07b54a5c68fb2d68447ca",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/export": {
+    "sha256": "bc274a73e7b361a1da1cbb952318ae6f3fbe2679ed4909675ca3c39cd3e0c075",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/grouped_targets": {
+    "sha256": "8f49088335fb9d27ed992b673d7c0b4a33a7c59fa972c47947d7731d9db67dc0",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/implicit_search": {
+    "sha256": "7f03bb7e6c8ea84c0dddb16399ea9ed144e63b6b5824bb3f895732414999a91e",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/include": {
+    "sha256": "9a86b4f45e120185f9ffb7c7e612deb557ac837580218d641bc4bdda20a69fff",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/jobserver": {
+    "sha256": "6fd915ec8cbe5e930b17d1083cb0c35c0b32bfa5f7c70c1152d6faf2c44af5ec",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/load": {
+    "sha256": "76d055ebff651857f3138690d341c6918521f2fb20e68660a712768b9d48ffd9",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/loadapi": {
+    "sha256": "f9e4e4ec18461e6608e462905aa01b2271fa495b70a28f33f4c98f5eea52a6cc",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/mult_rules": {
+    "sha256": "19fe5e7c424b25a62fd8686de766cd3e6c1d4cbfe6656c019e799d3a72d117cc",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/mult_targets": {
+    "sha256": "ec00f49ca12304cf6d46c28fae84e8bb7eedb7b2864f5747a073b34ca62bf0c1",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/order_only": {
+    "sha256": "0b7a09555b607ee2c2841f887a1792902689afb3e9088e3af56408a2e4e02d9a",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/output-sync": {
+    "sha256": "be0a7743546a5f2221b4b90b56581d87dd2a97159ff3107694bab6183c622c1e",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/override": {
+    "sha256": "695ad935a31cffefe07c1ebee82908a64e5386ecb1bc5873c4022ef5c13a525a",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/parallelism": {
+    "sha256": "a975ca64caea1c5f0799bc123635252118491086a12c057835a0b864a42fd37a",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/patspecific_vars": {
+    "sha256": "eb6ff7ae725e99808683450ef24c22462f4f4537fe6e04a2e824978e4cb24d5e",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/patternrules": {
+    "sha256": "32a6725a24ee12d1aadf14ae21e540509ce8422c7b1629fb7785e0febba9fb18",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/quoting": {
+    "sha256": "bf6710cfd97bebc3fa6a0ab066d7acf4c3cd9d1bc1c09d42d880887d738bb514",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/recursion": {
+    "sha256": "0a5176029b675d1fb16bd6afd5c355c9736af1c897068d33b729bd9fbcd39c3c",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/reinvoke": {
+    "sha256": "359ba3784c4721c455b32cfe937899ee763de70416e76eec43d9735211a02c67",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/rule_glob": {
+    "sha256": "0adfbbf841b9b9ac82701ffde6ce59ac0326850e966f81ce684358ad29b12693",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/se_explicit": {
+    "sha256": "7e5f477c6d2ecf6ce7505baeef044c68fe964da27c4ec334c65c90e3aae9db59",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/se_implicit": {
+    "sha256": "39a21398f463b65d16109983960f81f5d501748c9a0d65d60eeafd58f0cedd5e",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/se_statpat": {
+    "sha256": "8903ab9be9d80bf9cee1f5f46b84769fa2a3be2c16bddc5a06183c64f577089c",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/shell_assignment": {
+    "sha256": "938dc5fe5d76d0660c7750c6c8375381e1b8a0f617e18c3b764a70a1c56b924b",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/statipattrules": {
+    "sha256": "3ddd7b9e02886ece994d8b52e28095f635b0ecb148215571dd3b6b23b79c6be8",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/suffixrules": {
+    "sha256": "079b536c7b2d420df598fdb7567a415967ca095ee8c959ee98a863abe4abe504",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/targetvars": {
+    "sha256": "fb9bfb8b7973121464362d77933088737d4bf1497e354a0284dd14bb0d3d1b13",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/temp_stdin": {
+    "sha256": "befaaf2fa2fdc8ff24f49175106bff5d5ef39b4de68391bb34898b9116d71734",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/utf8": {
+    "sha256": "f6880982a4fd2bdcd47582a9981af4f232de0bba23e41c0791162deb687b88c1",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/varnesting": {
+    "sha256": "1b73f3abbacc0009e904a8b622246bc59d95981ce979e2fe2c05f1de00061a1d",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/vpath": {
+    "sha256": "94e691bf80431b119b5446569f85c23f80eae2601d314b7e102453298fc721c6",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/vpathgpath": {
+    "sha256": "397281eecf4caac2c5a9c0ad98c7485d8bd9659da87c60cb9e3ef23cc2a31c9a",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/features/vpathplus": {
+    "sha256": "ec19baaade6423ae3f60b3109aaa9ec8b6dc5501d3bd0e806d8192d08c189699",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/abspath": {
+    "sha256": "e6100745dc5644e29cef73e816ae5dabf71734e6dbe375717a475ed82947c458",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/addprefix": {
+    "sha256": "c9d8eee9d6382d82b6e58cf5cbe3ed83b19fe3e5bbe13e7b7fadc661dc9d9a67",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/addsuffix": {
+    "sha256": "77f469f3b6b875d759b96512390a7f26ee9a234f38b2f6c49dfb6d0d13e79770",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/andor": {
+    "sha256": "3a2e876c1a8b8ccefdccc727036e81220e7cd05b30732bf99bf316a473de73e0",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/basename": {
+    "sha256": "14039ec96d91919ee5c1ec50c9b33e7b7b199532f05accf53f9316f0e7ab4639",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/call": {
+    "sha256": "920b0e21ef6f717ef3614ab646d0e1234a7f915feac523521b8aafe758569a20",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/dir": {
+    "sha256": "faf11f6fee85a1ed37011f5c70d14f6f30f73caeac8883dc7349c3718b1eab39",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/error": {
+    "sha256": "bea9608917a88e170faeb3811bbbb19e722b40fd28743669732dbc78ce84b948",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/eval": {
+    "sha256": "c97f28688aba5a22d83408762d4e67e4a9625a4aefd60154e53d3621b0904200",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/file": {
+    "sha256": "7d955ec470949a9dd1d0605b6b3ea903b3e99029be3c66df9c2991ef474f26d0",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/filter-out": {
+    "sha256": "87fd633187686e8fa90362275fbd1e656089ff7782b2a72f301abfea7bfe156c",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/findstring": {
+    "sha256": "d0ad4c616ab09b52a138cfd89c52bb1ad3dd8ec433eea85ab94279ab093d2b34",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/flavor": {
+    "sha256": "e95cb924415c9b042ea42c9a09379a939154ea0a11b1a1623abce46bd6558f70",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/foreach": {
+    "sha256": "29c6d6980f6cded6a76e216b6b2332e6590d4cfe88da78f83b7c0ce1812c82bb",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/guile": {
+    "sha256": "026876178594756ff6625de9c8ed5c00f4202845c9f7ad0e68cdb9e1c0a77eff",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/if": {
+    "sha256": "bdf4403288b251427f5c67d10c0f36cc4755340e9502ea48fd241d1979187377",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/intcmp": {
+    "sha256": "ba53178d0d528d8f8548601a79179257ed7fad2cf7f1ad07edcd57c5ef8352b1",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/join": {
+    "sha256": "5cd666b0ee5fa83b48a2a7f76338f026a35b4a1b590efeef14459486b43e5796",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/let": {
+    "sha256": "3032d2b7eac4a04ad904565aa2999fc736900875d2862183de3987c1bd521e91",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/notdir": {
+    "sha256": "4e7e0ee3c2baac4a70f9405b83f360e091d75d8f3278dd1e67c4fe5a16e936c1",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/origin": {
+    "sha256": "96e98ab30afe9e63384a0f624095091d55dbe18c3137dd02b2fc9a090a62748c",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/realpath": {
+    "sha256": "4ce3896bd14ce302aae16c1f7cd4bdc7c8b77d48c9d4ef5f849edfec0f64a829",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/shell": {
+    "sha256": "55276e34d443534514f15e8e514f3a9074d158a37edfc793318a02e0769e7af6",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/sort": {
+    "sha256": "ca583362fa9008b5510f81cf8820fe8a027c067636ca9d6615c832b746534b80",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/strip": {
+    "sha256": "d27541f1671ca25f20707ebc1b069bde26d0a5f93ab2c54889d3466868d90253",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/substitution": {
+    "sha256": "6ab29a070d82bd43687f80a7e4a225654abf6ef53be3537e3eca855e539bc2f8",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/suffix": {
+    "sha256": "f75b0cc42542afea987ff9d050e83bb940fe1bc8f47162ad41667e63bef3b47c",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/value": {
+    "sha256": "effea9db7096d6444f699ae4d646a7d8826448b43d57c1c05a9e92b2bbe4b350",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/warning": {
+    "sha256": "37ab73c56fe6ba914a02272bd406cc2c885aaf4b7626fd519e97b862df71c913",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/wildcard": {
+    "sha256": "f8552cc1cabcf46a7c3284ee008425d44605f157cec172e7425c9c130b6f15dd",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/functions/word": {
+    "sha256": "7501e34e2f3d206f87e73422fb75d51125516ff95d76c9ff2d06ad4fb06573b2",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/misc/bs-nl": {
+    "sha256": "e9f9b6dd2a982a56775f39076b2872b2095068046a9153c9855536c5ec735780",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/misc/close_stdout": {
+    "sha256": "2bc39152f770acdc82908d71b174ba99c57738d2a7667a7924047d0d27034913",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/misc/failure": {
+    "sha256": "c1bc687b43776d218873bf216cf071241889dd7b0d68c839f648cf5c70ddf095",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/misc/fopen-fail": {
+    "sha256": "98b649bdd6969ec17306d4f3b4c0fdb7557710742ecfdb15fc284047e3336977",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/misc/general1": {
+    "sha256": "01ad3041a2c4c9c585a896bd04fc06773f65f7c7bacbf0b1fc66a0d49d051e23",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/misc/general2": {
+    "sha256": "e7dd9545832ff4dbcb7debbc2a9c20b27022bf361922376e47e18149554a19da",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/misc/general3": {
+    "sha256": "7e85b87cf6073ee0fbf12cb2a7b8f006be854d1766e19a453752130ac854c23e",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/misc/general4": {
+    "sha256": "fe815770e4283bcfab0322306f375db60e40594cb7d32735ae72117c96c43251",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/misc/utf8": {
+    "sha256": "bee11da503f8cedf1b2575576b88138f96897cebec1c5e5f5c00b9da83164717",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-B": {
+    "sha256": "aafd56a03b061065a66c4350989fc89993f3fdf456dd50ac8a43ab863c451189",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-C": {
+    "sha256": "019fecf6bfd962087cd6892830d2bbc9eb422fe10d3cc45643e8d9e9aa46cfc9",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-I": {
+    "sha256": "c6291c201a73d6eea19425ee5cd11ee0a8392393cf0458ff0e72dc8ab724d06d",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-W": {
+    "sha256": "b8f2c68089feee4177e2a8ece916892d70185bfde06b77622bf328e028b83bae",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-d": {
+    "sha256": "a18a7d14c7a772b42ea9b96d7f086456f6b82b85fd71a8880c4060de9823d511",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-e": {
+    "sha256": "ebf5aec6df29315f474a15b5bfa2de0d9bba2715f2a477cc45b525ca87f118be",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-f": {
+    "sha256": "ebc2b8ce02ded2124ecd9712d74af2dd588618a7820c3323e3608066677baa70",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-k": {
+    "sha256": "518f47e217c98eba45e6b620a514b4fa8131f6460349de0d0a1680fc602d641b",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-l": {
+    "sha256": "90b964ae66b0539d0fd891621e83143f504d6c59b6ed52b45b2812e014c99604",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-n": {
+    "sha256": "ca66d2d06f09120fb737ddce5771a1db1caf01fe35c9a95a2dbd8532649d9130",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-q": {
+    "sha256": "0a71f6c2f8fefd7e34a623e2e2ae9726b6c0c703e811022bdbdd5aee2dbf70f3",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-r": {
+    "sha256": "a3211404320ac1b4c1e3ec01c4c5b7937d2eb6bbcd01fadeeb7041e78481f835",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-s": {
+    "sha256": "3f8e590d60e18406ea181c61f4085fb505e78c934f9dbe8058ab3d40b4561c61",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/dash-t": {
+    "sha256": "f93cf163600745bbd4b70f6f3baff610c007a1e67426c4d39beafc0d6f2a266b",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/eval": {
+    "sha256": "37e1d87182d9d0ba22e8e88e062ecc656968b7eacb73380eed2f6808f9da73cb",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/general": {
+    "sha256": "27a6456a030d97f902364ad18d0113fae45c2a459d2a056060ecc990ffeb0241",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/print-directory": {
+    "sha256": "c47a15d46c120973fd8f55c2556b988d69ab42add3f4f2f33678bc6246b9302c",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/shuffle": {
+    "sha256": "eada1bc7b295b4ecfed6ec58992cf6f5e186d38e7e3ecfa58e78ed9ff6702fa6",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/symlinks": {
+    "sha256": "a350d68e426e3b25dc099413ac3027a8746f7f06f077aac10665902a077b7562",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/options/warn-undefined-variables": {
+    "sha256": "dc52f4fa30b78e26b69030ee3be3000cfe193872a2849b3c0337030da444d9e7",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/targets/DEFAULT": {
+    "sha256": "86210cd49aa4532771893038543234b40650b6a722f9a1c6ea9d19dda062b0ac",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/targets/DELETE_ON_ERROR": {
+    "sha256": "88d589e58cefb4b90977d3463d760e595f1abc1e3b6ecd76ad19564e48f5c4c2",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/targets/FORCE": {
+    "sha256": "4c03a7644fd7cb42786ddf8508cbd1fc8ad853e99e1cb1d735d31cd867c4b555",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/targets/INTERMEDIATE": {
+    "sha256": "53a30c5179b0399539f29a2aa1dd4eaaef5a228e55bfb67008ede677c21337f6",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/targets/NOTINTERMEDIATE": {
+    "sha256": "c4c9c2fe61114d43c84a8b44243c203e20afbd340524f8d53050b290367798f1",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/targets/ONESHELL": {
+    "sha256": "09b6f3d4b2a79b40e963ed9e925c74b9c54052c8b3a7a6ab23115bbb6b944448",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/targets/PHONY": {
+    "sha256": "82c7649316f5137ee6a1ac8beb65fd483a565a1eaaf4be3d8bf5a72cbeccbe01",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/targets/POSIX": {
+    "sha256": "834f70b72ae6e8a8c1d390ed7dc60a40585e787d63ef745b5005886fe67dd4a9",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/targets/SECONDARY": {
+    "sha256": "a41d1f88a2bb92b5778b3c28c8865225bcf86faf9ebe4a4fdeb89f1a54a5de5f",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/targets/SILENT": {
+    "sha256": "b302d42b2b03a339c3bb51fe31120620d945338f1cec3723d5aa81d81bdf5991",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/targets/WAIT": {
+    "sha256": "fc17bc116843441b0a096c03af837c1698a5d9441957094c6d5905439f294c1c",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/targets/clean": {
+    "sha256": "a3d28c25006f3dcb5490fefe8802ea26791b61c868fed017792404fcb39233bf",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/test_template": {
+    "sha256": "ec3dc9da9fa651bcea732f7291d273a01f0aaec8459617a8b3fe83a8150c0e0f",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/CURDIR": {
+    "sha256": "3dcd4e4e43cbbc0d9be39f34a615ded7a716b75d34aad28d8ddf1f9b18ef2f21",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/DEFAULT_GOAL": {
+    "sha256": "d1bab69f218e7fe7fb512b6b27e4f70c58db4a6773b9c648b49421b72864d8b6",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/EXTRA_PREREQS": {
+    "sha256": "b86eb354c70b091b3bbd43f6509504c8e5b5f01d6b0d52bc10793acb797910ab",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/GNUMAKEFLAGS": {
+    "sha256": "657d1b7cc56342ee69925f9e2ef2ec612b6b634c2b0017aaecc88568cb07016b",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/INCLUDE_DIRS": {
+    "sha256": "4f1f47df6676b4375a563708ff40f1501896d494d03f9be07285ef78335b315a",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/LIBPATTERNS": {
+    "sha256": "a7c724585ea2cb8164264e2ff8ef8286d90926676757f5c0c043a40bf031448f",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/MAKE": {
+    "sha256": "92bd481aad711668a1788aa00e15a3bc770a1fe3f1aa1d8b2c2d1ac8c886a986",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/MAKECMDGOALS": {
+    "sha256": "509d648ca4620fa147798211720504fd43031f9f4f338ae4528e1dc48843ebac",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/MAKEFILES": {
+    "sha256": "708d7268eb297e743473be4c3a877b33ec76bb037916149d8a51dc2237602800",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/MAKEFLAGS": {
+    "sha256": "f5970b39bfc2d28e468e43245deb677151621f47b190e4baf43fc4f7bb72a0c0",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/MAKELEVEL": {
+    "sha256": "f00d14f7a1904bc2dec12204501a4174ce9f55013fe9ede916abedf2acffe9e5",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/MAKE_RESTARTS": {
+    "sha256": "942277132a7e1b27fcb25ed15ac27cc6973dea684bc5ba5b30f72f82e3da2cbb",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/MFILE_LIST": {
+    "sha256": "bbb2455cff578f62c989d6780ec82f9fada8fa59735585045fc617c5c05d9019",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/SHELL": {
+    "sha256": "6dbb97cd6aa50b4338c278bd2bcad393a4df62b74ca59f4ef407e5c8d144a48c",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/automatic": {
+    "sha256": "b3c3b01d8245d9629ac1f263dd2500da776c488b4884d63e6c065178e99e1428",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/define": {
+    "sha256": "bcd1bf49e5a3cd66df24e223093a6b976f9bfe4a0ace87e28c423f34557e509f",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/flavors": {
+    "sha256": "ea90bb90b7e6deb0ee09fdd76072e3a6ea934fc63a569bf9c261a24f29b091cd",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/negative": {
+    "sha256": "35fb054c298f36a0ac43729e4ddf641c5512934dfce51a5cbd823183e9a32435",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/private": {
+    "sha256": "b50a2d57be2906f80801b50dc13e66cfa38e2ddd9735a9714ce9f391666e31b6",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/special": {
+    "sha256": "2d1e909763f82a8aec8c2513659e1cec1b333ec6b566043b403ab2236cdb5e04",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/variables/undefine": {
+    "sha256": "e4e7dabb37e1849cfeb010a3eefd8db92402be17b81f75c83a8b939b810df238",
+    "target": "",
+    "type": "file"
+  },
+  "tests/scripts/vms/library": {
+    "sha256": "79c4fd2cab4d1ae57942d88b8094a886d2b6156167e708c9a07772147843bf99",
+    "target": "",
+    "type": "file"
+  },
+  "tests/test_driver.pl": {
+    "sha256": "cebcfef17c089e9b327065ccf93731de882d24f5780ee0689e9829488b162a4a",
+    "target": "",
+    "type": "file"
+  },
+  "tests/thelp.pl": {
+    "sha256": "80dee9450ffa2775fe8bfc0990a44761b11e726afd83411caf71145f539ea748",
+    "target": "",
+    "type": "file"
+  }
+}

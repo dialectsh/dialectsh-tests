@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "make-cases"
+generator = "python3 -I harness/run.py --record --suite make-cases"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "29e0ac095eb07792554ad5b848cbc8e5cb7264f566067c125201efea49aa52f2"
+cases_sha256 = "8fc2ada5f76d8d45c2f6bef3ce052c3f9f8e570ef5b065a0988b3f3fbea1fce4"
+input_projects = []
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+covered_files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "29e0ac095eb07792554ad5b848cbc8e5cb7264f566067c125201efea49aa52f2"

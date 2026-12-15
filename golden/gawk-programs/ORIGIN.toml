@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "gawk-programs"
+generator = "python3 -I harness/run.py --record --suite gawk-programs"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "a68316ff0da183d51f66c64b7e5bcca37a930966ed795bcec365e573f81de070"
+cases_sha256 = "d7789a813c6a40f31410641608734edf2b06b897ab90530f03615003b026851a"
+input_projects = ["gawk"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "gawk"
+origin = "gawk/ORIGIN.toml"
+license = "GPL-3.0-or-later"
+manifest_sha256 = "722c40ef1b9d0b9a7be6b68f7c5a7c5ff7322f07eed6d1b1e9737614139695e4"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "a68316ff0da183d51f66c64b7e5bcca37a930966ed795bcec365e573f81de070"

@@ -1,0 +1,723 @@
+# SPDX-License-Identifier: MIT
+name = "pcre2-build"
+upstream_git = "https://github.com/PCRE2Project/pcre2"
+url = "https://codeload.github.com/PCRE2Project/pcre2/tar.gz/2dce7761b1831fd3f82a9c2bd5476259d945da4d"
+sha256 = "59a20ebc6f848f77cea0cb745a4f269b9f415bd088372b4e1b802edce6ba4e55"
+ref = "pcre2-10.45"
+commit = "2dce7761b1831fd3f82a9c2bd5476259d945da4d"
+commit_date = "2025-02-04T13:48:03Z"
+license = "BSD-3-Clause"
+imported = "2026-12-11"
+license_files = ["LICENCE.md", "COPYING"]
+excluded = ["Only build inputs, test helper C files needed by CMake, and licence documents are selected; unrelated contrib, CI, docs and tests are omitted."]
+patches = []
+harnesses = ["harness/make/real.sh", "harness/ninja/real.sh", "harness/adapters.py"]
+notes = "Imported for formerly untracked suite or real-build dependency."
+
+[[imports]]
+upstream = "AUTHORS.md"
+local = "AUTHORS.md"
+
+[[imports]]
+upstream = "CMakeLists.txt"
+local = "CMakeLists.txt"
+
+[[imports]]
+upstream = "COPYING"
+local = "COPYING"
+
+[[imports]]
+upstream = "LICENCE.md"
+local = "LICENCE.md"
+
+[[imports]]
+upstream = "README.md"
+local = "README.md"
+
+[[imports]]
+upstream = "cmake/COPYING-CMAKE-SCRIPTS"
+local = "cmake/COPYING-CMAKE-SCRIPTS"
+
+[[imports]]
+upstream = "cmake/FindEditline.cmake"
+local = "cmake/FindEditline.cmake"
+
+[[imports]]
+upstream = "cmake/FindReadline.cmake"
+local = "cmake/FindReadline.cmake"
+
+[[imports]]
+upstream = "cmake/pcre2-config-version.cmake.in"
+local = "cmake/pcre2-config-version.cmake.in"
+
+[[imports]]
+upstream = "cmake/pcre2-config.cmake.in"
+local = "cmake/pcre2-config.cmake.in"
+
+[[imports]]
+upstream = "config-cmake.h.in"
+local = "config-cmake.h.in"
+
+[[imports]]
+upstream = "libpcre2-16.pc.in"
+local = "libpcre2-16.pc.in"
+
+[[imports]]
+upstream = "libpcre2-32.pc.in"
+local = "libpcre2-32.pc.in"
+
+[[imports]]
+upstream = "libpcre2-8.pc.in"
+local = "libpcre2-8.pc.in"
+
+[[imports]]
+upstream = "libpcre2-posix.pc.in"
+local = "libpcre2-posix.pc.in"
+
+[[imports]]
+upstream = "pcre2-config.in"
+local = "pcre2-config.in"
+
+[[imports]]
+upstream = "src/config.h.generic"
+local = "src/config.h.generic"
+
+[[imports]]
+upstream = "src/config.h.in"
+local = "src/config.h.in"
+
+[[imports]]
+upstream = "src/pcre2.h.generic"
+local = "src/pcre2.h.generic"
+
+[[imports]]
+upstream = "src/pcre2.h.in"
+local = "src/pcre2.h.in"
+
+[[imports]]
+upstream = "src/pcre2_auto_possess.c"
+local = "src/pcre2_auto_possess.c"
+
+[[imports]]
+upstream = "src/pcre2_chartables.c.dist"
+local = "src/pcre2_chartables.c.dist"
+
+[[imports]]
+upstream = "src/pcre2_chkdint.c"
+local = "src/pcre2_chkdint.c"
+
+[[imports]]
+upstream = "src/pcre2_compile.c"
+local = "src/pcre2_compile.c"
+
+[[imports]]
+upstream = "src/pcre2_compile.h"
+local = "src/pcre2_compile.h"
+
+[[imports]]
+upstream = "src/pcre2_compile_class.c"
+local = "src/pcre2_compile_class.c"
+
+[[imports]]
+upstream = "src/pcre2_config.c"
+local = "src/pcre2_config.c"
+
+[[imports]]
+upstream = "src/pcre2_context.c"
+local = "src/pcre2_context.c"
+
+[[imports]]
+upstream = "src/pcre2_convert.c"
+local = "src/pcre2_convert.c"
+
+[[imports]]
+upstream = "src/pcre2_dfa_match.c"
+local = "src/pcre2_dfa_match.c"
+
+[[imports]]
+upstream = "src/pcre2_dftables.c"
+local = "src/pcre2_dftables.c"
+
+[[imports]]
+upstream = "src/pcre2_error.c"
+local = "src/pcre2_error.c"
+
+[[imports]]
+upstream = "src/pcre2_extuni.c"
+local = "src/pcre2_extuni.c"
+
+[[imports]]
+upstream = "src/pcre2_find_bracket.c"
+local = "src/pcre2_find_bracket.c"
+
+[[imports]]
+upstream = "src/pcre2_fuzzsupport.c"
+local = "src/pcre2_fuzzsupport.c"
+
+[[imports]]
+upstream = "src/pcre2_internal.h"
+local = "src/pcre2_internal.h"
+
+[[imports]]
+upstream = "src/pcre2_intmodedep.h"
+local = "src/pcre2_intmodedep.h"
+
+[[imports]]
+upstream = "src/pcre2_jit_char_inc.h"
+local = "src/pcre2_jit_char_inc.h"
+
+[[imports]]
+upstream = "src/pcre2_jit_compile.c"
+local = "src/pcre2_jit_compile.c"
+
+[[imports]]
+upstream = "src/pcre2_jit_match.c"
+local = "src/pcre2_jit_match.c"
+
+[[imports]]
+upstream = "src/pcre2_jit_misc.c"
+local = "src/pcre2_jit_misc.c"
+
+[[imports]]
+upstream = "src/pcre2_jit_neon_inc.h"
+local = "src/pcre2_jit_neon_inc.h"
+
+[[imports]]
+upstream = "src/pcre2_jit_simd_inc.h"
+local = "src/pcre2_jit_simd_inc.h"
+
+[[imports]]
+upstream = "src/pcre2_jit_test.c"
+local = "src/pcre2_jit_test.c"
+
+[[imports]]
+upstream = "src/pcre2_maketables.c"
+local = "src/pcre2_maketables.c"
+
+[[imports]]
+upstream = "src/pcre2_match.c"
+local = "src/pcre2_match.c"
+
+[[imports]]
+upstream = "src/pcre2_match_data.c"
+local = "src/pcre2_match_data.c"
+
+[[imports]]
+upstream = "src/pcre2_newline.c"
+local = "src/pcre2_newline.c"
+
+[[imports]]
+upstream = "src/pcre2_ord2utf.c"
+local = "src/pcre2_ord2utf.c"
+
+[[imports]]
+upstream = "src/pcre2_pattern_info.c"
+local = "src/pcre2_pattern_info.c"
+
+[[imports]]
+upstream = "src/pcre2_printint.c"
+local = "src/pcre2_printint.c"
+
+[[imports]]
+upstream = "src/pcre2_script_run.c"
+local = "src/pcre2_script_run.c"
+
+[[imports]]
+upstream = "src/pcre2_serialize.c"
+local = "src/pcre2_serialize.c"
+
+[[imports]]
+upstream = "src/pcre2_string_utils.c"
+local = "src/pcre2_string_utils.c"
+
+[[imports]]
+upstream = "src/pcre2_study.c"
+local = "src/pcre2_study.c"
+
+[[imports]]
+upstream = "src/pcre2_substitute.c"
+local = "src/pcre2_substitute.c"
+
+[[imports]]
+upstream = "src/pcre2_substring.c"
+local = "src/pcre2_substring.c"
+
+[[imports]]
+upstream = "src/pcre2_tables.c"
+local = "src/pcre2_tables.c"
+
+[[imports]]
+upstream = "src/pcre2_ucd.c"
+local = "src/pcre2_ucd.c"
+
+[[imports]]
+upstream = "src/pcre2_ucp.h"
+local = "src/pcre2_ucp.h"
+
+[[imports]]
+upstream = "src/pcre2_ucptables.c"
+local = "src/pcre2_ucptables.c"
+
+[[imports]]
+upstream = "src/pcre2_util.h"
+local = "src/pcre2_util.h"
+
+[[imports]]
+upstream = "src/pcre2_valid_utf.c"
+local = "src/pcre2_valid_utf.c"
+
+[[imports]]
+upstream = "src/pcre2_xclass.c"
+local = "src/pcre2_xclass.c"
+
+[[imports]]
+upstream = "src/pcre2demo.c"
+local = "src/pcre2demo.c"
+
+[[imports]]
+upstream = "src/pcre2grep.c"
+local = "src/pcre2grep.c"
+
+[[imports]]
+upstream = "src/pcre2posix.c"
+local = "src/pcre2posix.c"
+
+[[imports]]
+upstream = "src/pcre2posix.h"
+local = "src/pcre2posix.h"
+
+[[imports]]
+upstream = "src/pcre2posix_test.c"
+local = "src/pcre2posix_test.c"
+
+[[imports]]
+upstream = "src/pcre2test.c"
+local = "src/pcre2test.c"
+
+[[imports]]
+upstream = "testdata/grepbinary"
+local = "testdata/grepbinary"
+
+[[imports]]
+upstream = "testdata/grepfilelist"
+local = "testdata/grepfilelist"
+
+[[imports]]
+upstream = "testdata/grepinput"
+local = "testdata/grepinput"
+
+[[imports]]
+upstream = "testdata/grepinput3"
+local = "testdata/grepinput3"
+
+[[imports]]
+upstream = "testdata/grepinput8"
+local = "testdata/grepinput8"
+
+[[imports]]
+upstream = "testdata/grepinputBad8"
+local = "testdata/grepinputBad8"
+
+[[imports]]
+upstream = "testdata/grepinputBad8_Trail"
+local = "testdata/grepinputBad8_Trail"
+
+[[imports]]
+upstream = "testdata/grepinputC.bz2"
+local = "testdata/grepinputC.bz2"
+
+[[imports]]
+upstream = "testdata/grepinputC.gz"
+local = "testdata/grepinputC.gz"
+
+[[imports]]
+upstream = "testdata/grepinputM"
+local = "testdata/grepinputM"
+
+[[imports]]
+upstream = "testdata/grepinputUN"
+local = "testdata/grepinputUN"
+
+[[imports]]
+upstream = "testdata/grepinputv"
+local = "testdata/grepinputv"
+
+[[imports]]
+upstream = "testdata/grepinputx"
+local = "testdata/grepinputx"
+
+[[imports]]
+upstream = "testdata/greplist"
+local = "testdata/greplist"
+
+[[imports]]
+upstream = "testdata/grepnot.bz2"
+local = "testdata/grepnot.bz2"
+
+[[imports]]
+upstream = "testdata/grepoutput"
+local = "testdata/grepoutput"
+
+[[imports]]
+upstream = "testdata/grepoutput8"
+local = "testdata/grepoutput8"
+
+[[imports]]
+upstream = "testdata/grepoutputC"
+local = "testdata/grepoutputC"
+
+[[imports]]
+upstream = "testdata/grepoutputCN"
+local = "testdata/grepoutputCN"
+
+[[imports]]
+upstream = "testdata/grepoutputCNU"
+local = "testdata/grepoutputCNU"
+
+[[imports]]
+upstream = "testdata/grepoutputCU"
+local = "testdata/grepoutputCU"
+
+[[imports]]
+upstream = "testdata/grepoutputCbz2"
+local = "testdata/grepoutputCbz2"
+
+[[imports]]
+upstream = "testdata/grepoutputCgz"
+local = "testdata/grepoutputCgz"
+
+[[imports]]
+upstream = "testdata/grepoutputN"
+local = "testdata/grepoutputN"
+
+[[imports]]
+upstream = "testdata/grepoutputUN"
+local = "testdata/grepoutputUN"
+
+[[imports]]
+upstream = "testdata/greppatN4"
+local = "testdata/greppatN4"
+
+[[imports]]
+upstream = "testdata/testbtables"
+local = "testdata/testbtables"
+
+[[imports]]
+upstream = "testdata/testinput1"
+local = "testdata/testinput1"
+
+[[imports]]
+upstream = "testdata/testinput10"
+local = "testdata/testinput10"
+
+[[imports]]
+upstream = "testdata/testinput11"
+local = "testdata/testinput11"
+
+[[imports]]
+upstream = "testdata/testinput12"
+local = "testdata/testinput12"
+
+[[imports]]
+upstream = "testdata/testinput13"
+local = "testdata/testinput13"
+
+[[imports]]
+upstream = "testdata/testinput14"
+local = "testdata/testinput14"
+
+[[imports]]
+upstream = "testdata/testinput15"
+local = "testdata/testinput15"
+
+[[imports]]
+upstream = "testdata/testinput16"
+local = "testdata/testinput16"
+
+[[imports]]
+upstream = "testdata/testinput17"
+local = "testdata/testinput17"
+
+[[imports]]
+upstream = "testdata/testinput18"
+local = "testdata/testinput18"
+
+[[imports]]
+upstream = "testdata/testinput19"
+local = "testdata/testinput19"
+
+[[imports]]
+upstream = "testdata/testinput2"
+local = "testdata/testinput2"
+
+[[imports]]
+upstream = "testdata/testinput20"
+local = "testdata/testinput20"
+
+[[imports]]
+upstream = "testdata/testinput21"
+local = "testdata/testinput21"
+
+[[imports]]
+upstream = "testdata/testinput22"
+local = "testdata/testinput22"
+
+[[imports]]
+upstream = "testdata/testinput23"
+local = "testdata/testinput23"
+
+[[imports]]
+upstream = "testdata/testinput24"
+local = "testdata/testinput24"
+
+[[imports]]
+upstream = "testdata/testinput25"
+local = "testdata/testinput25"
+
+[[imports]]
+upstream = "testdata/testinput26"
+local = "testdata/testinput26"
+
+[[imports]]
+upstream = "testdata/testinput27"
+local = "testdata/testinput27"
+
+[[imports]]
+upstream = "testdata/testinput3"
+local = "testdata/testinput3"
+
+[[imports]]
+upstream = "testdata/testinput4"
+local = "testdata/testinput4"
+
+[[imports]]
+upstream = "testdata/testinput5"
+local = "testdata/testinput5"
+
+[[imports]]
+upstream = "testdata/testinput6"
+local = "testdata/testinput6"
+
+[[imports]]
+upstream = "testdata/testinput7"
+local = "testdata/testinput7"
+
+[[imports]]
+upstream = "testdata/testinput8"
+local = "testdata/testinput8"
+
+[[imports]]
+upstream = "testdata/testinput9"
+local = "testdata/testinput9"
+
+[[imports]]
+upstream = "testdata/testinputEBC"
+local = "testdata/testinputEBC"
+
+[[imports]]
+upstream = "testdata/testinputheap"
+local = "testdata/testinputheap"
+
+[[imports]]
+upstream = "testdata/testoutput1"
+local = "testdata/testoutput1"
+
+[[imports]]
+upstream = "testdata/testoutput10"
+local = "testdata/testoutput10"
+
+[[imports]]
+upstream = "testdata/testoutput11-16"
+local = "testdata/testoutput11-16"
+
+[[imports]]
+upstream = "testdata/testoutput11-32"
+local = "testdata/testoutput11-32"
+
+[[imports]]
+upstream = "testdata/testoutput12-16"
+local = "testdata/testoutput12-16"
+
+[[imports]]
+upstream = "testdata/testoutput12-32"
+local = "testdata/testoutput12-32"
+
+[[imports]]
+upstream = "testdata/testoutput13"
+local = "testdata/testoutput13"
+
+[[imports]]
+upstream = "testdata/testoutput14-16"
+local = "testdata/testoutput14-16"
+
+[[imports]]
+upstream = "testdata/testoutput14-32"
+local = "testdata/testoutput14-32"
+
+[[imports]]
+upstream = "testdata/testoutput14-8"
+local = "testdata/testoutput14-8"
+
+[[imports]]
+upstream = "testdata/testoutput15"
+local = "testdata/testoutput15"
+
+[[imports]]
+upstream = "testdata/testoutput16"
+local = "testdata/testoutput16"
+
+[[imports]]
+upstream = "testdata/testoutput17"
+local = "testdata/testoutput17"
+
+[[imports]]
+upstream = "testdata/testoutput18"
+local = "testdata/testoutput18"
+
+[[imports]]
+upstream = "testdata/testoutput19"
+local = "testdata/testoutput19"
+
+[[imports]]
+upstream = "testdata/testoutput2"
+local = "testdata/testoutput2"
+
+[[imports]]
+upstream = "testdata/testoutput20"
+local = "testdata/testoutput20"
+
+[[imports]]
+upstream = "testdata/testoutput21"
+local = "testdata/testoutput21"
+
+[[imports]]
+upstream = "testdata/testoutput22-16"
+local = "testdata/testoutput22-16"
+
+[[imports]]
+upstream = "testdata/testoutput22-32"
+local = "testdata/testoutput22-32"
+
+[[imports]]
+upstream = "testdata/testoutput22-8"
+local = "testdata/testoutput22-8"
+
+[[imports]]
+upstream = "testdata/testoutput23"
+local = "testdata/testoutput23"
+
+[[imports]]
+upstream = "testdata/testoutput24"
+local = "testdata/testoutput24"
+
+[[imports]]
+upstream = "testdata/testoutput25"
+local = "testdata/testoutput25"
+
+[[imports]]
+upstream = "testdata/testoutput26"
+local = "testdata/testoutput26"
+
+[[imports]]
+upstream = "testdata/testoutput27"
+local = "testdata/testoutput27"
+
+[[imports]]
+upstream = "testdata/testoutput3"
+local = "testdata/testoutput3"
+
+[[imports]]
+upstream = "testdata/testoutput3A"
+local = "testdata/testoutput3A"
+
+[[imports]]
+upstream = "testdata/testoutput3B"
+local = "testdata/testoutput3B"
+
+[[imports]]
+upstream = "testdata/testoutput4"
+local = "testdata/testoutput4"
+
+[[imports]]
+upstream = "testdata/testoutput5"
+local = "testdata/testoutput5"
+
+[[imports]]
+upstream = "testdata/testoutput6"
+local = "testdata/testoutput6"
+
+[[imports]]
+upstream = "testdata/testoutput7"
+local = "testdata/testoutput7"
+
+[[imports]]
+upstream = "testdata/testoutput8-16-2"
+local = "testdata/testoutput8-16-2"
+
+[[imports]]
+upstream = "testdata/testoutput8-16-3"
+local = "testdata/testoutput8-16-3"
+
+[[imports]]
+upstream = "testdata/testoutput8-16-4"
+local = "testdata/testoutput8-16-4"
+
+[[imports]]
+upstream = "testdata/testoutput8-32-2"
+local = "testdata/testoutput8-32-2"
+
+[[imports]]
+upstream = "testdata/testoutput8-32-3"
+local = "testdata/testoutput8-32-3"
+
+[[imports]]
+upstream = "testdata/testoutput8-32-4"
+local = "testdata/testoutput8-32-4"
+
+[[imports]]
+upstream = "testdata/testoutput8-8-2"
+local = "testdata/testoutput8-8-2"
+
+[[imports]]
+upstream = "testdata/testoutput8-8-3"
+local = "testdata/testoutput8-8-3"
+
+[[imports]]
+upstream = "testdata/testoutput8-8-4"
+local = "testdata/testoutput8-8-4"
+
+[[imports]]
+upstream = "testdata/testoutput9"
+local = "testdata/testoutput9"
+
+[[imports]]
+upstream = "testdata/testoutputEBC"
+local = "testdata/testoutputEBC"
+
+[[imports]]
+upstream = "testdata/testoutputheap-16"
+local = "testdata/testoutputheap-16"
+
+[[imports]]
+upstream = "testdata/testoutputheap-32"
+local = "testdata/testoutputheap-32"
+
+[[imports]]
+upstream = "testdata/testoutputheap-8"
+local = "testdata/testoutputheap-8"
+
+[[imports]]
+upstream = "testdata/valgrind-jit.supp"
+local = "testdata/valgrind-jit.supp"
+
+[[imports]]
+upstream = "testdata/wintestinput3"
+local = "testdata/wintestinput3"
+
+[[imports]]
+upstream = "testdata/wintestoutput3"
+local = "testdata/wintestoutput3"
+
+[[imports]]
+upstream = "configure.ac"
+local = "configure.ac"

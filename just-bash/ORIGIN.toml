@@ -1,0 +1,247 @@
+# SPDX-License-Identifier: MIT
+name = "just-bash"
+upstream_git = "https://github.com/vercel-labs/just-bash"
+url = "https://codeload.github.com/vercel-labs/just-bash/tar.gz/ec5ab766551d479f2782b078b373d49ddc78bd26"
+sha256 = "df8daeb544790d908c805e363b27696d60429659dc0919e209eecab6cacf44d3"
+ref = "ec5ab766551d479f2782b078b373d49ddc78bd26"
+commit = "ec5ab766551d479f2782b078b373d49ddc78bd26"
+commit_date = "2026-11-20T13:45:26Z"
+license = "Apache-2.0"
+imported = "2026-12-11"
+license_files = ["LICENSE"]
+excluded = ["Everything except mapped test paths.", "packages/just-bash/src/spec-tests: not selected; sed/grep embed BusyBox/GNU copyleft material and other language cases duplicate separately imported suites."]
+patches = []
+harnesses = []
+notes = "Snapshot paths relocated; mappings preserve original upstream paths. Archived test material: no active dialectsh harness found in the snapshot; not presented as an executed suite."
+
+[[imports]]
+upstream = "packages/just-bash/LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/alias.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/alias.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/array-default-assignment.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/array-default-assignment.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/awk.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/awk.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/bare-fd-variable.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/bare-fd-variable.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/basename-dirname.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/basename-dirname.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/cat-show.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/cat-show.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/cat.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/cat.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/cd.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/cd.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/column-join.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/column-join.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/cut.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/cut.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/echo.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/echo.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/export.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/export.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/find.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/find.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/glob.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/glob.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/grep-files-without-match.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/grep-files-without-match.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/grep-patterns-from-file.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/grep-patterns-from-file.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/grep-stdin-operand.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/grep-stdin-operand.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/grep.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/grep.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/group-stdin.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/group-stdin.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/head-tail.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/head-tail.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/here-document.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/here-document.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/jq-arg.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/jq-arg.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/jq-args-positional.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/jq-args-positional.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/jq.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/jq.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/jq.raw-input.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/jq.raw-input.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/loop-break-status.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/loop-break-status.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/loop-redirection-order.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/loop-redirection-order.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/loop-redirections-stdin.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/loop-redirections-stdin.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/loop-redirections.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/loop-redirections.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/ls-classify.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/ls-classify.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/ls-literal-operands.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/ls-literal-operands.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/ls-operand-grouping.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/ls-operand-grouping.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/ls-sort-by-time.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/ls-sort-by-time.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/ls.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/ls.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/mktemp.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/mktemp.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/nounset-quoted-default.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/nounset-quoted-default.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/numeric-fds.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/numeric-fds.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/paste.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/paste.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/pipeline-stdin.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/pipeline-stdin.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/pipes-redirections.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/pipes-redirections.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/positional-default-assignment.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/positional-default-assignment.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/process-substitution-parser.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/process-substitution-parser.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/process-substitution.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/process-substitution.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/redirection-transactions.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/redirection-transactions.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/rg-grep-tool.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/rg-grep-tool.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/sed-global-gaps.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/sed-global-gaps.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/sed.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/sed.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/sort.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/sort.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/strings-split.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/strings-split.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/substitution-desync.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/substitution-desync.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/tar.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/tar.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/test.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/test.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/text-processing.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/text-processing.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/tr.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/tr.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/uniq.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/uniq.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/wc.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/wc.comparison.fixtures.json"
+
+[[imports]]
+upstream = "packages/just-bash/src/comparison-tests/fixtures/yes.comparison.fixtures.json"
+local = "src/comparison-tests/fixtures/yes.comparison.fixtures.json"

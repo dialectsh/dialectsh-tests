@@ -1,0 +1,883 @@
+# SPDX-License-Identifier: MIT
+name = "netbsd-sh"
+upstream_git = "https://github.com/NetBSD/src"
+url = ""
+sha256 = ""
+ref = "6af31c31dd5aa85e880639ef5f13daf369f32ea0"
+commit = "6af31c31dd5aa85e880639ef5f13daf369f32ea0"
+commit_date = "2026-11-23T21:10:19Z"
+license = "BSD-2-Clause"
+imported = "2026-12-11"
+license_files = ["LICENSE-SOURCE"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = []
+harnesses = []
+notes = "Selected using snapshot filenames; fetched independently from upstream. Archived test material: no active dialectsh harness found in the snapshot; not presented as an executed suite."
+
+[[imports]]
+upstream = "tests/bin/sh/Makefile"
+local = "tests/bin/sh/Makefile"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/Makefile"
+local = "tests/bin/sh/dotcmd/Makefile"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_break_case.out"
+local = "tests/bin/sh/dotcmd/out/case_break_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_break_compound.out"
+local = "tests/bin/sh/dotcmd/out/case_break_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_break_file.out"
+local = "tests/bin/sh/dotcmd/out/case_break_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_break_for.out"
+local = "tests/bin/sh/dotcmd/out/case_break_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_break_func.out"
+local = "tests/bin/sh/dotcmd/out/case_break_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_break_subshell.out"
+local = "tests/bin/sh/dotcmd/out/case_break_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_break_until.out"
+local = "tests/bin/sh/dotcmd/out/case_break_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_break_while.out"
+local = "tests/bin/sh/dotcmd/out/case_break_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_continue_case.out"
+local = "tests/bin/sh/dotcmd/out/case_continue_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_continue_compound.out"
+local = "tests/bin/sh/dotcmd/out/case_continue_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_continue_file.out"
+local = "tests/bin/sh/dotcmd/out/case_continue_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_continue_for.out"
+local = "tests/bin/sh/dotcmd/out/case_continue_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_continue_func.out"
+local = "tests/bin/sh/dotcmd/out/case_continue_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_continue_subshell.out"
+local = "tests/bin/sh/dotcmd/out/case_continue_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_continue_until.out"
+local = "tests/bin/sh/dotcmd/out/case_continue_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_continue_while.out"
+local = "tests/bin/sh/dotcmd/out/case_continue_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_return_case.out"
+local = "tests/bin/sh/dotcmd/out/case_return_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_return_compound.out"
+local = "tests/bin/sh/dotcmd/out/case_return_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_return_file.out"
+local = "tests/bin/sh/dotcmd/out/case_return_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_return_for.out"
+local = "tests/bin/sh/dotcmd/out/case_return_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_return_func.out"
+local = "tests/bin/sh/dotcmd/out/case_return_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_return_subshell.out"
+local = "tests/bin/sh/dotcmd/out/case_return_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_return_until.out"
+local = "tests/bin/sh/dotcmd/out/case_return_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/case_return_while.out"
+local = "tests/bin/sh/dotcmd/out/case_return_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_break_case.out"
+local = "tests/bin/sh/dotcmd/out/compound_break_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_break_compound.out"
+local = "tests/bin/sh/dotcmd/out/compound_break_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_break_file.out"
+local = "tests/bin/sh/dotcmd/out/compound_break_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_break_for.out"
+local = "tests/bin/sh/dotcmd/out/compound_break_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_break_func.out"
+local = "tests/bin/sh/dotcmd/out/compound_break_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_break_subshell.out"
+local = "tests/bin/sh/dotcmd/out/compound_break_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_break_until.out"
+local = "tests/bin/sh/dotcmd/out/compound_break_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_break_while.out"
+local = "tests/bin/sh/dotcmd/out/compound_break_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_continue_case.out"
+local = "tests/bin/sh/dotcmd/out/compound_continue_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_continue_compound.out"
+local = "tests/bin/sh/dotcmd/out/compound_continue_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_continue_file.out"
+local = "tests/bin/sh/dotcmd/out/compound_continue_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_continue_for.out"
+local = "tests/bin/sh/dotcmd/out/compound_continue_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_continue_func.out"
+local = "tests/bin/sh/dotcmd/out/compound_continue_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_continue_subshell.out"
+local = "tests/bin/sh/dotcmd/out/compound_continue_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_continue_until.out"
+local = "tests/bin/sh/dotcmd/out/compound_continue_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_continue_while.out"
+local = "tests/bin/sh/dotcmd/out/compound_continue_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_return_case.out"
+local = "tests/bin/sh/dotcmd/out/compound_return_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_return_compound.out"
+local = "tests/bin/sh/dotcmd/out/compound_return_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_return_file.out"
+local = "tests/bin/sh/dotcmd/out/compound_return_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_return_for.out"
+local = "tests/bin/sh/dotcmd/out/compound_return_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_return_func.out"
+local = "tests/bin/sh/dotcmd/out/compound_return_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_return_subshell.out"
+local = "tests/bin/sh/dotcmd/out/compound_return_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_return_until.out"
+local = "tests/bin/sh/dotcmd/out/compound_return_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/compound_return_while.out"
+local = "tests/bin/sh/dotcmd/out/compound_return_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_break_case.out"
+local = "tests/bin/sh/dotcmd/out/file_break_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_break_compound.out"
+local = "tests/bin/sh/dotcmd/out/file_break_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_break_file.out"
+local = "tests/bin/sh/dotcmd/out/file_break_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_break_for.out"
+local = "tests/bin/sh/dotcmd/out/file_break_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_break_func.out"
+local = "tests/bin/sh/dotcmd/out/file_break_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_break_subshell.out"
+local = "tests/bin/sh/dotcmd/out/file_break_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_break_until.out"
+local = "tests/bin/sh/dotcmd/out/file_break_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_break_while.out"
+local = "tests/bin/sh/dotcmd/out/file_break_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_continue_case.out"
+local = "tests/bin/sh/dotcmd/out/file_continue_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_continue_compound.out"
+local = "tests/bin/sh/dotcmd/out/file_continue_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_continue_file.out"
+local = "tests/bin/sh/dotcmd/out/file_continue_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_continue_for.out"
+local = "tests/bin/sh/dotcmd/out/file_continue_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_continue_func.out"
+local = "tests/bin/sh/dotcmd/out/file_continue_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_continue_subshell.out"
+local = "tests/bin/sh/dotcmd/out/file_continue_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_continue_until.out"
+local = "tests/bin/sh/dotcmd/out/file_continue_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_continue_while.out"
+local = "tests/bin/sh/dotcmd/out/file_continue_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_return_case.out"
+local = "tests/bin/sh/dotcmd/out/file_return_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_return_compound.out"
+local = "tests/bin/sh/dotcmd/out/file_return_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_return_file.out"
+local = "tests/bin/sh/dotcmd/out/file_return_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_return_for.out"
+local = "tests/bin/sh/dotcmd/out/file_return_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_return_func.out"
+local = "tests/bin/sh/dotcmd/out/file_return_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_return_subshell.out"
+local = "tests/bin/sh/dotcmd/out/file_return_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_return_until.out"
+local = "tests/bin/sh/dotcmd/out/file_return_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/file_return_while.out"
+local = "tests/bin/sh/dotcmd/out/file_return_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_break_case.out"
+local = "tests/bin/sh/dotcmd/out/for_break_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_break_compound.out"
+local = "tests/bin/sh/dotcmd/out/for_break_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_break_file.out"
+local = "tests/bin/sh/dotcmd/out/for_break_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_break_for.out"
+local = "tests/bin/sh/dotcmd/out/for_break_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_break_func.out"
+local = "tests/bin/sh/dotcmd/out/for_break_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_break_subshell.out"
+local = "tests/bin/sh/dotcmd/out/for_break_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_break_until.out"
+local = "tests/bin/sh/dotcmd/out/for_break_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_break_while.out"
+local = "tests/bin/sh/dotcmd/out/for_break_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_continue_case.out"
+local = "tests/bin/sh/dotcmd/out/for_continue_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_continue_compound.out"
+local = "tests/bin/sh/dotcmd/out/for_continue_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_continue_file.out"
+local = "tests/bin/sh/dotcmd/out/for_continue_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_continue_for.out"
+local = "tests/bin/sh/dotcmd/out/for_continue_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_continue_func.out"
+local = "tests/bin/sh/dotcmd/out/for_continue_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_continue_subshell.out"
+local = "tests/bin/sh/dotcmd/out/for_continue_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_continue_until.out"
+local = "tests/bin/sh/dotcmd/out/for_continue_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_continue_while.out"
+local = "tests/bin/sh/dotcmd/out/for_continue_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_return_case.out"
+local = "tests/bin/sh/dotcmd/out/for_return_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_return_compound.out"
+local = "tests/bin/sh/dotcmd/out/for_return_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_return_file.out"
+local = "tests/bin/sh/dotcmd/out/for_return_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_return_for.out"
+local = "tests/bin/sh/dotcmd/out/for_return_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_return_func.out"
+local = "tests/bin/sh/dotcmd/out/for_return_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_return_subshell.out"
+local = "tests/bin/sh/dotcmd/out/for_return_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_return_until.out"
+local = "tests/bin/sh/dotcmd/out/for_return_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/for_return_while.out"
+local = "tests/bin/sh/dotcmd/out/for_return_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_break_case.out"
+local = "tests/bin/sh/dotcmd/out/func_break_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_break_compound.out"
+local = "tests/bin/sh/dotcmd/out/func_break_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_break_file.out"
+local = "tests/bin/sh/dotcmd/out/func_break_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_break_for.out"
+local = "tests/bin/sh/dotcmd/out/func_break_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_break_func.out"
+local = "tests/bin/sh/dotcmd/out/func_break_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_break_subshell.out"
+local = "tests/bin/sh/dotcmd/out/func_break_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_break_until.out"
+local = "tests/bin/sh/dotcmd/out/func_break_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_break_while.out"
+local = "tests/bin/sh/dotcmd/out/func_break_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_continue_case.out"
+local = "tests/bin/sh/dotcmd/out/func_continue_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_continue_compound.out"
+local = "tests/bin/sh/dotcmd/out/func_continue_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_continue_file.out"
+local = "tests/bin/sh/dotcmd/out/func_continue_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_continue_for.out"
+local = "tests/bin/sh/dotcmd/out/func_continue_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_continue_func.out"
+local = "tests/bin/sh/dotcmd/out/func_continue_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_continue_subshell.out"
+local = "tests/bin/sh/dotcmd/out/func_continue_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_continue_until.out"
+local = "tests/bin/sh/dotcmd/out/func_continue_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_continue_while.out"
+local = "tests/bin/sh/dotcmd/out/func_continue_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_return_case.out"
+local = "tests/bin/sh/dotcmd/out/func_return_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_return_compound.out"
+local = "tests/bin/sh/dotcmd/out/func_return_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_return_file.out"
+local = "tests/bin/sh/dotcmd/out/func_return_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_return_for.out"
+local = "tests/bin/sh/dotcmd/out/func_return_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_return_func.out"
+local = "tests/bin/sh/dotcmd/out/func_return_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_return_subshell.out"
+local = "tests/bin/sh/dotcmd/out/func_return_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_return_until.out"
+local = "tests/bin/sh/dotcmd/out/func_return_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/func_return_while.out"
+local = "tests/bin/sh/dotcmd/out/func_return_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_break_case.out"
+local = "tests/bin/sh/dotcmd/out/subshell_break_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_break_compound.out"
+local = "tests/bin/sh/dotcmd/out/subshell_break_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_break_file.out"
+local = "tests/bin/sh/dotcmd/out/subshell_break_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_break_for.out"
+local = "tests/bin/sh/dotcmd/out/subshell_break_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_break_func.out"
+local = "tests/bin/sh/dotcmd/out/subshell_break_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_break_subshell.out"
+local = "tests/bin/sh/dotcmd/out/subshell_break_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_break_until.out"
+local = "tests/bin/sh/dotcmd/out/subshell_break_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_break_while.out"
+local = "tests/bin/sh/dotcmd/out/subshell_break_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_continue_case.out"
+local = "tests/bin/sh/dotcmd/out/subshell_continue_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_continue_compound.out"
+local = "tests/bin/sh/dotcmd/out/subshell_continue_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_continue_file.out"
+local = "tests/bin/sh/dotcmd/out/subshell_continue_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_continue_for.out"
+local = "tests/bin/sh/dotcmd/out/subshell_continue_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_continue_func.out"
+local = "tests/bin/sh/dotcmd/out/subshell_continue_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_continue_subshell.out"
+local = "tests/bin/sh/dotcmd/out/subshell_continue_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_continue_until.out"
+local = "tests/bin/sh/dotcmd/out/subshell_continue_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_continue_while.out"
+local = "tests/bin/sh/dotcmd/out/subshell_continue_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_return_case.out"
+local = "tests/bin/sh/dotcmd/out/subshell_return_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_return_compound.out"
+local = "tests/bin/sh/dotcmd/out/subshell_return_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_return_file.out"
+local = "tests/bin/sh/dotcmd/out/subshell_return_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_return_for.out"
+local = "tests/bin/sh/dotcmd/out/subshell_return_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_return_func.out"
+local = "tests/bin/sh/dotcmd/out/subshell_return_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_return_subshell.out"
+local = "tests/bin/sh/dotcmd/out/subshell_return_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_return_until.out"
+local = "tests/bin/sh/dotcmd/out/subshell_return_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/subshell_return_while.out"
+local = "tests/bin/sh/dotcmd/out/subshell_return_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_break_case.out"
+local = "tests/bin/sh/dotcmd/out/until_break_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_break_compound.out"
+local = "tests/bin/sh/dotcmd/out/until_break_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_break_file.out"
+local = "tests/bin/sh/dotcmd/out/until_break_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_break_for.out"
+local = "tests/bin/sh/dotcmd/out/until_break_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_break_func.out"
+local = "tests/bin/sh/dotcmd/out/until_break_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_break_subshell.out"
+local = "tests/bin/sh/dotcmd/out/until_break_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_break_until.out"
+local = "tests/bin/sh/dotcmd/out/until_break_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_break_while.out"
+local = "tests/bin/sh/dotcmd/out/until_break_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_continue_case.out"
+local = "tests/bin/sh/dotcmd/out/until_continue_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_continue_compound.out"
+local = "tests/bin/sh/dotcmd/out/until_continue_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_continue_file.out"
+local = "tests/bin/sh/dotcmd/out/until_continue_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_continue_for.out"
+local = "tests/bin/sh/dotcmd/out/until_continue_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_continue_func.out"
+local = "tests/bin/sh/dotcmd/out/until_continue_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_continue_subshell.out"
+local = "tests/bin/sh/dotcmd/out/until_continue_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_continue_until.out"
+local = "tests/bin/sh/dotcmd/out/until_continue_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_continue_while.out"
+local = "tests/bin/sh/dotcmd/out/until_continue_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_return_case.out"
+local = "tests/bin/sh/dotcmd/out/until_return_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_return_compound.out"
+local = "tests/bin/sh/dotcmd/out/until_return_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_return_file.out"
+local = "tests/bin/sh/dotcmd/out/until_return_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_return_for.out"
+local = "tests/bin/sh/dotcmd/out/until_return_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_return_func.out"
+local = "tests/bin/sh/dotcmd/out/until_return_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_return_subshell.out"
+local = "tests/bin/sh/dotcmd/out/until_return_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_return_until.out"
+local = "tests/bin/sh/dotcmd/out/until_return_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/until_return_while.out"
+local = "tests/bin/sh/dotcmd/out/until_return_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_break_case.out"
+local = "tests/bin/sh/dotcmd/out/while_break_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_break_compound.out"
+local = "tests/bin/sh/dotcmd/out/while_break_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_break_file.out"
+local = "tests/bin/sh/dotcmd/out/while_break_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_break_for.out"
+local = "tests/bin/sh/dotcmd/out/while_break_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_break_func.out"
+local = "tests/bin/sh/dotcmd/out/while_break_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_break_subshell.out"
+local = "tests/bin/sh/dotcmd/out/while_break_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_break_until.out"
+local = "tests/bin/sh/dotcmd/out/while_break_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_break_while.out"
+local = "tests/bin/sh/dotcmd/out/while_break_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_continue_case.out"
+local = "tests/bin/sh/dotcmd/out/while_continue_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_continue_compound.out"
+local = "tests/bin/sh/dotcmd/out/while_continue_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_continue_file.out"
+local = "tests/bin/sh/dotcmd/out/while_continue_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_continue_for.out"
+local = "tests/bin/sh/dotcmd/out/while_continue_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_continue_func.out"
+local = "tests/bin/sh/dotcmd/out/while_continue_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_continue_subshell.out"
+local = "tests/bin/sh/dotcmd/out/while_continue_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_continue_until.out"
+local = "tests/bin/sh/dotcmd/out/while_continue_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_continue_while.out"
+local = "tests/bin/sh/dotcmd/out/while_continue_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_return_case.out"
+local = "tests/bin/sh/dotcmd/out/while_return_case.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_return_compound.out"
+local = "tests/bin/sh/dotcmd/out/while_return_compound.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_return_file.out"
+local = "tests/bin/sh/dotcmd/out/while_return_file.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_return_for.out"
+local = "tests/bin/sh/dotcmd/out/while_return_for.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_return_func.out"
+local = "tests/bin/sh/dotcmd/out/while_return_func.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_return_subshell.out"
+local = "tests/bin/sh/dotcmd/out/while_return_subshell.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_return_until.out"
+local = "tests/bin/sh/dotcmd/out/while_return_until.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/out/while_return_while.out"
+local = "tests/bin/sh/dotcmd/out/while_return_while.out"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/scoped_command"
+local = "tests/bin/sh/dotcmd/scoped_command"
+
+[[imports]]
+upstream = "tests/bin/sh/dotcmd/t_dotcmd.sh"
+local = "tests/bin/sh/dotcmd/t_dotcmd.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_arith.sh"
+local = "tests/bin/sh/t_arith.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_builtins.sh"
+local = "tests/bin/sh/t_builtins.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_cmdsub.sh"
+local = "tests/bin/sh/t_cmdsub.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_evaltested.sh"
+local = "tests/bin/sh/t_evaltested.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_exit.sh"
+local = "LICENSE-SOURCE"
+
+[[imports]]
+upstream = "tests/bin/sh/t_exit.sh"
+local = "tests/bin/sh/t_exit.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_expand.sh"
+local = "tests/bin/sh/t_expand.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_fsplit.sh"
+local = "tests/bin/sh/t_fsplit.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_here.sh"
+local = "tests/bin/sh/t_here.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_input.sh"
+local = "tests/bin/sh/t_input.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_option.sh"
+local = "tests/bin/sh/t_option.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_patterns.sh"
+local = "tests/bin/sh/t_patterns.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_redir.sh"
+local = "tests/bin/sh/t_redir.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_redircloexec.sh"
+local = "tests/bin/sh/t_redircloexec.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_set_e.sh"
+local = "tests/bin/sh/t_set_e.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_shift.sh"
+local = "tests/bin/sh/t_shift.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_syntax.sh"
+local = "tests/bin/sh/t_syntax.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_ulimit.sh"
+local = "tests/bin/sh/t_ulimit.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_varquote.sh"
+local = "tests/bin/sh/t_varquote.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_varval.sh"
+local = "tests/bin/sh/t_varval.sh"
+
+[[imports]]
+upstream = "tests/bin/sh/t_wait.sh"
+local = "tests/bin/sh/t_wait.sh"

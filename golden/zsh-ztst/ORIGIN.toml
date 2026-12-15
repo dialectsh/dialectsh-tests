@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "zsh-ztst"
+generator = "python3 -I harness/run.py --record --suite zsh-ztst"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "8e31739d557a565645144bc7325fcad512e42e01e5666b6da043d346fba38d27"
+cases_sha256 = "76c13357ff9a6e77e061f2791b23d5a0ee64f3e9f780523e7b6fb273aff12c72"
+input_projects = ["zsh"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "zsh"
+origin = "zsh/ORIGIN.toml"
+license = "Zsh"
+manifest_sha256 = "45af8da945d21bc48813b590d8e877f8689552305bf34f535e8f9cf8fe745778"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "8e31739d557a565645144bc7325fcad512e42e01e5666b6da043d346fba38d27"

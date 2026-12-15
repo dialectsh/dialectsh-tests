@@ -1,0 +1,16 @@
+
+fail
+sb
+sb zz
+sbbash
+sbpy
+sbmissing
+sbfail
+pos 1
+pos 1 2 3 4
+term
+deps
+both
+-n both
+-q fail
+-v lines

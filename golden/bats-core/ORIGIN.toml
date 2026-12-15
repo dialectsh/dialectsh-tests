@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "bats-core"
+generator = "python3 -I harness/run.py --record --suite bats-core"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "02d9e033518171f1a9dba30ab5d7bdf31b5027c091c0a6e2e29e7245891fdba2"
+cases_sha256 = "d1ec0f29ffbb73603f615831bc826734625043b23d9e1e840fdcdfecbf31bee2"
+input_projects = ["bats-core"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "bats-core"
+origin = "bats-core/ORIGIN.toml"
+license = "MIT"
+manifest_sha256 = "7a3fe311947f3a3706e0427ad9de523541f7eba89c4da34a606b0ffcdb683c7f"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "02d9e033518171f1a9dba30ab5d7bdf31b5027c091c0a6e2e29e7245891fdba2"

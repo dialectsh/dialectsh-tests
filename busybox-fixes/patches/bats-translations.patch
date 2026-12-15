@@ -1,0 +1,136 @@
+--- /dev/null
++++ b/upstream-fixes.bats
+@@ -0,0 +1,106 @@
++#!/usr/bin/env bats
++# GPL-2.0-only; BusyBox upstream-derived owner translation; see DERIVATION.json.
++load gaps-helper
++need_bb_awk() { [ -e "$T/bin/awk" ] || skip "No awk link"; }
++@test "awk 15666f3e9: unterminated string at the end of the program is an error, not a heap over-read" {
++  need_bb_awk
++  run awk 'BEGIN { print "abc'
++  [ "$status" -ne 0 ]
++}
++
++@test "awk f0e5be9fb: literal backslashes in sub/gsub replacements (as gawk)" {
++  need_bb_awk
++  [ "$(echo abc | awk 'sub(/b/, "_\\z_")')" = 'a_\z_c' ]
++  [ "$(echo abc | awk '{ gsub(/b/, "[\\\\&]"); print }')" = 'a[\b]c' ]
++}
++
++@test "awk 2d6925708: mktime() beyond 2038" {
++  need_bb_awk
++  [ "$(TZ=UTC awk 'BEGIN { printf "%.0f %.0f\n", mktime("2038 01 19 03 14 08"), mktime("2040 01 01 00 00 00") }')" = "2147483648 2208988800" ]
++}
++
++@test "awk 8ff10f871 / a0667b2de / 5de0780ea / 6ba81ddb0: -0, large %d, %o of negatives, * width" {
++  need_bb_awk
++  [ "$(awk 'BEGIN { print -0; printf "%d\n", -0.5 }' | tr '\n' ' ')" = "0 0 " ]
++  [ "$(awk 'BEGIN { printf "%d\n", 99999999999999000.1234 }')" = 99999999999999008 ]
++  [ "$(awk 'BEGIN { printf "%o\n", -1.9 }')" = 1777777777777777777777 ]
++  [ "$(awk 'BEGIN { printf "[%*d|%-*s]\n", 4, 7, 3, "x" }')" = "[   7|x  ]" ]
++}
++
++@test "sort 74ac096e8: -k2.1,2.1 compares the end char of field 2, not of the line" {
++  [ "$(printf 'b:aa\na:ba\na:aa\n' | sort -t: -k2.1,2.1 | tr '\n' ' ')" = "a:aa b:aa a:ba " ]
++}
++
++@test "tr 0e09d2f85 / d3c8cfa67: an escaped dash is a dash, not a range" {
++  [ "$(echo 'opqrs-' | tr '[p\-r]' '+')" = "o+q+s+" ]
++  [ "$(echo 'a-b' | tr '\-' _)" = "a_b" ]
++}
++
++@test "printf f96d33d28: missing arguments are empty or 0 (as GNU)" {
++  # the applet by path: a bare printf/test in bats is bash's builtin
++  [ "$("$T/bin/printf" '%d %i %o %u %x %X %f %e %E %g %G %c %b %s' | cat -v)" = "0 0 0 0 0 0 0.000000 0.000000e+00 0.000000E+00 0 0 ^@  " ]
++  [ "$("$T/bin/printf" '%s-%d|' a)" = "a-0|" ]
++}
++
++@test "test 5e57539ac: -nt / -ot when the other file is missing (POSIX)" {
++  touch exists
++  "$T/bin/test" exists -nt missing; "$T/bin/test" missing -ot exists; "$T/bin/[" exists -nt missing ]
++}
++
++@test "hexdump 7476cd280: -n4 -e '\"%u\"' (1.38 regression)" {
++  [ "$(printf '\x4e\x61\xbc\x00AAAA' | hexdump -n4 -e '"%u"')" = 12345678 ]
++}
++
++@test "xxd f15a204bb: -p -c 0 prints one line" {
++  [ "$(printf 'hello world\nhello world\nhello world\n' | xxd -p -c0)" = 68656c6c6f20776f726c640a68656c6c6f20776f726c640a68656c6c6f20776f726c640a ]
++}
++
++@test "bunzip2 14f6b6b58: crafted run-length overflow is rejected (was an out-of-bounds heap write)" {
++  run sh -c "bunzip2 < '$BATS_TEST_DIRNAME/data/bz2_runcnt_overflow.bz2' 2>&1 >/dev/null"
++  [ "$status" -eq 1 ]; [ "$output" = "bunzip2: bunzip error -5" ]
++}
++
++@test "tar 382008b3f: Symlink+Hardlink attack does not write outside the extraction dir" {
++  [ -e "$T/bin/tar" ] || skip "BusyBox built without tar (the core's tar)"
++  mkdir 2tar; cd 2tar
++  ln -s .. gate; ln -s gate alias; ln -s alias portal; : > seed; ln seed portal/ESCAPED
++  tar cf 2tar.tar alias gate portal seed portal/ESCAPED
++  rm ../ESCAPED alias gate portal seed
++  run tar xf 2tar.tar
++  [ "$status" -eq 1 ]
++  [[ "$output" == *"can't create hardlink 'portal/ESCAPED' to 'seed': Not a directory"* ]]
++  [ ! -e ../ESCAPED ]
++}
++
++@test "tar 5da20102b: a member named '..' is stripped like other unsafe names" {
++  [ -e "$T/bin/tar" ] || skip "BusyBox built without tar (the core's tar)"
++  # sweep r10 (SWB-BBS-20): an independently made archive (Python tarfile) whose member is exactly '..', a directory
++  # with mode 0700 and mtime 0; unpatched BusyBox applies both to the parent of the extraction dir
++  # (tarfile appends / to a directory name, so the header is written as a regular file and retyped to 5)
++  python3 -I -c 'import tarfile,sys
++ti = tarfile.TarInfo(".."); ti.mode = 0o700; ti.mtime = 0
++h = bytearray(ti.tobuf(tarfile.USTAR_FORMAT)); h[156:157] = b"5"; h[148:156] = b" " * 8
++h[148:155] = b"%06o\0" % sum(h[:512])
++open(sys.argv[1], "wb").write(bytes(h) + bytes(1024))' dd.tar
++  [ "$(python3 -I -c 'import tarfile,sys; print(tarfile.open(sys.argv[1]).getnames())' dd.tar)" = "['..']" ]
++  mkdir -p top/out; chmod 755 top; touch -d '2020-01-02 03:04:05' top
++  before=$(stat -c '%a %Y' top)
++  cd top/out
++  run tar xf ../../dd.tar
++  [ "$(stat -c '%a %Y' ..)" = "$before" ]
++  [ -z "$(ls -A)" ]
++}
++
++@test "tar 436223e2b: control characters in names are made printable in -v output" {
++  [ -e "$T/bin/tar" ] || skip "BusyBox built without tar (the core's tar)"
++  f=$(printf 'a\033[31mb'); touch "$f"
++  [ "$(tar cvf x.tar "$f" | od -An -c | tr -d ' \n')" = 'a?[31mb\n' ]
++}
++
++@test "cp ec0c5cc14: --remove-destination works (bit position fix), --sparse needs an argument" {
++  echo new > a; echo old > b; ln -s b link
++  cp --remove-destination a link
++  [ ! -L link ]; [ "$(cat link)" = new ]; [ "$(cat b)" = old ]
++  run cp --sparse a c; [ "$status" -ne 0 ]
++  cp --sparse=always a c; [ "$(cat c)" = new ]
++}
+--- /dev/null
++++ b/busybox-ported.bats
+@@ -0,0 +1,24 @@
++#!/usr/bin/env bats
++# GPL-2.0-only; BusyBox upstream-derived owner translation; see DERIVATION.json.
++load gaps-helper
++need_bb_awk() { [ -e "$T/bin/awk" ] || skip "No awk link"; }
++@test "awk 15666f3e9: unterminated string at the end of the program is an error, not a heap over-read" {
++  run awk 'BEGIN { print "abc'
++  [ "$status" -ne 0 ]
++}
++
++@test "awk f0e5be9fb: literal backslashes in sub/gsub replacements (as gawk)" {
++  [ "$(echo abc | awk 'sub(/b/, "_\\z_")')" = 'a_\z_c' ]
++  [ "$(echo abc | awk '{ gsub(/b/, "[\\\\&]"); print }')" = 'a[\b]c' ]
++}
++
++@test "awk 2d6925708: mktime() beyond 2038" {
++  [ "$(TZ=UTC awk 'BEGIN { printf "%.0f %.0f\n", mktime("2038 01 19 03 14 08"), mktime("2040 01 01 00 00 00") }')" = "2147483648 2208988800" ]
++}
++
++@test "awk 8ff10f871 / a0667b2de / 5de0780ea / 6ba81ddb0: -0, large %d, %o of negatives, * width" {
++  [ "$(awk 'BEGIN { print -0; printf "%d\n", -0.5 }' | tr '\n' ' ')" = "0 0 " ]
++  [ "$(awk 'BEGIN { printf "%d\n", 99999999999999000.1234 }')" = 99999999999999008 ]
++  [ "$(awk 'BEGIN { printf "%o\n", -1.9 }')" = 1777777777777777777777 ]
++  [ "$(awk 'BEGIN { printf "[%*d|%-*s]\n", 4, 7, 3, "x" }')" = "[   7|x  ]" ]
++}

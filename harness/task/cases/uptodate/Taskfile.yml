@@ -1,0 +1,45 @@
+version: '3'
+tasks:
+  build:
+    sources: [src/*.c]
+    generates: [out.txt]
+    cmds:
+      - cat src/*.c > out.txt
+  deep:
+    sources: ['src/**/*.h', 'src/*.c', exclude: src/b.c]
+    generates: [deep.txt]
+    cmds:
+      - ls src > deep.txt
+  ts:
+    method: timestamp
+    sources: [src/*.c]
+    generates: [ts.txt]
+    cmds:
+      - cat src/*.c > ts.txt
+  tsnogen:
+    method: timestamp
+    sources: [src/*.c]
+    cmds:
+      - echo tsnogen ran
+  st:
+    status:
+      - test -f st.txt
+    cmds:
+      - touch st.txt
+  both:
+    sources: [src/a.c]
+    status: [test -f both.txt]
+    cmds: [touch both.txt]
+  none:
+    method: none
+    sources: [src/a.c]
+    cmds: [echo none ran]
+  silentup:
+    silent: true
+    sources: [src/a.c]
+    cmds: [echo silentup ran]
+  withdep:
+    deps: [build]
+    sources: [out.txt]
+    generates: [final.txt]
+    cmds: [cp out.txt final.txt]

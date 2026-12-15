@@ -1,0 +1,59 @@
+where
+@cwd=sub where
+@cwd=sub/deeper hidden
+@cwd=sub/deeper --list
+-f justfile where
+-f alt/justfile alt
+--justfile=alt/justfile alt
+-falt/justfile alt
+-f alt/justfile -d sub alt
+-d sub -f alt/justfile alt
+--working-directory sub --justfile alt/justfile alt
+-d alt -f alt/justfile alt
+-f nope/justfile where
+-f sub where
+alt/
+alt/alt
+./where
+@cwd=sub ../where
+@cwd=sub/deeper ../../other 5
+. --list
+@cwd=multi --list
+@cwd=sub ..
+-n where other
+-n other 2 where other 3
+-n other where
+-nl
+-ln
+-n -f alt/justfile alt
+--dry-run=yes where
+-z
+--set top new where
+--set top
+--set nope 1 where
+top=x other
+-f
+--version
+-V
+--summary --list
+--show
+--show where -n
+--evaluate top extra
+--summary extra
+-- where
+where -- other
+--list sub
+-q where
+--quiet where
+-v where
+--no-deps where
+--unstable --list
+-q other 9
+-q --list
+-q -n where
+--quiet nope
+-v other 2
+-v -n where
+--no-deps -n where
+-u --list
+-f -

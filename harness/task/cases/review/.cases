@@ -1,0 +1,24 @@
+$T pre
+$T st
+$T cm
+$T tmplerr
+$T dto
+$T cto
+$T plat
+$T -f fpre
+$T -f fst; cat trace
+$T dyn
+MSG=os $T dyn
+$T pf
+$T build; FAIL=1 $T --force build; $T build; cat out.txt
+$T --force build; $T build
+$T sub
+$T sub:dep
+$T sub:root
+$T sub:showx X=cli R=cr
+$T showroot
+$T showroot X=cli
+$T adv:showx Y=cy R=cr
+$T rec
+$T rec2
+$T ca

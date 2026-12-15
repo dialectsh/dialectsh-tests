@@ -1,0 +1,99 @@
+# SPDX-License-Identifier: MIT
+name = "lpeg"
+upstream_git = ""
+url = "https://www.inf.puc-rio.br/~roberto/lpeg/lpeg-1.1.0.tar.gz"
+sha256 = "4b155d67d2246c1ffa7ad7bc466c1ea899bbc40fef0257cc9c03cecbaed4352a"
+ref = "1.1.0"
+commit = ""
+commit_date = ""
+license = "MIT"
+imported = "2026-12-11"
+license_files = ["lpeg.html"]
+excluded = ["Other source paths not required by the imported suite."]
+patches = []
+harnesses = ["harness/make/real.sh", "harness/adapters.py"]
+notes = ""
+
+[[imports]]
+upstream = "HISTORY"
+local = "HISTORY"
+
+[[imports]]
+upstream = "README.md"
+local = "README.md"
+
+[[imports]]
+upstream = "lpcap.c"
+local = "lpcap.c"
+
+[[imports]]
+upstream = "lpcap.h"
+local = "lpcap.h"
+
+[[imports]]
+upstream = "lpcode.c"
+local = "lpcode.c"
+
+[[imports]]
+upstream = "lpcode.h"
+local = "lpcode.h"
+
+[[imports]]
+upstream = "lpcset.c"
+local = "lpcset.c"
+
+[[imports]]
+upstream = "lpcset.h"
+local = "lpcset.h"
+
+[[imports]]
+upstream = "lpeg-128.gif"
+local = "lpeg-128.gif"
+
+[[imports]]
+upstream = "lpeg.html"
+local = "lpeg.html"
+
+[[imports]]
+upstream = "lpprint.c"
+local = "lpprint.c"
+
+[[imports]]
+upstream = "lpprint.h"
+local = "lpprint.h"
+
+[[imports]]
+upstream = "lptree.c"
+local = "lptree.c"
+
+[[imports]]
+upstream = "lptree.h"
+local = "lptree.h"
+
+[[imports]]
+upstream = "lptypes.h"
+local = "lptypes.h"
+
+[[imports]]
+upstream = "lpvm.c"
+local = "lpvm.c"
+
+[[imports]]
+upstream = "lpvm.h"
+local = "lpvm.h"
+
+[[imports]]
+upstream = "makefile"
+local = "makefile"
+
+[[imports]]
+upstream = "re.html"
+local = "re.html"
+
+[[imports]]
+upstream = "re.lua"
+local = "re.lua"
+
+[[imports]]
+upstream = "test.lua"
+local = "test.lua"

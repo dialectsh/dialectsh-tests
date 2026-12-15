@@ -1,0 +1,66 @@
+# SPDX-License-Identifier: MIT
+# Host identities used to produce the golden observations; reference release archives are pinned in ci/reference-sources.toml.
+
+[dependencies."coreutils"]
+version = "sort (GNU coreutils) 9.12"
+binary_sha256 = "f4e3a3d947534ec689583e54b4504b6607ab8612ac09fb74dc68631720fc39cf"
+
+[dependencies."grep"]
+version = "grep (GNU grep) 3.12"
+binary_sha256 = "ed3c9b8364e4012046f25d0cd222180d765ce3d23147c18817438013c7c5fde7"
+
+[dependencies."sed"]
+version = "/usr/bin/sed (GNU sed) 4.10"
+binary_sha256 = "b5fb157e374b69e1b0ef9ae545bf269c5e06e06036a91aec4b842d77cce2da36"
+
+[dependencies."findutils"]
+version = "find (GNU findutils) 4.11.0"
+binary_sha256 = "8367e969cbf06f644ba498ff2d16ceb8f5eb2e537ed9a73a7727c4072a5eb97e"
+
+[dependencies."tar"]
+version = "tar (GNU tar) 1.35"
+binary_sha256 = "90220dbe4db89e90b6ecc202c21cc0b27fad1d262ea95a73787db6b74b6ea687"
+
+[dependencies."gzip"]
+version = "gzip 1.15"
+binary_sha256 = "0d27461d9d788c981cfc36891c1b79b91bbc317e89eaa5db1fc887dbd7866914"
+
+[dependencies."gawk"]
+version = "GNU Awk 5.4.1, API 4.1, PMA Avon 8-g1, (GNU MPFR 4.2.2, GNU MP 6.3.0)"
+binary_sha256 = "974e37f09dd23c5a91f7f8911c2ec0aa576dc849d713765e2dfb1b9ad7e6dafb"
+
+[dependencies."cmake"]
+version = "cmake version 4.4.4"
+binary_sha256 = "600e095ac2ca91bfc1182f3b3d1bfe895d3595d38b6bd6dc703e9459533e0d1f"
+
+[dependencies."cc"]
+version = "cc (SUSE Linux) 16.2.1 20261106"
+binary_sha256 = "07b86d40641af4835772afef6d6a9216354b502c3c115897494d2919a0d6ad8d"
+
+[dependencies."bison"]
+version = "bison (GNU Bison) 3.8.2"
+binary_sha256 = "3625b4e7a78dfedfd12407121010e1d3e3140128448cf170962d00082a90ee32"
+
+[dependencies."perl"]
+version = "5.44.0"
+binary_sha256 = "339b24216e8ce65cd93ad0d4da25847170404ce6cebfdff7f05213889dd379f3"
+
+[dependencies."python3"]
+version = "Python 3.13.16"
+binary_sha256 = "e689e339771cc861d83dce26cd333a01af0052dc36db8da947686e3fbd76857a"
+
+[dependencies."bubblewrap"]
+version = "bubblewrap 0.13.1"
+binary_sha256 = "3649dbe78fd8d12a06a80f98f4338b20c42aaa3e48876f68b9fa4d90b38182d8"
+
+[dependencies."patch"]
+version = "GNU patch 2.8.1"
+binary_sha256 = "5af1448d45950e8d05fa7e68ee4bc01d28c0605aa2b503c7ca52afddf4e5ff8d"
+
+[dependencies."busybox"]
+version = "BusyBox v1.37.0 (Debian 1:1.37.0-6+b9) multi-call binary."
+binary_sha256 = "b8744863758c9e192ecc6aa758699b3ee865bf1df3727f7f6eff12021ea51ca3"
+
+[dependencies."parallel"]
+version = "GNU parallel 20260922"
+binary_sha256 = "5fe1eea3a9a157c947d5f39d19f8f407726708e83cb94f3340561a81ed29dadf"

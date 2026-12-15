@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "tar-cpython"
+generator = "python3 -I harness/run.py --record --suite tar-cpython"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "ab3579b0dbbdbc9fc9cac212b42cd50f74338defa4bc884b77f18f78484b1852"
+cases_sha256 = "8d60fe31e97c878e9f8ebb529afff3c6e1f2085f2bdabaf49a911eebbb8ab9be"
+input_projects = ["tar-cpython"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "tar-cpython"
+origin = "tar-cpython/ORIGIN.toml"
+license = "PSF-2.0"
+manifest_sha256 = "100443428989e50567fda20497c43eb6c0f28bfd5129c42b22772a9f9cf6b467"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "ab3579b0dbbdbc9fc9cac212b42cd50f74338defa4bc884b77f18f78484b1852"

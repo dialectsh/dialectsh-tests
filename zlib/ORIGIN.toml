@@ -1,0 +1,55 @@
+# SPDX-License-Identifier: MIT
+name = "zlib"
+upstream_git = "https://github.com/madler/zlib"
+url = "https://codeload.github.com/madler/zlib/tar.gz/617e19a81f38c15ff04de9f86882f42ad8a8ffd1"
+sha256 = "6308d0b6c61e58cd21935a75440a0747d4de3a96899b1176d7209996ede93469"
+ref = "617e19a81f38c15ff04de9f86882f42ad8a8ffd1"
+commit = "617e19a81f38c15ff04de9f86882f42ad8a8ffd1"
+commit_date = "2026-11-20T22:36:26Z"
+license = "Zlib"
+imported = "2026-12-11"
+license_files = ["LICENSE"]
+excluded = ["All upstream paths not listed in imports: outside the required test subtree or snapshot selection."]
+patches = []
+harnesses = []
+notes = "Selected using snapshot filenames; fetched independently from upstream. Archived test material: no active dialectsh harness found in the snapshot; not presented as an executed suite."
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "test/CMakeLists.txt"
+local = "test/CMakeLists.txt"
+
+[[imports]]
+upstream = "test/add_subdirectory_exclude_test.cmake.in"
+local = "test/add_subdirectory_exclude_test.cmake.in"
+
+[[imports]]
+upstream = "test/add_subdirectory_test.cmake.in"
+local = "test/add_subdirectory_test.cmake.in"
+
+[[imports]]
+upstream = "test/example.c"
+local = "test/example.c"
+
+[[imports]]
+upstream = "test/find_package_no_components_test.cmake.in"
+local = "test/find_package_no_components_test.cmake.in"
+
+[[imports]]
+upstream = "test/find_package_test.cmake.in"
+local = "test/find_package_test.cmake.in"
+
+[[imports]]
+upstream = "test/find_package_wrong_components_test.cmake.in"
+local = "test/find_package_wrong_components_test.cmake.in"
+
+[[imports]]
+upstream = "test/infcover.c"
+local = "test/infcover.c"
+
+[[imports]]
+upstream = "test/minigzip.c"
+local = "test/minigzip.c"

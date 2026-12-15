@@ -1,0 +1,48 @@
+version: '3'
+dotenv: [.env]
+env:
+  GE: genv
+  HOME_OVR: fromtaskfile
+vars:
+  X: '{{.X | default "dx"}}'
+  Y: yv
+tasks:
+  default:
+    cmds:
+      - echo X={{.X}} Y={{.Y}} DOTV={{.DOTV}} GE={{.GE}} $GE $DOTV $HOME_OVR
+  pre:
+    deps: [dep]
+    preconditions: [test -f nofile]
+    cmds: [echo pre]
+  dep:
+    cmds: [echo dep ran]
+  outer:
+    cmds:
+      - echo outer
+      - task: inner
+      - echo outer after
+  inner:
+    cmds: [exit 5]
+  req:
+    requires:
+      vars: [A, B]
+    cmds: ["echo {{.A}}"]
+  build-*:
+    vars:
+      W: '{{index .MATCH 0}}'
+    cmds: ["echo building {{.W}}"]
+  srcdry:
+    sources: [a.txt]
+    generates: [b.txt]
+    cmds: [cp a.txt b.txt]
+  sum:
+    desc: short desc
+    summary: |
+      Long summary
+      line two
+    deps: [dep]
+    cmds:
+      - echo s
+      - task: dep
+  nodesc:
+    cmds: [echo x]

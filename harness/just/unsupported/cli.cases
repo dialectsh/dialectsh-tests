@@ -1,0 +1,22 @@
+--dump
+--fmt --check
+--choose
+--init
+--edit
+-c echo hi
+--command echo hi
+-g
+--global-justfile
+-vv
+--shell bash a
+--shell-arg -c a
+--dotenv-path x a
+--color always --list
+--timestamp a
+--jobs 2 a
+--variables
+--usage a
+--list-submodules --list
+--alias-style left --list
+--format
+--initialize

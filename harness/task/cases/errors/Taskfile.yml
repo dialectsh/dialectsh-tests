@@ -1,0 +1,52 @@
+version: '3'
+
+tasks:
+  default:
+    cmds:
+      - echo default
+
+  callsmissing:
+    desc: calls a task that is not there
+    cmds:
+      - task: not-there
+
+  depmissing:
+    deps: [not-there]
+    cmds:
+      - echo never
+
+  shfail:
+    vars:
+      X:
+        sh: exit 3
+    cmds:
+      - echo "{{.X}}"
+
+  callshfail:
+    cmds:
+      - task: shfail
+
+  nested:
+    cmds:
+      - task: callshfail
+
+  nocmd:
+    cmds:
+      - definitely-not-a-command-xyz
+
+  asked:
+    prompt: Really go on?
+    cmds:
+      - echo went on
+
+  req:
+    requires:
+      vars: [A, B]
+    cmds:
+      - echo "{{.A}} {{.B}}"
+
+
+  internal:
+    internal: true
+    cmds:
+      - echo internal

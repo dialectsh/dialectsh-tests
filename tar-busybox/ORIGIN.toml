@@ -1,0 +1,103 @@
+# SPDX-License-Identifier: MIT
+name = "tar-busybox"
+upstream_git = "https://git.busybox.net/busybox"
+url = "https://busybox.net/downloads/busybox-1.38.0.tar.bz2"
+sha256 = "34f9ea6ff8636f2c9241153b9114eefa9e65674a45318ae1ef95bb5f31c53bb2"
+ref = "1_38_0"
+commit = "fc71374dfccd46448c62947269a35f1420d7ee28"
+commit_date = "2026-05-13T04:20:15+02:00"
+license = "GPL-2.0-only"
+license_files = ["LICENSE"]
+notes = "Every mapped byte matches the hash-pinned upstream release and the owner vendor tree; no local changes. Release archive is authoritative; tag commit verified separately."
+imported = "2026-12-11"
+excluded = ["All upstream files outside the explicit mappings."]
+patches = []
+harnesses = ["harness/more_suites.py"]
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "scripts/echo.c"
+local = "scripts/echo.c"
+
+[[imports]]
+upstream = "testsuite/runtest"
+local = "testsuite/runtest"
+
+[[imports]]
+upstream = "testsuite/tar.tests"
+local = "testsuite/tar.tests"
+
+[[imports]]
+upstream = "testsuite/tar.utf8.tar.bz2"
+local = "testsuite/tar.utf8.tar.bz2"
+
+[[imports]]
+upstream = "testsuite/tar/tar-archives-multiple-files"
+local = "testsuite/tar/tar-archives-multiple-files"
+
+[[imports]]
+upstream = "testsuite/tar/tar-complains-about-missing-file"
+local = "testsuite/tar/tar-complains-about-missing-file"
+
+[[imports]]
+upstream = "testsuite/tar/tar-demands-at-least-one-ctx"
+local = "testsuite/tar/tar-demands-at-least-one-ctx"
+
+[[imports]]
+upstream = "testsuite/tar/tar-demands-at-most-one-ctx"
+local = "testsuite/tar/tar-demands-at-most-one-ctx"
+
+[[imports]]
+upstream = "testsuite/tar/tar-extracts-all-subdirs"
+local = "testsuite/tar/tar-extracts-all-subdirs"
+
+[[imports]]
+upstream = "testsuite/tar/tar-extracts-file"
+local = "testsuite/tar/tar-extracts-file"
+
+[[imports]]
+upstream = "testsuite/tar/tar-extracts-from-standard-input"
+local = "testsuite/tar/tar-extracts-from-standard-input"
+
+[[imports]]
+upstream = "testsuite/tar/tar-extracts-multiple-files"
+local = "testsuite/tar/tar-extracts-multiple-files"
+
+[[imports]]
+upstream = "testsuite/tar/tar-extracts-to-standard-output"
+local = "testsuite/tar/tar-extracts-to-standard-output"
+
+[[imports]]
+upstream = "testsuite/tar/tar-handles-cz-options"
+local = "testsuite/tar/tar-handles-cz-options"
+
+[[imports]]
+upstream = "testsuite/tar/tar-handles-empty-include-and-non-empty-exclude-list"
+local = "testsuite/tar/tar-handles-empty-include-and-non-empty-exclude-list"
+
+[[imports]]
+upstream = "testsuite/tar/tar-handles-exclude-and-extract-lists"
+local = "testsuite/tar/tar-handles-exclude-and-extract-lists"
+
+[[imports]]
+upstream = "testsuite/tar/tar-handles-multiple-X-options"
+local = "testsuite/tar/tar-handles-multiple-X-options"
+
+[[imports]]
+upstream = "testsuite/tar/tar-handles-nested-exclude"
+local = "testsuite/tar/tar-handles-nested-exclude"
+
+[[imports]]
+upstream = "testsuite/tar/tar_with_link_with_size"
+local = "testsuite/tar/tar_with_link_with_size"
+
+[[imports]]
+upstream = "testsuite/tar/tar_with_prefix_fields"
+local = "testsuite/tar/tar_with_prefix_fields"
+
+[[imports]]
+upstream = "testsuite/testing.sh"
+local = "testsuite/testing.sh"

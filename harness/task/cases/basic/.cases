@@ -1,0 +1,12 @@
+@sorted $T
+$T fail
+$T -x fail
+$T nope
+$T --dry
+$T --list
+$T --list-all
+$T --summary b
+$T --summary c
+@sorted $T -s
+$T c X=1
+$T a b c

@@ -1,0 +1,103 @@
+version: '3'
+
+x-common: &common
+  silent: true
+  cmds:
+    - echo from anchor {{.TASK}}
+
+includes:
+  sub:
+    taskfile: ./sub
+    dir: ./sub
+    vars: {WHO: includer}
+  flat:
+    taskfile: ./flat.yml
+    flatten: true
+  hidden:
+    taskfile: ./flat.yml
+    internal: true
+
+vars:
+  ITEMS: a b c
+  CSV: x,y
+  LIST: [one, two]
+
+tasks:
+  anchored: *common
+  merged:
+    <<: *common
+    desc: merged desc
+  def:
+    cmds:
+      - defer: echo deferred one
+      - echo body
+      - defer: echo deferred two {{.EXIT_CODE}}
+      - exit 2
+      - echo not reached
+  ign:
+    cmds:
+      - cmd: exit 4
+        ignore_error: true
+      - echo continuing
+  ignall:
+    ignore_error: true
+    cmds:
+      - exit 1
+      - echo after
+  loops:
+    cmds:
+      - for: [1, 2]
+        cmd: echo item {{.ITEM}}
+      - for: {var: ITEMS}
+        cmd: echo word {{.ITEM}}
+      - for: {var: CSV, split: ',', as: V}
+        cmd: echo csv {{.V}}
+      - for: {var: LIST}
+        cmd: echo list {{.ITEM}}
+      - for: [p, q]
+        task: echoit
+        vars: {MSG: '{{.ITEM}}'}
+  echoit:
+    cmds: ['echo msg {{.MSG}}']
+  plat:
+    cmds:
+      - cmd: echo on linux
+        platforms: [linux]
+      - cmd: echo on windows
+        platforms: [windows]
+  winonly:
+    platforms: [windows, darwin]
+    cmds: [echo never]
+  once:
+    deps: [o1, o1]
+    cmds:
+      - task: o1
+  o1:
+    run: once
+    cmds: [echo o1 ran]
+  lab:
+    label: 'custom-{{.NAME | default "x"}}'
+    cmds: [echo labelled]
+  indir:
+    dir: sub
+    cmds: [pwd | sed 's|.*/||']
+  pipe:
+    set: [pipefail]
+    cmds:
+      - false | true
+  silentcmd:
+    cmds:
+      - cmd: echo quiet
+        silent: true
+      - echo loud
+  envt:
+    env:
+      E1: one
+      E2: '{{.ITEMS}}'
+    cmds:
+      - echo "$E1 $E2"
+  callsil:
+    cmds:
+      - task: echoit
+        silent: true
+        vars: {MSG: hush}

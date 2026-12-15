@@ -1,0 +1,22 @@
+{
+  "LICENSE": {
+    "sha256": "78b12c3a81360b357002334f0e70ea0e92eebf7a9b358805c03c48484945f3bb",
+    "target": "",
+    "type": "file"
+  },
+  "Lib/test/archivetestdata/README.md": {
+    "sha256": "e5322b9f54c77544d6b23dfba66c4f6d8a84ad4d566aa803285c6a7771e6355a",
+    "target": "",
+    "type": "file"
+  },
+  "Lib/test/archivetestdata/recursion.tar": {
+    "sha256": "d80f55ac66a2570c8a19d2b1dad7c057cf4c944d9c2f8adaf5bf6c8539881e13",
+    "target": "",
+    "type": "file"
+  },
+  "Lib/test/archivetestdata/testtar.tar": {
+    "sha256": "760200dda3cfdff2cd31d8ab6c806794f3770faa465e7eae00a1cb3a2fbcbe3a",
+    "target": "",
+    "type": "file"
+  }
+}

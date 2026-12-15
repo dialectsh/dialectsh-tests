@@ -1,0 +1,68 @@
+# SPDX-License-Identifier: MIT
+name = "busybox-fixes"
+upstream_git = "https://git.busybox.net/busybox"
+url = "https://codeload.github.com/mirror/busybox/tar.gz/fa4d07f907b49e9f1f6fbb82f9ac8c6b57f71af8"
+sha256 = "0decfa383b13a5696eaa727eaf7c9d7e15b241904672796194012235a0615359"
+ref = "fa4d07f907b49e9f1f6fbb82f9ac8c6b57f71af8"
+commit = "fa4d07f907b49e9f1f6fbb82f9ac8c6b57f71af8"
+commit_date = "2026-11-19T12:16:17+01:00"
+license = "GPL-2.0-only"
+license_files = ["LICENSE"]
+notes = "Owner Bats translations retained as GPL-2.0-only local patches over unchanged upstream source. Source identity, exact originating commits, owner file hashes, omitted local-only cases and adaptations are recorded in DERIVATION.json."
+imported = "2026-12-11"
+excluded = ["All upstream files outside the explicit mappings."]
+patches = ["patches/bats-translations.patch"]
+harnesses = ["harness/more_suites.py"]
+own_files = ["DERIVATION.json"]
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "networking/nc_bloaty.c"
+local = "networking/nc_bloaty.c"
+
+[[imports]]
+upstream = "testsuite/awk.tests"
+local = "testsuite/awk.tests"
+
+[[imports]]
+upstream = "testsuite/bunzip2.tests"
+local = "testsuite/bunzip2.tests"
+
+[[imports]]
+upstream = "testsuite/bz2_runcnt_overflow.bz2"
+local = "testsuite/bz2_runcnt_overflow.bz2"
+
+[[imports]]
+upstream = "testsuite/cp.tests"
+local = "testsuite/cp.tests"
+
+[[imports]]
+upstream = "testsuite/hexdump.tests"
+local = "testsuite/hexdump.tests"
+
+[[imports]]
+upstream = "testsuite/printf.tests"
+local = "testsuite/printf.tests"
+
+[[imports]]
+upstream = "testsuite/sort.tests"
+local = "testsuite/sort.tests"
+
+[[imports]]
+upstream = "testsuite/tar.tests"
+local = "testsuite/tar.tests"
+
+[[imports]]
+upstream = "testsuite/test.tests"
+local = "testsuite/test.tests"
+
+[[imports]]
+upstream = "testsuite/tr.tests"
+local = "testsuite/tr.tests"
+
+[[imports]]
+upstream = "testsuite/xxd.tests"
+local = "testsuite/xxd.tests"

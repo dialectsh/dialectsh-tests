@@ -1,0 +1,207 @@
+{
+  "COPYING": {
+    "sha256": "ad2b4a266b2268939c1446979759706077421cf906a203aa188c6f396e8cfd74",
+    "target": "",
+    "type": "file"
+  },
+  "tests/base64.test": {
+    "sha256": "aec7a4812b4bdf937e77ba1261c5d51ece66308258d60ca2227b209a4398a64d",
+    "target": "",
+    "type": "file"
+  },
+  "tests/base64test": {
+    "sha256": "1beddd88bef60e127619fe7529faab24d8901502455921903b44406ae1e6e7d4",
+    "target": "",
+    "type": "file"
+  },
+  "tests/jq-f-test.sh": {
+    "sha256": "6da01606f606abb43cdbde4a70034d98aaae3d481ba44ab911bcd12da7f8d121",
+    "target": "",
+    "type": "file"
+  },
+  "tests/jq.test": {
+    "sha256": "9f8ca25b921d3fa5cb9a5df40f0b581ea38ced83ddcdadd270d5e29ba9f294d4",
+    "target": "",
+    "type": "file"
+  },
+  "tests/jqtest": {
+    "sha256": "69d39819afabf813321b8f74b46806d49a80d3893ea2194767daaa51af114028",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/a.jq": {
+    "sha256": "7b7313916208fa1da942666fed434b86764e793e2f0bdc958af434bb25c2d9c7",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/b/b.jq": {
+    "sha256": "ab098816baea1d1c80a461f0e1531badefde8ec3c61b9df9186a4860efee2fcd",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/c/c.jq": {
+    "sha256": "cd046303810732db16a92a41f34d00ff1db7df62a2015fdd4651731e7cb5ba8e",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/c/d.jq": {
+    "sha256": "f1f1e4e99cb7e90e3ede5c213fdc10240ca382c02fc146fc0298b4b4cb91e54c",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/cycle_a.jq": {
+    "sha256": "163235bbfa8db8e6189207d338976e9c938f0ca463350e03685183a85386d28b",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/cycle_b.jq": {
+    "sha256": "d250d077621822e8816230b8a8a4e4b0c574cbb8c8619ce22fd4bcde38df3e3b",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/cycle_self.jq": {
+    "sha256": "b1f15cc427e16e90538ed34705e4389ca66cb57fb7f34203a17eff8f7b025577",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/data.json": {
+    "sha256": "2792ffbd2efa54ed2c0d1fc2d49a15c2c78d66fc327de2c62e5d67517600b512",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/deep1.jq": {
+    "sha256": "e2fdaee68049b3bb8bc9a532ff63914ad8c91f4e9c5090e54cca075ec1398981",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/deep2a.jq": {
+    "sha256": "76545cd5cb63753c83df6d59de8921ab45a6d61f1cd105ab4102873089e7ae7c",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/deep2b.jq": {
+    "sha256": "9e1b2cd053df4c21ab9faf4e00ae542580e4708ba0b0b253de5eb7738b778603",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/deep3.jq": {
+    "sha256": "12b85cab80b37242871f691eb8b223a5b9e6c571156e6b08b1307e99a66730f4",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/home1/.jq": {
+    "sha256": "9af4419dd48334fece4fffd6e609fa959050dbcb4d0579e6df9d4b433d2dd435",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/home2/.jq/g.jq": {
+    "sha256": "290ac9ccd65fbc3207f858afcb698b4c03214b6fa53584613f731257aeaed3cd",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/lib/jq/e/e.jq": {
+    "sha256": "5a8139806897104ba640598676d1ceca16751c20cb2b470806f6ab58a588724a",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/lib/jq/f.jq": {
+    "sha256": "5b17ccce65d6949daca26d51b078106954549830ee346a7d4473ea369218f0e6",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/shadow1.jq": {
+    "sha256": "f81cd9dadecb4261b551897b5fe1928fb8801bd2e9edac87253bc3f96a8cfc1f",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/shadow2.jq": {
+    "sha256": "9ca1a1064b6f2905b8e19982ce5c7d9b8faf550421bc404567fb1ea97021e06e",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/syntaxerror/syntaxerror.jq": {
+    "sha256": "97a34c7388efcdc06458d4170e68f0d5466c5427be5f193f3dbf78ee8a30fc88",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/test_bind_order.jq": {
+    "sha256": "27e7416b8f1f50b56b40e062c3dadd143dda941ee3c5da87b2225a9c5bf6f0d1",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/test_bind_order0.jq": {
+    "sha256": "48bbb068b4be846c573367ff0e6eb877d14bff744888942dd0466ce193b9c495",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/test_bind_order1.jq": {
+    "sha256": "9080d347b1e59e17080169d424468c4e86311b3218c9fbad9a16b848797f8aa5",
+    "target": "",
+    "type": "file"
+  },
+  "tests/modules/test_bind_order2.jq": {
+    "sha256": "6ba3c7b667796643474ac6f4ec2cb2cd4af6221c3152ea03df9497319cc4153f",
+    "target": "",
+    "type": "file"
+  },
+  "tests/no-main-program.jq": {
+    "sha256": "cca36527b63a975b1436651bd226648522e80495daa2def13bd897657e70404f",
+    "target": "",
+    "type": "file"
+  },
+  "tests/onig.test": {
+    "sha256": "8075eb41146bc3110a7aad4c309c03334bfdfc7a78f8d3522e3caed24295d06a",
+    "target": "",
+    "type": "file"
+  },
+  "tests/onigtest": {
+    "sha256": "f7ec99be459cc148d08f8bb1fdd52fefc1d8d80b4c3b95e404e9902a72556a7d",
+    "target": "",
+    "type": "file"
+  },
+  "tests/optional.test": {
+    "sha256": "cd415cf4892359da946e510d86bb64e12aa5e258899ad665987701058d18ed42",
+    "target": "",
+    "type": "file"
+  },
+  "tests/optionaltest": {
+    "sha256": "53d32337a91fd589aa3adb16e1ddf4a6a46338396f4e36dec40517ce15efa7a7",
+    "target": "",
+    "type": "file"
+  },
+  "tests/setup": {
+    "sha256": "95144061ec6e1e57e8876604933d8854df43f0fe8ebd608ef2ae3d9d287701c0",
+    "target": "",
+    "type": "file"
+  },
+  "tests/shtest": {
+    "sha256": "ed4c20ff220c36fbca81d305081838ce39552336593f1de8055c6a3f28e61a5f",
+    "target": "",
+    "type": "file"
+  },
+  "tests/torture/input0.json": {
+    "sha256": "6cde61ff437ed25e744ee6dbe9074c3fc083ae695362f88f6588db51888190aa",
+    "target": "",
+    "type": "file"
+  },
+  "tests/uri.test": {
+    "sha256": "530958297b8eac04093e742756ab0ecd57de4364a38ac69fa7fed693c381ec39",
+    "target": "",
+    "type": "file"
+  },
+  "tests/uritest": {
+    "sha256": "46bccaf65b88c31e2935b6ecd05d382943fa885c5632add13af14646eba168be",
+    "target": "",
+    "type": "file"
+  },
+  "tests/utf8test": {
+    "sha256": "ee6bd5da57a07ccbb2b7ed3db3fe904fab7ad06a80eee2150d4a5c2b44fcc766",
+    "target": "",
+    "type": "file"
+  },
+  "tests/yes-main-program.jq": {
+    "sha256": "d285778fa35736a0b39236d942af6eade3a0124d32e467554993a48c2114b9d5",
+    "target": "",
+    "type": "file"
+  }
+}

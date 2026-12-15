@@ -1,0 +1,2297 @@
+#literals
+1 + 2
+@@
+0x1F + 0b11 + 0o7
+@@
+1_000 * 2
+@@
+1.5 + 2
+@@
+1e3
+@@
+"tab\there" | to json -r
+@@
+'single \n raw' | to json -r
+@@
+`bt string` | to json -r
+@@
+r#'raw "quoted"'# | to json -r
+@@
+"unicode \u{e9}" | to json -r
+@@
+true and false
+@@
+null | describe
+@@
+[1 2 3] | to nuon
+@@
+[1, 2, 3] | to nuon
+@@
+[a b c] | to nuon
+@@
+{a: 1, b: two, c: [1 2]} | to nuon
+@@
+{"quoted key": 1} | to nuon
+@@
+[[a b]; [1 2] [3 4]] | to nuon
+@@
+[] | to nuon
+@@
+{} | to nuon
+@@
+[1 null 3] | to json -r
+@@
+{b: 1, a: 2} | to json -r
+@@
+{b: 1, a: 2} | columns | to nuon
+@@
+{a: {b: {c: 5}}} | get a.b.c
+@@
+[[a b]; [1 2] [3 4]] | to json -r
+#ranges
+1..5 | to nuon
+@@
+1..<5 | to nuon
+@@
+0..2..10 | to nuon
+@@
+5..1 | to nuon
+@@
+1..3 | each {|x| $x * $x} | to nuon
+@@
+(1..10 | length)
+@@
+1..5 | reverse | to nuon
+@@
+let n = 4; 1..$n | to nuon
+@@
+1.. | first 3 | to nuon
+@@
+1.. | each {|x| $x * 2} | first 4 | to nuon
+@@
+0..3 | each {|i| $i + 0.5} | to nuon
+@@
+3 in 1..5
+@@
+10 in 1..5
+#math
+7 / 2
+@@
+8 / 2
+@@
+7 // 2
+@@
+-7 // 2
+@@
+7 mod 3
+@@
+-7 mod 3
+@@
+2 ** 10
+@@
+2 ** 0.5
+@@
+2 ** 3 ** 2
+@@
+1 + 2 * 3 - 4
+@@
+(1 + 2) * 3
+@@
+-2 ** 2
+@@
+10 / 4 * 2
+@@
+5 / 0
+@@
+9223372036854775807 + 1
+@@
+1 == 1.0
+@@
+1 < 2 and 2 < 3
+@@
+not true
+@@
+not 1 == 2
+@@
+true or false and false
+@@
+true xor true
+@@
+5 bit-and 3
+@@
+1 bit-shl 4
+@@
+0.1 + 0.2
+@@
+10 / 3
+@@
+[1 2 3] ++ [4] | to nuon
+@@
+"a" ++ "b"
+@@
+"abc" =~ "b.c"
+@@
+"abc" !~ "x"
+@@
+"abc" like "^a"
+@@
+"abc" starts-with "ab"
+@@
+"abc" ends-with "bc"
+@@
+2 in [1 2 3]
+@@
+5 not-in [1 2 3]
+@@
+"b" in "abc"
+@@
+"k" in {k: 1}
+@@
+"a" < "b"
+@@
+[1 2] == [1 2]
+@@
+{a: 1} == {a: 1}
+@@
+null == null
+@@
+1 + "a"
+#units
+1kb + 1kib | into int
+@@
+2min + 30sec | into int
+@@
+1hr / 1min
+@@
+3kb * 2 | into int
+@@
+(2min) > (30sec)
+@@
+1sec | to json -r
+@@
+1500ms | to nuon
+@@
+1kb | to nuon
+@@
+$"(90sec)"
+@@
+$"(1500kb)"
+@@
+5min / 2 | to nuon
+@@
+[1kb 2kb] | math sum | into int
+@@
+1day | into int
+@@
+1wk | to nuon
+#interp
+let name = "world"; $"hello ($name)!"
+@@
+$"sum: (1 + 2)"
+@@
+$'single (1 + 1)'
+@@
+$"nested ((1 + 2) * 3)"
+@@
+$"list: ([1 2 3])"
+@@
+$"rec: ({a: 1})"
+@@
+$"esc \(not\) (5)"
+@@
+$"(null)|(true)|(1.5)"
+@@
+let l = [1 2]; $"($l | length) items"
+#vars
+let x = 1; let x = $x + 1; $x
+@@
+mut x = 0; for i in 1..4 { $x += $i }; $x
+@@
+const c = 10; $c * 2
+@@
+let x = 1; do { let x = 2; $x } | to nuon
+@@
+let x = 1; do { let x = 2 }; $x
+@@
+mut s = ""; for w in [a b c] { $s = $s + $w }; $s
+@@
+mut l = [1 2]; $l = ($l | append 3); $l | to nuon
+@@
+mut r = {a: 1}; $r.a = 5; $r | to nuon
+@@
+mut x = 1; $x *= 5; $x -= 1; $x
+@@
+let x = 1; $x = 2
+@@
+$undefined_var
+@@
+let x: int = 5; $x
+@@
+let x: int = "a"; $x
+#control
+if true { 1 } else { 2 }
+@@
+if 1 > 2 { "a" } else if 2 > 1 { "b" } else { "c" }
+@@
+if false { 1 }
+@@
+let v = if true { "yes" } else { "no" }; $v
+@@
+match 5 { 1 => "one", 5 => "five", _ => "other" }
+@@
+match "b" { "a" | "b" => "ab", _ => "z" }
+@@
+match 7 { 1..5 => "low", 6..10 => "mid", _ => "high" }
+@@
+match [1 2] { [1 $x] => $x, _ => 0 }
+@@
+match {name: "n", age: 3} { {name: $n} => $n, _ => "none" }
+@@
+match 15 { $x if $x > 10 => "big", _ => "small" }
+@@
+match null { null => "nil", _ => "other" }
+@@
+match 3 { 1 => "a" }
+@@
+mut i = 0; while $i < 3 { $i += 1 }; $i
+@@
+mut i = 0; loop { $i += 1; if $i >= 5 { break } }; $i
+@@
+mut t = 0; for i in 1..10 { if $i mod 2 == 0 { continue }; $t += $i }; $t
+@@
+mut o = []; for i in 1..5 { if $i == 4 { break }; $o = ($o | append $i) }; $o | to nuon
+@@
+mut c = 0; for i in 1..3 { for j in 1..3 { if $j == 2 { continue }; $c += 1 } }; $c
+@@
+mut c = 0; for i in [a b c] { try { if $i == "b" { error make {msg: "x"} }; $c += 1 } catch { $c += 10 } }; $c
+@@
+mut n = 0; while true { $n += 1; if $n > 3 { break } }; $n
+@@
+for x in [1 2 3] { print $x }
+@@
+for x in [] { print $x }; "done"
+@@
+let r = (for x in [1 2] { $x }); $r | describe
+#def
+def add [a: int, b: int] { $a + $b }; add 1 2
+@@
+def greet [name: string, --greeting (-g): string = "hello"] { $"($greeting) ($name)" }; greet bob
+@@
+def greet [name: string, --greeting (-g): string = "hello"] { $"($greeting) ($name)" }; greet bob --greeting hi
+@@
+def greet [name: string, --greeting (-g): string = "hello"] { $"($greeting) ($name)" }; greet bob -g yo
+@@
+def f [--loud] { if $loud { "LOUD" } else { "quiet" } }; [(f) (f --loud)] | to nuon
+@@
+def opt [a, b?] { if $b == null { "no b" } else { $"b=($b)" } }; [(opt 1) (opt 1 2)] | to nuon
+@@
+def d [a, b = 10] { $a + $b }; [(d 1) (d 1 2)] | to nuon
+@@
+def rest [...xs] { $xs | length }; rest 1 2 3
+@@
+def rest [first, ...xs] { $xs | to nuon }; rest 1 2 3
+@@
+def fact [n: int] { if $n <= 1 { 1 } else { $n * (fact ($n - 1)) } }; fact 10
+@@
+def fib [n: int] { if $n < 2 { $n } else { (fib ($n - 1)) + (fib ($n - 2)) } }; fib 15
+@@
+def ret-loop [] { for i in 1..10 { if $i == 3 { return $i } }; 0 }; ret-loop
+@@
+def f [] { 1 }; def g [] { (f) + 1 }; g
+@@
+def "my cmd" [x] { $x * 2 }; my cmd 4
+@@
+def lst [] { [1 2 3] }; lst | length
+@@
+def piped [] { $in | str upcase }; "abc" | piped
+@@
+def needs [a: int] { $a }; needs
+@@
+def typed [a: int] { $a }; typed "x"
+@@
+def f [x: string] { $x }; f hello
+@@
+def e [] { $env.FOO }; with-env {FOO: "bar"} { e }
+#closures
+let f = {|x| $x + 1}; do $f 5
+@@
+let add = {|a b| $a + $b}; do $add 1 2
+@@
+[1 2 3] | each {|x| $x * 2} | to nuon
+@@
+[1 2 3] | each { $in * 2 } | to nuon
+@@
+[1 2 3] | where {|x| $x > 1} | to nuon
+@@
+[1 2 3] | where $it > 1 | to nuon
+@@
+let t = 2; [1 2 3] | where {|x| $x > $t} | to nuon
+@@
+let k = 10; [1 2] | each {|x| $x + $k} | to nuon
+@@
+def mk [n] { {|x| $x + $n} }; let a = (mk 5); do $a 1
+@@
+[1 2 3] | reduce {|it, acc| $acc + $it}
+@@
+[1 2 3] | reduce --fold 100 {|it, acc| $acc + $it}
+@@
+[1 2 3] | each {|x| if $x > 1 { $x } } | to nuon
+@@
+[[a b]; [1 2] [3 4]] | each {|r| $r.a + $r.b} | to nuon
+@@
+[[a b]; [1 2] [3 4]] | where a > 1 | to nuon
+@@
+[[a b]; [1 2] [3 4]] | where {|r| $r.b == 2} | to nuon
+@@
+5 | do {|x| $x * 2 }
+@@
+"abc" | do { $in | str upcase }
+@@
+[3 4] | each {|x| [$x $x]} | to nuon
+@@
+1..3 | each {|x| $x} | each {|y| $y * 10} | to nuon
+#in
+[1 2 3] | each { $in + 1 } | to nuon
+@@
+"abc" | $in ++ "d"
+@@
+[1 2 3] | $in | length
+@@
+5 | $in * 2
+@@
+{a: 3} | $in.a
+@@
+[1 2 3] | do { $in | length }
+@@
+"x" | str upcase | $in + "y"
+#errors
+try { 1 / 0 } catch {|e| $e.msg }
+@@
+try { error make {msg: "custom"} } catch {|e| $e.msg }
+@@
+try { [1] | get 5 } catch {|e| $e.msg }
+@@
+try { {a: 1} | get b } catch {|e| $e.msg }
+@@
+try { 1 + "a"; 5 } catch { "caught" }
+@@
+try { 5 } catch { "caught" }
+@@
+try { error make {msg: "x"} }; "after"
+@@
+let r = try { error make {msg: "x"}; 1 } catch { 2 }; $r
+@@
+try { try { error make {msg: "inner"} } catch {|e| error make {msg: $"re:($e.msg)"} } } catch {|e| $e.msg }
+@@
+error make {msg: "uncaught"}
+@@
+error make {msg: "x"}; print "not reached"
+@@
+do -i { error make {msg: "ignored"} }; "survived"
+@@
+print "before"; error make {msg: "stop"}
+@@
+try { ^false } catch { "ext failed" }
+@@
+try { nonexistent_cmd_xyz } catch { "no such cmd" }
+@@
+let x = (try { 1 / 0 } catch { -1 }); $x
+@@
+try { "abc" | into int } catch {|e| "conv" }
+#env
+$env.HOME | path basename | str length | $in > 0
+@@
+$env.FOO = "bar"; $env.FOO
+@@
+with-env {X: "1"} { $env.X }
+@@
+$env.NOPE?  | to nuon
+@@
+$env.NOPE
+@@
+with-env {A: "1" B: "2"} { [$env.A $env.B] | to nuon }
+@@
+do { $env.TMPV = "inner" }; $env.TMPV? | to nuon
+@@
+$env.K = 5; $env.K | describe
+@@
+$env.PATH | describe
+@@
+with-env {Y: "outer"} { with-env {Y: "inner"} { $env.Y } }
+@@
+$env.FOO = "a"; with-env {FOO: "b"} { ^sh -c 'echo $FOO' }
+@@
+$env.ZED = "z1"; ^sh -c 'echo $ZED'
+@@
+$env.LST = [1 2]; ^sh -c 'echo $LST'
+@@
+$env.FOO = "x"; $env.FOO = $env.FOO + "y"; $env.FOO
+#cd
+mkdir sub; cd sub; pwd | path basename
+@@
+mkdir sub; do { cd sub }; pwd | path basename | str length | $in > 0
+@@
+cd /; pwd
+@@
+cd /nonexistent_dir_xyz
+@@
+mkdir a; cd a; mkdir b; cd b; cd ..; pwd | path basename
+@@
+mkdir d; cd d; "x" | save f.txt; ls | get name | to nuon
+#lists
+[1 2 3] | length
+@@
+[1 2 3] | first | to nuon
+@@
+[1 2 3] | first 2 | to nuon
+@@
+[1 2 3] | last | to nuon
+@@
+[1 2 3] | last 2 | to nuon
+@@
+[1 2 3 4] | skip 2 | to nuon
+@@
+[1 2 3 4] | take 2 | to nuon
+@@
+[1 2 3] | drop | to nuon
+@@
+[3 1 2] | sort | to nuon
+@@
+[3 1 2] | sort -r | to nuon
+@@
+["b" "A" "a"] | sort | to nuon
+@@
+["b" "A" "a"] | sort -i | to nuon
+@@
+[1 2 3] | reverse | to nuon
+@@
+[1 1 2 3 3] | uniq | to nuon
+@@
+[1 1 2] | uniq -c | to nuon
+@@
+[1 2] | append 3 | to nuon
+@@
+[1 2] | append [3 4] | to nuon
+@@
+[1 2] | prepend 0 | to nuon
+@@
+[[1 2] [3 [4]]] | flatten | to nuon
+@@
+[a b c] | enumerate | to nuon
+@@
+[1 2 3] | zip [a b c] | to nuon
+@@
+[1 2 3] | any {|x| $x > 2}
+@@
+[1 2 3] | all {|x| $x > 2}
+@@
+[] | is-empty
+@@
+[1] | is-empty
+@@
+[1 null 2] | compact | to nuon
+@@
+[1 2 3 4] | window 2 | to nuon
+@@
+[1 2 3 4 5] | chunks 2 | to nuon
+@@
+[1 2 3] | take while {|x| $x < 3} | to nuon
+@@
+[1 2 3] | skip while {|x| $x < 2} | to nuon
+@@
+[1 2 3] | skip until {|x| $x >= 2} | to nuon
+@@
+[1 2 3] | get 1
+@@
+[1 2 3] | get 5
+@@
+[1 2 3] | select 0 2 | to nuon
+@@
+[1 2 3] | math sum
+@@
+[1 2 3 4] | math avg
+@@
+[3 1 2] | math max
+@@
+[3 1 2] | math min
+@@
+[1 2 3 4 5] | math median
+@@
+[1 2] | length | describe
+@@
+[[1 2] [3 4]] | each {|p| $p | math sum} | to nuon
+@@
+[a b c] | str join ","
+@@
+[1 2 3] | each {|x| $x | into string} | str join "+"
+@@
+[1 2 3] | skip 5 | to nuon
+@@
+1..3 | enumerate | each {|e| $e.index * $e.item} | to nuon
+@@
+[4 5 6] | enumerate | where index > 0 | get item | to nuon
+@@
+[1 2 3] | first 0 | to nuon
+@@
+[1 2 3] | window 2 | each {|w| $w.1 - $w.0} | to nuon
+@@
+[[a b]; [1 2]] | transpose | to nuon
+@@
+[1 2 3] | each {|x| $x} | length
+#records
+{a: 1, b: 2} | get a
+@@
+{a: 1, b: 2} | select a | to nuon
+@@
+{a: 1, b: 2} | reject a | to nuon
+@@
+{a: 1} | merge {b: 2} | to nuon
+@@
+{a: 1} | insert b 2 | to nuon
+@@
+{a: 1} | update a 5 | to nuon
+@@
+{a: 1} | upsert b 2 | to nuon
+@@
+{a: 1} | upsert a 2 | to nuon
+@@
+{a: 1} | insert a 2
+@@
+{a: 1} | update b 2
+@@
+{a: 1, b: 2} | columns | to nuon
+@@
+{a: 1, b: 2} | values | to nuon
+@@
+{a: 1, b: 2} | transpose | to nuon
+@@
+{a: 1, b: 2} | transpose key value | to nuon
+@@
+{a: 1, b: 2} | rename x | to nuon
+@@
+{a: 1, b: 2} | rename -c {a: z} | to nuon
+@@
+{a: 1, b: 2} | items {|k, v| $"($k)=($v)"} | to nuon
+@@
+{a: {b: 1}} | get a.b
+@@
+{a: {b: 1}} | update a.b 5 | to nuon
+@@
+{a: [1 2 3]} | get a.1
+@@
+{a: 1} | get b
+@@
+{a: 1} | get b?  | to nuon
+@@
+{a: 1} | get -i b | to nuon
+@@
+{a: 1}.a
+@@
+{b: 2, a: 1} | sort | to nuon
+@@
+{a: 1, b: 2} | length
+@@
+{a: 1} | is-empty
+@@
+{} | is-empty
+@@
+{a: 1} | to json -r
+@@
+{a: 1, b: "x"} | to text
+@@
+{a: 1, b: 2} | select b a | to nuon
+@@
+{a: 1, b: 2, c: 3} | reject a c | to nuon
+@@
+{a: 1} | describe
+@@
+{a: 1, b: "x", c: [1 2]} | describe
+#tables
+[[a b]; [1 2] [3 4]] | get a | to nuon
+@@
+[[a b]; [1 2] [3 4]] | select a | to nuon
+@@
+[[a b]; [1 2] [3 4]] | reject a | to nuon
+@@
+[[a b]; [1 2] [3 4]] | update a {|r| $r.a * 10} | to nuon
+@@
+[[a b]; [1 2] [3 4]] | insert c {|r| $r.a + $r.b} | to nuon
+@@
+[[a b]; [1 2] [3 4]] | upsert a 0 | to nuon
+@@
+[[a b]; [1 2] [3 4]] | rename x y | to nuon
+@@
+[[a b]; [1 2] [3 4]] | columns | to nuon
+@@
+[[a b]; [1 2] [3 4]] | sort-by a -r | to nuon
+@@
+[[n a]; [x 3] [y 1] [z 2]] | sort-by a | get n | to nuon
+@@
+[[n a]; [x 1] [y 1] [z 0]] | sort-by a | get n | to nuon
+@@
+[[a b]; [1 x] [1 y] [2 z]] | group-by a | to json -r
+@@
+[[a b]; [1 x] [1 y] [2 z]] | group-by a --to-table | to nuon
+@@
+[1 2 3 4] | group-by {|x| $x mod 2} | to json -r
+@@
+[[a]; [1] [2]] | math sum | to nuon
+@@
+[[a b]; [1 2] [3 4]] | wrap t | to nuon
+@@
+[[a b]; [1 2] [3 4]] | length
+@@
+[[a b]; [1 2]] | get 0 | to nuon
+@@
+[[a b]; [1 2] [3 4]] | get 1.b
+@@
+[[a b]; [1 2] [3 4]] | first | to nuon
+@@
+[[a b]; [1 2] [3 4]] | last | to nuon
+@@
+[[a b]; [1 2] [3 4]] | each {|r| $r.a} | to nuon
+@@
+[[a b]; [1 2] [3 4]] | where b > 2 | length
+@@
+[[a b]; [1 2] [3 4]] | describe
+@@
+[[a]; [1] [null]] | default 0 a | to nuon
+@@
+[{a: 1} {a: 2 b: 3}] | to nuon
+@@
+[[a b]; [1 2]] | merge [[c]; [3]] | to nuon
+@@
+[[a b]; [1 2] [1 3]] | uniq-by a | to nuon
+@@
+[[name age]; [al 30] [bo 25]] | sort-by age | get name | to nuon
+@@
+[[name age]; [al 30] [bo 25]] | where age > 26 | get name.0
+@@
+[[a b]; [1 2] [3 4]] | flatten | to nuon
+@@
+[{a: [1 2], b: 1}] | flatten a | to nuon
+@@
+[[a b]; [1 2]] | get c
+@@
+[[a b]; [1 2]] | select c
+@@
+[[a b]; [1 2]] | select c? | to nuon
+#strings
+"Hello" | str upcase
+@@
+"Hello" | str downcase
+@@
+"hello" | str capitalize
+@@
+"  pad  " | str trim | to json -r
+@@
+"  pad  " | str trim -l | to json -r
+@@
+"  pad  " | str trim -r | to json -r
+@@
+"xxaxx" | str trim -c x
+@@
+"hello" | str length
+@@
+"héllo" | str length
+@@
+"hello" | str substring 1..3
+@@
+"hello" | str substring 1..
+@@
+"hello" | str substring ..2
+@@
+"hello" | str substring 1..<3
+@@
+"hello world" | str replace world there
+@@
+"aaa" | str replace a b
+@@
+"aaa" | str replace -a a b
+@@
+"abcabc" | str replace -r "b(c)" "[$1]"
+@@
+"a1b22" | str replace -ar "[0-9]+" "#"
+@@
+"hello" | str contains "ell"
+@@
+"hello" | str contains -i "ELL"
+@@
+"hello" | str starts-with "he"
+@@
+"hello" | str ends-with "lo"
+@@
+"hello" | str index-of "l"
+@@
+"hello" | str reverse
+@@
+[a b] | str upcase | to nuon
+@@
+["a" "b"] | str join
+@@
+["a" "b"] | str join "-"
+@@
+"a,b,c" | split row "," | to nuon
+@@
+"a,b,,c" | split row "," | to nuon
+@@
+"a1b22c" | split row -r "[0-9]+" | to nuon
+@@
+"a,b,c" | split row -n 2 "," | to nuon
+@@
+"a b  c" | split words | to nuon
+@@
+"abc" | split chars | to nuon
+@@
+"a b" | split column " " | to nuon
+@@
+"a,b" | split column "," x y | to nuon
+@@
+"a b\nc d" | lines | to nuon
+@@
+"a\n\nb\n" | lines | to nuon
+@@
+"a\n\nb" | lines --skip-empty | to nuon
+@@
+"k=v" | parse "{key}={val}" | to nuon
+@@
+"a=1 b=2" | parse -r '(?<k>\w)=(?<v>\d)' | to nuon
+@@
+["x1" "y2"] | parse "{l}{n}" | to nuon
+@@
+"nomatch" | parse "x{y}" | to nuon
+@@
+"10" | into int | $in + 1
+@@
+"3.5" | into float
+@@
+5 | into string | str length
+@@
+1.5 | into int
+@@
+"0x1f" | into int
+@@
+"abc" | into int
+@@
+true | into int
+@@
+5 | into float
+@@
+"abc" =~ "^a"
+@@
+"AbC" | str downcase | str capitalize
+@@
+"a-b-c" | split row "-" | reverse | str join "-"
+@@
+"hello" | str substring (-3)..
+@@
+$"(['a' 'b'] | str join ',')"
+@@
+"line1\nline2" | lines | length
+@@
+"" | is-empty
+@@
+"x" | is-empty
+@@
+"abc" | describe
+@@
+"a b c" | split row " " | length
+@@
+"CamelCase" | str downcase
+@@
+"é" | str length
+@@
+"tab\tsep" | split row "\t" | to nuon
+#convert
+[[a b]; [1 2] [3 4]] | to json -r
+@@
+[[a b]; [1 2] [3 4]] | to json
+@@
+{a: [1 {b: 2}]} | to json
+@@
+[1 2] | to json -i 4
+@@
+[[a b]; [1 "x,y"] [2 "q\"r"]] | to csv
+@@
+[[a b]; [1 2]] | to csv -n
+@@
+[[a b]; [1 2]] | to tsv
+@@
+"a,b\n1,x y\n2," | from csv | to nuon
+@@
+"a,b\n1,2.5\ntrue,null" | from csv | to nuon
+@@
+"a,b\n1,2" | from csv --no-infer | to nuon
+@@
+"a;b\n1;2" | from csv -s ";" | to nuon
+@@
+"a\tb\n1\t2" | from tsv | to nuon
+@@
+"[1,2,{\"a\":null,\"b\":1.5}]" | from json | to nuon
+@@
+"{\"a\": 1, \"b\": [true, \"x\"]}" | from json | get b.1
+@@
+"{a: 1, b: [1 2]}" | from nuon | to json -r
+@@
+"[[a b]; [1 2]]" | from nuon | to json -r
+@@
+{a: 1, b: "x y", c: [1 2.5 true null]} | to nuon
+@@
+[{a: 1} {a: 2}] | to nuon
+@@
+[[a b]; [1 2]] | to text
+@@
+[1 2 3] | to text
+@@
+{a: 1} | to json -r | from json | get a
+@@
+1.5 | to json -r
+@@
+1.0 | to nuon
+@@
+"a\"b" | to nuon
+@@
+"1" | to nuon
+@@
+[1 2] | to csv
+@@
+1kb | into int
+@@
+65 | into string
+@@
+0x[ff 00] | to nuon
+@@
+"a" | into binary | to nuon
+@@
+[true false] | to json -r
+@@
+{a: 1kb} | to json -r
+@@
+{a: 2sec} | to nuon
+@@
+"[1, 2" | from json
+#describe
+1 | describe
+@@
+1.5 | describe
+@@
+"a" | describe
+@@
+true | describe
+@@
+[1 2] | describe
+@@
+[a 1] | describe
+@@
+{a: 1} | describe
+@@
+[[a]; [1]] | describe
+@@
+1kb | describe
+@@
+2min | describe
+@@
+1..3 | describe
+@@
+{|x| 1} | describe
+@@
+0x[01] | describe
+@@
+null | describe
+@@
+[] | describe
+@@
+[1 2] | each {|x| $x} | describe
+#files
+"hello\nworld\n" | save f.txt; open f.txt | lines | to nuon
+@@
+"abc" | save f.txt; open f.txt
+@@
+"abc" | save f.txt; "def" | save -a f.txt; open f.txt
+@@
+{a: 1} | save f.json; open f.json | get a
+@@
+[[a b]; [1 2]] | save f.csv; open f.csv | to nuon
+@@
+"x,y\n1,2\n" | save d.csv; open d.csv | get y | to nuon
+@@
+"abc" | save f.txt; open --raw f.txt | str length
+@@
+"a" | save a.txt; "b" | save b.txt; ls | get name | sort | to nuon
+@@
+"a" | save a.txt; "bb" | save b.txt; ls | sort-by name | get size | into int | to nuon
+@@
+"a" | save a.txt; ls | get type | to nuon
+@@
+mkdir d; "x" | save d/f.txt; ls d | get name | to nuon
+@@
+"a" | save a.txt; "b" | save b.md; ls *.txt | get name | to nuon
+@@
+open nonexistent.txt
+@@
+"a" | save f.txt; "b" | save f.txt; open f.txt
+@@
+"a/b/c.txt" | path basename
+@@
+"a/b/c.txt" | path dirname
+@@
+"a" | path join b c
+@@
+["a" "b"] | path join
+@@
+"/tmp" | path exists
+@@
+"nope_xyz" | path exists
+@@
+"a/b/c.tar.gz" | path parse | to nuon
+@@
+"a/b" | path split | to nuon
+@@
+"/a/./b/../c" | path expand
+@@
+"a" | save f.txt; "f.txt" | path exists
+@@
+"a" | save f.txt; open f.txt | describe
+@@
+[1 2 3] | save n.nuon; open n.nuon | math sum
+@@
+"{\"k\": 5}" | save x.json; open x.json | get k
+@@
+"" | save empty.txt; open empty.txt | is-empty
+#external
+^echo hello
+@@
+echo hi | str length
+@@
+^echo a b c
+@@
+^echo "two words"
+@@
+let x = "from var"; ^echo $x
+@@
+^echo hello | str upcase
+@@
+^echo hello | lines | to nuon
+@@
+^printf 'a\nb\nc\n' | lines | to nuon
+@@
+^printf 'a\nb\nc\n' | lines | length
+@@
+let o = (^echo captured); $o | to json -r
+@@
+let o = ^printf 'x\ny\n'; $o | to json -r
+@@
+^false
+@@
+^false; print "not reached"
+@@
+^true; print "reached"
+@@
+^sh -c 'exit 3'
+@@
+^sh -c 'echo out; echo err >&2' | complete | to json -r
+@@
+^sh -c 'exit 4' | complete | get exit_code
+@@
+^echo hi | complete | get stdout
+@@
+"line1\nline2\n" | ^cat | lines | to nuon
+@@
+"abc" | ^cat
+@@
+^printf 'z\ny\nx\n' | ^sort | lines | to nuon
+@@
+^seq 1 5 | lines | each {|l| $l | into int} | math sum
+@@
+^seq 1 100000 | lines | first 3 | to nuon
+@@
+^yes | lines | first 3 | to nuon
+@@
+^yes y | lines | first 2 | length
+@@
+^printf '3\n1\n2\n' | lines | into int | sort | to nuon
+@@
+^printf 'a b\nc d\n' | ^awk '{print $2}' | lines | to nuon
+@@
+^printf '1\n2\n3\n' | ^awk '{s+=$1} END{print s}' | into int
+@@
+{a: 1} | to json -r | ^jq '.a' | into int
+@@
+"hello" | ^gzip | ^gunzip
+@@
+let name = "w"; ^sh -c $"echo hi-($name)"
+@@
+^echo ...[a b]
+@@
+let args = [x y]; ^echo ...$args
+@@
+^sh -c 'echo to-stdout' out> o.txt; open o.txt | str trim
+@@
+^sh -c 'echo to-err >&2' err> e.txt; open e.txt | str trim
+@@
+^sh -c 'echo O; echo E >&2' o+e> b.txt; open b.txt | lines | sort | to nuon
+@@
+^echo first out> g.txt; ^echo second out>> g.txt; open g.txt | lines | to nuon
+@@
+echo hello out> h.txt; open h.txt | str trim
+@@
+cd /tmp; ^pwd
+@@
+mkdir sd; cd sd; ^pwd | path basename
+@@
+mkdir sd; do { cd sd; ^pwd | path basename } | to nuon
+@@
+$env.XX = "ex"; ^sh -c 'echo $XX'
+@@
+with-env {YY: "wy"} { ^sh -c 'echo $YY' }
+@@
+^echo é
+@@
+^printf 'no newline' | str length
+@@
+^printf 'a\n\nb\n' | lines | to nuon
+@@
+^printf 'a\n\n' | to json -r
+@@
+let r = (^sh -c 'echo x; exit 2' | complete); [$r.stdout $r.exit_code] | to nuon
+@@
+^nonexistent_program_xyz
+@@
+nonexistent_program_xyz arg
+@@
+run-external echo ran
+@@
+^sh -c 'printf "%s" "$1"' sh 'a b'
+@@
+^printf '%s\n' a b | lines | each {|l| $l | str upcase } | to nuon
+@@
+^cat /nonexistent_file_xyz
+@@
+^ls nonexistent_xyz | complete | get exit_code
+#sh
+sh "echo from-sh"
+>>> from-sh
+@@
+sh "echo a; echo b" | lines | to nuon
+>>> [a, b]
+@@
+"x y z" | sh "wc -w" | str trim | into int
+>>> 3
+@@
+[1 2 3] | to text | sh 'awk "{s+=\$1} END{print s}"' | into int
+>>> 6
+@@
+sh "exit 3"
+>>>rc=3
+@@
+sh "exit 3" | complete | get exit_code
+>>> 3
+@@
+"hello" | sh "tr a-z A-Z"
+>>>raw HELLO
+@@
+let v = "q"; $env.QV = $v; sh 'echo $QV'
+>>> q
+@@
+sh "for i in 1 2 3; do echo n$i; done" | lines | each {|l| $l | str length} | to nuon
+>>> [2, 2, 2]
+@@
+"b\na\n" | sh "sort" | lines | to nuon
+>>> [a, b]
+@@
+sh "printf '3\n1\n2\n'" | lines | into int | sort | reverse | to nuon
+>>> [3, 2, 1]
+@@
+[1 2 3] | each {|x| $x * 2} | sh "cat" | lines | to nuon
+>>> ["2", "4", "6"]
+@@
+[a b] | sh "cat" | lines | to nuon
+>>> [a, b]
+@@
+{n: 1} | sh "cat"
+>>> {"n":1}
+#mixed
+^printf 'a 1\nb 2\nc 3\n' | ^awk '{print $1 "," $2*2}' | lines | split column "," k v | to nuon
+@@
+[[n v]; [a 1] [b 2]] | each {|r| $"($r.n) ($r.v)"} | to text | ^awk '{s+=$2} END{print s}' | into int
+@@
+1..5 | each {|x| $x * $x} | to text | ^awk '{s+=$1} END{print s}' | into int
+@@
+^seq 1 10 | ^awk '$1%2==0' | lines | into int | math sum
+@@
+"b 2\na 1\n" | ^sort | lines | split column " " | get column1 | to nuon
+@@
+^printf 'x,1\ny,2\n' | lines | split column "," | each {|r| $r.column1} | to nuon
+@@
+^echo '{"a":[1,2,3]}' | ^jq -c '.a' | from json | math sum
+@@
+{n: 5} | to json -r | ^jq '.n * 2' | into int
+@@
+1..3 | each {|x| {id: $x, sq: ($x * $x)}} | to json -r | ^jq -c 'map(.sq)' | from json | to nuon
+@@
+^printf 'one two\nthree\n' | ^awk '{print NF}' | lines | into int | to nuon
+@@
+"hello world\n" | ^awk '{print toupper($1)}' | str trim
+@@
+1..4 | each {|x| $x} | to text | ^awk 'NR>1{print $1-p} {p=$1}' | lines | to nuon
+@@
+^seq 1 5 | lines | each {|l| ($l | into int) * 10} | to text | ^awk '{s+=$1} END{print s}' | into int
+@@
+^printf 'k=v\n' | lines | parse "{a}={b}" | to nuon
+@@
+sh "printf '3\n1\n2\n'" | lines | into int | sort | reverse | to nuon
+>>> [3, 2, 1]
+#complete
+^echo hi | complete | to json -r
+@@
+^sh -c 'echo e >&2; exit 5' | complete | to json -r
+#stream
+1.. | first 5 | to nuon
+@@
+1.. | each {|x| $x * 3} | first 3 | to nuon
+@@
+1.. | where $it mod 7 == 0 | first 2 | to nuon
+@@
+1.. | skip 5 | first 2 | to nuon
+@@
+1..1000000 | each {|x| $x + 1} | first 3 | to nuon
+@@
+1..10 | take 3 | to nuon
+@@
+1.. | take while {|x| $x < 4} | to nuon
+@@
+1..5 | skip 2 | to nuon
+@@
+1..1000 | where $it mod 100 == 0 | length
+@@
+1..20 | each {|x| $x * 2} | where $it > 30 | to nuon
+@@
+1..100000 | where $it mod 2 == 0 | each {|x| $x * 2} | math sum
+@@
+1..50 | reduce {|it, acc| $acc + $it}
+@@
+1.. | each {|x| $x} | any {|x| $x > 100}
+@@
+0.. | zip (10..12) | to nuon
+@@
+1..3 | append (7..8) | to nuon
+@@
+1..3 | enumerate | last | to nuon
+#par
+[1 2 3 4] | par-each {|x| $x * 2} | sort | to nuon
+@@
+[1 2 3 4] | par-each --keep-order {|x| $x * $x} | to nuon
+@@
+1..8 | par-each {|x| $x + 1} | sort | to nuon
+@@
+let k = 10; [1 2 3] | par-each {|x| $x + $k} | sort | to nuon
+@@
+[a b c] | par-each {|s| $s | str upcase} | sort | to nuon
+#misc
+echo 1 2 3 | to nuon
+@@
+echo | to nuon
+@@
+echo "x" | describe
+@@
+print "p1"; print "p2"
+@@
+print 1 2 3
+@@
+"a" | print
+@@
+print -n "no newline"
+@@
+1; 2; 3
+@@
+# comment only
+1 + 1 # trailing comment
+@@
+1 +
+ 2
+@@
+[1 2 3]
+| each {|x| $x * 2}
+| to nuon
+@@
+[1 2 3] |
+each {|x| $x * 2} |
+to nuon
+@@
+let r = [1 2 3]
+| each {|x| $x + 1}
+$r | to nuon
+@@
+ignore; "after"
+@@
+[1 2] | ignore; "ok"
+@@
+sleep 10ms; "slept"
+@@
+seq 1 3 | to nuon
+@@
+seq 1 2 7 | to nuon
+@@
+date now | describe
+@@
+char nl | to json -r
+@@
+"x" | default "d"
+@@
+null | default "d"
+@@
+{a: null} | default 5 a | to nuon
+@@
+if (1 | is-empty) { "e" } else { "ne" }
+@@
+let s = (^echo sub | str trim); $s
+@@
+(1 + 2) * (3 + 4)
+@@
+[(1 + 1) (2 + 2)] | to nuon
+@@
+{a: (1 + 1), b: ([1 2] | length)} | to nuon
+@@
+let x = 3; {a: $x, b: [$x ($x + 1)]} | to nuon
+@@
+let f = {|| 42}; do $f
+@@
+do { 1 + 1 }
+@@
+do {|a, b| $a * $b} 3 4
+@@
+let c = {|x| $x * 2}; [1 2] | each $c | to nuon
+@@
+[1 2 3] | each {|x| $x + 1 } | reverse | first
+@@
+1..3 | each {|i| 1..$i | length} | to nuon
+@@
+unknown_builtin_xyz
+@@
+[1 2 3] | nonexistent-filter-xyz
+@@
+let x = (1 + ); $x
+#syntax
+let r = {
+  a: 1
+  b: [1, 2]
+  c: {d: 3}
+}
+$r.c.d + $r.a
+@@
+let l = [
+  1
+  2
+  3
+]
+$l | length
+@@
+let t = [
+  [name age];
+  [al 30]
+  [bo 25]
+]
+$t | get age | math sum
+@@
+def f [
+  a: int
+  b: int  # second
+] {
+  $a + $b
+}
+f 1 2
+@@
+if true {
+  "multi"
+} else {
+  "line"
+}
+@@
+let x = 5
+if $x > 3 {
+  "big"
+} else {
+  "small"
+}
+@@
+[1 2 3]
+| each {|x|
+    $x * 2
+}
+| math sum
+@@
+# leading comment
+let a = 1 # inline
+# another
+$a + 1
+@@
+let s = "has # hash"; $s
+@@
+[1 2 3] | each {|x| $x * 2 } | to nuon ; "tail"
+@@
+let a = 1;let b = 2;$a + $b
+@@
+{a:1,b:2} | to nuon
+@@
+1 + 2
+| $in * 3
+@@
+let c = {|x|
+  $x + 1
+}
+do $c 4
+@@
+let v = (
+  1 + 2
+); $v
+@@
+"a" | str upcase
+| str downcase
+@@
+(
+  [1 2 3]
+  | length
+)
+@@
+let r = {a: 1}; $r | get a
+@@
+$"a\nb" | lines | length
+@@
+"multi
+line" | lines | length
+@@
+['a b' "c d"] | length
+@@
+[[a, b]; [1, 2]] | to nuon
+@@
+{a: [1 2], b: {c: [3]}} | to json -r
+@@
+{} | is-empty
+@@
+let a = [1 2 3]; $a.1
+@@
+let a = {x: {y: [10 20]}}; $a.x.y.1
+@@
+let a = [[1 2] [3 4]]; $a.1.0
+@@
+let t = [[a b]; [1 2] [3 4]]; $t.1.b
+@@
+let t = [[a b]; [1 2] [3 4]]; $t.a | to nuon
+@@
+let k = "a"; {a: 5} | get $k
+@@
+let r = {a: 5}; $r | get a?
+@@
+let r = {"a b": 5}; $r."a b"
+@@
+let r = {a: 1}; $r.a? 
+@@
+let r = {a: 1}; $r.z? | to nuon
+@@
+let r = {a: null}; $r.a | to nuon
+@@
+let l = [1 2 3]; $l.5? | to nuon
+@@
+let l = [1 2 3]; $l | get 5?  | to nuon
+@@
+[[a b]; [1 2]] | get 0.a
+@@
+let x = 3; [$x ($x * 2) ($x + 10)] | to nuon
+@@
+let a = 1; let b = [$a $a]; $b | to nuon
+@@
+let x = "s"; $"($x)($x)"
+@@
+$"(1)(2)(3)"
+@@
+echo $"a-(1 + 1)-b"
+@@
+let n = 2; $"n is ($n | into string | str length)"
+@@
+"x" | str replace "x" "$1"
+@@
+"Hello" | str replace -r "(?<first>H)" "${first}J"
+@@
+"aXbXc" | split row "X" | length
+#pipelines
+let data = [[n v]; [a 3] [b 1] [c 2]]; $data | sort-by v | get n | str join ""
+@@
+let data = [[n v]; [a 3] [b 1] [c 2]]; $data | sort-by v -r | first | get n
+@@
+let data = [[n g]; [a x] [b y] [c x]]; $data | group-by g | get x | length
+@@
+let data = [[n g]; [a x] [b y] [c x]]; $data | group-by g | transpose k v | get k | to nuon
+@@
+let data = [[n v]; [a 3] [b 1]]; $data | each {|r| $r.v} | math sum
+@@
+let data = [[n v]; [a 3] [b 1]]; $data | update v {|r| $r.v * 2} | get v | to nuon
+@@
+let data = [[n v]; [a 3] [b 1]]; $data | insert double {|r| $r.v * 2} | columns | to nuon
+@@
+[[a b]; [1 2] [3 4]] | reduce -f 0 {|row, acc| $acc + $row.a * $row.b}
+@@
+[1 2 3 4 5] | where {|x| $x mod 2 == 1} | each {|x| $x * $x} | math sum
+@@
+[5 3 8] | sort | first
+@@
+[5 3 8] | sort -r | first 2 | to nuon
+@@
+[a b c] | enumerate | each {|e| $"($e.index):($e.item)"} | str join ","
+@@
+1..5 | each {|x| if $x mod 2 == 0 { "even" } else { "odd" }} | uniq | to nuon
+@@
+[1 2 3] | each {|x| $x * 2} | zip [a b c] | each {|p| $"($p.0)($p.1)"} | to nuon
+@@
+["b" "a" "c"] | sort | reverse | to nuon
+@@
+[3 1 2] | sort-by {|x| 0 - $x} | to nuon
+@@
+[[a]; [3] [1]] | sort-by {|r| $r.a} | get a | to nuon
+@@
+[1 2 3 4] | skip 1 | take 2 | to nuon
+@@
+[1 2 3] | each {|x| $x} | skip 1 | to nuon
+@@
+let xs = [1 2 3]; $xs | each {|x| $x * 2} | math sum
+@@
+let f = {|x| $x * 2}; [1 2] | each $f | to nuon
+@@
+let double = {|x| $x * 2}; let apply = {|f v| do $f $v}; do $apply $double 4
+@@
+def compose [f g] { {|x| do $g (do $f $x)} }; let h = (compose {|x| $x + 1} {|x| $x * 10}); do $h 1
+@@
+def counter [] { mut n = 0; for i in 1..3 { $n += 1 }; $n }; counter
+@@
+def sum-to [n] { 1..$n | math sum }; sum-to 100
+@@
+def evens [n] { 1..$n | where $it mod 2 == 0 }; evens 10 | to nuon
+@@
+def apply-twice [f x] { do $f (do $f $x) }; apply-twice {|v| $v * 3} 2
+@@
+def tag [x] { $"<($x)>" }; ["a" "b"] | each {|s| tag $s} | str join
+@@
+def kw [--n: int = 3, --s: string = "z"] { $"($n)($s)" }; kw --s q
+@@
+def kw [--n: int = 3] { $n }; kw --n 9
+@@
+def sw [--a, --b] { [$a $b] | to nuon }; sw --b
+@@
+def pos [x: int, y?: int] { if $y == null { $x } else { $x + $y } }; [(pos 1) (pos 1 2)] | to nuon
+@@
+def r [...a] { $a | to nuon }; r
+@@
+def r [...a] { $a | to nuon }; r 1 [2 3]
+@@
+def i [] { $in | length }; [1 2 3] | i
+@@
+def tt [] { "x" }; tt | str length
+@@
+def dd [x] { $x | describe }; dd 1.5
+@@
+let l = [1 2 3]; def f [x] { $x | length }; f $l
+@@
+const big = 100; def f [] { $big + 1 }; f
+@@
+mut acc = []; for i in 1..3 { $acc = ($acc | append ($i * $i)) }; $acc | to nuon
+@@
+mut m = {}; $m = ($m | insert a 1); $m = ($m | insert b 2); $m | to nuon
+@@
+mut i = 10; while $i > 0 { $i -= 3 }; $i
+@@
+mut x = 0; loop { $x += 1; if $x == 3 { break } }; $x
+@@
+for i in 1..2 { for j in [a b] { print $"($i)($j)" } }
+@@
+let r = (1..3 | each {|i| $i * 2}); $r | length
+@@
+let a = if true { 1 } else { 2 }; $a + 1
+@@
+let a = match 2 { 1 => "x", 2 => "y", _ => "z" }; $a
+@@
+let a = (try { 1 / 0 } catch { 0 }); $a
+@@
+[1 2 3] | each {|x| match $x { 1 => "one", 2 => "two", _ => "many" }} | to nuon
+@@
+match {a: 1} { {a: $v} => $v }
+@@
+match "x" { "y" => 1, _ => { 2 } }
+@@
+match 1 { 1 if false => "a", 1 => "b" }
+@@
+match 5 { $n if $n > 3 => { "gt" } _ => { "le" } }
+@@
+if (1 == 1) and (2 == 2) { "both" }
+@@
+if not false { "not" }
+@@
+if "a" == "a" and 1 < 2 { "ok" } else { "no" }
+@@
+if 1 == 2 or 3 == 3 { "or" }
+@@
+[1 2 3] | where $it > 1 and $it < 3 | to nuon
+@@
+[[a b]; [1 2] [3 4]] | where a > 1 and b < 5 | to nuon
+@@
+[[a b]; [1 2] [3 4]] | where {|r| $r.a == 1 or $r.b == 4} | length
+@@
+[[a b]; [1 2]] | where a == 9 | is-empty
+@@
+[1 2 3] | each {|x| $x > 1} | to nuon
+@@
+[true false] | each {|b| not $b} | to nuon
+@@
+[1 2 3] | math sum | $in * 2
+@@
+[1 2 3] | length | $in + 1
+@@
+(1..5 | math sum) + 1
+@@
+(1..5 | each {|x| $x} | length) * 2
+@@
+[(1..3 | math sum) (4..6 | math sum)] | to nuon
+@@
+{s: (1..3 | math sum)} | get s
+@@
+$"sum=(1..3 | math sum)"
+@@
+(ls | length) >= 0
+@@
+(date now) > (date now | $in)
+@@
+"5" | into int | $in * 2
+@@
+"5" + "6"
+@@
+5 | into string | $in + "x"
+@@
+[1 2 3] | str join "," | split row "," | length
+@@
+{a: 1} | to json -r | str length
+@@
+"abc" | split chars | reverse | str join
+@@
+"a b c" | split row " " | each {|w| $w | str upcase} | str join "-"
+@@
+"The quick brown fox" | split words | length
+@@
+"The quick brown fox" | split words | each {|w| $w | str length} | math max
+@@
+open --raw /dev/null | str length
+@@
+"line one\nline two" | lines | each {|l| $l | split words | length} | to nuon
+@@
+"k1=v1;k2=v2" | split row ";" | each {|p| $p | split row "=" | {k: $in.0, v: $in.1}} | to nuon
+#generators
+generate {|x| {out: $x, next: ($x + 1)}} 0 | first 3 | to nuon
+@@
+generate {|x| if $x < 3 { {out: $x, next: ($x + 1)} }} 0 | to nuon
+@@
+[1 2 3 4 5] | slice 1..3 | to nuon
+@@
+[1 2 3 4 5] | slice (-2).. | to nuon
+@@
+[1 2 3] | collect {|l| $l | length}
+@@
+[1 2 3 4 5] | every 2 | to nuon
+@@
+[1 1 2 2 1] | chunk-by {|x| $x} | to nuon
+@@
+def --env setx [] { $env.A = "set" }; setx; $env.A
+@@
+def noenv [] { $env.B = "set" }; noenv; $env.B?  | to nuon
+@@
+exit 3
+@@
+print "before exit"; exit 2
+@@
+[3 1 2] | sort | first
+@@
+[3.5 1 2] | sort | to nuon
+@@
+["b" "a"] | sort -r | to nuon
+@@
+date format
+@@
+str foo
+@@
+str upcase extra arg
+@@
+[1 2 3] | length extra
+@@
+ls | where size > 0 | length
+@@
+"a" | save f.txt; ls | get modified.0 | describe
+#numeric
+mut x = 0; [1] | each {|i| $x += $i }; $x
+@@
+mut x = 0; for i in [1 2] { $x += $i }; $x
+@@
+mut l = []; [1 2] | each {|i| $l = ($l | append $i) }; $l
+@@
+let x = 1; [1 2] | each {|i| $x + $i } | to nuon
+@@
+"a b" | split row " " | each {|w| $w | str length } | to nuon
+@@
+[1 2 3] | each {|x| $x | into string } | to nuon
+@@
+let t = [[a]; [1]]; $t | update a { |r| $r.a + 1 } | to nuon
+@@
+1..3 | each {|i| $i} | reduce {|it, acc| $acc * $it}
+@@
+[[a b]; [1 2]] | each {|r| $r | values } | to nuon
+@@
+{a: 1} | items {|k v| {$k: $v}} | to nuon
+@@
+let r = {a: 1, b: 2}; $r | columns | each {|c| $r | get $c} | to nuon
+@@
+[1 2 3] | each {|x| {n: $x}} | to nuon
+@@
+[1 2 3] | each {|x| {n: $x}} | get n | to nuon
+@@
+[[a]; [1]] | each {|r| $r.a} | first
+@@
+"abc" | str substring 0..1
+@@
+"abc" | str substring 5..
+@@
+[a b] | each {|x| $x ++ "!"} | to nuon
+@@
+let s = "x"; $s | str upcase | str length
+@@
+{a: 1} | merge {a: 2} | to nuon
+@@
+[1 2 3] | math sum | into float
+@@
+[1 2 3] | math avg | into int
+@@
+[1.5 2.5] | math sum
+@@
+2.5 | math round
+@@
+-2.5 | math round
+@@
+3.14159 | math round --precision 2
+@@
+10 | math sqrt
+@@
+-8 | math abs
+@@
+[1 2 3] | math product
+@@
+7.5 | math floor
+@@
+7.2 | math ceil
+@@
+1 / 3 | math round -p 3
+@@
+0.1 + 0.2 | into string
+@@
+1e-7 | into string
+@@
+100000000000000000000.0 | into string
+@@
+(1 / 3) | into string
+@@
+1.0 | into string
+@@
+255 | into string
+@@
+0xff
+@@
+-0xff
+@@
+1_0
+@@
+.5
+@@
+5.
+@@
+1e2 | describe
+@@
+"1,2,3" | split row "," | into int | math sum
+@@
+"1 2 3" | split words | into int | math max
+@@
+[1 2 3] | each {|x| $x * 1.5 } | math sum
+@@
+[1kb 1mb] | math sum
+@@
+[1sec 2sec] | math avg
+@@
+1sec + 500ms
+@@
+(1sec + 500ms) * 2
+@@
+2sec / 4
+@@
+1kb < 1mb
+@@
+1min == 60sec
+@@
+(60sec | into int) / 1000000000
+@@
+5 > 3 and "a" == "a"
+@@
+5 == "5"
+@@
+null == 0
+@@
+[] == []
+@@
+{} == {}
+@@
+1 != 2
+@@
+"a" != "a"
+@@
+true and null
+@@
+1 < 1.5
+@@
+2 >= 2
+@@
+"abc" > "abd"
+@@
+[1 2] < [1 3]
+@@
+(date now) - (date now) | describe
+#programs
+def process [items: list<int>] {
+    $items | each {|i| $i * 2} | where {|i| $i > 4} | math sum
+}
+process [1 2 3 4]
+@@
+let people = [
+    {name: "Alice", age: 30, tags: [a b]}
+    {name: "Bob", age: 25, tags: [c]}
+    {name: "Cy", age: 35, tags: []}
+]
+$people | where age > 26 | get name | str join ", "
+@@
+let people = [[name age]; [Alice 30] [Bob 25] [Cy 35]]
+$people | each {|p| $"($p.name) is ($p.age)"} | to text
+@@
+let people = [[name age]; [Alice 30] [Bob 25] [Cy 35]]
+let avg = ($people | get age | math avg)
+$"average: ($avg)"
+@@
+let words = "the quick brown fox jumps over the lazy dog" | split row " "
+$words | group-by {|w| $w | str length} | transpose len ws | each {|r| {len: $r.len, n: ($r.ws | length)}} | to json -r
+@@
+let text = "a b a c b a"
+$text | split row " " | uniq -c | sort-by count -r | first | get value
+@@
+def fizz [n: int] {
+    1..$n | each {|i|
+        if $i mod 15 == 0 { "FizzBuzz" } else if $i mod 3 == 0 { "Fizz" } else if $i mod 5 == 0 { "Buzz" } else { $i | into string }
+    }
+}
+fizz 15 | str join " "
+@@
+def collatz [n: int] {
+    mut x = $n
+    mut steps = 0
+    while $x != 1 {
+        if $x mod 2 == 0 { $x = $x // 2 } else { $x = 3 * $x + 1 }
+        $steps += 1
+    }
+    $steps
+}
+collatz 27
+@@
+def is-prime [n: int] {
+    if $n < 2 { return false }
+    for d in 2..($n - 1) {
+        if $d * $d > $n { break }
+        if $n mod $d == 0 { return false }
+    }
+    true
+}
+1..30 | where {|n| is-prime $n} | to nuon
+@@
+let matrix = [[1 2 3] [4 5 6]]
+$matrix | each {|row| $row | math sum} | to nuon
+@@
+let m = [[1 2] [3 4]]
+0..1 | each {|i| 0..1 | each {|j| ($m | get $j | get $i)}} | to nuon
+@@
+let config = {db: {host: "localhost", port: 5432}, debug: true}
+$config | get db.port
+@@
+let config = {db: {host: "localhost", port: 5432}, debug: true}
+$config | update db.port 5433 | get db | to nuon
+@@
+let log = ["INFO a" "ERROR b" "INFO c" "ERROR d"]
+$log | where {|l| $l starts-with "ERROR"} | length
+@@
+let log = ["INFO a" "ERROR b" "INFO c" "ERROR d"]
+$log | parse "{level} {msg}" | group-by level | transpose k v | each {|r| {k: $r.k, n: ($r.v | length)}} | to nuon
+@@
+let csv = "name,score\nann,90\nbob,85\ncy,70"
+$csv | from csv | where score > 80 | get name | to nuon
+@@
+let csv = "name,score\nann,90\nbob,85\ncy,70"
+$csv | from csv | sort-by score | first | get name
+@@
+let csv = "name,score\nann,90\nbob,85\ncy,70"
+$csv | from csv | update score {|r| $r.score + 5} | to csv
+@@
+let json = '{"users": [{"id": 1, "n": "a"}, {"id": 2, "n": "b"}]}'
+$json | from json | get users | each {|u| $u.n} | to nuon
+@@
+let json = '{"users": [{"id": 1, "n": "a"}, {"id": 2, "n": "b"}]}'
+$json | from json | get users.id | math sum
+@@
+def retry [n: int, f: closure] {
+    mut i = 0
+    loop {
+        try { return (do $f $i) } catch { $i += 1; if $i >= $n { error make {msg: "gave up"} } }
+    }
+}
+retry 3 {|i| if $i < 2 { error make {msg: "fail"} } else { $"ok at ($i)" }}
+@@
+def safe-div [a: int, b: int] {
+    try { $a / $b } catch { "div error" }
+}
+[(safe-div 6 3) (safe-div 1 0)] | to nuon
+@@
+let r = (try { error make {msg: "oops"} } catch {|e| $e.msg})
+$r | str upcase
+@@
+let items = [3 1 2]
+let sorted = ($items | sort)
+$"($items) -> ($sorted)"
+@@
+let a = [1 2 3]
+let b = [4 5 6]
+$a | zip $b | each {|p| $p.0 * $p.1} | math sum
+@@
+let acc = (1..5 | reduce -f [] {|it, a| $a | append ($it * $it)})
+$acc | to nuon
+@@
+let s = "Hello, World"
+[($s | str length) ($s | str upcase) ($s | str replace "World" "nu")] | to nuon
+@@
+let s = "2024-01-15"
+let parts = ($s | split row "-" | each {|p| $p | into int})
+$parts | to nuon
+@@
+let s = "  padded  "
+$"[($s | str trim)]"
+@@
+let t = [[k v]; [a 1] [b 2] [c 3]]
+$t | where v > 1 | each {|r| $r.k} | str join
+@@
+let t = [[k v]; [a 1] [b 2] [c 3]]
+$t | reduce -f 0 {|r, acc| $acc + $r.v}
+@@
+let t = [[k v]; [a 1] [b 2] [c 3]]
+$t | transpose -r | to nuon
+@@
+let r = {a: 1, b: 2}
+$r | items {|k, v| $v * 2} | math sum
+@@
+for i in 1..3 { for j in 1..3 { if $i == $j { continue }; if $i + $j == 5 { break }; print $"($i)-($j)" } }
+@@
+let x = 15
+match $x {
+    $n if $n < 10 => "small"
+    $n if $n < 20 => "medium"
+    _ => "large"
+}
+@@
+let xs = [1 "a" 2.5 true null [1] {a: 1}]
+$xs | each {|x| $x | describe} | to nuon
+@@
+let xs = [1 "a" 2.5 true null [1] {a: 1}]
+$xs | each {|x| match ($x | describe) { "int" => "I", "string" => "S", _ => "?" }} | str join
+@@
+$env.MYVAR = "v1"
+def show [] { $env.MYVAR }
+show
+@@
+def with-var [] { with-env {MYVAR: "scoped"} { $env.MYVAR } }
+[(with-var) ($env.MYVAR? | default "unset")] | to nuon
+@@
+mkdir data; cd data
+"1\n2\n3\n" | save nums.txt
+open nums.txt | lines | into int | math sum
+@@
+"a,b\n1,2" | save t.csv
+open t.csv | get b | first
+@@
+let f = "out.json"
+{x: [1 2 3]} | save $f
+open $f | get x | math sum
+@@
+let d = (mktemp -d)
+"hi" | save ($d | path join "f.txt")
+ls $d | length
+#edge
+[1 2 3] | each {|x| [$x] } | flatten | to nuon
+@@
+[[1 2] [3]] | each {|l| $l | length} | to nuon
+@@
+1..3 | each {|x| 1..$x} | to nuon
+@@
+1..3 | each {|x| $x} | each {|y| $y + 1} | each {|z| $z * 2} | to nuon
+@@
+{a: 1, b: 2} | to nuon | str length
+@@
+[{a: 1} {a: 2}] | get a | math sum
+@@
+[{a: 1} {a: 2}] | each {|r| $r | merge {c: 3}} | to nuon
+@@
+let f = {|x| $x * 2}; 1..3 | each $f | to nuon
+@@
+[3 1 2] | sort-by {|x| $x} | to nuon
+@@
+[[a b]; [2 x] [1 y]] | sort-by a | to nuon
+@@
+[[a b]; [1 y] [1 x]] | sort-by a b | to nuon
+@@
+["10" "9" "100"] | sort | to nuon
+@@
+[10 9 100] | sort | to nuon
+@@
+["b" "a"] | each {|s| $s | str upcase} | sort | to nuon
+@@
+[1 2 3 4 5 6] | window 3 | length
+@@
+[1 2 3] | each {|x| $x * 2} | reverse | to nuon
+@@
+let a = [1 2 3]; $a | skip 1 | to nuon
+@@
+let a = [1 2 3]; ($a | first) + ($a | last)
+@@
+[1 2 3] | get 0 | $in + 1
+@@
+$"(['a' 'b'] | length)"
+@@
+echo (1 + 2)
+@@
+echo [1 2] | length
+@@
+echo {a: 1} | get a
+@@
+(echo hi) | str upcase
+@@
+echo hi | each {|x| $x ++ "!"}
+@@
+"a" | each {|x| $x ++ "!"}
+@@
+null | each {|x| 1} | to nuon
+@@
+[null null] | each {|x| 1} | to nuon
+@@
+[] | each {|x| 1} | to nuon
+@@
+[] | reduce {|it, acc| $acc + $it}
+@@
+[] | math max
+@@
+[] | length
+@@
+[] | first
+@@
+[] | last
+@@
+[1] | skip 1 | is-empty
+@@
+"" | split row "," | to nuon
+@@
+"abc" | split row "" | to nuon
+@@
+"a,b" | split row "," | last
+@@
+"" | lines | to nuon
+@@
+"\n" | lines | to nuon
+@@
+"a\r\nb" | lines | to nuon
+@@
+"abc" | str substring 1..1
+@@
+"abc" | str substring 2..0
+@@
+"abc" | str replace "" "x"
+@@
+"aaa" | str replace -a "a" "aa"
+@@
+"a.b" | str replace "." "-"
+@@
+"a.b" | str replace -r "." "-"
+@@
+"x" | str join "," 
+@@
+5 | str join ","
+@@
+[1 2] | str join ","
+@@
+[1.5 2] | str join " "
+@@
+[true null] | str join "|"
+@@
+[{a: 1}] | str join
+@@
+let n = 5; $"($n)%"
+@@
+let p = {x: 1}; $"($p.x)"
+@@
+let p = {x: 1}; $"($p)"
+@@
+$"(1 + 1 == 2)"
+@@
+$"((1 + 1) == 2)"
+@@
+let s = 3; $"($s * 2)($s)"
+@@
+$"a(
+  1 + 1
+)b"
+@@
+"\u{1F600}" | str length
+@@
+"é" | into binary | length
+@@
+"abc" | into binary | to nuon
+@@
+0x[41 42] | decode utf8
+@@
+"AB" | encode utf8 | to nuon
+@@
+1 | into bool
+@@
+0 | into bool
+@@
+"true" | into bool
+@@
+"yes" | into bool
+@@
+3.9 | into int
+@@
+-3.9 | into int
+@@
+"  5 " | into int
+@@
+"5.0" | into int
+@@
+"1e3" | into float
+@@
+1sec | into int
+@@
+5 | into duration | to nuon
+@@
+"3min" | into duration | to nuon
+@@
+1024 | into filesize | to nuon
+@@
+"1kb" | into filesize | to nuon
+@@
+[] | math min
+@@
+[] | math avg
+@@
+[] | columns | to nuon
+@@
+{} | columns | to nuon
+@@
+[] | select a | to nuon
+@@
+[] | transpose | to nuon
+@@
+"" | split row "" | to nuon
+@@
+"a" | str replace "" "x"
+@@
+"abc" | str replace -a "" "x"
+@@
+[1 2 3] | str join
+@@
+"" | split chars | to nuon
+#tags
+try { exit 3 } catch { "caught" }
+@@
+for i in 1..3 { if $i == 2 { exit 4 }; print $i }
+@@
+try { ^sh -c "exit 3" } catch {|e| $e.exit_code? | default "none" | to nuon}
+@@
+try { ^sh -c "exit 3" } catch {|e| $e | columns | to nuon}
+@@
+try { error make {msg: "m"} } catch {|e| $e | columns | to nuon}
+@@
+try { 1 / 0 } catch {|e| $e | columns | to nuon}
+@@
+def f [n: int] { if $n == 0 { 0 } else { 1 + (f ($n - 1)) } }; f 40
+@@
+def f [n: int] { if $n == 0 { 0 } else { 1 + (f ($n - 1)) } }; f 100
+@@
+def f [n: int] { if $n == 0 { 0 } else { 1 + (f ($n - 1)) } }; try { f 100 } catch {|e| $e.msg }
+@@
+try { try { exit 6 } catch { "inner" } } catch { "outer" }
+@@
+[1 2 3] | each {|x| if $x == 2 { exit 7 }; $x }
+@@
+with-env {A: "1"} { exit 8 }
+@@
+def e [] { exit 9 }; e
+@@
+mut i = 0; loop { $i += 1; try { if $i == 3 { break } } catch { "x" } }; $i
+@@
+mut i = 0; loop { $i += 1; try { if $i < 3 { continue } } catch { "x" }; break }; $i
+@@
+def f [] { try { return 5 } catch { 6 }; 7 }; f
+@@
+def f [] { for i in 1..5 { try { if $i == 3 { return $i } } catch { 0 } }; 99 }; f
+#to-text
+1..3 | to text
+@@
+1..200000 | to text | ^head -n 2 | lines | length
+@@
+1..3 | to text | lines | to nuon
+#dynamic
+let cmd = "echo"; ^$cmd hi
+@@
+let c = "sh"; ^$c -c "echo dyn"
+@@
+[1 2 3] | reject 0 | to nuon
+@@
+[1 2 3] | reject 0 2 | to nuon
+
+#more-g
+[1] | each --flatten { [2 3] } | to json -r
+@@
+[1 2] | each -f { [[1 2] [3]] } | to json -r
+@@
+[1 null 2] | each -f -k {|x| $x} | to json -r
+@@
+[1] | each -f { [null 2 null] } | to json -r
+@@
+[1] | each -f { [] } | to json -r
+@@
+[1] | each -f { 2..4 } | to json -r
+@@
+[1] | each -f { 2.. } | first 3 | to json -r
+@@
+[1] | each -f { echo 2 3 | each { $in } } | to json -r
+@@
+[1] | each -f { {a: 1} } | to json -r
+@@
+[1] | each -f { ^printf 'a\nb\n' } | to json -r
+@@
+[1] | each -f { ^printf '\377' } | to nuon
+@@
+[1] | each -f { ^printf '' } | to json -r
+@@
+[1 2] | reduce {|it| $in + $it}
+@@
+[1 2] | reduce -f 10 {|it| $in + $it}
+@@
+[1 2] | reduce -f 10 {|it acc| [$in $it $acc] } | to json -r
+@@
+[{a: 1} {b: 2}] | reduce {|it| merge $it} | to json -r
+@@
+[] | reduce -f 10 {|it| $in + $it}
+@@
+(1 +
+ 2)
+@@
+(1
+ + 2)
+@@
+(true
+ and false)
+@@
+([1]
+ ++ [2]) | to json -r
+@@
+def f [x: int] { $x + 1 }; (f
+ 2)
+@@
+(echo
+ 1
+ 2) | to json -r
+@@
+(1 + # comment
+ 2)
+@@
+(1;
+ 2)
+@@
+[1] | each { (
+ $in +
+ 2
+) } | to json -r
+@@
+(1
+ 2)
+@@
+[[a 1]] | into record | to json -r
+@@
+[a b] | zip [1 2] | into record | to json -r
+@@
+[[a 1] [a 2] [b null]] | into record | to json -r
+@@
+[[true 1] [1.0 2] [1e-8 3]] | into record | to json -r
+@@
+[[2020-01-01 1] [0x[6162] 2]] | into record | to json -r
+@@
+[null [a 1] null] | into record | to json -r
+@@
+[null {a: 1}] | into record | to json -r
+@@
+[[a]] | into record | to json -r
+@@
+[[a 1 2]] | into record | to json -r
+@@
+[[a 1] {b: 2}] | into record | to json -r
+@@
+[{a: 1} [b 2]] | into record | to json -r
+@@
+[[null 1]] | into record | to json -r
+@@
+[[[a b] 1]] | into record | to json -r
+@@
+'"\uD83D\uDE00"' | from yaml | to json -r
+@@
+'["\uD83D\uDE00", "\uD800\uDC00", "\uDBFF\uDFFF"]' | from yaml | to json -r
+@@
+'x: "\uD83D\uDE00"' | from yaml | to json -r
+@@
+'"start
+  \uD83D\uDE00 end"' | from yaml | to json -r
+@@
+'"\U0001F600"' | from yaml | to json -r
+@@
+'"\uD800"' | from yaml | to json -r
+@@
+'"\uDC00"' | from yaml | to json -r
+@@
+'["\uDE00\uD83D"]' | from yaml | to json -r
+@@
+'"\uD800\u0041"' | from yaml | to json -r
+@@
+'"\U0000D800"' | from yaml | to json -r
+@@
+'"\uD83D\U0000DE00"' | from yaml | to json -r
+@@
+'"start
+  \uD800 end"' | from yaml | to json -r
+@@
+[1] | each -f -k { [null 2 null] } | to json -r
+@@
+1 | each -f { [null 2 null] } | to json -r
+@@
+1 | each -f -k { [null 2 null] } | to json -r
+@@
+1 | each -f { [[1 2] [3]] } | to json -r
+@@
+[1] | each -f -k { null } | to json -r
+@@
+[[0x[ff] 1]] | into record | to json -r
+@@
+[1] | each -f { [] | str join } | to json -r
+@@
+[1] | each -f -k { [''] | str join } | to json -r
+@@
+[1] | each -f { '' | to text } | to json -r

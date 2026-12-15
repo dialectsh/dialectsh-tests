@@ -1,0 +1,18 @@
+--- a/testdir/T.main
++++ b/testdir/T.main
+@@ -21,9 +21,14 @@
+ echo '3' >foo2
+ diff foo1 foo2 || echo 'bad: awk -F ::'
+ 
++# Appubox: -F t is the letter t (gawk, mawk, BusyBox awk); the tab is -F '\t'
+ echo 'a	b	c' >foo
+ $awk -F t '{print NF}' foo >foo1
+-echo '3' >foo2
++echo '1' >foo2
++diff foo1 foo2 || echo 'bad: awk -F t (the letter)'
++echo 'atb	c' >foo
++$awk -F '\t' '{print NF}' foo >foo1
++echo '2' >foo2
+ diff foo1 foo2 || echo 'bad: awk -F (tab)'
+ 
+ echo 'atabbtabc' >foo

@@ -1,0 +1,357 @@
+{
+  "COPYING": {
+    "sha256": "30e556b3959e3985d66efefec5eaac51d4995053caa1d3cffe6eb916f146f229",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_acl_pax_nfs4.tar.uu": {
+    "sha256": "ddc282cbf90b84e4faacf6bbb4e20c66761b7bc011749019a1cf8a057d2e7ce3",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_acl_pax_posix1e.tar.uu": {
+    "sha256": "a2bf926d912ce7662ea1cd519483de1067c8229c4e6c7fe7221885ecb04bb1e8",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_gtar_1.tar.uu": {
+    "sha256": "a3d61b09f2aa34315806d2fe6aeeb94fffc503681f61161e88fefe4124acf79b",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_gtar_2.tar.uu": {
+    "sha256": "6e83688acdd7acfabc9f01fc5cfd9011df50c0815cb7956626611e076eb5eed7",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lz4_1.tar.lz4.uu": {
+    "sha256": "d07fe9d4111bb2cb3b9119fd354d2fc25b709ef27f789072b908fe0e3cdd1150",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lz4_2.tar.lz4.uu": {
+    "sha256": "517e6b58cdec2effb28a62f9df8124ea3cc2f35a4ca91db94fabedbfd9f780e9",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lz4_3.tar.lz4.uu": {
+    "sha256": "d352a60a6f60c7005f151a9aa4625ac83cdd5d93c8b55e16ffe69cfda928aa85",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lz4_B4.tar.lz4.uu": {
+    "sha256": "59c2f5e063078869da92f789d97b4ea889f8f16c10026557598adeb1a9368c53",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lz4_B4BD.tar.lz4.uu": {
+    "sha256": "dd36dd4895f07511371c32760c1c5e0bc2e5497ae80230e0a137f1d83d8c2cc3",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lz4_B4BDBX.tar.lz4.uu": {
+    "sha256": "9c094bc3bcd091bddf1eeacde0565ebe019c4b67d022a89c298c8be7652aa980",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lz4_B5.tar.lz4.uu": {
+    "sha256": "3efe64b1f2f200fd5f0c634d51e9891508210b015a5d10f1edb499e190320c62",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lz4_B5BD.tar.lz4.uu": {
+    "sha256": "fc9d87b6f6df215a02cd31c4060b440afb314bc20e4776a21fd3ce71af44ed31",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lz4_B6.tar.lz4.uu": {
+    "sha256": "3aff4788b7f628f5c3aa69a262f267ec4c9b733c2404f4481e17f58c75425257",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lz4_B6BD.tar.lz4.uu": {
+    "sha256": "f6b7be9af37d31bfbcae8be83483cd32424ad2d6b9578fadc9421ab6321a2768",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lz4_B7.tar.lz4.uu": {
+    "sha256": "c038d834766b501351108edc292c725c8872975e659156955d21516bff8aabb0",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lz4_B7BD.tar.lz4.uu": {
+    "sha256": "57a49e243e2b7d6fd6e4b80e535b9a9538f06057102fddfbf65a1e594f2466c2",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lzop_1.tar.lzo.uu": {
+    "sha256": "abea9dcc7873d7cf076ab16692dfbb84ae465b190b73ec9969dd440cf590bd11",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lzop_2.tar.lzo.uu": {
+    "sha256": "51200c52f0d65a46836761e05d58369c7bcc08d74f8e4e667fa863dddda8abca",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_lzop_3.tar.lzo.uu": {
+    "sha256": "2443c90a1782eb34aa1ad079c2a493bd924f239e63b318a5b5d882b086842173",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_mac-1.tar.Z.uu": {
+    "sha256": "712848e11cc5731cc63ecde917ec046171f634059f2aecac0eb28446557138a3",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_mac-2.tar.Z.uu": {
+    "sha256": "63d8c2275d2566211a26aafb6dfa68f8f9b2d5c933b5a8f2387bd264156670e2",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_perl_archive_tar.tar.uu": {
+    "sha256": "b375d80f6524afd012347a56d284104ac9928c8863573f5c5be86fa71aad2e45",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_plexus_archiver_tar.tar.uu": {
+    "sha256": "748c3a01797463724fef689d28fcad3ac44cfdac6ff1a42b420945adddd3dd94",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_solaris_pax_sparse_1.pax.Z.uu": {
+    "sha256": "fb2b2032aa14876befc91527807f91740a1548b2ea9869d685a814d8042f2126",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_solaris_pax_sparse_2.pax.Z.uu": {
+    "sha256": "d53e89dab36a5551285d9f8bc2d93d47bbc8b0609502abfe6afed82c70a852b8",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_solaris_tar_acl.tar.uu": {
+    "sha256": "73aa4562db67f2a3969a1e962ba432e6e0cd4efcb18b6664cd7bb0ac2f134645",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_star_acl_nfs4.tar.uu": {
+    "sha256": "ae4083190cb0257004dfabc7341078e5713df26dd81b59b4f5aee420a5eef9e9",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_star_acl_posix1e.tar.uu": {
+    "sha256": "2672b1c14c18e2150cd42f8e7ea9d2203ceb278ddc1932ba9f6124681e0286e4",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_tar_directory_1.tar.uu": {
+    "sha256": "587ebb6b07c92dc35778d75a4023ae34b862e16662b40ac0f1c5eeb65170fc0d",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_tar_hardlink_1.tar.uu": {
+    "sha256": "d61710df2616bc7ed2a0119e63f5bf6fdd770aa51d6c29a8cc3c9215526bd552",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_uudecode_large.tar.Z.uu": {
+    "sha256": "ceb32a4307812861170c75598aaea267ab93ee415910e452c6578a25ccd8e289",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_zstd_1.tar.zst.uu": {
+    "sha256": "031a660b131fe1b7a3c0b3acf563d40530bf6a3261cbf81e69eb6f9aa40fe97a",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_compat_zstd_2.tar.zst.uu": {
+    "sha256": "6f09b264744532e95e7ffb45879735f82eeb584eecc68add2aa573166250db35",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_pax_filename_encoding.tar.uu": {
+    "sha256": "436ff6acc41f0fab5dde15da7ba42879e46a0f702cfdb6809c374410d21f21d7",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_pax_xattr_header_all.tar.uu": {
+    "sha256": "d6df13ba3dc7c41620bd9a1a212a76a0f20da649c3729de3b5d801053d17fc7d",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_pax_xattr_header_libarchive.tar.uu": {
+    "sha256": "c53611509a63d6edff2e67999a475335b2457f138d21c5f4eef194089cb2f25c",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_pax_xattr_header_schily.tar.uu": {
+    "sha256": "f1a19be209387c375c4ffad88eaf9eecb24cc1b87540717da1b1c4caab3e85b9",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_filter_grzip.tar.grz.uu": {
+    "sha256": "15ef84f7d8e222fb8747c6c30b04347dc555bb0c5253b0c4abea88b0301d50d7",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_filter_lrzip.tar.lrz.uu": {
+    "sha256": "cd8b667b6ad01ba5dc52ec2f825a34021dda65b2d5a82842a22acfe15070ebee",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_filter_lzop.tar.lzo.uu": {
+    "sha256": "07e8e5ea8f63b3cf132cb96dae85c57c5fd158e47bccdca5b189d034f55447df",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_filter_lzop_multiple_parts.tar.lzo.uu": {
+    "sha256": "3ae2d74e793b3f1f3eb73c7629a9d94b71920848ce8ea4c6bcf0498406d3dd58",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_gtar_filename_cp866.tar.Z.uu": {
+    "sha256": "d65800236b23f52eda9bbebae0cb1505a052fdbfb181165df6d448356165de0e",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_gtar_filename_eucjp.tar.Z.uu": {
+    "sha256": "71a62fd6da5bcd91831e97e2809cad181efd9424674fd50d92f14cf2c8cb083e",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_gtar_filename_koi8r.tar.Z.uu": {
+    "sha256": "3b0af0a841cc5b0af36023c77908e15ddcfd426713f2c681023380d602fab3a9",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_gtar_redundant_L.tar.Z.uu": {
+    "sha256": "8834398774083b2cbf259a2917bae193a9039d936e342320b23646138d84be24",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_gtar_sparse_1_13.tar.uu": {
+    "sha256": "0885726893e750b624cf48eb7a3d1cfd30a5abf8156b8d5bbc18a6361fa2016a",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_gtar_sparse_1_17.tar.uu": {
+    "sha256": "efe45f8b1557d74216d80126fafee2e87497f82acd79f435c46ac72b27303baf",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_gtar_sparse_1_17_posix00.tar.uu": {
+    "sha256": "e2933682cd1d9dc35b39a8e70d52f799c5b1509dc22f18954a7684748ba50b83",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_gtar_sparse_1_17_posix01.tar.uu": {
+    "sha256": "36361e96fb12e10ecae6275db576f4e7912b5698444d065259d14485b43bc389",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_gtar_sparse_1_17_posix10.tar.uu": {
+    "sha256": "985d7dc00cfb4e0986dd6ce5d74e2bfc200b46a7a5b42ce8717cc96988e40879",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_gtar_sparse_1_17_posix10_modified.tar.uu": {
+    "sha256": "bd0a031c97deeb6536d04acc0adfd2899241f04ece6a04c866ba1fbd963e35d3",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_gtar_sparse_length.tar.Z.uu": {
+    "sha256": "b814e4e1502b294a9967df3f9408ffe0b8856b3c05bb66bbd89df3028dba742c",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_gtar_sparse_skip_entry.tar.Z.uu": {
+    "sha256": "d89e27ab27cdb1e80ebd74d2c0ad6feaccb6f6c04b1e726d186d36b6a56cbc8f",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_tar_concatenated.tar.uu": {
+    "sha256": "93ae83c7a901f79a937bb6510b248e8fe9b6a083f666abb10c4058622001479d",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_tar_empty_filename.tar.uu": {
+    "sha256": "e4207f12fac3a193d16d054b16199814332bf91116f7e53fd30f7993c4af074d",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_tar_empty_pax.tar.Z.uu": {
+    "sha256": "c3236bf57bafc12fb47456575523bd83567032167ebf0e2cdadd86658b6cbc29",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_tar_empty_with_gnulabel.tar.uu": {
+    "sha256": "9a15b171f06cde56c8289d931e7864dd8e818a84e3f07aed7399f69a27faad10",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_tar_filename_koi8r.tar.Z.uu": {
+    "sha256": "b1c93320bebbd00c1be3a69ba288c3d6160abaa616acbb7dd2ea0d81510daf81",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_tar_invalid_pax_size.tar.uu": {
+    "sha256": "de910f749d06172b1f50312d77a7a65916204e963b46a04d3f892322489a700b",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_tar_mac_metadata_1.tar.uu": {
+    "sha256": "848410660fb82c21e8a9e3aae73a865291e0a3be39c7668f0f007dcdb07ac012",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_tar_pax_g_large.tar.uu": {
+    "sha256": "dab5222d889b3034dc679ddb503b4d7ff883a2bdf71ccce0a9fb4c83ac0fce56",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_tar_pax_large_attr.tar.Z.uu": {
+    "sha256": "1af7d6d25355d18f38d7a4097c2fd67e1fd9f8cf5277b93c4bbaff03520665ec",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_tar_pax_negative_time.tar.uu": {
+    "sha256": "06207efeae68053126c68e40ab80d2fdeb7040e2e778a3256d775f4d49aac64c",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_ustar_filename_cp866.tar.Z.uu": {
+    "sha256": "d9afa2171edd61ef09e934cce8ae31571258469f04166ef91b386ba7d2b1bebc",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_ustar_filename_eucjp.tar.Z.uu": {
+    "sha256": "ddb7f3e2eb43a5dfcc4b1c4761b7cffc85286985311dda7f975211e2e1617a45",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_format_ustar_filename_koi8r.tar.Z.uu": {
+    "sha256": "796a1b1503e6f38e0399798f21ccae157010e39ad26f4b88be2f7a12a91c8ebd",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_pax_empty_val_no_nl.tar.uu": {
+    "sha256": "0b3ac1880e1d194bd91d9dae9b7e988e98bed1e846c0a567e7dcb7efce8a85b7",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_pax_xattr_rht_security_selinux.tar.uu": {
+    "sha256": "63f6158a66558082ffc8fb5215ef3e720814f4abcaaede86a8a909c7ec94c233",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_read_pax_xattr_schily.tar.uu": {
+    "sha256": "4171d724ee8b784779d80ae1210fdf56c4b63152436498511905e7bef3100037",
+    "target": "",
+    "type": "file"
+  },
+  "libarchive/test/test_write_disk_mac_metadata.tar.gz.uu": {
+    "sha256": "ff2f03c7e9b31034933acb4f8098a1e1baf4ebe8ee358de2bf11e8c8196e753e",
+    "target": "",
+    "type": "file"
+  }
+}

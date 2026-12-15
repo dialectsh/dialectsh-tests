@@ -1,0 +1,112 @@
+{
+  ".gitignore": {
+    "sha256": "1ceabb17d0f349351a5bf76c921f13ed824f35b1bd5ea2c5d84c2b3b060f1406",
+    "target": "",
+    "type": "file"
+  },
+  "ChangeLog": {
+    "sha256": "a44e3d26113275a5cf20deb0af50ae1f3f96eb3be8665350855daf7ccc52c4f1",
+    "target": "",
+    "type": "file"
+  },
+  "FIXES": {
+    "sha256": "8c53a4b709b9960fdff22f3bf7468de654ab89f13b02c728b6dca186711b92f1",
+    "target": "",
+    "type": "file"
+  },
+  "FIXES.1e": {
+    "sha256": "84a3b4d8d54b95d9fdb762c7873aef61615d80ec6d59f1683d6c92c704506a25",
+    "target": "",
+    "type": "file"
+  },
+  "LICENSE": {
+    "sha256": "200230e6fbeee50b17faec485fe3018dac0d224e02ef5eda6ed65e4c809d933b",
+    "target": "",
+    "type": "file"
+  },
+  "README.md": {
+    "sha256": "bf0e69c47a31777a5b0ed1aa2fa7558d187a12e54098953ae94652381736ba09",
+    "target": "",
+    "type": "file"
+  },
+  "REGRESS": {
+    "sha256": "428963c8f538d4449daac5b8c75b39dba5be459722220bb130d4f20ff5050d44",
+    "target": "",
+    "type": "file"
+  },
+  "TODO": {
+    "sha256": "292138050e0a363ed02d418cdc28c0616049ef3b99acd4d8ce25685c9d670eae",
+    "target": "",
+    "type": "file"
+  },
+  "awk.1": {
+    "sha256": "6e46fe509b643dfb108443d620995e73587c2f8e3d5cac8d3e66a9c07a23c940",
+    "target": "",
+    "type": "file"
+  },
+  "awk.h": {
+    "sha256": "8288ee101e728472df0621b78b5031c9d1da501a57a4108fb07782c07907ad67",
+    "target": "",
+    "type": "file"
+  },
+  "awkgram.y": {
+    "sha256": "452c57bb2c797ab4acb6972048e883db47e9c52268dc17c984374823ed73e079",
+    "target": "",
+    "type": "file"
+  },
+  "b.c": {
+    "sha256": "a44e12ce7cd0f3df3c54009e97d0d1a0110e4b6439d38bf18ac2cc0a66eda56d",
+    "target": "",
+    "type": "file"
+  },
+  "lex.c": {
+    "sha256": "a647150d9c65ce5ca8b797702717f3c72b783a581b0e7cd7539c3b6c54049186",
+    "target": "",
+    "type": "file"
+  },
+  "lib.c": {
+    "sha256": "125706adf1b7f11db8ac814ce08fda01e58d155c0e2324e610db997eff24a5dc",
+    "target": "",
+    "type": "file"
+  },
+  "main.c": {
+    "sha256": "40f3bc8e6916c3af5b48750c1ada44c4a97b55df2fd9d37571dd0cd404aad008",
+    "target": "",
+    "type": "file"
+  },
+  "makefile": {
+    "sha256": "042851daf615c4a2a0ec5d07c1a543d354f58910a5d46ff92b1441a3e0144402",
+    "target": "",
+    "type": "file"
+  },
+  "maketab.c": {
+    "sha256": "f74dada43c14a559ade42374438fc4512f831d23266c4da01ac2a78fc18748e9",
+    "target": "",
+    "type": "file"
+  },
+  "math.c": {
+    "sha256": "0b99f8542388ccfce2def8c915a56e4388638df78dfe6e60bf2fa003a87923d8",
+    "target": "",
+    "type": "file"
+  },
+  "parse.c": {
+    "sha256": "c1fa8ce85903c6113af3c5fb5c20b4eef48c568f3f89b8dec0daeaba93ba9daa",
+    "target": "",
+    "type": "file"
+  },
+  "proto.h": {
+    "sha256": "6f5b5b3757eb025b9108ba9d17700871236411ce845915dcffaa9b3dd7c8d206",
+    "target": "",
+    "type": "file"
+  },
+  "run.c": {
+    "sha256": "8900e8f5bbd606c5f0eb278125ce3dabcebf1c9b33678e0b7a40e0750eca9bbe",
+    "target": "",
+    "type": "file"
+  },
+  "tran.c": {
+    "sha256": "ba008482675fd75fbb3c2b92ea27c672d0bce2584b3067ccf1600a4913da8e8c",
+    "target": "",
+    "type": "file"
+  }
+}

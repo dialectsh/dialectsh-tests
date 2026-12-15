@@ -1,0 +1,292 @@
+{
+  "LICENSE": {
+    "sha256": "014bb31e83d5c2e76aea1cc6e82217346ab41362f32cb355ad0f5c10aa0aeaff",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/alias.comparison.fixtures.json": {
+    "sha256": "01d7307a1f9fbe55d74fb88178db9f897c6df200b04728418501fc895bd55254",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/array-default-assignment.comparison.fixtures.json": {
+    "sha256": "751c12ecb7426f7ef4eaceb8ae3fe1be28f05bc65687c23342b74018e4e20f6a",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/awk.comparison.fixtures.json": {
+    "sha256": "64d88904fe7d9cb92deac6d52668eceb9b5c81495d3776e17a06c224bf6f5b33",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/bare-fd-variable.comparison.fixtures.json": {
+    "sha256": "64557853436c49163f0641419fe27dcb87897b74b00feabd51132e9ebd2526ba",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/basename-dirname.comparison.fixtures.json": {
+    "sha256": "952b4725f105e270492676179c311fc20b57f00737252179cdc6a5d27d01f235",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/cat-show.comparison.fixtures.json": {
+    "sha256": "072d13494dbabbd933e74a59e8d7becd1b4b5da3ab8d42ef81963f5b1a535f53",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/cat.comparison.fixtures.json": {
+    "sha256": "deafffd5953d5c270328cb96f639d105860833397e669d9445bfd8d88c3244ce",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/cd.comparison.fixtures.json": {
+    "sha256": "3332bbfb90b272f77379e974a11fb164125a999bd33b6dec611d1c179cf1be46",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/column-join.comparison.fixtures.json": {
+    "sha256": "4763c7ff5524417afe724b3cb24bbcaa781330467c6b7479e480a98f45ecd4b4",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/cut.comparison.fixtures.json": {
+    "sha256": "5ee3aaae8a42647bec53d7a472dd2357633aa8e8f0cf3b582201e0ae650dca6b",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/echo.comparison.fixtures.json": {
+    "sha256": "0691fea950d87654f38c2b70fe585d0c79fbbcfa7d36cc75433377e658c7ddf1",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/export.comparison.fixtures.json": {
+    "sha256": "e76a736dcb08ce1edae9fc462e20c82c6c3a87ecb4d32188173c7d580c4123be",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/find.comparison.fixtures.json": {
+    "sha256": "e8fd0e7bab38d8496fea8427d8973dbf6ef4047bd3cb7d8705a90995d47ba8bd",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/glob.comparison.fixtures.json": {
+    "sha256": "50487ef7e7ba88f4a2e20778590791db0cd494b0d25c82359bcf2fcea222d4a3",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/grep-files-without-match.comparison.fixtures.json": {
+    "sha256": "173d5d1dbfd3c033ca42ceb0143e2654de03862b798d32d4f1a66f364efff421",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/grep-patterns-from-file.comparison.fixtures.json": {
+    "sha256": "c1979b8f0f0ad5897e8dadb8c9984045a95ed9a0d9e4ab731a3bc62e799140d5",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/grep-stdin-operand.comparison.fixtures.json": {
+    "sha256": "fb4d066700fbb22ab8b36fb1ae04e6c2ea041bd61769f775f21477f7d54f48cb",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/grep.comparison.fixtures.json": {
+    "sha256": "5729d6af22833c4806ff68f613d05e41f81c922c129c051842799bee400218f3",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/group-stdin.comparison.fixtures.json": {
+    "sha256": "9fbc03728115a555381595628ac70052c1104310f7fb04bc7b8d6d0f08e2fc3d",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/head-tail.comparison.fixtures.json": {
+    "sha256": "2d8149b8c26bd14be5a9da2ec8ea2103705bd46f0059284d2a0d7b844d4c3986",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/here-document.comparison.fixtures.json": {
+    "sha256": "7385742b0475c5b983a26be5cfaf8debf1ae0f6ae5cd4b01904b012b58be5bb0",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/jq-arg.comparison.fixtures.json": {
+    "sha256": "b25d6793c0a7c957e2119762c7d3dfdf2fcf91be2951d9e2ba79aa5e94a56e83",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/jq-args-positional.comparison.fixtures.json": {
+    "sha256": "e3ecb423bd045b73b3f7ff0c9896d8fe5ff84617b0aa0814637fb4f18ef9fa63",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/jq.comparison.fixtures.json": {
+    "sha256": "f01d9a9b5fdc983cfed7657b2820ba4e247a2fddf783ce9b9453d7d1234b43be",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/jq.raw-input.comparison.fixtures.json": {
+    "sha256": "ab5f6904da29075e9bb4df27b0f7b46abe1e8bf6404dd24676bf9dcef4630fd8",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/loop-break-status.comparison.fixtures.json": {
+    "sha256": "81f48b530eecd9c214ed93b85d1a08a151431c166ee00a3d4a636af593a2d192",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/loop-redirection-order.comparison.fixtures.json": {
+    "sha256": "0101830324127d4610097554649ae4772add7beb8bdf7d34553d99a4d609d5da",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/loop-redirections-stdin.comparison.fixtures.json": {
+    "sha256": "56ae4e2cde9e60d1e7deb3a102a19dea484086812a7663407593b2fe812e1dbe",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/loop-redirections.comparison.fixtures.json": {
+    "sha256": "4d4406356cee2a6517410cc7d2c88f622ff61ba56b7ed55c9141288775613390",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/ls-classify.comparison.fixtures.json": {
+    "sha256": "72fc31e378299a375a667a7d67394933de8b9176054dfce5b4ef85edd408e711",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/ls-literal-operands.comparison.fixtures.json": {
+    "sha256": "dc6b427413139db55908a2928cd09e6bbdf64ffcf2ebb8f823a39a5dba0728a9",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/ls-operand-grouping.comparison.fixtures.json": {
+    "sha256": "aead0939c3c0ea1a4f5d8f65d85c7a9a9e4ea590b84c850acfe072eeee96c3f6",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/ls-sort-by-time.comparison.fixtures.json": {
+    "sha256": "fad12e669404fee27fafdf4b812e009be2008928e46a0fdfc9b6deb728d0441f",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/ls.comparison.fixtures.json": {
+    "sha256": "fcf6252d3de2e7efaddc495ad410d998b3488a98ae7b161779b40107a3762bb0",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/mktemp.comparison.fixtures.json": {
+    "sha256": "54c875ca6d44e8f7d5af82928575e9411462dfafbaa193d9c65ed3b24846e4ed",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/nounset-quoted-default.comparison.fixtures.json": {
+    "sha256": "97a9d56653e0f777c4dbf0f2b0654c3caba2d4ca55a02c34f20511e4017ef603",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/numeric-fds.comparison.fixtures.json": {
+    "sha256": "d7f23451a39f403cf8deae7ed743c72de5ae32f002a144c4bba5027cf0d88982",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/paste.comparison.fixtures.json": {
+    "sha256": "622e5c831d73ab77544f149822a4b96c93dce3c65c75daf3f7e23956af20550e",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/pipeline-stdin.comparison.fixtures.json": {
+    "sha256": "f12a410861304ee0e3f4861d2f73187ff257af9ba4fa509cfb1fcb54cea23501",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/pipes-redirections.comparison.fixtures.json": {
+    "sha256": "1b55e38aa04589212b430509ed03f0b12f7e0ddf65d5bbd9ba583d30fe9d6afa",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/positional-default-assignment.comparison.fixtures.json": {
+    "sha256": "f9437d78b3a54c87b682521996ff1c621e886c76e6e7483b811c2187e5c972ec",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/process-substitution-parser.comparison.fixtures.json": {
+    "sha256": "0d1246bda6029fbc3c621d771948f4be798cabdb2596d41da271f3bb99a67521",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/process-substitution.comparison.fixtures.json": {
+    "sha256": "330c0908773c5f9149f1dda368d619d4443d6d982337569b790b50975e3d6882",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/redirection-transactions.comparison.fixtures.json": {
+    "sha256": "03dae2d50b0e0d4afc22a3e7df057217a06402c85e66bb070fb96caf8d2be814",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/rg-grep-tool.comparison.fixtures.json": {
+    "sha256": "9f34d0a3c5f5ff9dbf76f0058386a5ad28331e59d431145f802bf97a889b9af1",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/sed-global-gaps.comparison.fixtures.json": {
+    "sha256": "472f4176c8c7afa6aa1fca72c6dae9c3cfe6b478c698b6838b967e52fcfb39f5",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/sed.comparison.fixtures.json": {
+    "sha256": "82a335117575cde7d76930c91b52f7a8fe8dc9e7fd86577d5185caf8472f59fe",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/sort.comparison.fixtures.json": {
+    "sha256": "ae7cb351ca3394580f6bb53ff35388b23f1d5997af0dd5e16373709461ec72fe",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/strings-split.comparison.fixtures.json": {
+    "sha256": "2e308f6d044f832f551d8b27c72e64dbe0ac7dcbdf7541a3c0ca291084f3941b",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/substitution-desync.comparison.fixtures.json": {
+    "sha256": "0df0a0fc4943280815b4a76810f7007bcd4f634af6ca8cb8f11741e6404c5e82",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/tar.comparison.fixtures.json": {
+    "sha256": "0f8b6ff4d08f49c54782751446269d92518a1cb3ab6eaa0b99abbb0b14b91d2a",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/test.comparison.fixtures.json": {
+    "sha256": "63b0332058a1ac3db5167ea61f544b46f5b799620cfbe1fd0e3c11e62b77a168",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/text-processing.comparison.fixtures.json": {
+    "sha256": "2ed1f1cf018a1eaeb1b4f89f1158352858c5c412650b578f7a76760edb8e9efb",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/tr.comparison.fixtures.json": {
+    "sha256": "e33cf1c0c33a09e847c6c6cb912cec97b6ca3a7c1b153ce20418329845920427",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/uniq.comparison.fixtures.json": {
+    "sha256": "c0374c8b3592beaf3d13eadd1d59f72fd8790e6e6f5915b4a0d394384f1a8e8d",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/wc.comparison.fixtures.json": {
+    "sha256": "0a727c0a9d66d6fd329c93f672c7c7c39a40cae788a27f2bc1bd184be3a3db3e",
+    "target": "",
+    "type": "file"
+  },
+  "src/comparison-tests/fixtures/yes.comparison.fixtures.json": {
+    "sha256": "50917baace112b73bdc76076e2e59b30e8e399f16d50cf2a0866140760475d45",
+    "target": "",
+    "type": "file"
+  }
+}

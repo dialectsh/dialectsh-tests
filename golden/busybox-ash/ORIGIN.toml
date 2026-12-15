@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "busybox-ash"
+generator = "python3 -I harness/run.py --record --suite busybox-ash"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-12"
+observations = "observations.jsonl"
+observations_sha256 = "904bf156716c88b043659fa729f83830c1bd08ec1bcca5eb5625cbd90a9e81bc"
+cases_sha256 = "9ad635eb3883c0e6baa7666b241602dd78d57171681b0f236f748f6f5d73ca13"
+input_projects = ["busybox"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "busybox"
+origin = "busybox/ORIGIN.toml"
+license = "GPL-2.0-only"
+manifest_sha256 = "7660dc2715b11bfb64d720a05c4c80150da45827f245b6576bfa1cdfce6f4d98"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "904bf156716c88b043659fa729f83830c1bd08ec1bcca5eb5625cbd90a9e81bc"

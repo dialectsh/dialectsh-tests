@@ -1,0 +1,11 @@
+$T --list-all
+$T --list
+$T lib:hello other:greet other
+$T args -- a "b c"
+$T vars V=cli
+$T vars
+$T pre
+$T st; $T st
+$T nope:x
+$T build; $T build
+$T --summary other:greet
