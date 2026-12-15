@@ -60,8 +60,11 @@
     "bats-core": {
       "failures": {
         "bats.bats": "timeout",
+        "bats_pipe.bats": "timeout",
         "file_setup_teardown.bats": "difference",
-        "suite.bats": "difference"
+        "parallel.bats": "timeout",
+        "suite.bats": "difference",
+        "timeout.bats": "difference"
       },
       "total": 22
     },

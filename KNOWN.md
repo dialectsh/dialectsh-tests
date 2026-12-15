@@ -78,9 +78,14 @@ bash-cases, seen only in the sandbox:
 - `posix/freebsd/execution/bg11.0` and `bg13.0` (listed, pass most runs): the case signals a background job right
   after starting it and expects the job's TERM trap to run. dialectsh starts each `&` job as a new process of
   its own binary, so on a loaded machine the signal can arrive before the job has set its trap.
-- bats-core runs on its own after the other golden suites, one driver file at a time (`ci/compat.sh`):
-  `bats_pipe.bats` and `parallel.bats` start many processes and time out at 60 s on a 4-CPU runner busy with
-  other suites.
+- bats-core runs on its own after the other golden suites, one driver file at a time (`ci/compat.sh`).
+  `bats_pipe.bats` and `parallel.bats` (listed as timeouts) start many processes; every assertion passes, but
+  on the GitHub runner they still take longer than the harness's fixed 60 s, while a 4-CPU VM finishes them in
+  17 s and 41 s. `timeout.bats` (listed) checks that `run` reports `# timeout after 1s` for a 10 s sleep; on
+  a loaded machine bats' kill of the timed-out test can find the process gone (`kill: No such process`), and
+  the expected line is missing (seen on the runner and once in the VM). All three are
+  timing on a slow shared runner, not dialectsh gaps; a raised limit would change `harness/common.py`, which
+  every golden fingerprint binds.
 - `toybox-0.8.15/tar.test` (`tar -P`, `tar without -P`) archives `/` and checks a checksum that includes its
   mode: 755 on a GitHub runner and on most hosts, 555 in a podman container started from the `ubuntu` image,
   where dialectsh fails those two upstream assertions.
