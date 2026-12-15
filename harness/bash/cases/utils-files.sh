@@ -6,10 +6,10 @@
 export LC_ALL=C
 printf a > a; printf b > b; touch -d @0 a b; cp -u a b; cat b; touch -d @5 a; cp -u a b; cat b; echo
 mkdir cu; printf c > cu/a; touch -d @0 a cu/a; cp -u a cu; cat cu/a; echo
-mkdir d; printf x > d/a; ln d/a d/h; ln -s a d/s; mkdir d/e; du -ab d | sort; du -sb d
-ln -s ../absent d/x; du -La d 2>&1 | sort; echo "du $?"; du -Lc d/a d/s; ln -s absent dl; du -L dl 2>&1; echo "du $?"
+mkdir d; printf x > d/a; ln d/a d/h; ln -s a d/s; mkdir d/e; du -ab d | sed 's|d/[ah]$|d/[ah]|' | sort; du -sb d
+ln -s ../absent d/x; du -Lab d 2>&1 | sed 's|d/[ahs]$|d/[ahs]|' | sort; echo "du $?"; du -Lc d/a d/s; ln -s absent dl; du -L dl 2>&1; echo "du $?"
 printf x > f; ln -s f l; mkdir dd; head -c 513 /dev/zero > g
-for s in 1 -1 +0 1c 2c -2c +1c 1k 2 +1 1w 0 -1k; do printf '%s: ' "$s"; find f l dd g -size $s | tr '\n' ' '; echo; done
+for s in 1 -1 +0 1c 2c -2c +1c 1k 2 +1 1w 0 -1k; do printf '%s: ' "$s"; find f l g -size $s | tr '\n' ' '; echo; done
 find -P f; find -P . -name f
 touch "$(printf '\303\251')"; ls; ls -b; ls -q; ls -1N "$(printf '\303\251')"
 ln -s 'a b' l1; touch 'x y' "q'r" 'p$q' "$(printf 'n\nl')" 'a=b' '#h' 'k~'

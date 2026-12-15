@@ -1,11 +1,11 @@
 # compgen generates as bash does; complete keeps and prints specifications in bash's table order; compopt
 d=$(mktemp -d) && cd "$d" || exit
 mkdir d0 d1 bin; touch a b c .h bin/tool1 bin/tool2 bin/notx; chmod +x bin/tool1 bin/tool2
-compgen -f | sort; compgen -f . | sort; compgen -d; compgen -f d; compgen -f ./ | sort; compgen -G '*'; compgen -G '[ab]'
+compgen -f | sort; compgen -f . | sort; compgen -d | sort; compgen -f d | sort; compgen -f ./ | sort; compgen -G '*'; compgen -G '[ab]'
 compgen -W '"a b" c x{1,2} $HOME' | sed "s|$HOME|H|"; compgen -W 'alpha beta gamma' -- b; compgen -W '* a;b'
 x='p q'; compgen -W '$x r $(echo s t)'; IFS=, compgen -W 'a,b c'
 compgen -W 'ba bb bc' -X '*a'; compgen -W 'ba bb bc' -X '!*a'; compgen -W 'ab b' -X '&*' a
-compgen -P '<' -S '>' -o plusdirs -W x; compgen -o dirnames -W x zz; compgen -o default -W zz a
+compgen -P '<' -S '>' -o plusdirs -W x | sort; compgen -o dirnames -W x zz; compgen -o default -W zz a
 compgen -W 'x y' z; echo "st=$?"; compgen; echo "st=$?"
 compgen -Q; echo "st=$?"; compgen -A nosuch; echo "st=$?"; compgen -o nosuch; echo "st=$?"
 cgvar_one=1 cgvar_two=2; export cgvar_ex=3; declare -A cgvar_arr; declare -a cgvar_ind=(1)

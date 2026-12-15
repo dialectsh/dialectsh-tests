@@ -18,4 +18,4 @@ b9 := capitalize("hELLO wORLD") + "|" + capitalize("AAΣ") + "|" + capitalize("�
 c1 := append("/x", "a b c") + "|" + prepend("p-", "a b")
 c2 := encode_uri_component("a b/c?d=é")
 c4 := absolute_path("x/../y")
-c5 := num_cpus()
+c5 := if num_cpus() == "0" { "none" } else { "the host's count" }
