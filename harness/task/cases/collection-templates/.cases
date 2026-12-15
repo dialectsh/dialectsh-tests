@@ -1,0 +1,2 @@
+$T -s images TAG=v2
+$T -s

@@ -6,6 +6,20 @@ printf 'echo logout ran\n' > .bash_logout
 printf 'echo dot-profile\n' > .profile
 bash --noprofile -l -c 'echo "PV=$PV"; trap "echo exit trap" EXIT; shopt login_shell; (exit 0); echo after'
 bash -l -c 'shopt -q login_shell && echo login; exit 3'; echo "st=$?"
+printf '%s\n' '#!/bin/bash -l' 'shopt -q login_shell && echo "login PV=$PV $1"' 'exit 5' > check-env
+chmod +x check-env
+(set -e; ./check-env arg; echo unexpected); echo "st=$?"
+printf '%s\n' '#!/bin/bash -Q' 'echo unexpected' > check-env
+(set -e; ./check-env 2>/dev/null; echo unexpected); echo "st=$?"
+# Only spaces and tabs separate the interpreter from its single argument.
+printf '#!/bin/bash\r\necho unexpected >ran\r\n' >check-env
+./check-env 2>/dev/null; echo "crlf=$?"
+printf '#!/bin/bash \t \necho "plain $1"\n' >check-env
+./check-env arg
+printf '#!/usr/bin/env bash -e\necho unexpected >ran\n' >check-env
+./check-env 2>/dev/null; echo "unsplit=$?"
+printf '#!/usr/bin/env -S bash -e\necho "split $1"\n' >check-env
+./check-env arg
 bash -c 'shopt login_shell'
 bash -c 'exec -a myname bash -c "echo \$0"'
 bash -c 'exec -l bash -c "shopt -p login_shell; echo \$0"' | grep -v ran

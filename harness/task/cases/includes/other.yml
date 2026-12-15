@@ -1,5 +1,8 @@
 version: '3'
 tasks:
+  show:
+    vars: {NAME: {sh: echo ok}}
+    cmds: ['echo {{.NAME}}']
   greet:
     cmds:
       - echo {{.GREET}} from other

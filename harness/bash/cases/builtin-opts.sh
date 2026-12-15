@@ -17,7 +17,11 @@ done
 for t in 'mapfile -n x a' 'mapfile -n -1 a' 'mapfile -s x a' 'mapfile -O x a' 'mapfile -n -0 a <<< "$(seq 3)"; echo ${#a[@]}' \
   'mapfile -n " 2" a <<< "$(seq 3)"; echo ${#a[@]}' 'read -a' 'read -n' 'read -t' 'read -rd' 'read -dx v <<< ayxb; echo $v' \
   'printf -v' 'complete -F' 'complete -o'; do
-  echo "-- $t"; "$BASH" -c "$t" </dev/null 2>&1 | sed 's/^[^:]*: line [0-9]*: //'; echo "rc=${PIPESTATUS[0]}"; done
+  # Only the GNU synopsis includes the ignored line editing options.
+  echo "-- $t"; "$BASH" -c "$t" </dev/null 2>&1 |
+    sed 's/^[^:]*: line [0-9]*: //; /^read: usage:/ { s/\[-Eers\]/[-rs]/; s/ \[-i text\]//; }'
+  echo "rc=${PIPESTATUS[0]}"
+done
 # test -v: a variable's name or a positional number only; @A of an element, a missing one, the positional
 # parameters; ${#^} is no length; an associative array's offset counts from 1
 for t in "test -v ''; echo \$?" 'test -v @; echo $?' 'test -v -; echo $?' 'test -v 1; echo $?' \

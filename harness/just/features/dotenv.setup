@@ -1,4 +1,8 @@
 mkdir sub
+mkdir -p nested/.env windows
+cp justfile nested/
+cp justfile windows/
+printf 'A=release\r\n\r\nB=$A\r\nC="quoted" \r\nD="a\r\nb"\r\nE=done\r\nQ=q\r\nR=r\r\nS=s\r\n' > windows/.env
 cat > .env <<'EOF'
 # c
 A=1

@@ -1,0 +1,8 @@
+version: '3'
+vars:
+  PAT: 'site/**/*'
+tasks:
+  build:
+    sources: ['{{.PAT}}']
+    generates: [dist/index.html]
+    cmds: ['mkdir -p dist', 'cp -R site/. dist/']

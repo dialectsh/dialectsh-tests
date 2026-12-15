@@ -9,3 +9,4 @@ $T st; $T st
 $T nope:x
 $T build; $T build
 $T --summary other:greet
+$T --dry sub:show && test -d build

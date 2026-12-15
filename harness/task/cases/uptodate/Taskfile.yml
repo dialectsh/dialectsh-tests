@@ -1,4 +1,6 @@
 version: '3'
+includes:
+  sub: {taskfile: ./sub.yml, dir: build}
 tasks:
   build:
     sources: [src/*.c]
@@ -10,6 +12,10 @@ tasks:
     generates: [deep.txt]
     cmds:
       - ls src > deep.txt
+  tree:
+    sources: ['src/**', config]
+    generates: [header]
+    cmds: [cat src/inc/x.h >header]
   ts:
     method: timestamp
     sources: [src/*.c]
@@ -43,3 +49,30 @@ tasks:
     sources: [out.txt]
     generates: [final.txt]
     cmds: [cp out.txt final.txt]
+  fresh:
+    dir: build/sub
+    cmds: [echo ready >result]
+  guarded:
+    dir: out/sub
+    silent: true
+    preconditions: ['test -n "$HOME"']
+    cmds: [echo ran >result]
+  freshvar:
+    dir: build
+    vars:
+      NAME: {sh: echo ok}
+    cmds: ['echo {{.NAME}}']
+  current:
+    dir: out/sub
+    vars: {VAL: {sh: echo done}}
+    method: timestamp
+    sources: ['{{.ROOT_DIR}}/src/a.c']
+    generates: ['{{.ROOT_DIR}}/bin']
+    cmds: ['echo {{.VAL}}']
+  currentenv:
+    dir: out/sub
+    env: {VAL: {sh: echo done}}
+    method: timestamp
+    sources: ['{{.ROOT_DIR}}/src/a.c']
+    generates: ['{{.ROOT_DIR}}/bin']
+    cmds: ['echo hi']

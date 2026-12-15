@@ -1,0 +1,11 @@
+version: '3'
+tasks:
+  flags:
+    silent: no
+    cmds:
+      - echo visible
+      - {cmd: echo quiet, silent: ON}
+  platform:
+    silent: yes
+    platforms: [linux, 386]
+    cmds: [echo ready]

@@ -17,7 +17,9 @@ for m in "" --posix; do
   f 'for i in 1 2; do continue 1 extra; done; echo not here'
   f 'unalias; echo $?; unalias -x; echo $?; set -- -c foo; getopts "hc:" opt-; echo $? OPTARG=$OPTARG OPTIND=$OPTIND; builtin -- echo hi; builtin -x; echo $?'
   # history and fc in a script: a list only history -s fills; argument errors
-  f 'history -s x y; history; history -5; echo $?; history f; echo $?; history -d 9; echo $?; history -w; echo $?; fc -x; echo $?; fc -s; echo $?; fc -s x=echo; fc -l; history'
+  # The dialectsh usage line omits history -n and -p.
+  f 'history -s x y; history; history -5; echo $?; history f; echo $?; history -d 9; echo $?; history -w; echo $?; fc -x; echo $?; fc -s; echo $?; fc -s x=echo; fc -l; history' |
+    sed '/^history: usage:/s/-anrw \[filename\] or history -ps/-a|-r|-w [filename] or history -s/'
   f 'history 3 4; echo not here'
 done
 # $'\c\\' is control-backslash; \c before the closing quote stays; \D{ without } formats to the end

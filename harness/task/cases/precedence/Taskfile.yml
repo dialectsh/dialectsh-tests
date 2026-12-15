@@ -46,3 +46,7 @@ tasks:
       - task: dep
   nodesc:
     cmds: [echo x]
+  local:
+    dotenv: [local.env, fallback.env]
+    env: {HOME_OVR: task}
+    cmds: ['echo "{{.GE}} $GE $DOTV $HOME_OVR"']

@@ -29,3 +29,14 @@ done
 ' 2>&1 | sed "s/^[^:]*: line [0-9]*: //"; echo "rc=${PIPESTATUS[0]}"
 "$BASH" -c 'seq 1 300 > rt.txt; read -r -t .000001 -N100 x < rt.txt; echo "$? ${#x}"'
 ' 2>&1 | sed "s/^[^:]*: line [0-9]*: //"; echo "rc=${PIPESTATUS[0]}"
+# An explicit return leaves the source command visible to the caller's ERR trap.
+printf 'return 64\n' > settings.sh
+"$BASH" -c 'set -e; trap "echo failed:\$BASH_COMMAND" ERR; source ./settings.sh'
+echo "rc=$?"
+# A zero timeout probes the file without consuming input. A positive timeout leaves the line intact.
+printf '%04096d\nnext\n' 1 > ids
+exec 3< ids
+x=old; read -u 3 -t 0 x; echo "$? $x"
+IFS= read -u 3 -rt .000001 x; echo "$? ${#x}"
+read -u 3 x; echo "$? $x"
+exec 3<&-

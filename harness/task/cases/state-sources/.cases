@@ -1,0 +1,4 @@
+$T -s lint && $T --status lint
+$T -s lint && $T --status lint && echo project >source && $T -s lint && $T --status lint
+$T -s timestamp && $T --status timestamp
+mkdir -p .task; echo one >.task/input; $T -s explicit && $T --status explicit && echo two >.task/input && $T -s explicit && $T --status explicit

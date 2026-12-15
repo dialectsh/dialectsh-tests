@@ -3,3 +3,6 @@ $T b
 $T c
 $T d
 $T e
+DSH_ISOLATE=all $T -s isolated
+# The recipe interpreter is independent of the programs on PATH.
+mkdir bin; printf '#!/bin/sh\nexit 77\n' >bin/bash; chmod +x bin/bash; PATH=$PWD/bin:$PATH $T c

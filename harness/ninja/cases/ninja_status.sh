@@ -5,4 +5,4 @@ rule r
 build a: r
 build b: r
 E
-NINJA_STATUS='%s/%t %u %f %% ' n -j1
+NINJA_STATUS='%s/%t %u %f %r %% ' n -j1

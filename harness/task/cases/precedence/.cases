@@ -13,3 +13,11 @@ $T --summary nodesc
 $T --summary
 $T --list
 $T --list-all
+unset MODE WHO BUILD_MODE TEXT; $T -t env.yml
+unset MODE WHO BUILD_MODE TEXT; $T -t env.yml MODE=debug
+BUILD_MODE=host TEXT=host $T -t env.yml
+unset WHO TEXT; $T -t env.yml dep
+unset MODE BUILD_TAG; $T -t shadow.yml
+unset GE DOTV HOME_OVR; $T local
+GE=host DOTV=host HOME_OVR=host $T local
+unset GE DOTV HOME_OVR; $T --summary local

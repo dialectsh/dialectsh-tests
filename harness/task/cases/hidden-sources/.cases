@@ -1,0 +1,4 @@
+mkdir site; echo welcome >site/index.html; for v in v1 v2; do echo "$v" >site/.htaccess; $T -s build || exit; cat dist/.htaccess; done
+mkdir -p site/sub; echo welcome >site/index.html; for v in v1 v2; do echo "$v" >site/sub/.htaccess; $T -s build || exit; cat dist/sub/.htaccess; done
+mkdir site; echo welcome >site/index.html; for v in v1 v2; do echo "$v" >site/.htaccess; $T -s build PAT='site/?htaccess' || exit; cat dist/.htaccess; done
+mkdir site; echo welcome >site/index.html; for v in v1 v2; do echo "$v" >site/.htaccess; $T -s build PAT='site/[.]htaccess' || exit; cat dist/.htaccess; done

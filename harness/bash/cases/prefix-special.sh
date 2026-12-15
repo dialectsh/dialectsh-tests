@@ -5,6 +5,7 @@ x=1 exec 3>&1; echo "[$x]"; env | grep ^x=
 x=1 eval 'echo $x'; echo "[$x]"
 x=1 :; echo "[$x]"
 (x=1 exec env) | grep ^x=
+(unset x; x=1 exec /usr/bin/printenv x)
 f() { x=1 exec env | grep ^x=; }; f
 readonly r=1
 r=2 echo hi; echo "st=$? r=$r"

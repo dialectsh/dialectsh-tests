@@ -13,6 +13,12 @@ wait $!; echo "st=$?"
 coproc { exit 3; }; wait $!; echo "st=$?"
 coproc { sleep 0.1; }; sleep 0.4; echo "[${COPROC_PID-unset}]"
 ( coproc Q { :; }; wait; echo "sub ${#Q[@]}" )
+# More than a pipeful, so the reader must drain the producer before wait.
+coproc { seq 100000; }; p=$COPROC_PID
+n=$(wc -l <&"${COPROC[0]}"); echo "count=$n"; wait "$p"; echo "producer=$?"
+coproc P { read -r line; echo "$line"; }; p=$P_PID
+reply=$(echo request >&"${P[1]}"; /usr/bin/cat <&"${P[0]}")
+echo "reply=$reply"; wait "$p"
 cat <(echo a) <(echo b)
 diff <(printf 'a\nb\n') <(printf 'a\nc\n'); echo "diff=$?"
 : <(exit 4); wait $!; echo "psub=$?"; wait $!; echo "again=$?"

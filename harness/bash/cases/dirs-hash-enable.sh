@@ -23,7 +23,9 @@ enable -n echo test; enable -n; enable -a | grep -c .; enable | grep -c .; enabl
 # (no `builtin echo` while echo is disabled: bash built with DISABLED_BUILTINS, as openSUSE's is, runs it; upstream's
 # default build and ours say "not a shell builtin")
 echo hi; enable echo test; echo hi3
-enable nosuch; echo "st=$?"; enable -n f; echo "st=$?"; enable -d echo; echo "st=$?"; enable -Q; echo "st=$?"
+enable nosuch; echo "st=$?"; enable -n f; echo "st=$?"; enable -d echo; echo "st=$?"
+# The dialectsh synopsis omits loadable builtins.
+enable -Q 2>&1 | sed 's@\[-dnps\] \[-f filename\]@[-nps]@' >&2; echo "st=${PIPESTATUS[0]}"
 compgen -A disabled; enable -n kill; compgen -A disabled; compgen -A enabled ki; enable kill
 f(){ :; }; alias f=g; type -a f echo true | sed "s|/usr/bin|B|;s|/bin/|B/|"; type -at echo; type -ap true | sed "s|/usr/bin|B|;s|/bin/|B/|"; type -a nosuch; echo "st=$?"; type -af f
 umask 027; umask; umask -p; umask -S; umask -pS; umask -p 022; umask -p

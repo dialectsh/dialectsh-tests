@@ -5,6 +5,7 @@ $T build; $T --force build
 $T build; $T --status build; echo st=$?
 $T --status build
 $T deep; $T deep; echo x > src/b.c; $T deep
+touch config; $T tree; $T tree; echo new >src/inc/x.h; $T tree
 $T ts; $T ts; touch -d '2030-01-01' src/a.c; $T ts
 $T tsnogen; $T tsnogen
 $T st; $T st
@@ -14,3 +15,13 @@ $T silentup; $T silentup
 $T withdep; $T withdep
 $T --dry build
 $T build; $T --dry build
+$T fresh
+$T --dry fresh && test -d build/sub
+$T guarded && cat out/sub/result
+HOME="" $T guarded
+$T --status guarded; test ! -d out
+$T --dry freshvar && test -d build
+touch -d 2000-01-01 src/a.c; touch bin; $T --status current && test ! -e out
+touch -d 2000-01-01 src/a.c; touch bin; $T --status currentenv && test ! -e out
+touch -d 2000-01-01 src/a.c; touch bin; $T --status sub:current && test ! -e build
+$T --dry sub:show && test -d build/obj

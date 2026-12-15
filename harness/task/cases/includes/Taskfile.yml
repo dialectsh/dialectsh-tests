@@ -1,6 +1,7 @@
 version: '3'
 dotenv: ['.env']
 includes:
+  sub: {taskfile: ./other.yml, dir: ./build}
   lib: ./lib
   other:
     taskfile: ./other.yml

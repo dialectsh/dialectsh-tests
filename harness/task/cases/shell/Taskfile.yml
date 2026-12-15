@@ -1,5 +1,6 @@
 version: '3'
 tasks:
+  isolated: echo ready
   a:
     cmds:
       - false; echo one-line-after

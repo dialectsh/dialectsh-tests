@@ -46,6 +46,17 @@ tasks:
       L: [a]
       SEEN: {sh: 'printf "%s|%s|%s|%s" "$MSG" "$N" "$L" "$TASK"'}
     cmds: ['echo "{{.SEEN}}"']
+  localdir:
+    dir: sub
+    vars:
+      MODE: {sh: cat mode}
+      COPY: '{{.MODE}} {{base .TASK_DIR}}'
+    cmds: ['echo "{{.COPY}}"']
+  templated:
+    dir: '{{.SUBDIR}}'
+    vars:
+      SUBDIR: sub
+    cmds: [cat mode]
   pf:
     cmds:
       - 'echo "{{printf "%v/%s" .MISSING "end"}}"'

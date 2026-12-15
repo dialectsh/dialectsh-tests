@@ -1,14 +1,23 @@
 $T pre
 $T st
 $T cm
+$T --summary cm
+$T -t variants.yml --summary scalars
+@sorted $T -s -t variants.yml services
+@sorted summary=$($T -t variants.yml --summary services) && echo "$summary" | sed -n '/^commands:/,$p'
+unset TAG NAME IMAGE SINGLE ESCAPED; $T -s -t variants.yml image
+for v in old new; do echo "$v" >src.txt; for m in debug release; do $T -s -t variants.yml build MODE=$m; done; done; cat debug.out release.out
+@nostderr $T -s -t variants.yml build MODE=debug; FAIL=1 $T -sf -t variants.yml build MODE=debug; echo $?; $T -s -t variants.yml build MODE=debug
 $T tmplerr
 $T dto
 $T cto
+echo original >config; $T -s -t restore.yml; rc=$?; cat config; sleep 1.2; cat config; exit "$rc"
 $T plat
 $T -f fpre
 $T -f fst; cat trace
 $T dyn
 MSG=os $T dyn
+echo debug >mode; echo release >sub/mode; $T localdir templated
 $T pf
 $T build; FAIL=1 $T --force build; $T build; cat out.txt
 $T --force build; $T build

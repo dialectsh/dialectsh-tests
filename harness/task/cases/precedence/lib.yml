@@ -1,0 +1,13 @@
+version: '3'
+vars:
+  WHO: local
+env:
+  TEXT: '{{.WHO}}'
+tasks:
+  greet:
+    cmds:
+      - echo '{{.WHO}}' "$TEXT"
+  own:
+    vars: {WHO: task}
+    cmds:
+      - echo '{{.WHO}}' "$TEXT"

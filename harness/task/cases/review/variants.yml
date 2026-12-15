@@ -1,0 +1,20 @@
+version: '3'
+tasks:
+  scalars:
+    cmds: [true, 42, {cmd: false}, {defer: false}]
+  services:
+    vars:
+      APPS: {map: {a: api, b: web}}
+    cmds:
+      - for: {var: APPS}
+        cmd: 'echo "{{.KEY}}={{.ITEM}}"'
+      - for: {var: APPS, as: APP}
+        cmd: 'echo "{{.KEY}}: {{.APP}}"'
+  image:
+    dotenv: [image.env]
+    cmds: ['echo "$IMAGE|$SINGLE|$ESCAPED"']
+  build:
+    label: 'build-{{.MODE}}'
+    sources: [src.txt]
+    generates: ['{{.MODE}}.out']
+    cmds: ['echo building-{{.MODE}}', 'test -z "$FAIL"', 'cp src.txt {{.MODE}}.out']

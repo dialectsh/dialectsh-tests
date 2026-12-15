@@ -1,0 +1,9 @@
+version: '3'
+env:
+  BUILD_TAG:
+    sh: 'echo {{.MODE | default "base"}} >> evaluated; echo global'
+tasks:
+  default:
+    vars: {MODE: dev}
+    env: {BUILD_TAG: local}
+    cmds: ['echo "{{.BUILD_TAG}} $BUILD_TAG"']

@@ -1,0 +1,11 @@
+version: '3'
+tasks:
+  default:
+    cmds:
+      - cp config config.bak
+      - defer: mv config.bak config
+      - cmd: |
+          echo temporary >config
+          (sleep 1; echo generated >config) &
+          wait
+        timeout: 250ms

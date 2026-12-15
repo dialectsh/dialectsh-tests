@@ -1,0 +1,19 @@
+version: '3'
+tasks:
+  default:
+    cmds:
+      - task: images
+        vars: {TAG: v1}
+      - task: images
+        vars: {TAG: v2}
+  images:
+    vars:
+      APPS: ['api:{{.TAG}}', 'web:{{.TAG}}']
+      MAP: {map: {api: 'api:{{.TAG}}'}}
+      NESTED: [{tag: '{{.TAG}}', count: 2, enabled: true}]
+    cmds:
+      - for: {var: APPS}
+        cmd: echo {{.ITEM}}
+      - for: {var: MAP}
+        cmd: echo {{.KEY}}={{.ITEM}}
+      - echo '{{toJson .NESTED}}'

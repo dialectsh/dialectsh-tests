@@ -1,0 +1,12 @@
+version: '3'
+tasks:
+  lint:
+    sources: ['**']
+    cmds: [echo checking]
+  timestamp:
+    method: timestamp
+    sources: ['**']
+    cmds: [echo checking]
+  explicit:
+    sources: [.task/input]
+    cmds: [echo explicit]

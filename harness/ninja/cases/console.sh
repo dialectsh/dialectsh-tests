@@ -9,4 +9,7 @@ rule r
 build a: c
 build b: r a
 E
+n -n -j1
+n -n -v -j1
+n -n --quiet
 n -j1

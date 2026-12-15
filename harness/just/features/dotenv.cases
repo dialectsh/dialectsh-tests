@@ -1,4 +1,6 @@
 a
 --evaluate
 @cwd=sub a
+@cwd=nested a
+@cwd=windows a
 --list
