@@ -14,7 +14,9 @@ BASH_ALIASES[zz]=yy; alias zz; unalias -a
 for c in ls cat cp mv rm sed awk grep head tail sort uniq wc tr cut env date id tee; do hash $c; done
 echo "${!BASH_CMDS[@]}"; echo "${BASH_CMDS[ls]}"; BASH_CMDS[qq]=/bin/true; hash -t qq; qq; echo "st=$?"
 declare -p SECONDS HISTCMD BASH_SUBSHELL BASH_ALIASES BASH_ARGC; declare -p RANDOM SHELLOPTS | sed 's/=.*//'
-[ "${GROUPS[*]}" = "$(id -G)" ] && echo groups-ok; [ "$GROUPS" = "$(id -g)" ] && echo gid-ok
+# (GROUPS and id -G hold the same groups; their order is the host's, and in the sandbox's user namespace the
+# unmapped groups all read as 65534, which GROUPS repeats and GNU id -G prints once)
+[ "$(printf '%s\n' "${GROUPS[@]}" | sort -nu)" = "$(id -G | tr ' ' '\n' | sort -nu)" ] && echo groups-ok; [ "$GROUPS" = "$(id -g)" ] && echo gid-ok
 # set's listing quotes only what needs it; _ is set once a command completes (builtins, eval, traps included)
 a=; b=x.y/z:w,v@u%t+s=r-q_p; c="a b"; d="~x"; e="x~"; f="a*"; g="#a"; h="a#"; i="!a"; j="a^b"; k="{a"; l="a]"; n="[a"; o="a}"; p=$'t\tq'
 set | grep "^[a-p]="

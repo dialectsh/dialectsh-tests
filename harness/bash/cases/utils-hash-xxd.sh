@@ -12,4 +12,5 @@ sha256sum "$n" > l2; cut -c1 l2; cut -d' ' -f3- l2
 sha256sum --status -c l2; echo "nl $?"
 echo CHANGED > "$n"; sha256sum -c l2 >/dev/null; echo "nl changed $?"
 m='back\slash'; cp k "$m"; sha256sum "$m" > l3; cut -c1 l3; sha256sum --status -c l3; echo "bs $?"
-printf 'A\0B\377' > z; xxd -i z | xxd -ri | od -An -tx1; printf 'A\0B' | xxd -i
+# (xxd -r reads a plain dump back; the -r -i round trip is broken in the xxd of Ubuntu 24.04)
+printf 'A\0B\377' > z; xxd -p z | xxd -r -p | od -An -tx1; printf 'A\0B' | xxd -i
