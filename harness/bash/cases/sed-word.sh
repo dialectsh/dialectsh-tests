@@ -22,3 +22,5 @@ printf 'one\ntwo\n' | sed -E 'N; s/\bt/T/g'
 echo 'aq\' | sed 'y/\q/X/'
 echo 'a\b' | sed 'y/\\/X/'
 echo 'a/b' | sed 'y/\//X/'
+# an empty c\ or i\ at the end of the script writes nothing (c still deletes), as a\
+printf '1\n2\n3\n' | sed '2c\'; echo "c $?"; printf '1\n2\n3\n' | sed '2i\'; echo "i $?"; printf '1\n2\n3\n' | sed '2,3c\'; echo "c2 $?"

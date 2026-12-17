@@ -5,8 +5,8 @@ generator = "python3 -I harness/run.py --record --suite make-cases"
 reference_versions = "golden/REFERENCE-VERSIONS.toml"
 imported = "2026-12-15"
 observations = "observations.jsonl"
-observations_sha256 = "e91a13bc2d1a55a8d8630457a4565d1ef2e4802968c29828d6023d03ca63c444"
-cases_sha256 = "77b5d4f330e18b16b8c2900739a1090070b39ee91e53cdb7ff0b8fb741a4c95f"
+observations_sha256 = "db414d2401d74205a9436d03be8cbd93538de493b6beefa37e1f086bfaa3e10b"
+cases_sha256 = "f621993cfad71e08608fb4de9c1b9f15ef109fb4790a0a7bd5a323ef054ab486"
 input_projects = []
 notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
 
@@ -16,4 +16,4 @@ covered_files = ["observations.jsonl", "ORIGIN.toml"]
 files = ["observations.jsonl", "ORIGIN.toml"]
 
 [coverage.sha256]
-"observations.jsonl" = "e91a13bc2d1a55a8d8630457a4565d1ef2e4802968c29828d6023d03ca63c444"
+"observations.jsonl" = "db414d2401d74205a9436d03be8cbd93538de493b6beefa37e1f086bfaa3e10b"

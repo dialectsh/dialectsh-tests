@@ -28,3 +28,6 @@ g "" ""; g ""; IFS=; g "" ""; IFS=:; g "" ""; unset IFS
 x='a\'; [[ $x = $x ]]; echo $?; case $x in $x) echo m;; esac; echo "${x%$x}."
 # options the shell does not know
 "$BASH" -z -c 'echo z' 2>/dev/null; echo rc=$?
+# an empty or unusable TMPDIR: ${ } uses /tmp, as bash
+(TMPDIR=; x=${ echo empty; }; echo "[$x]")
+(TMPDIR=/nonexistent-dsh-tmpdir; x=${ echo nonex; }; echo "[$x]")

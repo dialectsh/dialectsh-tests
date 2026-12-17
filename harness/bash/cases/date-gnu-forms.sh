@@ -44,3 +44,5 @@ done
 for d in 'next' '1 fooday' 'ago' 'noon' '2026-02-29' '2026-13-01' '2026-03-29 02:30' 'next day ago'; do
   date -d "$d" +%s >/dev/null 2>&1; echo "$d: $?"
 done
+# %0N is the default 9 digits; a % that ends the format is printed as it stands
+for f in '+%0N' '+%3N' '+x%' '+%' '+%s.%0N|%Y'; do TZ=UTC date -d @1700000000.123456 "$f"; echo "rc=$?"; done

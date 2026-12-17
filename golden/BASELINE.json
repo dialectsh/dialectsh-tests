@@ -13,7 +13,7 @@
         "utils-locale-1211": "difference",
         "wait-report": "difference"
       },
-      "total": 269
+      "total": 281
     },
     "bash-upstream": {
       "failures": {
@@ -556,7 +556,7 @@
     },
     "make-cases": {
       "failures": {},
-      "total": 106
+      "total": 108
     },
     "make-real": {
       "failures": {},

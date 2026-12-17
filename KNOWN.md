@@ -14,9 +14,9 @@ were synced from the 0.1.0 source tree; their counts here are for the release bi
 
 | Suite | dialectsh harness | here | Difference |
 |---|---:|---:|---|
-| bash-cases* | 255/255 | 261/269 | the 8 cases below |
+| bash-cases* | 255/255 | 273/281 | the 8 cases below |
 | zsh-cases | 87/93 | 87/93 | none (same six cases fail in both) |
-| make-cases* | 94/94 | 106/106 | none |
+| make-cases* | 94/94 | 108/108 | none |
 | ninja-cases* | 70/70 | 76/77 | `cross_tool_log` (see below) |
 | task-cases* | 129/129 | 193/193 | none |
 | just-features* | 876/880 | 883/883 | none |
