@@ -115,6 +115,19 @@ host (older tools change the reference's messages). After a reviewed change in t
 python3 -I tools/capture-baseline.py --summary results/golden/summary.jsonl --binary BUILD/dialectsh
 ```
 
+## Publishing
+
+Commit messages credit people only. Before a push, check the commits it would publish:
+
+```sh
+python3 -I tools/check-commits.py            # origin/main..HEAD; --all for the whole history
+```
+
+It fails on a Co-Authored-By trailer naming an AI coding assistant (Claude, Copilot, Codex, ChatGPT, OpenAI,
+Gemini, Cursor, Aider), on a Claude-Session trailer, and on an assistant session link or "Generated with" line
+anywhere in a message. It needs only this repository. `git config core.hooksPath tools/hooks` runs it on every
+push (`tools/hooks/pre-push`).
+
 ## Adding or updating an upstream suite
 
 ```sh

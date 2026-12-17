@@ -1,0 +1,10 @@
+#!/bin/sh
+# SPDX-License-Identifier: MIT
+# Opt-in: git config core.hooksPath tools/hooks
+# Refuses a push whose new commits credit an AI coding assistant (tools/check-commits.py).
+z=$(git hash-object --stdin </dev/null | tr 0-9a-f 0)
+while read -r lref lsha rref rsha; do
+  [ "$lsha" = "$z" ] && continue
+  if [ "$rsha" = "$z" ]; then range=$lsha; else range=$rsha..$lsha; fi
+  python3 -I "$(git rev-parse --show-toplevel)/tools/check-commits.py" "$range" || exit 1
+done
