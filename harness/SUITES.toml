@@ -288,3 +288,27 @@ unit = "case"
 cases = 31
 reference = "retained upstream expectations (.ok, .ok2)"
 scope = "Every bugs-fixed/*.awk run as awk -f NAME.awk [NAME.in] with stderr merged, judged as upstream bugs-fixed/REGRESS judges it; ../a.out in the expectations stands for awk."
+
+[[suites]]
+name = "python-cpython"
+ownership = "CPython 3.13.18 (PSF-2.0) with MIT adapter"
+unit = "selected method"
+cases = 223
+reference = "python3.13"
+scope = "Explicit --suite only. Synchronous language methods, isolated from module setup and checked with unittest before recording."
+
+[[suites]]
+name = "python-micropython"
+ownership = "MicroPython (MIT) with MIT adapter"
+unit = "whole script"
+cases = 67
+reference = "python3.13"
+scope = "Explicit --suite only. Intact tests/basics scripts without .exp overrides, conditional skips or imports."
+
+[[suites]]
+name = "python-cpython-extended"
+ownership = "CPython 3.13.18 (PSF-2.0) with MIT adapter"
+unit = "selected method"
+cases = 331
+reference = "python3.13"
+scope = "Explicit --suite only. Isolated methods covering structural matching, dictionary and set operations, f-strings, numbers, classes, grammar and sequences."

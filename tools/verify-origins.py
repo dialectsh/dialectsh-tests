@@ -51,8 +51,13 @@ if golden.exists():
         from fingerprints import fingerprint
         from adapters import cases as adapter_cases
         from upstream_fixtures import cases as fixture_cases
-        import more_suites as more
-        def golden_cases(suite):return fixture_cases() if suite=='hush-ported' else __import__('awk_bugs').cases() if suite=='onetrue-awk-bugs-fixed' else more.cases(suite) if suite in more.REFS else adapter_cases(suite)
+        import more_suites as more, python
+        def golden_cases(suite):
+            if suite in python.PROJECTS:return python.cases(suite)
+            if suite=="hush-ported":return fixture_cases()
+            if suite=="onetrue-awk-bugs-fixed":return __import__("awk_bugs").cases()
+            if suite in more.REFS:return more.cases(suite)
+            return adapter_cases(suite)
     for folder in folders:
         try:
             op=folder/'ORIGIN.toml'

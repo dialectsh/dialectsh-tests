@@ -1,12 +1,15 @@
 # SPDX-License-Identifier: MIT
 import hashlib,json,pathlib
 from common import ROOT
+import python
 PROJECTS={'jq':['jq-1.8.2'],'nu-conformance':['nu-conformance'],'posix':['freebsd-sh','oils-spec','mksh'],'zsh-ztst':['zsh'],'make-upstream':['make'],'bash-upstream':['bash'],'busybox-ash':['busybox'],'gawk-programs':['gawk'],'toybox':['toybox'],'bats-core':['bats-core'],'make-real':['lua','lpeg','zlib-build','zstd-build','awk-build'],'ninja-real':['zlib-build','zstd-build','pcre2-build']}
 PROJECTS['hush-ported']=['hush']
 PROJECTS['onetrue-awk-bugs-fixed']=['onetrue-awk']
+PROJECTS.update(python.PROJECTS)
 def fingerprint(suite,cases):
     h=hashlib.sha256(json.dumps(cases,sort_keys=True).encode())
     files={ROOT/'harness/adapters.py',ROOT/'harness/common.py'}
+    if suite in python.PROJECTS:files.update(python.INPUTS[suite])
     from more_suites import PROJECTS as more_projects
     if suite in more_projects:
         files.update({ROOT/'harness/more_suites.py',ROOT/'harness/more-gaps-helper.bash'})

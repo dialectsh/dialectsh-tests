@@ -9,18 +9,28 @@ import upstream_fixtures as fixture
 import real_make
 import more_suites as more
 import awk_bugs
+import python
 # Suites judged by expectations shipped with the upstream fixtures; they need no reference program.
 FIXTURES={'hush-ported':fixture,'onetrue-awk-bugs-fixed':awk_bugs}
 # Keep historical adapters byte-identical: their goldens bind to adapters.py.
 legacy_cases,legacy_execute,legacy_reference=cases,execute,reference
 REFS=dict(REFS,**more.REFS)
-def cases(suite):return more.cases(suite) if suite in more.REFS else legacy_cases(suite)
-def execute(suite,c,exe,work,is_dsh):return more.execute(suite,c,exe,work,is_dsh) if suite in more.REFS else legacy_execute(suite,c,exe,work,is_dsh)
-def reference(suite):return more.reference(suite) if suite in more.REFS else legacy_reference(suite)
+def cases(suite):
+    if suite in python.PROJECTS:return python.cases(suite)
+    return more.cases(suite) if suite in more.REFS else legacy_cases(suite)
+def execute(suite,c,exe,work,is_dsh):
+    if suite in python.PROJECTS:return python.execute(suite,c,exe,work,is_dsh)
+    return more.execute(suite,c,exe,work,is_dsh) if suite in more.REFS else legacy_execute(suite,c,exe,work,is_dsh)
+def reference(suite):
+    if suite in python.PROJECTS:return python.reference()
+    return more.reference(suite) if suite in more.REFS else legacy_reference(suite)
 DEFAULT=list(REFS)+list(FIXTURES)
+# The experimental Python frontend is absent from release builds and the public export.
+REFS.update({s: ('CPYTHON_REF','python3.13') for s in python.PROJECTS})
+AVAILABLE=DEFAULT+list(python.PROJECTS)
 sys.setrecursionlimit(10000)
 p=argparse.ArgumentParser(description='Offline and live dialectsh compatibility verification')
-p.add_argument('--dsh',help='the dialectsh binary, or the build directory that holds it (proto/build); required except with --list and --record');p.add_argument('--suite',action='append',choices=DEFAULT)
+p.add_argument('--dsh',help='the dialectsh binary, or the build directory that holds it (proto/build); required except with --list and --record');p.add_argument('--suite',action='append',choices=AVAILABLE)
 g=p.add_mutually_exclusive_group();g.add_argument('--golden',action='store_true');g.add_argument('--live',action='store_true')
 p.add_argument('--record',action='store_true',help='Generate golden observations from references; does not execute dialectsh')
 p.add_argument('--jobs',type=int,default=4);p.add_argument('--summary',default=str(ROOT/'results/summary.jsonl'));p.add_argument('--list',action='store_true')
@@ -75,6 +85,8 @@ with summary.open('w') as stream:
                     version=v['stdout'].decode(errors='replace').splitlines()
                     if not version:raise RuntimeError('reference --version returned no version')
                     versions[suite]={'tool':REFS[suite][1],'version':version[0], 'binary_sha256':hashlib.sha256(pathlib.Path(ref).read_bytes()).hexdigest(),'recorded':__import__('datetime').date.today().isoformat()}
+                if suite in python.PROJECTS and version[0]!='Python 3.13.18':
+                    raise RuntimeError(suite+' requires CPython 3.13.18')
                 if a.live:
                     vp=ROOT/'golden/REFERENCE-VERSIONS.toml'
                     locked=tomllib.loads(vp.read_text()).get('references',{}).get(suite,{}) if vp.exists() else {}
@@ -122,6 +134,8 @@ with summary.open('w') as stream:
             dp=summary.parent/(suite+'.details.jsonl')
             with dp.open('w') as out:
                 for d in details:out.write(json.dumps(d,sort_keys=True)+'\n')
+    if a.record and suite in python.PROJECTS and row['harness_errors']:
+        versions.pop(suite,None)
     stream.write(json.dumps(row,sort_keys=True)+'\n');stream.flush()
     print(json.dumps(row,sort_keys=True),flush=True)
     print(f'{suite}: {row["pass"]}/{row["total"]} pass, {row["fail"]} fail, {row["skipped"]} skipped, {row["harness_errors"]} harness errors',file=sys.stderr,flush=True)
