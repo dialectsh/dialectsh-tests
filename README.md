@@ -62,6 +62,14 @@ sandbox: read-only host filesystem, a private writable scratch directory under `
 UTS namespaces, the hostname `compat`, and synthetic passwd, group and hosts files. Test commands get an explicit
 environment (`LC_ALL=C.UTF-8`, `TZ=UTC`, ...), not the caller's.
 
+## Experimental Python suites
+
+The [adapter for the experimental Python frontend](harness/python/README.md) runs selected CPython methods and intact
+MicroPython scripts against a dialectsh development build of the private source tree (`--dialect python`; release
+builds and the public export have no Python frontend). These suites are opt-in: `run.sh --list`, `ci/compat.sh` and
+`golden/BASELINE.json` leave them out. Use `sh ci/python.sh /path/to/dialectsh/proto/build` for the two zero-failure
+suites; add `--extended` before the build path to also check 331 more CPython methods against their own baseline.
+
 ## Suites
 
 `harness/SUITES.toml` lists every suite, its unit (case, upstream driver file, archive), case count and reference.
