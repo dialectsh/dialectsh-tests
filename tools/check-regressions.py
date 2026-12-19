@@ -4,12 +4,17 @@
 import argparse,json,pathlib,sys
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser();p.add_argument('--summary',required=True);p.add_argument('--baseline',default=str(ROOT/'golden/BASELINE.json'));a=p.parse_args()
-path=pathlib.Path(a.summary);base=json.loads(pathlib.Path(a.baseline).read_text())['suites'];rows={r['suite']:r for r in map(json.loads,path.read_text().splitlines())}
+path=pathlib.Path(a.summary);base=json.loads(pathlib.Path(a.baseline).read_text())['suites'];reports=list(map(json.loads,path.read_text().splitlines()))
+rows={r['suite']:r for r in reports}
 errors=[];improvements=0
+if len(rows)!=len(reports):errors.append('duplicate suite in summary')
 if set(rows)!=set(base):errors.append('suite set differs: missing='+str(sorted(set(base)-set(rows)))+' extra='+str(sorted(set(rows)-set(base))))
 for suite,r in rows.items():
  if suite not in base:continue
  expected=base[suite]
+ if r.get('mode') not in ('golden','live'):
+  errors.append(suite+': target was not tested');continue
+ if r['total']<=0 or r['pass']+r['fail']!=r['total']:errors.append(suite+': inconsistent or empty summary')
  if r['harness_errors'] or r['skipped']:errors.append(suite+': incomplete/harness error')
  if r['total']!=expected['total']:errors.append(suite+': case count changed; review selection and baseline')
  details=path.parent/(suite+'.details.jsonl');actual={}

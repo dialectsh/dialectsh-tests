@@ -57,13 +57,15 @@ class RegressionGate(unittest.TestCase):
  def setUp(self):
   self.tmp=tempfile.TemporaryDirectory(dir=ROOT/'.tmp');self.d=pathlib.Path(self.tmp.name)
   self.baseline={'suites':{'sample':{'total':2,'failures':{'case-b':'difference'}}}}
-  self.row={'suite':'sample','total':2,'pass':1,'fail':1,'skipped':0,'harness_errors':0}
+  self.row={'suite':'sample','mode':'golden','total':2,'pass':1,'fail':1,'skipped':0,'harness_errors':0}
   self.detail={'id':'case-b','reference':{'rc':0},'dialectsh':{'rc':1}}
  def tearDown(self):self.tmp.cleanup()
  def check(self,expected):
   (self.d/'baseline.json').write_text(json.dumps(self.baseline));(self.d/'summary.jsonl').write_text(json.dumps(self.row)+'\n');(self.d/'sample.details.jsonl').write_text(json.dumps(self.detail)+'\n')
   p=subprocess.run([sys.executable,'-I',str(ROOT/'tools/check-regressions.py'),'--summary',str(self.d/'summary.jsonl'),'--baseline',str(self.d/'baseline.json')],capture_output=True,text=True)
   self.assertEqual(p.returncode,expected,p.stdout+p.stderr)
+ def test_recording_is_not_a_comparison(self):self.row['mode']='record';self.check(1)
+ def test_incomplete_count_rejected(self):self.row['pass']=0;self.check(1)
  def test_known_gap_remains_visible(self):self.check(0)
  def test_new_failed_case_rejected(self):self.detail['id']='new-case';self.check(1)
  def test_changed_error_class_rejected(self):self.detail['dialectsh']['class']='wrong-output';self.check(1)
