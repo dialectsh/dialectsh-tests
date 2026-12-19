@@ -1,0 +1,147 @@
+# SPDX-License-Identifier: MIT
+name = "cpython-language"
+upstream_git = "https://github.com/python/cpython"
+url = "https://www.python.org/ftp/python/3.13.18/Python-3.13.18.tar.xz"
+sha256 = "abb0102e6d4ae027509bcb82327d9dd85515b44a3ba8ad538cfc5e9847029f68"
+ref = "v3.13.18"
+commit = "0d4bd512fc429e3d4eacdd113c975e161f21644d"
+commit_date = "2026-10-25T18:31:23Z"
+license = "PSF-2.0"
+license_files = ["LICENSE"]
+notes = "Source archive checked against the pinned Git tree. Unmodified files. Only the reviewed method list runs, in isolated wrappers."
+imported = "2026-12-18"
+excluded = ["All files outside these mappings. Unselected methods, module setup and imports are never executed."]
+patches = []
+harnesses = ["harness/python/__init__.py", "harness/python/assertions.py"]
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "Lib/test/test_augassign.py"
+local = "Lib/test/test_augassign.py"
+
+[[imports]]
+upstream = "Lib/test/test_bool.py"
+local = "Lib/test/test_bool.py"
+
+[[imports]]
+upstream = "Lib/test/test_call.py"
+local = "Lib/test/test_call.py"
+
+[[imports]]
+upstream = "Lib/test/test_class.py"
+local = "Lib/test/test_class.py"
+
+[[imports]]
+upstream = "Lib/test/test_contains.py"
+local = "Lib/test/test_contains.py"
+
+[[imports]]
+upstream = "Lib/test/test_decorators.py"
+local = "Lib/test/test_decorators.py"
+
+[[imports]]
+upstream = "Lib/test/test_dict.py"
+local = "Lib/test/test_dict.py"
+
+[[imports]]
+upstream = "Lib/test/test_dictcomps.py"
+local = "Lib/test/test_dictcomps.py"
+
+[[imports]]
+upstream = "Lib/test/test_dictviews.py"
+local = "Lib/test/test_dictviews.py"
+
+[[imports]]
+upstream = "Lib/test/test_exception_variations.py"
+local = "Lib/test/test_exception_variations.py"
+
+[[imports]]
+upstream = "Lib/test/test_exceptions.py"
+local = "Lib/test/test_exceptions.py"
+
+[[imports]]
+upstream = "Lib/test/test_format.py"
+local = "Lib/test/test_format.py"
+
+[[imports]]
+upstream = "Lib/test/test_fstring.py"
+local = "Lib/test/test_fstring.py"
+
+[[imports]]
+upstream = "Lib/test/test_generator_stop.py"
+local = "Lib/test/test_generator_stop.py"
+
+[[imports]]
+upstream = "Lib/test/test_generators.py"
+local = "Lib/test/test_generators.py"
+
+[[imports]]
+upstream = "Lib/test/test_grammar.py"
+local = "Lib/test/test_grammar.py"
+
+[[imports]]
+upstream = "Lib/test/test_int.py"
+local = "Lib/test/test_int.py"
+
+[[imports]]
+upstream = "Lib/test/test_int_literal.py"
+local = "Lib/test/test_int_literal.py"
+
+[[imports]]
+upstream = "Lib/test/test_iter.py"
+local = "Lib/test/test_iter.py"
+
+[[imports]]
+upstream = "Lib/test/test_listcomps.py"
+local = "Lib/test/test_listcomps.py"
+
+[[imports]]
+upstream = "Lib/test/test_named_expressions.py"
+local = "Lib/test/test_named_expressions.py"
+
+[[imports]]
+upstream = "Lib/test/test_numeric_tower.py"
+local = "Lib/test/test_numeric_tower.py"
+
+[[imports]]
+upstream = "Lib/test/test_patma.py"
+local = "Lib/test/test_patma.py"
+
+[[imports]]
+upstream = "Lib/test/test_range.py"
+local = "Lib/test/test_range.py"
+
+[[imports]]
+upstream = "Lib/test/test_richcmp.py"
+local = "Lib/test/test_richcmp.py"
+
+[[imports]]
+upstream = "Lib/test/test_scope.py"
+local = "Lib/test/test_scope.py"
+
+[[imports]]
+upstream = "Lib/test/test_set.py"
+local = "Lib/test/test_set.py"
+
+[[imports]]
+upstream = "Lib/test/test_slice.py"
+local = "Lib/test/test_slice.py"
+
+[[imports]]
+upstream = "Lib/test/test_sort.py"
+local = "Lib/test/test_sort.py"
+
+[[imports]]
+upstream = "Lib/test/test_unary.py"
+local = "Lib/test/test_unary.py"
+
+[[imports]]
+upstream = "Lib/test/test_with.py"
+local = "Lib/test/test_with.py"
+
+[[imports]]
+upstream = "Lib/test/test_yield_from.py"
+local = "Lib/test/test_yield_from.py"

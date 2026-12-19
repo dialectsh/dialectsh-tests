@@ -11,6 +11,7 @@ SPDX expressions cover the imported subtree; full upstream licence files can des
 | brush | MIT | permissive |
 | busybox | GPL-2.0-only | copyleft |
 | busybox-fixes | GPL-2.0-only | copyleft |
+| cpython-language | PSF-2.0 | permissive |
 | freebsd-sh | BSD-2-Clause AND BSD-3-Clause | permissive |
 | gawk | GPL-3.0-or-later | copyleft |
 | hush | MIT | permissive |
