@@ -1,0 +1,285 @@
+# SPDX-License-Identifier: MIT
+name = "micropython-basics"
+upstream_git = "https://github.com/micropython/micropython"
+ref = "483a622c44df09ef52c32381fddf0a32d605b9fd"
+commit = "483a622c44df09ef52c32381fddf0a32d605b9fd"
+commit_date = "2026-12-17T12:36:46+11:00"
+license = "MIT"
+license_files = ["LICENSE"]
+notes = "Unchanged scripts selected from the pinned Git object database, with a CPython reference. Each script prints a result."
+imported = "2026-12-18"
+excluded = ["All other files, including cases with expected output overrides, import or device requirements, conditional skips and dynamic code."]
+patches = []
+harnesses = ["harness/python/__init__.py"]
+
+[[imports]]
+upstream = "LICENSE"
+local = "LICENSE"
+
+[[imports]]
+upstream = "tests/basics/andor.py"
+local = "tests/basics/andor.py"
+
+[[imports]]
+upstream = "tests/basics/assign1.py"
+local = "tests/basics/assign1.py"
+
+[[imports]]
+upstream = "tests/basics/break.py"
+local = "tests/basics/break.py"
+
+[[imports]]
+upstream = "tests/basics/builtin_allany.py"
+local = "tests/basics/builtin_allany.py"
+
+[[imports]]
+upstream = "tests/basics/builtin_map.py"
+local = "tests/basics/builtin_map.py"
+
+[[imports]]
+upstream = "tests/basics/builtin_sum.py"
+local = "tests/basics/builtin_sum.py"
+
+[[imports]]
+upstream = "tests/basics/class_call.py"
+local = "tests/basics/class_call.py"
+
+[[imports]]
+upstream = "tests/basics/class_contains.py"
+local = "tests/basics/class_contains.py"
+
+[[imports]]
+upstream = "tests/basics/class_inherit1.py"
+local = "tests/basics/class_inherit1.py"
+
+[[imports]]
+upstream = "tests/basics/class_inherit_mul.py"
+local = "tests/basics/class_inherit_mul.py"
+
+[[imports]]
+upstream = "tests/basics/class_item.py"
+local = "tests/basics/class_item.py"
+
+[[imports]]
+upstream = "tests/basics/class_staticclassmethod.py"
+local = "tests/basics/class_staticclassmethod.py"
+
+[[imports]]
+upstream = "tests/basics/class_super_closure.py"
+local = "tests/basics/class_super_closure.py"
+
+[[imports]]
+upstream = "tests/basics/closure1.py"
+local = "tests/basics/closure1.py"
+
+[[imports]]
+upstream = "tests/basics/closure2.py"
+local = "tests/basics/closure2.py"
+
+[[imports]]
+upstream = "tests/basics/closure_defargs.py"
+local = "tests/basics/closure_defargs.py"
+
+[[imports]]
+upstream = "tests/basics/closure_namedarg.py"
+local = "tests/basics/closure_namedarg.py"
+
+[[imports]]
+upstream = "tests/basics/compare_multi.py"
+local = "tests/basics/compare_multi.py"
+
+[[imports]]
+upstream = "tests/basics/comprehension1.py"
+local = "tests/basics/comprehension1.py"
+
+[[imports]]
+upstream = "tests/basics/continue.py"
+local = "tests/basics/continue.py"
+
+[[imports]]
+upstream = "tests/basics/decorator.py"
+local = "tests/basics/decorator.py"
+
+[[imports]]
+upstream = "tests/basics/dict_from_iter.py"
+local = "tests/basics/dict_from_iter.py"
+
+[[imports]]
+upstream = "tests/basics/dict_get.py"
+local = "tests/basics/dict_get.py"
+
+[[imports]]
+upstream = "tests/basics/dict_pop.py"
+local = "tests/basics/dict_pop.py"
+
+[[imports]]
+upstream = "tests/basics/dict_setdefault.py"
+local = "tests/basics/dict_setdefault.py"
+
+[[imports]]
+upstream = "tests/basics/dict_update.py"
+local = "tests/basics/dict_update.py"
+
+[[imports]]
+upstream = "tests/basics/except_match_tuple.py"
+local = "tests/basics/except_match_tuple.py"
+
+[[imports]]
+upstream = "tests/basics/for_break.py"
+local = "tests/basics/for_break.py"
+
+[[imports]]
+upstream = "tests/basics/for_else.py"
+local = "tests/basics/for_else.py"
+
+[[imports]]
+upstream = "tests/basics/for_return.py"
+local = "tests/basics/for_return.py"
+
+[[imports]]
+upstream = "tests/basics/fun_calldblstar.py"
+local = "tests/basics/fun_calldblstar.py"
+
+[[imports]]
+upstream = "tests/basics/fun_callstar.py"
+local = "tests/basics/fun_callstar.py"
+
+[[imports]]
+upstream = "tests/basics/fun_defargs.py"
+local = "tests/basics/fun_defargs.py"
+
+[[imports]]
+upstream = "tests/basics/fun_defargs2.py"
+local = "tests/basics/fun_defargs2.py"
+
+[[imports]]
+upstream = "tests/basics/fun_kwargs.py"
+local = "tests/basics/fun_kwargs.py"
+
+[[imports]]
+upstream = "tests/basics/fun_kwonlydef.py"
+local = "tests/basics/fun_kwonlydef.py"
+
+[[imports]]
+upstream = "tests/basics/fun_posonly.py"
+local = "tests/basics/fun_posonly.py"
+
+[[imports]]
+upstream = "tests/basics/fun_varargs.py"
+local = "tests/basics/fun_varargs.py"
+
+[[imports]]
+upstream = "tests/basics/gen_yield_from.py"
+local = "tests/basics/gen_yield_from.py"
+
+[[imports]]
+upstream = "tests/basics/gen_yield_from_ducktype.py"
+local = "tests/basics/gen_yield_from_ducktype.py"
+
+[[imports]]
+upstream = "tests/basics/gen_yield_from_iter.py"
+local = "tests/basics/gen_yield_from_iter.py"
+
+[[imports]]
+upstream = "tests/basics/gen_yield_from_send.py"
+local = "tests/basics/gen_yield_from_send.py"
+
+[[imports]]
+upstream = "tests/basics/gen_yield_from_stopped.py"
+local = "tests/basics/gen_yield_from_stopped.py"
+
+[[imports]]
+upstream = "tests/basics/generator_args.py"
+local = "tests/basics/generator_args.py"
+
+[[imports]]
+upstream = "tests/basics/generator_close.py"
+local = "tests/basics/generator_close.py"
+
+[[imports]]
+upstream = "tests/basics/generator_closure.py"
+local = "tests/basics/generator_closure.py"
+
+[[imports]]
+upstream = "tests/basics/generator_return.py"
+local = "tests/basics/generator_return.py"
+
+[[imports]]
+upstream = "tests/basics/generator_send.py"
+local = "tests/basics/generator_send.py"
+
+[[imports]]
+upstream = "tests/basics/ifexpr.py"
+local = "tests/basics/ifexpr.py"
+
+[[imports]]
+upstream = "tests/basics/lambda_defargs.py"
+local = "tests/basics/lambda_defargs.py"
+
+[[imports]]
+upstream = "tests/basics/list_pop.py"
+local = "tests/basics/list_pop.py"
+
+[[imports]]
+upstream = "tests/basics/list_sort.py"
+local = "tests/basics/list_sort.py"
+
+[[imports]]
+upstream = "tests/basics/op_precedence.py"
+local = "tests/basics/op_precedence.py"
+
+[[imports]]
+upstream = "tests/basics/scope.py"
+local = "tests/basics/scope.py"
+
+[[imports]]
+upstream = "tests/basics/seq_unpack.py"
+local = "tests/basics/seq_unpack.py"
+
+[[imports]]
+upstream = "tests/basics/string_find.py"
+local = "tests/basics/string_find.py"
+
+[[imports]]
+upstream = "tests/basics/string_replace.py"
+local = "tests/basics/string_replace.py"
+
+[[imports]]
+upstream = "tests/basics/true_value.py"
+local = "tests/basics/true_value.py"
+
+[[imports]]
+upstream = "tests/basics/try_continue.py"
+local = "tests/basics/try_continue.py"
+
+[[imports]]
+upstream = "tests/basics/try_else.py"
+local = "tests/basics/try_else.py"
+
+[[imports]]
+upstream = "tests/basics/try_finally2.py"
+local = "tests/basics/try_finally2.py"
+
+[[imports]]
+upstream = "tests/basics/try_return.py"
+local = "tests/basics/try_return.py"
+
+[[imports]]
+upstream = "tests/basics/while1.py"
+local = "tests/basics/while1.py"
+
+[[imports]]
+upstream = "tests/basics/while_nest_exc.py"
+local = "tests/basics/while_nest_exc.py"
+
+[[imports]]
+upstream = "tests/basics/with_break.py"
+local = "tests/basics/with_break.py"
+
+[[imports]]
+upstream = "tests/basics/with_continue.py"
+local = "tests/basics/with_continue.py"
+
+[[imports]]
+upstream = "tests/basics/with_raise.py"
+local = "tests/basics/with_raise.py"

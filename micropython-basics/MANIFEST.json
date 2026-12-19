@@ -1,0 +1,342 @@
+{
+  "LICENSE": {
+    "sha256": "1c14d1bc6033e3bbeca0a60852289676cf02b0ed4df7cfc02d524e8467f6c489",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/andor.py": {
+    "sha256": "d8d0425b06ac218977513c3c42b20f057fc6404d223ec72b3da84dffeaf26590",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/assign1.py": {
+    "sha256": "52f77a2fbac9dc2ae58d787cca073ab0ad916a6fed8403f44b0fae03290ffbb7",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/break.py": {
+    "sha256": "50b5a3847b2b460622235c7cceb4ed0e1a2845c9f9e9878224f6060080cf6182",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/builtin_allany.py": {
+    "sha256": "681dc78f276284e1300ef1918027e0a665222d8694073f73cacd7ad7784f212b",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/builtin_map.py": {
+    "sha256": "2867de568d18f143555df5447e4e6dd018541afa7ddb94486e76a3277fc0c31f",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/builtin_sum.py": {
+    "sha256": "80562b0cce31fa1f11e13815dbe1c04c1ad976e3be476eaa5b56e6597a26f9eb",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/class_call.py": {
+    "sha256": "6eb00a587c2f681bbf8bd78895953b0e8e117b276e0e73f1da1f0a43cffff53e",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/class_contains.py": {
+    "sha256": "57dced213a8c755ea39571198b61b33c1d78ccab50762b7f4c61f44cc50771f8",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/class_inherit1.py": {
+    "sha256": "d6becbefa5101da93a87d448a22472363570b8836c3b4f21143bb249cbf46b5e",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/class_inherit_mul.py": {
+    "sha256": "3a3bbf9682bc57fa829ea772463549b6b2fe80bc6ff1591d2bd6e0d6e43b9026",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/class_item.py": {
+    "sha256": "fd794f79ab79777309c39c3fec834dfc8f10d0a3e6320ff2f91a3cd671cb2ef8",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/class_staticclassmethod.py": {
+    "sha256": "9590725d1f68500f02d6e3996314686a0ea05b44d3eea4658c9930f2bc24550b",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/class_super_closure.py": {
+    "sha256": "f772fc38eb79f4f69965497167dafdc502b672978ba7ca75987fde6429d35841",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/closure1.py": {
+    "sha256": "8fe974fb07a4c3c49b1de84efd9ee41bc2d7b6018a8433092b66c74448bf12de",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/closure2.py": {
+    "sha256": "68b4d61156c546149158d94f1a032539e73b9eef250fcb7798adbb9f1f06ede0",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/closure_defargs.py": {
+    "sha256": "5f1898e15f4824a93fc8222a00c57502c676af7ec9dd00756b693bca8e5a2bfe",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/closure_namedarg.py": {
+    "sha256": "d93884c9e413cf82917a8f37acf6df83dab6c8a7843f4f1a03ffbaa17428a42e",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/compare_multi.py": {
+    "sha256": "7e2e3a0b179467606f9b0089c25356236b52a05aca0f2c9fdba457cf5b3fb82b",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/comprehension1.py": {
+    "sha256": "b7260247679c3c9fad066b37ea69bf4520747377ec45d7befd3e2b4e72bc66af",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/continue.py": {
+    "sha256": "811c00279041f428ae1fbcb4fb5e8abb2efd9b8297d2ba749e62b213c1e68656",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/decorator.py": {
+    "sha256": "891cd032aced300d77596e24b762084840540e7974a2bc8663e78fe2a0e879e4",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/dict_from_iter.py": {
+    "sha256": "58d00d97a9fec6a732cf87bd0969036b79d0e6a4da539a1b621c4cd66a7b3ac0",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/dict_get.py": {
+    "sha256": "5732bbd9462c93479c55cbcf107bfa0c762fc2cab9f39e5cbc316ad282fe839e",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/dict_pop.py": {
+    "sha256": "51b033ae284a43658ddd8c8859e9ea76fb6f46bb50e233388e2711ca235f656f",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/dict_setdefault.py": {
+    "sha256": "13a1002e090cb9cd9449bbbfeaf14ff49cc0e6a6a5906416faeacb1a7e6e8421",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/dict_update.py": {
+    "sha256": "7b3cfe9f3ea7b4b766bb1878f1a9218815fd6b279384063b84fff0923146df30",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/except_match_tuple.py": {
+    "sha256": "1dc994e03e0431092aa42761c1ec21da38eb88d47ffbd06fc2b4f1744dc5e9bc",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/for_break.py": {
+    "sha256": "be1f0081ab6a0dc1ffe033736361064f3c85e27c4581720ffb648b94023f4bc0",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/for_else.py": {
+    "sha256": "90ec51ce43087ded4a0abed626bbc978639e6adce11a9ea831e1fb9e34375a9d",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/for_return.py": {
+    "sha256": "09b4395f8d94673717539fe85a08abfa7e2ca3424de0ece6995292b79a67ddb1",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/fun_calldblstar.py": {
+    "sha256": "57187d134382dda4ccd53d73959862976eaf95d9e19798b1e6a7951814ab0481",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/fun_callstar.py": {
+    "sha256": "f0166f1d7abf976f40c831a2fef0473e1e9b884b2ff80a0088fe4c1e85ae64f9",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/fun_defargs.py": {
+    "sha256": "e735c0c0c53b2ed9668c8e4ab24752714dc98ce4c892d423195fc0b1e9402bd0",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/fun_defargs2.py": {
+    "sha256": "fdf871564fb7be0ed8db28b175f0f0652a2346724255b81a5f61f664876edc8b",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/fun_kwargs.py": {
+    "sha256": "de4d3276ceb1b578caf2af778bc1e596af93d3e957b2d80a7f236d50befab943",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/fun_kwonlydef.py": {
+    "sha256": "63e109f01cf65e3917bb62372f13e11768d6453a857e62051675bf6eebc36bce",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/fun_posonly.py": {
+    "sha256": "096ce539b901c58f42fdd554a6906fb95d08eb165bc35f2d1f04d07bb45b9b1a",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/fun_varargs.py": {
+    "sha256": "1aa146c162f1866bc4a075d1fddb7e34e0958bcb038418665932aceb8b90914e",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/gen_yield_from.py": {
+    "sha256": "b2a9d9174e50feda27c9e9dbe90b796fce5c41de98ec0441107df6ea4c88bb31",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/gen_yield_from_ducktype.py": {
+    "sha256": "b0ed2301991be2186ff680b92693f298ec17a39af3808a8f8fbb63a6bb4bbe09",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/gen_yield_from_iter.py": {
+    "sha256": "38908a2764abaf5881970e4d459f2201fd8150a8778098f51e956f54796c776c",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/gen_yield_from_send.py": {
+    "sha256": "88c97ffffa052c0a38c31939a16150573fefb24255cfedd705813cc680b5cbbd",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/gen_yield_from_stopped.py": {
+    "sha256": "bbcea431529b41a2c0ded690a4a62fe214db275d2b55de57b4f45315d97975e9",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/generator_args.py": {
+    "sha256": "543b9fd67c110f59a02442c3748643624ffae033a00146d0d0c80805bf633da0",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/generator_close.py": {
+    "sha256": "13ba8d84f80ab57bd9cd71defd62ec727249b501a7c2d1932d1e2c68965ba8fc",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/generator_closure.py": {
+    "sha256": "b3344f744e9ef32cc259143b247486038344adc9adc95ff0724bf58b9d28e230",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/generator_return.py": {
+    "sha256": "27bce0d5a391988c09f824fd69f34107c4084ece0c3b18c12a4b4da51cb15898",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/generator_send.py": {
+    "sha256": "e95271c65d63ed9b7e25190bbe9f177fdaf687cad56f69c796f639e17388fbb6",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/ifexpr.py": {
+    "sha256": "1d087330e033ae837ceb72b983346f95c98c8e82ba5ba96c02bc5c6ab898690a",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/lambda_defargs.py": {
+    "sha256": "8e6d2a75d5a8da11736f6f47c47690da1fc8d47ddc831f811c31606b6151356e",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/list_pop.py": {
+    "sha256": "b15abf66c4e4fe0093ed715952da99413e62b4382c9a8e57f30eeee1c8c8a071",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/list_sort.py": {
+    "sha256": "e1f3ef6c9b3383ccc234e15f124f8ed4d1229742b266eb3a43807ac41c248126",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/op_precedence.py": {
+    "sha256": "992d0385dc27f1c618fc2d10996fc5ab4f6ebe43c924b3f0b42793b7f4022d69",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/scope.py": {
+    "sha256": "2c9e84dc70998b9ce176863dfd2756b16b51172ca620dfc0e1bfd38ce5df6c9b",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/seq_unpack.py": {
+    "sha256": "3bbe418f9d1d7116caa0ca85d656e4a713c52df11f1905940628ecacf5d8357a",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/string_find.py": {
+    "sha256": "56510322f829be0dfbbab5d05695045d6244715c70beeed3d561eca6c239da56",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/string_replace.py": {
+    "sha256": "d46fa20f190252e616c25f82c2147980e2952232d988821c48bf885a1ddfd040",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/true_value.py": {
+    "sha256": "3802bb88ddae9734d840cdddf70ef1e4d66e97bb617bb807d7797affcf94a73f",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/try_continue.py": {
+    "sha256": "c99554e62f306c09a5a511d420e39786ad3f51c9de8cb3456091c9ba94b2d710",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/try_else.py": {
+    "sha256": "696e758201e24df65e6c4f7b6702e16110d74d022c4aeed8f3184b0ff316f3d5",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/try_finally2.py": {
+    "sha256": "3ad923a0bb9a30bc820a6011b734175358cfc0acfd9f128ddb662569c657c458",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/try_return.py": {
+    "sha256": "f81623639c03450884b192cefc9e5843f525fbb3a24c11c207f6f2b5b91cc4f5",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/while1.py": {
+    "sha256": "d08e3727c33f2a21cee879d9934bf0a4aed6baf73d999ea1c2bc140a8c8dba55",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/while_nest_exc.py": {
+    "sha256": "679f1bad9f8bb736dee51e20129201eade2c386b3e297fad8aad421f30b15ff4",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/with_break.py": {
+    "sha256": "b86b04b471a3c5ef045a07c02c9b409e4500677b240e042369d1fc0418ea7d8c",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/with_continue.py": {
+    "sha256": "fb607249aebaafdcdb08d64bcc6f5681daae82b3be493229e263f18880b6d8fa",
+    "target": "",
+    "type": "file"
+  },
+  "tests/basics/with_raise.py": {
+    "sha256": "c6dbd92f474b8f2d2f95167d256e4f548651bc179d62b015ad70d35f04f7adb2",
+    "target": "",
+    "type": "file"
+  }
+}

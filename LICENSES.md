@@ -21,6 +21,7 @@ SPDX expressions cover the imported subtree; full upstream licence files can des
 | lpeg | MIT | permissive |
 | lua | MIT | permissive |
 | make | GPL-3.0-or-later | copyleft |
+| micropython-basics | MIT | permissive |
 | mksh | MirOS AND ISC | permissive |
 | modernish | ISC | permissive |
 | mvdan-sh | BSD-3-Clause | permissive |
