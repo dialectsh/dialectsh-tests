@@ -1,0 +1,2209 @@
+{
+ "meta": {
+  "date": "2026-12-19T11:39:48+01:00",
+  "python": "~/.cache/dialectsh-scratch/dialectsh-tests-sha256/.tmp/cpython/bin/python3 (Python 3.13.18)",
+  "dsh": "~/.cache/dialectsh-scratch/wt-libtest/proto/build/dsh",
+  "dsh_commit": "326522a9697c24c3e7b11f41a36e47a4fd434ef2",
+  "timeout": 300,
+  "note": "CPython 3.13.18 test files, unmodified; test.support is our shim, so CPython-internal tests skip on both interpreters.",
+  "totals": {
+   "python": {
+    "modules": 57,
+    "failed": 2,
+    "runnable": 57,
+    "run": 17494,
+    "passed": 16383,
+    "failures": 1,
+    "errors": 2,
+    "skipped": 1108,
+    "ok": 55,
+    "load-error": 0,
+    "module-skip": 0,
+    "no-tests": 0,
+    "crash": 0,
+    "timeout": 0,
+    "excluded": 0
+   },
+   "dsh": {
+    "modules": 57,
+    "load-error": 39,
+    "run": 739,
+    "passed": 313,
+    "failures": 157,
+    "errors": 262,
+    "skipped": 96,
+    "failed": 13,
+    "runnable": 13,
+    "crash": 3,
+    "no-tests": 1,
+    "module-skip": 1,
+    "ok": 0,
+    "timeout": 0,
+    "excluded": 0
+   }
+  }
+ },
+ "modules": {
+  "test.test_argparse": {
+   "python": {
+    "run": 1845,
+    "passed": 1844,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.6
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ImportError: cannot import name 'StrEnum' from 'enum' (unknown location)",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.3
+   }
+  },
+  "test.test_base64": {
+   "python": {
+    "run": 40,
+    "passed": 35,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 5,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 40,
+    "passed": 27,
+    "failures": 2,
+    "errors": 6,
+    "skipped": 5,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: z85decode",
+      3
+     ],
+     [
+      "AssertionError: TypeError not raised by <native>",
+      2
+     ],
+     [
+      "AttributeError: z85encode",
+      1
+     ],
+     [
+      "AttributeError: decode",
+      1
+     ],
+     [
+      "AttributeError: encode",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_binascii": {
+   "python": {
+    "run": 93,
+    "passed": 76,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 17,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.0
+   },
+   "dsh": {
+    "run": 93,
+    "passed": 36,
+    "failures": 16,
+    "errors": 24,
+    "skipped": 17,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: a2b_qp",
+      16
+     ],
+     [
+      "AttributeError: crc_hqx",
+      4
+     ],
+     [
+      "AttributeError: b2a_uu",
+      4
+     ],
+     [
+      "AssertionError: b'i' != b'i\\xb7'",
+      4
+     ],
+     [
+      "AssertionError: b'i\\xb7' != b'i\\xb7\\x1a'",
+      4
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_bisect": {
+   "python": {
+    "run": 46,
+    "passed": 46,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 46,
+    "passed": 23,
+    "failures": 0,
+    "errors": 23,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: bisect_right",
+      13
+     ],
+     [
+      "AttributeError: bisect_left",
+      6
+     ],
+     [
+      "AttributeError: bisect",
+      1
+     ],
+     [
+      "AttributeError: insort",
+      1
+     ],
+     [
+      "AttributeError: insort_left",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.3
+   }
+  },
+  "test.test_calendar": {
+   "python": {
+    "run": 79,
+    "passed": 64,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 15,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 79,
+    "passed": 22,
+    "failures": 3,
+    "errors": 53,
+    "skipped": 1,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: main",
+      14
+     ],
+     [
+      "AttributeError: HTMLCalendar",
+      12
+     ],
+     [
+      "AttributeError: TextCalendar",
+      9
+     ],
+     [
+      "AttributeError: Calendar",
+      7
+     ],
+     [
+      "AttributeError: LocaleTextCalendar",
+      3
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_collections": {
+   "python": {
+    "run": 116,
+    "passed": 112,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 4,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.2
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'doctest'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_configparser": {
+   "python": {
+    "run": 378,
+    "passed": 373,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 5,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.6
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "SyntaxError: ('unknown or unsupported Unicode character name', test/test_configparser.py', 376, 64, None))",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.0
+   }
+  },
+  "test.test_copy": {
+   "python": {
+    "run": 81,
+    "passed": 81,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 81,
+    "passed": 52,
+    "failures": 17,
+    "errors": 14,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: replace",
+      6
+     ],
+     [
+      "AttributeError: Error",
+      3
+     ],
+     [
+      "TypeError: unsupported format string",
+      2
+     ],
+     [
+      "AssertionError: TypeError not raised by <native>",
+      2
+     ],
+     [
+      "AssertionError: 2 != 1",
+      2
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_csv": {
+   "python": {
+    "run": 131,
+    "passed": 126,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 5,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.3
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: excel",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_dataclasses": {
+   "python": {
+    "run": 255,
+    "passed": 253,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.3
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ImportError: cannot import name 'DefaultDict' from 'typing' (unknown location)",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_datetime": {
+   "python": {
+    "run": 1042,
+    "passed": 988,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 54,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 2.4
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "no-tests",
+    "rc": 5,
+    "causes": [
+     [
+      "no tests ran: the module or its load_tests produced an empty suite",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_decimal": {
+   "python": {
+    "run": 724,
+    "passed": 715,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 9,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 1.0
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'doctest'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.5
+   }
+  },
+  "test.test_difflib": {
+   "python": {
+    "run": 57,
+    "passed": 57,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.2
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'doctest'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_email": {
+   "python": {
+    "run": 1808,
+    "passed": 1806,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.8
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'email'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.0
+   }
+  },
+  "test.test_enum": {
+   "python": {
+    "run": 1081,
+    "passed": 1077,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 4,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.4
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'doctest'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.3
+   }
+  },
+  "test.test_fileinput": {
+   "python": {
+    "run": 57,
+    "passed": 57,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ImportError: cannot import name 'hook_encoded' from 'fileinput' (unknown location)",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_fnmatch": {
+   "python": {
+    "run": 17,
+    "passed": 17,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.0
+   },
+   "dsh": {
+    "run": 17,
+    "passed": 9,
+    "failures": 0,
+    "errors": 8,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: normcase",
+      8
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_fractions": {
+   "python": {
+    "run": 46,
+    "passed": 46,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'cmath'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_functools": {
+   "python": {
+    "run": 288,
+    "passed": 284,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 4,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.3
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: partialmethod",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_getopt": {
+   "python": {
+    "run": 10,
+    "passed": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'doctest'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.0
+   }
+  },
+  "test.test_glob": {
+   "python": {
+    "run": 25,
+    "passed": 22,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 3,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 25,
+    "passed": 0,
+    "failures": 0,
+    "errors": 21,
+    "skipped": 4,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "FileExistsError: [Errno 17] File exists: '@test_PID_tmp_dir/broken' -> '@test_PID_tmp_dir/sym1'",
+      20
+     ],
+     [
+      "AttributeError: open",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_gzip": {
+   "python": {
+    "run": 72,
+    "passed": 64,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 72,
+    "passed": 2,
+    "failures": 1,
+    "errors": 73,
+    "skipped": 8,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: GzipFile",
+      44
+     ],
+     [
+      "AttributeError: compress",
+      17
+     ],
+     [
+      "LookupError: unknown encoding: ascii",
+      3
+     ],
+     [
+      "AttributeError: decompress",
+      2
+     ],
+     [
+      "AttributeError: executable",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_hashlib": {
+   "python": {
+    "run": 85,
+    "passed": 72,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 13,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 1.4
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: blake2b",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_heapq": {
+   "python": {
+    "run": 51,
+    "passed": 51,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.2
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'doctest'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.0
+   }
+  },
+  "test.test_hmac": {
+   "python": {
+    "run": 29,
+    "passed": 28,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named '_operator'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_html": {
+   "python": {
+    "run": 2,
+    "passed": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.0
+   },
+   "dsh": {
+    "run": 2,
+    "passed": 1,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "AssertionError: '&#65X' != 'AX' : unescape('&#65X') should have returned 'AX'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.0
+   }
+  },
+  "test.test_htmlparser": {
+   "python": {
+    "run": 68,
+    "passed": 66,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.2
+   },
+   "dsh": {
+    "run": 68,
+    "passed": 29,
+    "failures": 86,
+    "errors": 2,
+    "skipped": 2,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "AssertionError: received events did not match expected events",
+      86
+     ],
+     [
+      "AttributeError: _set_support_cdata",
+      1
+     ],
+     [
+      "ModuleNotFoundError: No module named '_markupbase'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_inspect": {
+   "python": {
+    "run": 371,
+    "passed": 323,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 48,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.4
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'dis'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.4
+   }
+  },
+  "test.test_ipaddress": {
+   "python": {
+    "run": 211,
+    "passed": 211,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "AddressValueError: Invalid address: ::1%scope",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_itertools": {
+   "python": {
+    "run": 146,
+    "passed": 129,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 17,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.8
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'doctest'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_json": {
+   "python": {
+    "run": 201,
+    "passed": 187,
+    "failures": 0,
+    "errors": 2,
+    "skipped": 12,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "FileNotFoundError: [Errno 2] No such file or directory: '@test_PID_tmp.out'",
+      2
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.5
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'doctest'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.0
+   }
+  },
+  "test.test_logging": {
+   "python": {
+    "run": 272,
+    "passed": 260,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 12,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 14.9
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'http.server'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.4
+   }
+  },
+  "test.test_math": {
+   "python": {
+    "run": 86,
+    "passed": 81,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 5,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.6
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: float_info",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_operator": {
+   "python": {
+    "run": 106,
+    "passed": 106,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 106,
+    "passed": 33,
+    "failures": 6,
+    "errors": 23,
+    "skipped": 59,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "PicklingError: cannot pickle local object",
+      18
+     ],
+     [
+      "AssertionError: TypeError not raised by <native>",
+      2
+     ],
+     [
+      "AttributeError: __all__",
+      1
+     ],
+     [
+      "AttributeError: name",
+      1
+     ],
+     [
+      "AttributeError: call",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_os": {
+   "python": {
+    "run": 356,
+    "passed": 284,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 72,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.6
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'select'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.3
+   }
+  },
+  "test.test_pathlib": {
+   "python": {
+    "run": 1518,
+    "passed": 998,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 520,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 1.1
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'ntpath'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_pickle": {
+   "python": {
+    "run": 1001,
+    "passed": 929,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 72,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 1.7
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named '_compat_pickle'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_posixpath": {
+   "python": {
+    "run": 94,
+    "passed": 88,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 6,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.2
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ImportError: cannot import name 'ALLOW_MISSING' from 'posixpath' (unknown location)",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_pprint": {
+   "python": {
+    "run": 44,
+    "passed": 44,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "crash",
+    "rc": 1,
+    "causes": [
+     [
+      "proto/lib/rt/python/core.lua:12: stack overflow",
+      1
+     ]
+    ],
+    "lua_internal": 1,
+    "seconds": 0.3
+   }
+  },
+  "test.test_random": {
+   "python": {
+    "run": 108,
+    "passed": 104,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 4,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.7
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: SystemRandom",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_re": {
+   "python": {
+    "run": 166,
+    "passed": 152,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 14,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.2
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ImportError: cannot import name 'Scanner' from 're' (unknown location)",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.3
+   }
+  },
+  "test.test_shlex": {
+   "python": {
+    "run": 44,
+    "passed": 44,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 44,
+    "passed": 26,
+    "failures": 17,
+    "errors": 10,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: push_source",
+      3
+     ],
+     [
+      "AttributeError: sourcehook",
+      3
+     ],
+     [
+      "AttributeError: error_leader",
+      2
+     ],
+     [
+      "AssertionError: False is not true",
+      2
+     ],
+     [
+      "AssertionError: Expected 'mock' to have been called once. Called 0 times.",
+      2
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_shutil": {
+   "python": {
+    "run": 210,
+    "passed": 160,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 50,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.4
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ImportError: cannot import name 'make_archive' from 'shutil' (unknown location)",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_sqlite3": {
+   "python": {
+    "run": 514,
+    "passed": 506,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.4
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "module-skip",
+    "rc": 1,
+    "causes": [
+     [
+      "SkipTest: No module named '_sqlite3'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_statistics": {
+   "python": {
+    "run": 401,
+    "passed": 395,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 6,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.5
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'doctest'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_string": {
+   "python": {
+    "run": 39,
+    "passed": 39,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.0
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "crash",
+    "rc": 1,
+    "causes": [
+     [
+      "proto/lib/rt/python/display.lua:571: attempt to get length of a nil value (upvalue 'template')",
+      1
+     ]
+    ],
+    "lua_internal": 1,
+    "seconds": 0.1
+   }
+  },
+  "test.test_struct": {
+   "python": {
+    "run": 42,
+    "passed": 36,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 6,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "crash",
+    "rc": 1,
+    "causes": [
+     [
+      "proto/lib/rt/python/mod/struct.lua:146: attempt to perform arithmetic on a nil value (field 'size')",
+      1
+     ]
+    ],
+    "lua_internal": 1,
+    "seconds": 3.6
+   }
+  },
+  "test.test_tarfile": {
+   "python": {
+    "run": 666,
+    "passed": 642,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 24,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 2.7
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: FileIO",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.3
+   }
+  },
+  "test.test_tempfile": {
+   "python": {
+    "run": 121,
+    "passed": 110,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 11,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.3
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: _text_openflags",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.2
+   }
+  },
+  "test.test_textwrap": {
+   "python": {
+    "run": 66,
+    "passed": 66,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.0
+   },
+   "dsh": {
+    "run": 66,
+    "passed": 53,
+    "failures": 8,
+    "errors": 5,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: _split",
+      5
+     ],
+     [
+      "AssertionError: ['Did you say \"supercalifragilis', 'ticexpialidocious?\" How *do*', 'you spell that odd word,', 'anyways?'] != ['Did you say', '\"supercalifragili",
+      1
+     ],
+     [
+      "AssertionError: ['We used enyzme 2-succinyl-6-hydroxy-2,4-cyclohexad', 'iene-1-carboxylate synthase.'] != ['We used enyzme 2-succinyl-6-hydroxy-2,4-', 'cyclohex",
+      1
+     ],
+     [
+      "AssertionError: ['Good grief', 'Python', '*****'] != ['Good grief', 'Python*****'] : expected:",
+      1
+     ],
+     [
+      "AssertionError: ['You can also', 'do--this or', 'even---this.'] != ['You can also do', '--this or even', '---this.'] : expected:",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_time": {
+   "python": {
+    "run": 64,
+    "passed": 48,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 16,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 3.1
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: libc_ver",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_typing": {
+   "python": {
+    "run": 698,
+    "passed": 696,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.3
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ImportError: cannot import name 'assert_never' from 'typing' (unknown location)",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.6
+   }
+  },
+  "test.test_unittest": {
+   "python": {
+    "run": 960,
+    "passed": 954,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 5,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "failed",
+    "rc": 1,
+    "causes": [
+     [
+      "AssertionError: 'Ran 5 tests' not found in test/test_unittest/_test_warnings.py:27: DeprecationWarning: dw\\n  warnings.warn(\\'dw\\', test/test_unittest/_test_war",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 2.8
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'contextvars'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_urlparse": {
+   "python": {
+    "run": 77,
+    "passed": 72,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 5,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: urlsplit",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_uuid": {
+   "python": {
+    "run": 74,
+    "passed": 57,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 17,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.2
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: _ifconfig_getnode",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  },
+  "test.test_xml_etree": {
+   "python": {
+    "run": 233,
+    "passed": 227,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 6,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 1.0
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "ModuleNotFoundError: No module named 'pyexpat'",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.3
+   }
+  },
+  "test.test_zlib": {
+   "python": {
+    "run": 79,
+    "passed": 64,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 15,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "ok",
+    "rc": 0,
+    "causes": [],
+    "lua_internal": 0,
+    "seconds": 0.1
+   },
+   "dsh": {
+    "run": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "status": "load-error",
+    "rc": 1,
+    "causes": [
+     [
+      "AttributeError: compressobj",
+      1
+     ]
+    ],
+    "lua_internal": 0,
+    "seconds": 0.1
+   }
+  }
+ }
+}

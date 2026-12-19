@@ -70,6 +70,26 @@ builds and the public export have no Python frontend). These suites are opt-in: 
 `golden/BASELINE.json` leave them out. Use `sh ci/python.sh /path/to/dialectsh/proto/build` for the two zero-failure
 suites; add `--extended` before the build path to also check 331 more CPython methods against their own baseline.
 
+## CPython Lib/test measurement
+
+`cpython-libtest/` holds 57 CPython 3.13.18 `Lib/test` modules (with the helper modules and data files they load,
+byte-identical, from the same release archive as `cpython-language/`) for standard-library modules the Python
+frontend reimplements. They run unmodified against our own MIT `test.support` shim in `tools/libtest/support`, which
+skips CPython-internal facilities (`cpython_only`, reference counts, object sizes, `_testcapi`, sub-interpreters,
+child interpreters, big-memory tests) on every interpreter and enables no test resources. This is a measurement,
+not a gate:
+
+```sh
+CPYTHON_REF=/path/to/python3.13 sh ci/python-libtest.sh /path/to/dialectsh/proto/build
+```
+
+Each module of `tools/libtest/MODULES.txt` runs as `-m unittest test.test_x` on `dsh --dialect python` and on CPython
+(a check that the shim works), in its own working and temporary directory under `.tmp/`, with
+`ulimit -v 4000000; ulimit -u 9000` and a 300 s timeout. The run writes `results.json`, `results.md` and per-module
+logs; the recorded baseline is `golden/PYTHON-LIBTEST.md` (and `.json`). Modules that must not run are listed with
+reasons in `tools/libtest/EXCLUDED.toml`, never patched. `tools/libtest/import-libtest.py ARCHIVE` re-creates the
+import from `tools/libtest/SELECTION.txt`.
+
 ## Suites
 
 `harness/SUITES.toml` lists every suite, its unit (case, upstream driver file, archive), case count and reference.
