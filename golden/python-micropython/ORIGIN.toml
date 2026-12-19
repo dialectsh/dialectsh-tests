@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+kind = "generated-reference-observations"
+name = "python-micropython"
+generator = "python3 -I harness/run.py --record --suite python-micropython"
+reference_versions = "golden/REFERENCE-VERSIONS.toml"
+imported = "2026-12-19"
+observations = "observations.jsonl"
+observations_sha256 = "1403d9b877bbe3368e1423f25214e447f74c626f5316d3d7422496920500dca7"
+cases_sha256 = "18abcb7b57134ff256b2c5b6bb52cfa20f511f92c667ca103cb6e905d3f3af38"
+input_projects = ["micropython-basics"]
+notes = "Generated observations retain upstream diagnostics and fixture expectations; no blanket MIT licence is asserted for copied output text. Keep this data in the test-only repository."
+
+[[inputs]]
+project = "micropython-basics"
+origin = "micropython-basics/ORIGIN.toml"
+license = "MIT"
+manifest_sha256 = "691d843779517160f33dc9b59fa8ee1169aee6c07c8a029f0e1949ee1228f233"
+
+[coverage]
+files = ["observations.jsonl", "ORIGIN.toml"]
+
+[coverage.sha256]
+"observations.jsonl" = "1403d9b877bbe3368e1423f25214e447f74c626f5316d3d7422496920500dca7"

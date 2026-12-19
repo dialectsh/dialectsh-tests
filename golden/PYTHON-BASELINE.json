@@ -1,0 +1,14 @@
+{
+  "dialectsh_sha256": "18caee313d918513be5746eb17d2b3d2eb1d565ef8ea7419d0b0f6769f373698",
+  "recorded": "2026-12-19",
+  "suites": {
+    "python-cpython": {
+      "failures": {},
+      "total": 223
+    },
+    "python-micropython": {
+      "failures": {},
+      "total": 67
+    }
+  }
+}

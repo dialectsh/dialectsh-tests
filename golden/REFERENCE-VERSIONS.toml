@@ -131,6 +131,24 @@ version = "GNU bash, version 5.3.20(1)-release (x86_64-suse-linux)"
 binary_sha256 = "98a98ad49c361db5910919d6ff7507669645d18cf9357a662163c88ef85f6486"
 recorded = "2026-12-11"
 
+[references."python-cpython"]
+tool = "python3.13"
+version = "Python 3.13.18"
+binary_sha256 = "c8408e4906cc521fa62f2cf9f4ec3f180251027ed1afe76d7d6128bc9d4bf9b5"
+recorded = "2026-12-19"
+
+[references."python-cpython-extended"]
+tool = "python3.13"
+version = "Python 3.13.18"
+binary_sha256 = "c8408e4906cc521fa62f2cf9f4ec3f180251027ed1afe76d7d6128bc9d4bf9b5"
+recorded = "2026-12-19"
+
+[references."python-micropython"]
+tool = "python3.13"
+version = "Python 3.13.18"
+binary_sha256 = "c8408e4906cc521fa62f2cf9f4ec3f180251027ed1afe76d7d6128bc9d4bf9b5"
+recorded = "2026-12-19"
+
 [references."tar-busybox"]
 tool = "tar"
 version = "tar (GNU tar) 1.35"
