@@ -104,3 +104,12 @@ bash-cases, seen only in the sandbox:
   each upstream case or driver file; many of their failures are features dialectsh does not implement, or
   reference failures shared by both sides (an upstream expectation that also fails for the reference counts as a
   failure).
+
+## Intended differences in operand validation
+
+- `toybox-0.8.15/tr.test`: the upstream "-t one arg" assertion expects
+  `tr -t 1234` to copy `1234` and succeed. The bundled tr deliberately follows
+  GNU operand validation: translation without `-d` or `-s` requires two strings,
+  including with `-t`. It emits no stdout and exits 1 with a missing-operand
+  diagnostic. Keep the upstream golden unchanged and record this intentional
+  difference in the baseline. This also reproduces with DSH_NOFALLBACK=1.

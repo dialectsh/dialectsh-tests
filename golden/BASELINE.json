@@ -1304,6 +1304,7 @@
         "taskset.test": "difference",
         "timeout.test": "difference",
         "top.test": "difference",
+        "tr.test": "difference",
         "truncate.test": "difference",
         "unicode.test": "difference",
         "unzip.test": "difference",
