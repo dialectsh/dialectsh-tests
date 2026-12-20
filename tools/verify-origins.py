@@ -59,6 +59,9 @@ if golden.exists():
             if suite in more.REFS:return more.cases(suite)
             return adapter_cases(suite)
     for folder in folders:
+        # CPython 3.13 sources (cpython-language, cpython-libtest) parse only with Python 3.13 or later
+        if folder.name in python.PROJECTS and folder.name!=python.PROGRAMS and sys.version_info<(3,13):
+            print('golden/'+folder.name+': skipped, regenerating its cases needs Python 3.13 or later');continue
         try:
             op=folder/'ORIGIN.toml'
             if not op.exists():raise ValueError('missing generated ORIGIN.toml')
