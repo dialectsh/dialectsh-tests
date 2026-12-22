@@ -15,7 +15,7 @@ were synced from the 0.1.0 source tree; their counts here are for the release bi
 | Suite | dialectsh harness | here | Difference |
 |---|---:|---:|---|
 | bash-cases* | 255/255 | 273/281 | the 8 cases below |
-| zsh-cases | 87/93 | 87/93 | none (same six cases fail in both) |
+| zsh-cases | 89/93 | 89/93 | none (same four cases fail in both; dialectsh 0.1.2) |
 | make-cases* | 94/94 | 108/108 | none |
 | ninja-cases* | 70/70 | 76/77 | `cross_tool_log` (see below) |
 | task-cases* | 129/129 | 193/193 | none |
@@ -23,7 +23,7 @@ were synced from the 0.1.0 source tree; their counts here are for the release bi
 | nu-cases | 1061/1061 | 1046/1046 | the dialectsh harness also runs 15 dialectsh-only expectations, which have no reference |
 | nu-diff | 1885/1898 | 1885/1898 | none |
 | nu-conformance | 1441/1441 | 1441/1441 | none |
-| jq | 595/629 | 595/629 | none |
+| jq | 629/629 | 629/629 | none (dialectsh 0.1.2) |
 
 bash-cases, seen only in the sandbox:
 
@@ -47,9 +47,6 @@ bash-cases, seen only in the sandbox:
   list of both kinds, which `tools/check-regressions.py` accepts. `tools/capture-baseline.py` writes one kind, so
   restore the list after a re-capture.
 
-- `onetrue-awk-bugs-fixed/system-status`: upstream onetrue-awk reports a `system()` command killed by a signal as
-  256 + the signal number (265, and 518 or 262 with a core dump); dialectsh's awk reports 128 + the signal number
-  (137, 134), as gawk and the shells do.
 - `posix/oils/sh-options/0024` (listed, passes most runs): `echo baz &>> f` is `echo baz &` then `>> f` in sh, so
   the case prints the output of two background jobs started a few commands apart, and expects the first one first.
   bash forks each job and the first nearly always wins; dialectsh starts each `&` job as a new process of its own
@@ -75,6 +72,8 @@ bash-cases, seen only in the sandbox:
   reference fails toybox's `ls -w test 2` and the test stops there; dialectsh passes it and the rest of the file.
 - `toybox-0.8.15/mv.test` and `split.test` (listed): `mv -i` answered no exits 1, as GNU mv 9.2 and later do, and
   `split -n` sizes its chunks as GNU split does; both differ from what toybox 0.8.15 expects.
+- `posix/freebsd/builtins/read12.0` (listed, passes most runs): `read -t 3` must return within a quarter of a second of its
+  limit, which a busy runner misses.
 - `posix/freebsd/execution/bg11.0` and `bg13.0` (listed, pass most runs): the case signals a background job right
   after starting it and expects the job's TERM trap to run. dialectsh starts each `&` job as a new process of
   its own binary, so on a loaded machine the signal can arrive before the job has set its trap.
@@ -113,3 +112,40 @@ bash-cases, seen only in the sandbox:
   including with `-t`. It emits no stdout and exits 1 with a missing-operand
   diagnostic. Keep the upstream golden unchanged and record this intentional
   difference in the baseline. This also reproduces with DSH_NOFALLBACK=1.
+
+## Changes with dialectsh 0.1.2
+
+New entries in the baseline, each a difference that is meant or an improvement:
+
+- `toybox/paste.test`: dialectsh now passes all 9 assertions; the reference fails the one with combining characters
+  after `-d` and stops there, so the two differ.
+- `toybox/lsattr.test`: dialectsh's `lsattr` now works on the sandbox's files and passes 6 of 7 assertions; the
+  reference fails the first one and stops.
+- `toybox-0.8.15/tac.test`: `tac` names a missing file in GNU's words (`failed to open 'X' for reading: ...`), as the
+  reference does. The upstream assertion wants toybox's words, and its failure output holds the time of the run, so
+  the recording and a new run always differ.
+- `posix/mksh/0618/xtrace-1`: the case writes `#!$__progname` with `print` and runs the file, named `bash`. The harness
+  sets `__progname=bash`. dialectsh's sh has `print` now, so the file gets the line `#!bash`, names itself as its
+  interpreter and cannot run (too many levels of symbolic links, as with bash). The recorded shell has no `print` and
+  wrote no such line.
+- `zsh-ztst/B12limit.ztst/0`: the file's preparation stops where `zmodload zsh/rlimits` fails, as it now does in
+  dialectsh, whose script mode has no such module. The case passed before only because the preparation went on.
+- `zsh-ztst/D06subscript.ztst/20`: needs an array that an earlier case declares; alone, `$empty[(i)]` of an unset name is
+  empty, in the reference too.
+- `zsh-ztst/V05styles.ztst/8`: expects a style that an earlier case sets; alone it fails in the reference too. It passed
+  before because `zstyle` was refused with the status the case wants.
+
+Entries removed because the cases pass now, in every run on two systems (Debian 13 with `ci/deps-debian.sh` and openSUSE
+Tumbleweed, one run held to 2 CPUs):
+
+- `jq` (all 34): module search and bindings, nesting limits, and messages for bad escapes, tokens and labels.
+- `gawk-programs` (304): arrays of arrays, `|&`, indirect calls, `gensub`, sorting, `-o` and gawk's messages.
+- `posix` (264): `set -A` arrays, `${v:o:l}`, `let`, `print`, `function`, `read` options and statuses in sh.
+- `busybox-ash` (48): the same sh extensions, and `read`, `printf` and here-document details.
+- `zsh-ztst` (553) and `zsh-cases` (2): parameter flags, patterns, `typeset`, `zstyle`, `zformat` and prompt escapes.
+- `tar-go` (12), `tar-libarchive` (26), `tar-cpython` (2), `tar-busybox` (1): damaged and unusual headers, sparse and PAX
+  members are read as GNU tar reads them.
+- `onetrue-awk-bugs-fixed/system-status`: awk's `system()` reports a command killed by a signal as upstream does.
+
+More cases pass in `bash-upstream`, `make-upstream`, `busybox-fixes`, `toybox` and `toybox-0.8.15`. Their entries stay until a
+run on the CI runner shows that they pass there too: they depend on the machine or on time.
