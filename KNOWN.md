@@ -113,6 +113,12 @@ bash-cases, seen only in the sandbox:
   diagnostic. Keep the upstream golden unchanged and record this intentional
   difference in the baseline. This also reproduces with DSH_NOFALLBACK=1.
 
+## Changes with dialectsh 0.1.4
+
+- `toybox-0.8.15/patch.test` (new in the baseline): for a header with an open quote and nothing else, `patch` says that
+  only garbage was found in the input, in GNU patch's words, and exits 2, as the reference does. The upstream assertion
+  wants toybox's words (`bad "filename`). The other 12 assertions pass.
+
 ## Changes with dialectsh 0.1.2
 
 New entries in the baseline, each a difference that is meant or an improvement:

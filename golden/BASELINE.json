@@ -601,6 +601,7 @@
         "nbd-client.test": "difference",
         "netcat.test": "difference",
         "paste.test": "difference",
+        "patch.test": "difference",
         "readelf.test": "difference",
         "renice.test": "difference",
         "setfattr.test": "difference",
